@@ -1,0 +1,218 @@
+{
+  "gu": {
+    "rows": 127,
+    "SOP_RER": 0.0,
+    "tokWER_in": 0.020446096654275093,
+    "tokWER_out": 0.020446096654275093,
+    "edit_P": 1.0,
+    "edit_R": 0.0,
+    "edit_F1": 0.0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 72,
+    "identity_rate": 1.0,
+    "identity_rate_lenient": 1.0,
+    "identity_n": 66,
+    "guard_reverts_per100": 0.0,
+    "content_changes": 0,
+    "plain_WER": 0.013196152985909192,
+    "plain_WER_in": 0.013196152985909192,
+    "mWER": 0.15748031496062992,
+    "mWER_in": 0.15748031496062992,
+    "PER": 0.018499486125385406,
+    "PER_in": 0.018499486125385406,
+    "lint_remaining": 69,
+    "lint_in": 69,
+    "verdict_acc_sop": 0.6299212598425197,
+    "verdict_macroF1_sop": 0.2576489533011272,
+    "verdict_acc_reviewer": 0.5590551181102362,
+    "verdict_macroF1_reviewer": 0.23905723905723908,
+    "cost_per_row": 0.0,
+    "latency_per_row": 0.0
+  },
+  "all": {
+    "rows": 242,
+    "SOP_RER": 0.0,
+    "tokWER_in": 0.03147965339475705,
+    "tokWER_out": 0.03147965339475705,
+    "edit_P": 1.0,
+    "edit_R": 0.0,
+    "edit_F1": 0.0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 203,
+    "identity_rate": 1.0,
+    "identity_rate_lenient": 1.0,
+    "identity_n": 94,
+    "guard_reverts_per100": 0.0,
+    "content_changes": 0,
+    "plain_WER": 0.016227720138334664,
+    "plain_WER_in": 0.016227720138334664,
+    "mWER": 0.15864022662889518,
+    "mWER_in": 0.15864022662889518,
+    "PER": 0.054514480408858604,
+    "PER_in": 0.054514480408858604,
+    "lint_remaining": 155,
+    "lint_in": 155,
+    "verdict_acc_sop": 0.5330578512396694,
+    "verdict_macroF1_sop": 0.23180592991913748,
+    "verdict_acc_reviewer": 0.4256198347107438,
+    "verdict_macroF1_reviewer": 0.19903381642512077,
+    "cost_per_row": 0.0,
+    "latency_per_row": 0.0
+  },
+  "te": {
+    "rows": 115,
+    "SOP_RER": 0.0,
+    "tokWER_in": 0.04736419587904737,
+    "tokWER_out": 0.04736419587904737,
+    "edit_P": 1.0,
+    "edit_R": 0.0,
+    "edit_F1": 0.0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 131,
+    "identity_rate": 1.0,
+    "identity_rate_lenient": 1.0,
+    "identity_n": 28,
+    "guard_reverts_per100": 0.0,
+    "content_changes": 0,
+    "plain_WER": 0.020676074827699377,
+    "plain_WER_in": 0.020676074827699377,
+    "mWER": 0.1592920353982301,
+    "mWER_in": 0.1592920353982301,
+    "PER": 0.09898477157360407,
+    "PER_in": 0.09898477157360407,
+    "lint_remaining": 86,
+    "lint_in": 86,
+    "verdict_acc_sop": 0.4260869565217391,
+    "verdict_macroF1_sop": 0.1991869918699187,
+    "verdict_acc_reviewer": 0.2782608695652174,
+    "verdict_macroF1_reviewer": 0.14512471655328799,
+    "cost_per_row": 0.0,
+    "latency_per_row": 0.0
+  },
+  "per_category": {
+    "Caps": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 48,
+      "P": null,
+      "R": 0.0
+    },
+    "Comma missed": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 12,
+      "P": null,
+      "R": 0.0
+    },
+    "Double Representation": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 11,
+      "P": null,
+      "R": 0.0
+    },
+    "Extra space": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 7,
+      "P": null,
+      "R": 0.0
+    },
+    "Punctuation": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 28,
+      "P": null,
+      "R": 0.0
+    },
+    "Question mark": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 4,
+      "P": null,
+      "R": 0.0
+    },
+    "SOP not followed": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 4,
+      "P": null,
+      "R": 0.0
+    },
+    "Spacing": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 5,
+      "P": null,
+      "R": 0.0
+    },
+    "Spell error": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 4,
+      "P": null,
+      "R": 0.0
+    },
+    "code switch": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 2,
+      "P": null,
+      "R": 0.0
+    },
+    "combined word": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 25,
+      "P": null,
+      "R": 0.0
+    },
+    "filler error": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 53,
+      "P": null,
+      "R": 0.0
+    }
+  },
+  "review": {
+    "P": 1.0,
+    "R": 0.0,
+    "F1": 0.0,
+    "per_category": {
+      "caps": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 18
+      },
+      "double_rep": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 5
+      },
+      "filler": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 29
+      },
+      "punct": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 24
+      },
+      "spacing": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 15
+      },
+      "spell": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 4
+      }
+    }
+  }
+}

@@ -1,0 +1,68 @@
+_meta:
+  learned_on: train
+  min_support: 3
+  major_if_p_major_ge: 0.5
+  default: minor
+  no_sop_issue: correct
+  note: A row with only AUDIO issues is `correct` for SOP purposes.
+categories:
+  filler error:
+    severity: minor
+    major: 3
+    minor: 41
+    p_major: 0.07
+  Caps:
+    severity: minor
+    major: 6
+    minor: 28
+    p_major: 0.18
+  Punctuation:
+    severity: minor
+    major: 0
+    minor: 30
+    p_major: 0.0
+  combined word:
+    severity: minor
+    major: 1
+    minor: 13
+    p_major: 0.07
+  Comma missed:
+    severity: minor
+    major: 1
+    minor: 10
+    p_major: 0.09
+  Double Representation:
+    severity: major
+    major: 6
+    minor: 2
+    p_major: 0.75
+  Spacing:
+    severity: minor
+    major: 2
+    minor: 5
+    p_major: 0.29
+  Extra space:
+    severity: minor
+    major: 2
+    minor: 5
+    p_major: 0.29
+  Spell error:
+    severity: minor
+    major: 2
+    minor: 3
+    p_major: 0.4
+  Question mark:
+    severity: minor
+    major: 1
+    minor: 3
+    p_major: 0.25
+  SOP not followed:
+    severity: major
+    major: 2
+    minor: 1
+    p_major: 0.67
+  code switch:
+    severity: minor
+    major: 0
+    minor: 2
+    p_major: 0.0

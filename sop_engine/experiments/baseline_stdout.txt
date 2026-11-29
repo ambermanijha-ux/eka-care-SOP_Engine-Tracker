@@ -1,0 +1,208 @@
+
+== identity / train / sop_target
+| metric | gu | te | all |
+|---|---|---|---|
+| rows | 127 | 115 | 242 |
+| SOP_RER | 0.000 | 0.000 | 0.000 |
+| edit_P | 1.000 | 1.000 | 1.000 |
+| edit_R | 0.000 | 0.000 | 0.000 |
+| edit_F1 | 0.000 | 0.000 | 0.000 |
+| identity_rate | 1.000 | 1.000 | 1.000 |
+| identity_rate_lenient | 1.000 | 1.000 | 1.000 |
+| content_changes | 0 | 0 | 0 |
+| guard_reverts_per100 | 0.000 | 0.000 | 0.000 |
+| plain_WER | 0.013 | 0.021 | 0.016 |
+| mWER | 0.157 | 0.159 | 0.159 |
+| PER | 0.018 | 0.099 | 0.055 |
+| lint_remaining | 69 | 86 | 155 |
+| verdict_acc_sop | 0.630 | 0.426 | 0.533 |
+| verdict_macroF1_sop | 0.258 | 0.199 | 0.232 |
+| verdict_acc_reviewer | 0.559 | 0.278 | 0.426 |
+| cost_per_row | 0.000 | 0.000 | 0.000 |
+| latency_per_row | 0.000 | 0.000 | 0.000 |
+| plain_WER (input) | 0.013 | 0.021 | 0.016 |
+| mWER (input) | 0.157 | 0.159 | 0.159 |
+| PER (input) | 0.018 | 0.099 | 0.055 |
+| lint_remaining (input) | 69 | 86 | 155 |
+
+== identity / train / sop_target_clean
+| metric | gu | te | all |
+|---|---|---|---|
+| rows | 127 | 115 | 242 |
+| SOP_RER | 0.000 | 0.000 | 0.000 |
+| edit_P | 1.000 | 1.000 | 1.000 |
+| edit_R | 0.000 | 0.000 | 0.000 |
+| edit_F1 | 0.000 | 0.000 | 0.000 |
+| identity_rate | 1.000 | 1.000 | 1.000 |
+| identity_rate_lenient | 1.000 | 1.000 | 1.000 |
+| content_changes | 0 | 0 | 0 |
+| guard_reverts_per100 | 0.000 | 0.000 | 0.000 |
+| plain_WER | 0.014 | 0.022 | 0.017 |
+| mWER | 0.199 | 0.170 | 0.180 |
+| PER | 0.022 | 0.099 | 0.056 |
+| lint_remaining | 69 | 86 | 155 |
+| verdict_acc_sop | 0.630 | 0.426 | 0.533 |
+| verdict_macroF1_sop | 0.258 | 0.199 | 0.232 |
+| verdict_acc_reviewer | 0.559 | 0.278 | 0.426 |
+| cost_per_row | 0.000 | 0.000 | 0.000 |
+| latency_per_row | 0.000 | 0.000 | 0.000 |
+| plain_WER (input) | 0.014 | 0.022 | 0.017 |
+| mWER (input) | 0.199 | 0.170 | 0.180 |
+| PER (input) | 0.022 | 0.099 | 0.056 |
+| lint_remaining (input) | 69 | 86 | 155 |
+
+== identity / dev / sop_target
+| metric | gu | te | all |
+|---|---|---|---|
+| rows | 40 | 39 | 79 |
+| SOP_RER | 0.000 | 0.000 | 0.000 |
+| edit_P | 1.000 | 1.000 | 1.000 |
+| edit_R | 0.000 | 0.000 | 0.000 |
+| edit_F1 | 0.000 | 0.000 | 0.000 |
+| identity_rate | 1.000 | 1.000 | 1.000 |
+| identity_rate_lenient | 1.000 | 1.000 | 1.000 |
+| content_changes | 0 | 0 | 0 |
+| guard_reverts_per100 | 0.000 | 0.000 | 0.000 |
+| plain_WER | 0.021 | 0.022 | 0.021 |
+| mWER | 0.184 | 0.140 | 0.158 |
+| PER | 0.038 | 0.077 | 0.057 |
+| lint_remaining | 28 | 31 | 59 |
+| verdict_acc_sop | 0.625 | 0.410 | 0.519 |
+| verdict_macroF1_sop | 0.256 | 0.291 | 0.228 |
+| verdict_acc_reviewer | 0.525 | 0.308 | 0.418 |
+| cost_per_row | 0.000 | 0.000 | 0.000 |
+| latency_per_row | 0.000 | 0.000 | 0.000 |
+| plain_WER (input) | 0.021 | 0.022 | 0.021 |
+| mWER (input) | 0.184 | 0.140 | 0.158 |
+| PER (input) | 0.038 | 0.077 | 0.057 |
+| lint_remaining (input) | 28 | 31 | 59 |
+
+== identity / dev / sop_target_clean
+| metric | gu | te | all |
+|---|---|---|---|
+| rows | 40 | 39 | 79 |
+| SOP_RER | 0.000 | 0.000 | 0.000 |
+| edit_P | 1.000 | 1.000 | 1.000 |
+| edit_R | 0.000 | 0.000 | 0.000 |
+| edit_F1 | 0.000 | 0.000 | 0.000 |
+| identity_rate | 1.000 | 1.000 | 1.000 |
+| identity_rate_lenient | 1.000 | 1.000 | 1.000 |
+| content_changes | 0 | 0 | 0 |
+| guard_reverts_per100 | 0.000 | 0.000 | 0.000 |
+| plain_WER | 0.021 | 0.022 | 0.021 |
+| mWER | 0.193 | 0.160 | 0.173 |
+| PER | 0.034 | 0.077 | 0.055 |
+| lint_remaining | 28 | 31 | 59 |
+| verdict_acc_sop | 0.625 | 0.410 | 0.519 |
+| verdict_macroF1_sop | 0.256 | 0.291 | 0.228 |
+| verdict_acc_reviewer | 0.525 | 0.308 | 0.418 |
+| cost_per_row | 0.000 | 0.000 | 0.000 |
+| latency_per_row | 0.000 | 0.000 | 0.000 |
+| plain_WER (input) | 0.021 | 0.022 | 0.021 |
+| mWER (input) | 0.193 | 0.160 | 0.173 |
+| PER (input) | 0.034 | 0.077 | 0.055 |
+| lint_remaining (input) | 28 | 31 | 59 |
+
+== code_only / train / sop_target
+| metric | gu | te | all |
+|---|---|---|---|
+| rows | 127 | 115 | 242 |
+| SOP_RER | -0.055 | -0.006 | -0.024 |
+| edit_P | 0.407 | 0.438 | 0.419 |
+| edit_R | 0.153 | 0.053 | 0.089 |
+| edit_F1 | 0.222 | 0.095 | 0.146 |
+| identity_rate | 0.894 | 0.964 | 0.915 |
+| identity_rate_lenient | 1.000 | 1.000 | 1.000 |
+| content_changes | 0 | 0 | 0 |
+| guard_reverts_per100 | 0.000 | 0.000 | 0.000 |
+| plain_WER | 0.014 | 0.022 | 0.017 |
+| mWER | 0.173 | 0.158 | 0.163 |
+| PER | 0.024 | 0.099 | 0.057 |
+| lint_remaining | 40 | 64 | 104 |
+| verdict_acc_sop | 0.638 | 0.522 | 0.583 |
+| verdict_macroF1_sop | 0.355 | 0.324 | 0.343 |
+| verdict_acc_reviewer | 0.583 | 0.357 | 0.475 |
+| cost_per_row | 0.000 | 0.000 | 0.000 |
+| latency_per_row | 0.000 | 0.000 | 0.000 |
+| plain_WER (input) | 0.013 | 0.021 | 0.016 |
+| mWER (input) | 0.157 | 0.159 | 0.159 |
+| PER (input) | 0.018 | 0.099 | 0.055 |
+| lint_remaining (input) | 69 | 86 | 155 |
+
+== code_only / train / sop_target_clean
+| metric | gu | te | all |
+|---|---|---|---|
+| rows | 127 | 115 | 242 |
+| SOP_RER | 0.192 | 0.073 | 0.122 |
+| edit_P | 0.852 | 0.750 | 0.814 |
+| edit_R | 0.274 | 0.088 | 0.159 |
+| edit_F1 | 0.414 | 0.158 | 0.266 |
+| identity_rate | 0.894 | 0.964 | 0.915 |
+| identity_rate_lenient | 1.000 | 1.000 | 1.000 |
+| content_changes | 0 | 0 | 0 |
+| guard_reverts_per100 | 0.000 | 0.000 | 0.000 |
+| plain_WER | 0.013 | 0.021 | 0.016 |
+| mWER | 0.137 | 0.152 | 0.147 |
+| PER | 0.021 | 0.099 | 0.056 |
+| lint_remaining | 40 | 64 | 104 |
+| verdict_acc_sop | 0.638 | 0.522 | 0.583 |
+| verdict_macroF1_sop | 0.355 | 0.324 | 0.343 |
+| verdict_acc_reviewer | 0.583 | 0.357 | 0.475 |
+| cost_per_row | 0.000 | 0.000 | 0.000 |
+| latency_per_row | 0.000 | 0.000 | 0.000 |
+| plain_WER (input) | 0.014 | 0.022 | 0.017 |
+| mWER (input) | 0.199 | 0.170 | 0.180 |
+| PER (input) | 0.022 | 0.099 | 0.056 |
+| lint_remaining (input) | 69 | 86 | 155 |
+
+== code_only / dev / sop_target
+| metric | gu | te | all |
+|---|---|---|---|
+| rows | 40 | 39 | 79 |
+| SOP_RER | 0.021 | 0.022 | 0.022 |
+| edit_P | 0.556 | 0.500 | 0.529 |
+| edit_R | 0.167 | 0.108 | 0.134 |
+| edit_F1 | 0.256 | 0.178 | 0.214 |
+| identity_rate | 0.944 | 0.900 | 0.929 |
+| identity_rate_lenient | 1.000 | 1.000 | 1.000 |
+| content_changes | 0 | 0 | 0 |
+| guard_reverts_per100 | 0.000 | 0.000 | 0.000 |
+| plain_WER | 0.019 | 0.022 | 0.020 |
+| mWER | 0.177 | 0.131 | 0.149 |
+| PER | 0.031 | 0.077 | 0.053 |
+| lint_remaining | 14 | 22 | 36 |
+| verdict_acc_sop | 0.700 | 0.513 | 0.608 |
+| verdict_macroF1_sop | 0.419 | 0.479 | 0.368 |
+| verdict_acc_reviewer | 0.550 | 0.410 | 0.481 |
+| cost_per_row | 0.000 | 0.000 | 0.000 |
+| latency_per_row | 0.000 | 0.000 | 0.000 |
+| plain_WER (input) | 0.021 | 0.022 | 0.021 |
+| mWER (input) | 0.184 | 0.140 | 0.158 |
+| PER (input) | 0.038 | 0.077 | 0.057 |
+| lint_remaining (input) | 28 | 31 | 59 |
+
+== code_only / dev / sop_target_clean
+| metric | gu | te | all |
+|---|---|---|---|
+| rows | 40 | 39 | 79 |
+| SOP_RER | 0.104 | 0.180 | 0.143 |
+| edit_P | 0.778 | 1.000 | 0.882 |
+| edit_R | 0.226 | 0.195 | 0.208 |
+| edit_F1 | 0.350 | 0.327 | 0.337 |
+| identity_rate | 0.944 | 0.900 | 0.929 |
+| identity_rate_lenient | 1.000 | 1.000 | 1.000 |
+| content_changes | 0 | 0 | 0 |
+| guard_reverts_per100 | 0.000 | 0.000 | 0.000 |
+| plain_WER | 0.019 | 0.022 | 0.020 |
+| mWER | 0.159 | 0.119 | 0.135 |
+| PER | 0.027 | 0.077 | 0.051 |
+| lint_remaining | 14 | 22 | 36 |
+| verdict_acc_sop | 0.700 | 0.513 | 0.608 |
+| verdict_macroF1_sop | 0.419 | 0.479 | 0.368 |
+| verdict_acc_reviewer | 0.550 | 0.410 | 0.481 |
+| cost_per_row | 0.000 | 0.000 | 0.000 |
+| latency_per_row | 0.000 | 0.000 | 0.000 |
+| plain_WER (input) | 0.021 | 0.022 | 0.021 |
+| mWER (input) | 0.193 | 0.160 | 0.173 |
+| PER (input) | 0.034 | 0.077 | 0.055 |
+| lint_remaining (input) | 28 | 31 | 59 |

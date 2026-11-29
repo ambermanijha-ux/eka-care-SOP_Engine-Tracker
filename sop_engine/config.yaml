@@ -1,0 +1,47 @@
+# Pulse SOP compliance engine — config
+# Paths are relative to sop_engine/
+paths:
+  env_file: ../.env
+  dataset: ../trial_data/Batch1_QC_reviews_GU_TE_clean.xlsx
+  sop_pdf: "../SOP/Pulse SOP.pdf"
+  retraining_pdf: ../SOP/Pulse_Annotator_Retraining.pdf
+  cache_db: cache/llm_cache.sqlite
+
+budget_usd: 20.0          # hard cap across all LLM calls (tracked in cache db)
+seed: 1729
+max_concurrency: 8        # overridden by MAX_CONCURRENCY in .env if set
+request_timeout_s: 180
+
+# Model routing. Env-var NAMES only (values live in .env).
+models:
+  gpt:          # format + heuristics stage, diff labeling
+    id: gpt-6.1-sol-litellm
+    base_url_env: IRON_LLM_BASE_URL
+    api_key_env: OPENAI_API_KEY
+    # temperature=0 rejected while reasoning active; reasoning_effort none/minimal unsupported.
+    # Lowest allowed setting: reasoning_effort=low at default temperature (1).
+    params: {reasoning_effort: low}
+    response_format: json_object
+    price_per_mtok: {in: 2.0, out: 10.0}    # fallback; proxy cost header preferred
+  gemini:       # language / script stage
+    id_env: IRON_GEMINI_MODEL               # alias defined in .env (resolves to vertex_ai/gemini-3.5-flash)
+    base_url_env: IRON_LLM_BASE_URL
+    api_key_env: IRON_GEMINI_API_KEY
+    params: {temperature: 0, reasoning_effort: low}
+    response_format: json_object
+    price_per_mtok: {in: 1.5, out: 9.0}
+  sarvam:       # judge
+    id: sarvam-105b
+    base_url_env: SARVAM_API_BASE
+    api_key_env: SARVAM_API_KEY
+    params: {temperature: 0}
+    response_format: json_object
+    price_per_mtok: {in: 0.5, out: 1.5}     # no cost header from Sarvam; ESTIMATE
+
+prompt_versions:
+  gemini: v001
+  gpt: v001
+  judge: v001
+  labeler: v001
+
+splits: {train: 0.6, dev: 0.2, test: 0.2}

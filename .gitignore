@@ -1,0 +1,11 @@
+.env
+.env.*
+**/cache/
+.cache/
+sop_engine/outputs/
+sop_engine/experiments/runs/*/raw/
+__pycache__/
+*.pyc
+# confidential source docs and their extracted text
+SOP/
+sop_engine/docs_txt/

@@ -1,0 +1,11 @@
+{"row": 55, "lang": "gu", "verdict": "not rated", "excluded": "not rated", "reviewer_comment": "Incorrect sentence - ના, ના sir જોડે જ હોય છે.\nmissed word હા - હા. Okay. અડધો કલાક જેવું થાય."}
+{"row": 214, "lang": "te", "verdict": "major", "excluded": "empty_input", "reviewer_comment": "<is> missing in starting. \nNot hearing: fifteen days అయింది and okay before calcium\nDouble representation: [Calvoli X T]{Calvoli XT}\nPunctuation: Daily one after lunch. No problem."}
+{"row": 219, "lang": "te", "verdict": "minor", "excluded": "gt_misaligned", "reviewer_comment": "Punctuation: అలా అనిపిస్తుంది. umhm, umm."}
+{"row": 238, "lang": "te", "verdict": "bad_audio", "excluded": "bad_audio", "reviewer_comment": ""}
+{"row": 240, "lang": "te", "verdict": "minor", "excluded": "no_ground_truth", "reviewer_comment": "Tree in bud > Tree in Bud Appearance"}
+{"row": 267, "lang": "te", "verdict": "bad_audio", "excluded": "bad_audio", "reviewer_comment": ""}
+{"row": 311, "lang": "te", "verdict": "minor", "excluded": "no_ground_truth", "reviewer_comment": "one not two----> one naught two"}
+{"row": 332, "lang": "te", "verdict": "bad_audio", "excluded": "bad_audio", "reviewer_comment": ""}
+{"row": 355, "lang": "te", "verdict": "bad_audio", "excluded": "bad_audio", "reviewer_comment": ""}
+{"row": 407, "lang": "te", "verdict": "minor", "excluded": "no_ground_truth", "reviewer_comment": ""}
+{"row": 413, "lang": "te", "verdict": "minor", "excluded": "no_ground_truth", "reviewer_comment": ""}
