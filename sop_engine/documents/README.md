@@ -109,7 +109,55 @@ Prompts: `prompts/gemini_lang_script_v002.md`, `prompts/gpt_format_heuristics_v0
 
 ## Results
 
-The primary target is `sop_target_clean`: the ground truth with AUDIO hunks reverted, plus whitespace and bracket mechanics. Identity is reported as **strict** (byte-identical output on rows the reviewer passed as `correct`) and **lenient** (no change beyond code mechanics). The 97% floor applies to lenient.
+### How to read the results
+
+Each row of the results table combines **which data** the engine was scored on with **which version** of the engine was run.
+
+**Which data.** The 402 usable Batch-1 rows were split into three groups:
+
+| split | rows | used for |
+|---|---|---|
+| **train** | 242 | learning settings: few-shot examples, which rules to apply vs only suggest (`rules/apply_policy.yaml`), which issues count as major (`rules/severity.yaml`) |
+| **dev** | 79 | the practice set: improvements were tried here and kept only if they helped |
+| **test** | 81 | the final exam: locked until the engine was frozen, then run exactly once, with no changes afterwards |
+
+Dev numbers are somewhat optimistic, because the engine was tuned while looking at dev. **Test numbers are the honest estimate of performance on new data.**
+
+**Which version:**
+
+| version | what runs |
+|---|---|
+| **identity** | output = input, unchanged. The "do nothing" floor. |
+| **code-only** | only the deterministic rule code (spacing, brackets, filler spelling, date/time formats, …), with no AI models. The simple baseline to beat. |
+| **v1** | the first full engine (end of Phase 3), before the optimisation loop |
+| **final** | the full frozen pipeline: code → Gemini → GPT → guards → Sarvam checks. This is the version to use in production. |
+
+**Reading the comparisons:**
+
+- **Final vs code-only (same data)** shows what the AI stages add on top of plain rules. On test, F1 rises from 0.36 to 0.39 and verdict macro-F1 from 0.36 to 0.70, but SOP-RER falls from 0.17 to 0.03. That fall is mostly the Gujarati join disagreements explained in the notes below the table.
+- **Dev vs test (same version)** shows how well the tuning generalises. Dev final has SOP-RER 0.224 against 0.031 on test, so the engine does worse on unseen data; almost all of the drop is in Gujarati.
+- **The headline number is "test · final".**
+
+### What each metric means
+
+All scores are measured against the **cleaned target** (`sop_target_clean`): the reviewer's corrected transcript with every audio-dependent change undone (an engine without audio can't be expected to make those), plus the purely mechanical whitespace and bracket fixes.
+
+| metric | meaning | better |
+|---|---|---|
+| **SOP-RER** | share of the fixable SOP errors removed, measured as token edit distance to the target. 0 = no better than the input; negative = further from the target than the input was. | higher |
+| **P** (precision) | of the edits the engine made, the share that match the reviewer's fixes | higher |
+| **R** (recall) | of the reviewer's text-fixable fixes, the share the engine also made | higher |
+| **F1** | balance of P and R | higher |
+| **identity strict / lenient** | on rows the reviewer passed as `correct`: strict = output byte-identical; lenient = no change beyond code mechanics. The 97% floor applies to lenient. | higher |
+| **content changes** | changes to what was said that survived the guards (hallucinations). Must be 0. | 0 |
+| **mWER** | error rate on markup tokens only (bracket pairs, fillers, caps, …) | lower |
+| **PER** | punctuation error rate | lower |
+| **lint left** | SOP violations still detectable by the linter after the engine ran | lower |
+| **verdict acc / macro-F1** | agreement of the engine's verdict (correct / minor / major) with the verdict implied by the reviewer's SOP fixes. Macro-F1 weighs the three classes equally, so it isn't dominated by "correct". | higher |
+| **review F1** | category-level match between the engine's comments and the reviewer's SOP comments | higher |
+| **$/row** | LLM cost per transcript | lower |
+
+The literal target (`sop_target`, the reviewer's version without the extra mechanical cleanup) is reported in the notes.
 
 | run | SOP-RER | P | R | F1 | identity strict / lenient | content changes | mWER | PER | lint left | verdict acc / macro-F1 | review F1 | $/row |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
