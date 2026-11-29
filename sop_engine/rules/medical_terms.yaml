@@ -1,0 +1,3599 @@
+_meta:
+  purpose: casing dictionary for CAPS_MEDICAL (capitalise) and LOWER_NON_MEDICAL (keep lowercase)
+  authority: SOP §5 Capitalization Standards + Retraining doc capitalisation table (rt wins)
+  sources:
+    rt: Retraining doc
+    sop: SOP
+    vocab: GPT-generated vocabulary (medterms_v001)
+    train: capitalised in TRAIN targets, classified by GPT
+    engine: engine generic list
+  casing_rule: every main word capitalised; acronyms upper case; matching is case-insensitive on whole words
+  counts:
+    capitalise: 1398
+    keep_lowercase: 358
+    needs_qc: 8
+    dropped_conflicts: 0
+capitalise:
+  brand_product:
+  - t: Sensitive Pro Relief
+    src: rt
+  diagnosis:
+  - t: Achilles Tendinitis
+    src: vocab
+  - t: ACL Tear
+    src: vocab
+  - t: Acne Vulgaris
+    src: vocab
+  - t: Acromegaly
+    src: vocab
+  - t: Acute Bronchitis
+    src: vocab
+  - t: Acute Kidney Injury
+    src: vocab
+  - t: Acute Otitis Media
+    src: vocab
+  - t: Acute Pancreatitis
+    src: vocab
+  - t: Acute Sinusitis
+    src: vocab
+  - t: Addison's Disease
+    src: vocab
+  - t: Adenoid Hypertrophy
+    src: vocab
+  - t: Adenomyosis
+    src: vocab
+  - t: ADHD
+    src: vocab
+  - t: Adjustment Disorder
+    src: vocab
+  - t: Age-Related Macular Degeneration
+    src: vocab
+  - t: Alcohol Use Disorder
+    src: vocab
+  - t: Alcoholic Liver Disease
+    src: vocab
+  - t: Allergic Rhinitis
+    src: vocab
+  - t: Alopecia Areata
+    src: vocab
+  - t: Anaemia
+    src: vocab
+  - t: Anal Fissure
+    src: vocab
+  - t: Androgenetic Alopecia
+    src: vocab
+  - t: Angina
+    src: vocab
+  - t: Ankylosing Spondylitis
+    src: vocab
+  - t: Anorexia Nervosa
+    src: vocab
+  - t: Anxiety
+    src: rt
+  - t: Aortic Regurgitation
+    src: vocab
+  - t: Aortic Stenosis
+    src: vocab
+  - t: Asherman Syndrome
+    src: vocab
+  - t: Asthma
+    src: vocab
+  - t: Astigmatism
+    src: vocab
+  - t: Atopic Dermatitis
+    src: vocab
+  - t: Atrial Fibrillation
+    src: vocab
+  - t: Atrial Flutter
+    src: vocab
+  - t: Autism Spectrum Disorder
+    src: vocab
+  - t: Avascular Necrosis
+    src: vocab
+  - t: Bacterial Vaginosis
+    src: vocab
+  - t: Bartholin Cyst
+    src: vocab
+  - t: Benign Paroxysmal Positional Vertigo
+    src: vocab
+  - t: Bipolar Disorder
+    src: vocab
+  - t: Bladder Cancer
+    src: vocab
+  - t: Blepharitis
+    src: vocab
+  - t: Breast Cancer
+    src: vocab
+  - t: Bulimia Nervosa
+    src: vocab
+  - t: Carpal Tunnel Syndrome
+    src: vocab
+  - t: Cataract
+    src: vocab
+  - t: Cellulitis
+    src: vocab
+  - t: Cervical Cancer
+    src: vocab
+  - t: Cervical Dysplasia
+    src: vocab
+  - t: Cervical Spondylosis
+    src: vocab
+  - t: Cervicitis
+    src: vocab
+  - t: Chalazion
+    src: vocab
+  - t: Chikungunya
+    src: vocab
+  - t: Cholecystitis
+    src: vocab
+  - t: Cholesteatoma
+    src: vocab
+  - t: Chronic Ischemic Cerebrovascular Disease
+    src: rt
+  - t: Chronic Kidney Disease
+    src: vocab
+  - t: Chronic Pancreatitis
+    src: vocab
+  - t: Chronic Sinusitis
+    src: vocab
+  - t: Chronic Suppurative Otitis Media
+    src: vocab
+  - t: Cirrhosis
+    src: rt,train
+  - t: Coeliac Disease
+    src: vocab
+  - t: Colorectal Cancer
+    src: vocab
+  - t: Conjunctivitis
+    src: vocab
+  - t: Contact Dermatitis
+    src: vocab
+  - t: COPD
+    src: vocab
+  - t: Corneal Opacity
+    src: rt,vocab
+  - t: Corneal Ulcer
+    src: vocab
+  - t: Coronary Artery Disease
+    src: vocab
+  - t: COVID-19
+    src: vocab
+  - t: Crohn's Disease
+    src: vocab
+  - t: Cushing's Syndrome
+    src: vocab
+  - t: De Quervain's Tenosynovitis
+    src: vocab
+  - t: Dehydration
+    src: vocab
+  - t: Dementia
+    src: vocab
+  - t: Dengue Fever
+    src: vocab
+  - t: Depression
+    src: rt,train
+  - t: Deviated Nasal Septum
+    src: vocab
+  - t: Diabetes
+    src: rt,train
+  - t: Diabetic
+    src: train
+  - t: Diabetic Nephropathy
+    src: vocab
+  - t: Diabetic Retinopathy
+    src: vocab
+  - t: Dilated Cardiomyopathy
+    src: vocab
+  - t: Disseminated Histoplasmosis
+    src: rt
+  - t: Dry Eye Disease
+    src: vocab
+  - t: Ectopic Pregnancy
+    src: vocab
+  - t: Eczema
+    src: vocab
+  - t: End-Stage Renal Disease
+    src: vocab
+  - t: Endometrial Cancer
+    src: vocab
+  - t: Endometrial Hyperplasia
+    src: vocab
+  - t: Endometriosis
+    src: vocab
+  - t: Eustachian Tube Dysfunction
+    src: vocab
+  - t: Fatty Liver
+    src: rt
+  - t: Fatty Liver Disease
+    src: vocab
+  - t: Female Infertility
+    src: vocab
+  - t: Folliculitis
+    src: vocab
+  - t: Food Poisoning
+    src: vocab
+  - t: Frozen Shoulder
+    src: rt,vocab
+  - t: Furunculosis
+    src: vocab
+  - t: Gallstones
+    src: vocab
+  - t: Gastritis
+    src: vocab
+  - t: Gastro-Oesophageal Reflux Disease
+    src: vocab
+  - t: Gastroenteritis
+    src: vocab
+  - t: Generalised Anxiety Disorder
+    src: vocab
+  - t: Generalized Epilepsy
+    src: rt
+  - t: Gestational Diabetes
+    src: vocab
+  - t: Gestational Hypertension
+    src: vocab
+  - t: Glaucoma
+    src: vocab
+  - t: Glioma
+    src: train
+  - t: Glomerulonephritis
+    src: vocab
+  - t: Goitre
+    src: vocab
+  - t: Golfer's Elbow
+    src: vocab
+  - t: Gout
+    src: vocab
+  - t: Graves' Disease
+    src: vocab
+  - t: Haemorrhoids
+    src: vocab
+  - t: Hashimoto's Thyroiditis
+    src: vocab
+  - t: Heart Block
+    src: vocab
+  - t: Heart Failure
+    src: vocab
+  - t: Heat Stroke
+    src: vocab
+  - t: Hepatitis a
+    src: vocab
+  - t: Hepatitis B
+    src: vocab
+  - t: Hepatitis C
+    src: vocab
+  - t: Hepatitis E
+    src: vocab
+  - t: Hepatocellular Carcinoma
+    src: vocab
+  - t: HER2/neu
+    src: sop
+  - t: Herpes Simplex
+    src: vocab
+  - t: Herpes Zoster
+    src: vocab
+  - t: Histoplasmosis
+    src: train
+  - t: Hodgkin Lymphoma
+    src: vocab
+  - t: Hydronephrosis
+    src: vocab
+  - t: Hyperemesis Gravidarum
+    src: vocab
+  - t: Hypermetropia
+    src: vocab
+  - t: Hyperparathyroidism
+    src: vocab
+  - t: Hyperprolactinaemia
+    src: vocab
+  - t: Hypertension
+    src: vocab
+  - t: Hypertensive Nephropathy
+    src: vocab
+  - t: Hypertensive Retinopathy
+    src: vocab
+  - t: Hyperthyroidism
+    src: vocab
+  - t: Hypertrophic Cardiomyopathy
+    src: vocab
+  - t: Hypothyroidism
+    src: vocab
+  - t: IgA Nephropathy
+    src: vocab
+  - t: Impetigo
+    src: vocab
+  - t: Infectious Mononucleosis
+    src: vocab
+  - t: Infective Endocarditis
+    src: vocab
+  - t: Influenza
+    src: vocab
+  - t: Insomnia Disorder
+    src: vocab
+  - t: Interstitial Nephritis
+    src: vocab
+  - t: Iron Deficiency Anaemia
+    src: vocab
+  - t: Irritable Bowel Syndrome
+    src: vocab
+  - t: Keratitis
+    src: vocab
+  - t: Kidney Stones
+    src: vocab
+  - t: Laryngeal Cancer
+    src: vocab
+  - t: Laryngitis
+    src: vocab
+  - t: Leptospirosis
+    src: vocab
+  - t: Leukaemia
+    src: vocab
+  - t: Lichen Planus
+    src: vocab
+  - t: Ligament Sprain
+    src: vocab
+  - t: Liver Cirrhosis
+    src: vocab
+  - t: low-grade Glioma
+    src: rt
+  - t: Lumbar Canal Stenosis
+    src: vocab
+  - t: Lumbar Spondylosis
+    src: vocab
+  - t: Lung Cancer
+    src: vocab
+  - t: Macular Hole
+    src: rt
+  - t: Major Depressive Disorder
+    src: vocab
+  - t: Malaria
+    src: vocab
+  - t: Melasma
+    src: vocab
+  - t: Meniere's Disease
+    src: vocab
+  - t: Meniscus Tear
+    src: vocab
+  - t: Mitral Stenosis
+    src: vocab
+  - t: Mitral Valve Prolapse
+    src: vocab
+  - t: Molluscum Contagiosum
+    src: vocab
+  - t: Multiple Myeloma
+    src: vocab
+  - t: Myocardial Infarction
+    src: vocab
+  - t: Myopia
+    src: vocab
+  - t: Nasal Polyps
+    src: vocab
+  - t: Nephritic Syndrome
+    src: vocab
+  - t: Nephrotic Syndrome
+    src: vocab
+  - t: Non-Hodgkin Lymphoma
+    src: vocab
+  - t: Obesity
+    src: vocab
+  - t: Obsessive-Compulsive Disorder
+    src: vocab
+  - t: Obstructive Sleep Apnoea
+    src: vocab
+  - t: Oesophageal Cancer
+    src: vocab
+  - t: Onychomycosis
+    src: vocab
+  - t: Opioid Use Disorder
+    src: vocab
+  - t: Oral Cancer
+    src: vocab
+  - t: Osteoarthritis
+    src: vocab
+  - t: Osteoporosis
+    src: vocab
+  - t: Otitis Externa
+    src: vocab
+  - t: Otitis Media with Effusion
+    src: vocab
+  - t: Otosclerosis
+    src: vocab
+  - t: Ovarian Cancer
+    src: vocab
+  - t: Ovarian Cyst
+    src: vocab
+  - t: Palsy
+    src: train
+  - t: Pancreatic Cancer
+    src: vocab
+  - t: Panic Disorder
+    src: vocab
+  - t: Paralysis
+    src: rt,train
+  - t: PCOS
+    src: vocab
+  - t: Pelvic Inflammatory Disease
+    src: vocab
+  - t: Peptic Ulcer Disease
+    src: vocab
+  - t: Pericarditis
+    src: vocab
+  - t: Peripheral Artery Disease
+    src: vocab
+  - t: Pharyngitis
+    src: vocab
+  - t: Placenta Previa
+    src: vocab
+  - t: Placental Abruption
+    src: vocab
+  - t: Plantar Fasciitis
+    src: vocab
+  - t: Pneumonia
+    src: vocab
+  - t: Polio
+    src: train
+  - t: Poliomyelitis
+    src: train
+  - t: Polycystic Kidney Disease
+    src: vocab
+  - t: Post-Traumatic Stress Disorder
+    src: vocab
+  - t: Pre-Eclampsia
+    src: vocab
+  - t: Prediabetes
+    src: vocab
+  - t: Presbyopia
+    src: vocab
+  - t: Primary Ovarian Insufficiency
+    src: vocab
+  - t: Prostate Cancer
+    src: vocab
+  - t: Psoriasis
+    src: vocab
+  - t: Pterygium
+    src: vocab
+  - t: Pyelonephritis
+    src: vocab
+  - t: Recurrent Pregnancy Loss
+    src: vocab
+  - t: Renal Cell Carcinoma
+    src: vocab
+  - t: Renal Tubular Acidosis
+    src: vocab
+  - t: Retinal Detachment
+    src: vocab
+  - t: Retinal Vein Occlusion
+    src: vocab
+  - t: Rheumatic Heart Disease
+    src: vocab
+  - t: Rheumatoid Arthritis
+    src: vocab
+  - t: Rotator Cuff Tear
+    src: vocab
+  - t: Scabies
+    src: vocab
+  - t: Schizoaffective Disorder
+    src: vocab
+  - t: Schizophrenia
+    src: vocab
+  - t: Sciatica
+    src: engine,vocab
+  - t: Seasonal Viral
+    src: rt
+  - t: Seasonal Viral Infection
+    src: vocab
+  - t: Seborrhoeic Dermatitis
+    src: vocab
+  - t: Sepsis
+    src: vocab
+  - t: Shoulder Impingement Syndrome
+    src: vocab
+  - t: Slipped Disc
+    src: vocab
+  - t: Social Anxiety Disorder
+    src: vocab
+  - t: Somatic Symptom Disorder
+    src: vocab
+  - t: Spondylolysis
+    src: rt
+  - t: Stomach Cancer
+    src: vocab
+  - t: Stress Fracture
+    src: vocab
+  - t: Stye
+    src: train,vocab
+  - t: Supraventricular Tachycardia
+    src: vocab
+  - t: Tennis Elbow
+    src: vocab
+  - t: Thyroid Cancer
+    src: vocab
+  - t: Thyroid Nodule
+    src: vocab
+  - t: Tinea Corporis
+    src: vocab
+  - t: Tinea Cruris
+    src: vocab
+  - t: Tinea Pedis
+    src: vocab
+  - t: Tobacco Use Disorder
+    src: vocab
+  - t: Tonsillitis
+    src: vocab
+  - t: Trichomoniasis
+    src: vocab
+  - t: Trigger Finger
+    src: vocab
+  - t: Tuberculosis
+    src: vocab
+  - t: Tumor
+    src: rt,train
+  - t: Type 1 Diabetes Mellitus
+    src: vocab
+  - t: Type 2 Diabetes Mellitus
+    src: vocab
+  - t: Typhoid Fever
+    src: vocab
+  - t: Ulcerative Colitis
+    src: vocab
+  - t: Urinary Tract Infection
+    src: vocab
+  - t: Urine Infection
+    src: rt
+  - t: Urticaria
+    src: vocab
+  - t: Uterine Fibroids
+    src: vocab
+  - t: Uterine Prolapse
+    src: vocab
+  - t: Uveitis
+    src: vocab
+  - t: Vaginal Candidiasis
+    src: vocab
+  - t: Varicose
+    src: train
+  - t: Varicose Veins
+    src: rt
+  - t: Ventricular Tachycardia
+    src: vocab
+  - t: Vestibular Neuritis
+    src: vocab
+  - t: Viral Fever
+    src: vocab
+  - t: Viral Warts
+    src: vocab
+  - t: Vitamin B12 Deficiency
+    src: vocab
+  - t: Vitamin D Deficiency
+    src: vocab
+  - t: Vitiligo
+    src: vocab
+  drug:
+  - t: A to Z NS
+    src: vocab
+  - t: Aceclofenac
+    src: vocab
+  - t: Acyclovir
+    src: vocab
+  - t: Adapalene
+    src: vocab
+  - t: Alafenamide
+    src: train
+  - t: Alendronate
+    src: vocab
+  - t: Alprazolam
+    src: vocab
+  - t: Altonil
+    src: train
+  - t: Amitriptyline
+    src: vocab
+  - t: Amlodipine
+    src: vocab
+  - t: Amlong
+    src: vocab
+  - t: Amoxicillin
+    src: vocab
+  - t: Amoxicillin-Clavulanate
+    src: vocab
+  - t: Anastrozole
+    src: vocab
+  - t: Aripiprazole
+    src: vocab
+  - t: Aspirin
+    src: rt,vocab
+  - t: Atodin
+    src: sop
+  - t: Atorva
+    src: vocab
+  - t: Atorvastatin
+    src: vocab
+  - t: Atropine
+    src: train
+  - t: Augmentin
+    src: train,vocab
+  - t: Autrin
+    src: vocab
+  - t: Azee
+    src: vocab
+  - t: Azithral
+    src: vocab
+  - t: Azithromycin
+    src: vocab
+  - t: Baclofen
+    src: vocab
+  - t: Becosules
+    src: vocab
+  - t: Betahistine
+    src: vocab
+  - t: Bisacodyl
+    src: vocab
+  - t: Bisoprolol
+    src: vocab
+  - t: Brilinta
+    src: rt,vocab
+  - t: Brivaracetam
+    src: train
+  - t: Budesonide
+    src: vocab
+  - t: Bupropion
+    src: vocab
+  - t: Calcirol
+    src: vocab
+  - t: Calcitriol
+    src: vocab
+  - t: Calcium Carbonate
+    src: vocab
+  - t: Calcium Citrate
+    src: vocab
+  - t: Calpol
+    src: vocab
+  - t: Capecitabine
+    src: vocab
+  - t: Carbimazole
+    src: vocab
+  - t: Cardivas
+    src: vocab
+  - t: Carvedilol
+    src: vocab
+  - t: Cefixime
+    src: vocab
+  - t: Cefpodoxime
+    src: vocab
+  - t: Ceftum
+    src: vocab
+  - t: Cefuroxime
+    src: vocab
+  - t: Celecoxib
+    src: vocab
+  - t: Cephalexin
+    src: vocab
+  - t: Cetirizine
+    src: vocab
+  - t: Cholecalciferol
+    src: vocab
+  - t: Cilnidipine
+    src: vocab
+  - t: Cinnarizine
+    src: vocab
+  - t: Ciplox
+    src: vocab
+  - t: Ciprofloxacin
+    src: vocab
+  - t: Clarithromycin
+    src: vocab
+  - t: Clavam
+    src: vocab
+  - t: Clavix
+    src: vocab
+  - t: Clomiphene Citrate
+    src: vocab
+  - t: Clomipramine
+    src: vocab
+  - t: Clonazepam
+    src: vocab
+  - t: Clopidogrel
+    src: vocab
+  - t: Clopilet
+    src: vocab
+  - t: Clotrimazole
+    src: vocab
+  - t: Co-Trimoxazole
+    src: vocab
+  - t: Combiflam
+    src: vocab
+  - t: Concor
+    src: vocab
+  - t: Corex
+    src: sop
+  - t: Crestor
+    src: vocab
+  - t: Crocin
+    src: vocab
+  - t: Curcumin
+    src: train
+  - t: Dapagliflozin
+    src: vocab
+  - t: Desloratadine
+    src: vocab
+  - t: Desvenlafaxine
+    src: vocab
+  - t: Diazepam
+    src: vocab
+  - t: Diclofenac
+    src: vocab
+  - t: Dicyclomine
+    src: vocab
+  - t: Dolo
+    src: rt,vocab
+  - t: Domperidone
+    src: vocab
+  - t: Doxycycline
+    src: vocab
+  - t: Duloxetine
+    src: vocab
+  - t: Duphalac
+    src: vocab
+  - t: Duphaston
+    src: vocab
+  - t: Dydrogesterone
+    src: vocab
+  - t: Dytor
+    src: vocab
+  - t: Econorm
+    src: vocab
+  - t: Ecosprin
+    src: vocab
+  - t: Ecosprin AV
+    src: vocab
+  - t: Empagliflozin
+    src: vocab
+  - t: Enalapril
+    src: vocab
+  - t: Escitalopram
+    src: vocab
+  - t: Esomeprazole
+    src: vocab
+  - t: Etoricoxib
+    src: vocab
+  - t: Etoshine
+    src: vocab
+  - t: Exemestane
+    src: vocab
+  - t: Ezetimibe
+    src: vocab
+  - t: Famotidine
+    src: vocab
+  - t: Fenofibrate
+    src: vocab
+  - t: Ferrous Ascorbate
+    src: vocab
+  - t: Fexofenadine
+    src: vocab
+  - t: Flagyl
+    src: vocab
+  - t: Flexon
+    src: vocab
+  - t: Fluconazole
+    src: vocab
+  - t: Fluoxetine
+    src: vocab
+  - t: Fluticasone
+    src: vocab
+  - t: Fluvoxamine
+    src: vocab
+  - t: Folic Acid
+    src: vocab
+  - t: Folvite
+    src: vocab
+  - t: Formoterol
+    src: vocab
+  - t: Forxiga
+    src: vocab
+  - t: Fosfomycin
+    src: vocab
+  - t: Furosemide
+    src: vocab
+  - t: Fusidic Acid
+    src: vocab
+  - t: Gabapentin
+    src: vocab
+  - t: Galvus Met
+    src: vocab
+  - t: Gliclazide
+    src: vocab
+  - t: Glimepiride
+    src: vocab
+  - t: Glycomet
+    src: vocab
+  - t: Hifenac
+    src: vocab
+  - t: Hydrochlorothiazide
+    src: vocab
+  - t: Ibandronate
+    src: vocab
+  - t: Ibuprofen
+    src: vocab
+  - t: Iguseas
+    src: train
+  - t: Imatinib
+    src: vocab
+  - t: Insulin Aspart
+    src: vocab
+  - t: Insulin Glargine
+    src: vocab
+  - t: Isotretinoin
+    src: vocab
+  - t: Itopride
+    src: vocab
+  - t: Itraconazole
+    src: vocab
+  - t: Janumet
+    src: vocab
+  - t: Jardiance
+    src: vocab
+  - t: Ketoconazole
+    src: vocab
+  - t: Lactulose
+    src: vocab
+  - t: Lamotrigine
+    src: vocab
+  - t: Lasix
+    src: vocab
+  - t: Latanoprost
+    src: vocab
+  - t: Letrozole
+    src: vocab
+  - t: Levetiracetam
+    src: train,vocab
+  - t: Levocetirizine
+    src: vocab
+  - t: Levoflox
+    src: vocab
+  - t: Levofloxacin
+    src: vocab
+  - t: Levosulpiride
+    src: vocab
+  - t: Levothyroxine
+    src: vocab
+  - t: Linagliptin
+    src: vocab
+  - t: Lipitor
+    src: vocab
+  - t: Lithium Carbonate
+    src: vocab
+  - t: Loratadine
+    src: vocab
+  - t: Lorazepam
+    src: vocab
+  - t: Losartan
+    src: vocab
+  - t: Mebeverine
+    src: vocab
+  - t: Medroxyprogesterone Acetate
+    src: vocab
+  - t: Mesalamine
+    src: vocab
+  - t: Metformin
+    src: vocab
+  - t: Methotrexate
+    src: vocab
+  - t: Methylcobalamin
+    src: vocab
+  - t: Metoclopramide
+    src: vocab
+  - t: Metoprolol
+    src: vocab
+  - t: Metrogyl
+    src: vocab
+  - t: Metronidazole
+    src: vocab
+  - t: Minocycline
+    src: vocab
+  - t: Minoxidil
+    src: train
+  - t: Mirtazapine
+    src: vocab
+  - t: Mometasone
+    src: vocab
+  - t: Monocef O
+    src: vocab
+  - t: Montair LC
+    src: rt,vocab
+  - t: Montelukast
+    src: rt,train,vocab
+  - t: Mox
+    src: vocab
+  - t: Moxifloxacin
+    src: vocab
+  - t: Mupirocin
+    src: vocab
+  - t: Naproxen
+    src: vocab
+  - t: Nebivolol
+    src: vocab
+  - t: Neurobion Forte
+    src: vocab
+  - t: Nexpro
+    src: vocab
+  - t: Nifedipine
+    src: vocab
+  - t: Niftas
+    src: vocab
+  - t: Nitrofurantoin
+    src: vocab
+  - t: Norethisterone
+    src: vocab
+  - t: Norflox TZ
+    src: vocab
+  - t: Nortriptyline
+    src: vocab
+  - t: Oflox
+    src: vocab
+  - t: Ofloxacin
+    src: vocab
+  - t: Olanzapine
+    src: vocab
+  - t: Olmesartan
+    src: vocab
+  - t: Omeprazole
+    src: vocab
+  - t: Omez
+    src: vocab
+  - t: Omez D
+    src: vocab
+  - t: Ondansetron
+    src: vocab
+  - t: Ornidazole
+    src: vocab
+  - t: Orofer XT
+    src: vocab
+  - t: Oxymetazoline
+    src: vocab
+  - t: Pan
+    src: train,vocab
+  - t: Pan D
+    src: vocab
+  - t: Pantocid
+    src: vocab
+  - t: Pantocid DSR
+    src: vocab
+  - t: Pantoprazole
+    src: rt,train,vocab
+  - t: Paracetamol
+    src: vocab
+  - t: Paroxetine
+    src: vocab
+  - t: Pioglitazone
+    src: vocab
+  - t: Polyethylene Glycol
+    src: vocab
+  - t: Prasugrel
+    src: vocab
+  - t: Pregabalin
+    src: vocab
+  - t: Progesterone
+    src: vocab
+  - t: Propylthiouracil
+    src: vocab
+  - t: Quetiapine
+    src: vocab
+  - t: Rabeprazole
+    src: vocab
+  - t: Rabidac
+    src: train
+  - t: Ramipril
+    src: vocab
+  - t: Razo
+    src: vocab
+  - t: Razo D
+    src: vocab
+  - t: Rifaximin
+    src: vocab
+  - t: Risedronate
+    src: vocab
+  - t: Risperidone
+    src: vocab
+  - t: Rosubus
+    src: train
+  - t: Rosuvas
+    src: vocab
+  - t: Rosuvastatin
+    src: vocab
+  - t: Salbutamol
+    src: vocab
+  - t: Semaglutide
+    src: vocab
+  - t: Senocoba
+    src: train
+  - t: Sertraline
+    src: vocab
+  - t: Sevelamer
+    src: vocab
+  - t: Shelcal
+    src: vocab
+  - t: Sitagliptin
+    src: vocab
+  - t: Sodium Bicarbonate
+    src: vocab
+  - t: Sodium Valproate
+    src: vocab
+  - t: Sompraz
+    src: vocab
+  - t: Spironolactone
+    src: vocab
+  - t: Stamlo
+    src: vocab
+  - t: Sucralfate
+    src: vocab
+  - t: Tab Montair LC
+    src: sop
+  - t: Tamoxifen
+    src: vocab
+  - t: Tapentadol
+    src: vocab
+  - t: Taxim O
+    src: vocab
+  - t: Telma
+    src: vocab
+  - t: Telma H
+    src: vocab
+  - t: Telmisartan
+    src: vocab
+  - t: Teneligliptin
+    src: vocab
+  - t: Tenofovir
+    src: train
+  - t: Terbinafine
+    src: vocab
+  - t: Thioblis a 8
+    src: sop
+  - t: Thiocolchicoside
+    src: vocab
+  - t: Thyronorm
+    src: vocab
+  - t: Ticagrelor
+    src: vocab
+  - t: Timolol
+    src: vocab
+  - t: Tinidazole
+    src: vocab
+  - t: Tiotropium
+    src: vocab
+  - t: Tizanidine
+    src: vocab
+  - t: Tofacitinib
+    src: train
+  - t: Torsemide
+    src: vocab
+  - t: Tramadol
+    src: vocab
+  - t: Tranexamic Acid
+    src: vocab
+  - t: Tretinoin
+    src: vocab
+  - t: Ultracet
+    src: vocab
+  - t: Uprise D3
+    src: vocab
+  - t: Urimax
+    src: vocab
+  - t: Ursodeoxycholic Acid
+    src: vocab
+  - t: Valacyclovir
+    src: vocab
+  - t: Valsartan
+    src: vocab
+  - t: Veltam
+    src: vocab
+  - t: Venlafaxine
+    src: vocab
+  - t: Vildagliptin
+    src: vocab
+  - t: Voveran
+    src: vocab
+  - t: Xylometazoline
+    src: vocab
+  - t: Zerodol
+    src: vocab
+  - t: Zerodol SP
+    src: vocab
+  - t: Zifi
+    src: vocab
+  - t: Zinc
+    src: train
+  - t: Zolfresh
+    src: train
+  - t: Zolpidem
+    src: vocab
+  drug_class_therapy:
+  - t: ACE Inhibitor
+    src: vocab
+  - t: Aldosterone Antagonist
+    src: vocab
+  - t: Analgesic
+    src: vocab
+  - t: Anesthesia
+    src: train
+  - t: Angiotensin Receptor Blocker
+    src: vocab
+  - t: Antacid
+    src: vocab
+  - t: Anthelmintic
+    src: vocab
+  - t: Anti-Glaucoma Medication
+    src: vocab
+  - t: Antianginal
+    src: vocab
+  - t: Antiarrhythmic
+    src: vocab
+  - t: Antibiotic
+    src: rt,train,vocab
+  - t: Anticoagulant
+    src: vocab
+  - t: Anticonvulsant
+    src: vocab
+  - t: Antidepressant
+    src: vocab
+  - t: Antidiarrhoeal
+    src: vocab
+  - t: Antiemetic
+    src: vocab
+  - t: Antifungal
+    src: vocab
+  - t: Antihistamine
+    src: vocab
+  - t: Antihypertensive
+    src: vocab
+  - t: Antimalarial
+    src: vocab
+  - t: Antiparasitic
+    src: vocab
+  - t: Antiparkinsonian Drug
+    src: vocab
+  - t: Antiplatelet
+    src: vocab
+  - t: Antipsychotic
+    src: vocab
+  - t: Antipyretic
+    src: vocab
+  - t: Antiseptic
+    src: vocab
+  - t: Antispasmodic
+    src: vocab
+  - t: Antithyroid Drug
+    src: vocab
+  - t: Antitubercular Therapy
+    src: vocab
+  - t: Antiviral
+    src: vocab
+  - t: Anxiolytic
+    src: vocab
+  - t: Artificial Tears
+    src: vocab
+  - t: Behaviour Therapy
+    src: vocab
+  - t: Benzodiazepine
+    src: vocab
+  - t: Beta Blocker
+    src: vocab
+  - t: Biologic Therapy
+    src: vocab
+  - t: Bisphosphonate
+    src: vocab
+  - t: Blood Transfusion
+    src: vocab
+  - t: Bronchodilator
+    src: vocab
+  - t: Calcium Channel Blocker
+    src: vocab
+  - t: Calcium Supplement
+    src: vocab
+  - t: Chemotherapy
+    src: vocab
+  - t: Cognitive Behavioural Therapy
+    src: vocab
+  - t: Cough Suppressant
+    src: vocab
+  - t: CPAP Therapy
+    src: vocab
+  - t: Cryotherapy
+    src: vocab
+  - t: Decongestant
+    src: vocab
+  - t: Dialysis
+    src: vocab
+  - t: Digestive Enzyme
+    src: vocab
+  - t: Disease-Modifying Antirheumatic Drug
+    src: vocab
+  - t: Diuretic
+    src: vocab
+  - t: DPP-4 Inhibitor
+    src: vocab
+  - t: Electroconvulsive Therapy
+    src: vocab
+  - t: Emergency Contraception
+    src: vocab
+  - t: Emollient
+    src: vocab
+  - t: Erythropoiesis-Stimulating Agent
+    src: vocab
+  - t: Expectorant
+    src: vocab
+  - t: Family Therapy
+    src: vocab
+  - t: Fibrate
+    src: vocab
+  - t: Folic Acid Supplement
+    src: vocab
+  - t: General Anaesthetic
+    src: vocab
+  - t: GLP-1 Receptor Agonist
+    src: vocab
+  - t: H2 Receptor Blocker
+    src: vocab
+  - t: Haemodialysis
+    src: vocab
+  - t: Homeopathy
+    src: rt,vocab
+  - t: Hormone Replacement Therapy
+    src: vocab
+  - t: Hormone Therapy
+    src: vocab
+  - t: Immunosuppressant
+    src: vocab
+  - t: Immunotherapy
+    src: vocab
+  - t: Inhaled Corticosteroid
+    src: vocab
+  - t: Insulin
+    src: vocab
+  - t: Intra-Articular Injection
+    src: vocab
+  - t: Intravenous Fluid Therapy
+    src: vocab
+  - t: Iron Supplement
+    src: vocab
+  - t: Keratolytic
+    src: vocab
+  - t: Laser Therapy
+    src: vocab
+  - t: Laxative
+    src: vocab
+  - t: Leukotriene Receptor Antagonist
+    src: vocab
+  - t: Local Anaesthetic
+    src: vocab
+  - t: Mechanical Ventilation
+    src: vocab
+  - t: Mood Stabiliser
+    src: vocab
+  - t: Mucolytic
+    src: vocab
+  - t: Multivitamin
+    src: vocab
+  - t: Muscle Relaxant
+    src: vocab
+  - t: Nebulisation
+    src: vocab
+  - t: Noninvasive Ventilation
+    src: vocab
+  - t: Nonsteroidal Anti-Inflammatory Drug
+    src: vocab
+  - t: Occupational Therapy
+    src: vocab
+  - t: Opioid Analgesic
+    src: vocab
+  - t: Oral Antidiabetic
+    src: vocab
+  - t: Oral Contraceptive
+    src: vocab
+  - t: Oral Rehydration Therapy
+    src: vocab
+  - t: Ovulation Induction
+    src: vocab
+  - t: Oxygen Therapy
+    src: vocab
+  - t: Ozone
+    src: train
+  - t: Palliative Care
+    src: vocab
+  - t: Peritoneal Dialysis
+    src: vocab
+  - t: Phosphate Binder
+    src: vocab
+  - t: Physiotherapy
+    src: rt,train,vocab
+  - t: Probiotic
+    src: train,vocab
+  - t: Prokinetic
+    src: vocab
+  - t: Proton Pump Inhibitor
+    src: vocab
+  - t: Psychotherapy
+    src: vocab
+  - t: Radiation
+    src: train
+  - t: Radiotherapy
+    src: vocab
+  - t: Renal Transplantation
+    src: vocab
+  - t: Retinoid
+    src: vocab
+  - t: Sedative
+    src: vocab
+  - t: SGLT2 Inhibitor
+    src: vocab
+  - t: SNRI
+    src: vocab
+  - t: Speech Therapy
+    src: vocab
+  - t: SSRI
+    src: vocab
+  - t: Statin
+    src: vocab
+  - t: Steroid
+    src: rt,vocab
+  - t: Sulfonylurea
+    src: vocab
+  - t: Targeted Therapy
+    src: vocab
+  - t: Thrombolytic
+    src: vocab
+  - t: Thyroid Hormone Replacement
+    src: vocab
+  - t: Transcranial Magnetic Stimulation
+    src: vocab
+  - t: Tricyclic Antidepressant
+    src: vocab
+  - t: Vitamin
+    src: train
+  - t: Vitamin B12 Supplement
+    src: vocab
+  - t: Vitamin D Supplement
+    src: vocab
+  finding:
+  - t: Acanthosis Nigricans
+    src: vocab
+  - t: Adnexal Mass
+    src: vocab
+  - t: Air-Fluid Levels
+    src: vocab
+  - t: Annular Lesions
+    src: vocab
+  - t: Ascites
+    src: vocab
+  - t: Blunted Affect
+    src: vocab
+  - t: Bowel Wall Thickening
+    src: vocab
+  - t: Bulky Uterus
+    src: vocab
+  - t: Cardiomegaly
+    src: sop,vocab
+  - t: Cervical Erosion
+    src: vocab
+  - t: Cervical Motion Tenderness
+    src: vocab
+  - t: Clubbing
+    src: vocab
+  - t: Conductive Hearing Loss
+    src: vocab
+  - t: Conjunctival Congestion
+    src: vocab
+  - t: Cortical Breach
+    src: vocab
+  - t: Cotton Wool Spots
+    src: vocab
+  - t: Cyanosis
+    src: vocab
+  - t: Delayed Union
+    src: vocab
+  - t: Deviated Septum
+    src: rt,vocab
+  - t: Dilated Common Bile Duct
+    src: vocab
+  - t: Elevated Fasting Blood Sugar
+    src: vocab
+  - t: Elevated HbA1c
+    src: vocab
+  - t: Elevated Serum Bilirubin
+    src: vocab
+  - t: Elevated Serum Calcium
+    src: vocab
+  - t: Elevated Serum Cortisol
+    src: vocab
+  - t: Elevated Serum Creatinine
+    src: vocab
+  - t: Elevated TSH
+    src: vocab
+  - t: Endometrial Thickening
+    src: vocab
+  - t: Erythematous Plaques
+    src: vocab
+  - t: Fatty Infiltration of Liver
+    src: vocab
+  - t: Flat Affect
+    src: vocab
+  - t: Fracture Displacement
+    src: vocab
+  - t: Free Fluid in Pouch of Douglas
+    src: vocab
+  - t: Gallbladder Wall Thickening
+    src: vocab
+  - t: Granular Casts
+    src: vocab
+  - t: Heart Murmur
+    src: vocab
+  - t: Hepatomegaly
+    src: vocab
+  - t: High Mitotic Index
+    src: vocab
+  - t: Hyperpigmented Macules
+    src: vocab
+  - t: Hypopigmented Patches
+    src: vocab
+  - t: Icterus
+    src: vocab
+  - t: Impacted Cerumen
+    src: vocab
+  - t: Impaired Insight
+    src: vocab
+  - t: Increased FDG Uptake
+    src: vocab
+  - t: Increased Renal Cortical Echogenicity
+    src: vocab
+  - t: Inferior Turbinate Hypertrophy
+    src: vocab
+  - t: Irregular Lesion Margins
+    src: vocab
+  - t: Joint Effusion
+    src: vocab
+  - t: Joint Space Narrowing
+    src: vocab
+  - t: Labile Affect
+    src: vocab
+  - t: Left Ventricular Hypertrophy
+    src: vocab
+  - t: Lens Opacity
+    src: vocab
+  - t: Leukocytosis
+    src: vocab
+  - t: Leukopenia
+    src: vocab
+  - t: Lichenification
+    src: vocab
+  - t: Loose Associations
+    src: vocab
+  - t: Loss of Corticomedullary Differentiation
+    src: vocab
+  - t: Low Free T4
+    src: vocab
+  - t: Low Serum Calcium
+    src: vocab
+  - t: Low Serum Vitamin D
+    src: vocab
+  - t: Lymphadenopathy
+    src: vocab
+  - t: Lymphovascular Invasion
+    src: vocab
+  - t: Lytic Lesions
+    src: vocab
+  - t: Macular Oedema
+    src: vocab
+  - t: Malignant Cells
+    src: vocab
+  - t: Microcalcifications
+    src: vocab
+  - t: Microscopic Haematuria
+    src: vocab
+  - t: Middle Ear Effusion
+    src: vocab
+  - t: Nail Pitting
+    src: vocab
+  - t: Necrotic Lymph Nodes
+    src: vocab
+  - t: Omental Caking
+    src: vocab
+  - t: Opacity
+    src: train
+  - t: Optic Disc Cupping
+    src: vocab
+  - t: Osteophytes
+    src: vocab
+  - t: Pallor
+    src: vocab
+  - t: Papilloedema
+    src: vocab
+  - t: Pericardial Effusion
+    src: vocab
+  - t: Peritoneal Deposits
+    src: vocab
+  - t: Pitting Oedema
+    src: vocab
+  - t: Polycystic Ovarian Morphology
+    src: vocab
+  - t: Positive Faecal Occult Blood
+    src: vocab
+  - t: Positive Nikolsky Sign
+    src: vocab
+  - t: Pressured Speech
+    src: vocab
+  - t: Prolonged QT Interval
+    src: vocab
+  - t: Proteinuria
+    src: vocab
+  - t: Psychomotor Retardation
+    src: vocab
+  - t: Pus
+    src: train
+  - t: Pustular Lesions
+    src: vocab
+  - t: Raised ESR
+    src: vocab
+  - t: Raised Intraocular Pressure
+    src: vocab
+  - t: Raised JVP
+    src: vocab
+  - t: Red Cell Casts
+    src: vocab
+  - t: Reduced eGFR
+    src: vocab
+  - t: Reduced Ejection Fraction
+    src: vocab
+  - t: Regional Wall Motion Abnormality
+    src: vocab
+  - t: Relative Afferent Pupillary Defect
+    src: vocab
+  - t: Renal Cortical Thinning
+    src: vocab
+  - t: Restricted Affect
+    src: vocab
+  - t: Retinal Haemorrhages
+    src: vocab
+  - t: Retracted Tympanic Membrane
+    src: vocab
+  - t: Rhonchi
+    src: sop
+  - t: Sclerotic Lesions
+    src: vocab
+  - t: Spiculated Mass
+    src: vocab
+  - t: Splenomegaly
+    src: vocab
+  - t: ST Segment Elevation
+    src: vocab
+  - t: Subchondral Sclerosis
+    src: vocab
+  - t: Submucosal Fibroid
+    src: vocab
+  - t: T Wave Inversion
+    src: vocab
+  - t: Tangential Speech
+    src: vocab
+  - t: Target Lesions
+    src: vocab
+  - t: Thickened Nuchal Translucency
+    src: vocab
+  - t: Thought Blocking
+    src: vocab
+  - t: Thrombocytopenia
+    src: vocab
+  - t: Tonsillar Enlargement
+    src: vocab
+  - t: Tree-in-bud Appearance
+    src: rt
+  - t: Tympanic Membrane Perforation
+    src: vocab
+  - t: Vertebral Compression
+    src: vocab
+  - t: Vesicular Lesions
+    src: vocab
+  - t: Vocal Cord Nodule
+    src: vocab
+  - t: Wax
+    src: train
+  procedure:
+  - t: Abscess Drainage
+    src: vocab
+  - t: Adenoidectomy
+    src: vocab
+  - t: Adrenalectomy
+    src: vocab
+  - t: Appendicectomy
+    src: vocab
+  - t: Arteriovenous Fistula Creation
+    src: vocab
+  - t: Arthroscopy
+    src: vocab
+  - t: Balloon Valvuloplasty
+    src: vocab
+  - t: Bariatric Surgery
+    src: vocab
+  - t: Biopsies
+    src: rt,train
+  - t: Biopsy
+    src: train
+  - t: Bone Marrow Transplantation
+    src: vocab
+  - t: Brachytherapy
+    src: vocab
+  - t: Caesarean Section
+    src: vocab
+  - t: Cardiac Catheterisation
+    src: vocab
+  - t: Carpal Tunnel Release
+    src: vocab
+  - t: Cataract Surgery
+    src: vocab
+  - t: Cervical Cerclage
+    src: vocab
+  - t: Chemical Peel
+    src: vocab
+  - t: Chemoport Insertion
+    src: vocab
+  - t: Chest Tube Insertion
+    src: vocab
+  - t: Cholecystostomy
+    src: train
+  - t: Cochlear Implantation
+    src: vocab
+  - t: Comedone Extraction
+    src: vocab
+  - t: Continuous Glucose Monitor Insertion
+    src: vocab
+  - t: Corneal Transplantation
+    src: vocab
+  - t: Coronary Angioplasty
+    src: vocab
+  - t: Coronary Artery Bypass Grafting
+    src: vocab
+  - t: Coronary Stent Placement
+    src: vocab
+  - t: Diagnostic Laparoscopy
+    src: vocab
+  - t: Dialysis Catheter Insertion
+    src: vocab
+  - t: Dilatation and Curettage
+    src: vocab
+  - t: Ear Syringing
+    src: vocab
+  - t: Electrical Cardioversion
+    src: vocab
+  - t: Electrocautery
+    src: vocab
+  - t: Endoscopic Polypectomy
+    src: vocab
+  - t: Endoscopic Variceal Band Ligation
+    src: vocab
+  - t: Excisional Biopsy
+    src: vocab
+  - t: External Fixation
+    src: vocab
+  - t: Fistulotomy
+    src: vocab
+  - t: Fracture Reduction
+    src: vocab
+  - t: Functional Endoscopic Sinus Surgery
+    src: vocab
+  - t: Gastric Bypass
+    src: vocab
+  - t: Grommet Insertion
+    src: vocab
+  - t: Haemorrhoidectomy
+    src: vocab
+  - t: Hernia Repair
+    src: vocab
+  - t: Hip Replacement
+    src: rt,vocab
+  - t: Hysterectomy
+    src: vocab
+  - t: Implantable Cardioverter Defibrillator Implantation
+    src: vocab
+  - t: Incisional Biopsy
+    src: vocab
+  - t: Internal Fixation
+    src: vocab
+  - t: Intralesional Steroid Injection
+    src: vocab
+  - t: Intraocular Lens Implantation
+    src: vocab
+  - t: Intrauterine Device Insertion
+    src: vocab
+  - t: Intravenous Infusion
+    src: vocab
+  - t: Intravitreal Injection
+    src: vocab
+  - t: Kidney Transplantation
+    src: vocab
+  - t: Knee Replacement
+    src: vocab
+  - t: Laparoscopic Cholecystectomy
+    src: vocab
+  - t: Laser Hair Removal
+    src: vocab
+  - t: LASIK
+    src: vocab
+  - t: Ligament Reconstruction
+    src: vocab
+  - t: Liver Biopsy
+    src: vocab
+  - t: Lumbar Puncture
+    src: vocab
+  - t: Lumpectomy
+    src: vocab
+  - t: Lymph Node Dissection
+    src: vocab
+  - t: Mastectomy
+    src: vocab
+  - t: Meniscus Repair
+    src: vocab
+  - t: Mohs Surgery
+    src: vocab
+  - t: Myomectomy
+    src: vocab
+  - t: Myringotomy
+    src: vocab
+  - t: Nasal Cauterisation
+    src: vocab
+  - t: Pacemaker Implantation
+    src: vocab
+  - t: Paracentesis
+    src: vocab
+  - t: Parathyroidectomy
+    src: vocab
+  - t: Percutaneous Cholecystostomy
+    src: rt,vocab
+  - t: Percutaneous Endoscopic Gastrostomy
+    src: vocab
+  - t: Percutaneous Nephrolithotomy
+    src: vocab
+  - t: Phacoemulsification
+    src: vocab
+  - t: Punch Biopsy
+    src: vocab
+  - t: Radioactive Iodine Therapy
+    src: vocab
+  - t: Radiofrequency Ablation
+    src: vocab
+  - t: Renal Biopsy
+    src: vocab
+  - t: Repetitive Transcranial Magnetic Stimulation
+    src: vocab
+  - t: Retinal Laser Photocoagulation
+    src: vocab
+  - t: RF Ablation
+    src: rt
+  - t: Sentinel Lymph Node Biopsy
+    src: vocab
+  - t: Septoplasty
+    src: vocab
+  - t: Shave Biopsy
+    src: vocab
+  - t: Skin Grafting
+    src: vocab
+  - t: Sleeve Gastrectomy
+    src: vocab
+  - t: Spinal Fusion
+    src: vocab
+  - t: Thoracentesis
+    src: vocab
+  - t: Thyroid Fine Needle Aspiration
+    src: vocab
+  - t: Thyroidectomy
+    src: vocab
+  - t: Tonsillectomy
+    src: vocab
+  - t: Trabeculectomy
+    src: vocab
+  - t: Tracheostomy
+    src: vocab
+  - t: Transsphenoidal Pituitary Surgery
+    src: vocab
+  - t: Tubal Ligation
+    src: vocab
+  - t: Tympanoplasty
+    src: vocab
+  - t: Upper Gastrointestinal Endoscopy
+    src: vocab
+  - t: Ureteric Stent Placement
+    src: vocab
+  - t: Vitrectomy
+    src: vocab
+  - t: Wound Debridement
+    src: vocab
+  - t: Wound Suturing
+    src: vocab
+  - t: YAG Laser Capsulotomy
+    src: vocab
+  specialist:
+  - t: Addiction Psychiatrist
+    src: vocab
+  - t: Adolescent Gynaecologist
+    src: vocab
+  - t: Allergist
+    src: vocab
+  - t: Anaesthetist
+    src: rt,train,vocab
+  - t: Andrologist
+    src: vocab
+  - t: Arthroscopic Surgeon
+    src: vocab
+  - t: Bariatric Surgeon
+    src: vocab
+  - t: Breast Surgeon
+    src: vocab
+  - t: Cardiac Electrophysiologist
+    src: vocab
+  - t: Cardiac Surgeon
+    src: vocab
+  - t: Cardiologist
+    src: rt,vocab
+  - t: Cardiothoracic Surgeon
+    src: vocab
+  - t: Cataract Surgeon
+    src: vocab
+  - t: Child and Adolescent Psychiatrist
+    src: vocab
+  - t: Clinical Immunologist
+    src: vocab
+  - t: Colorectal Surgeon
+    src: vocab
+  - t: Cornea Specialist
+    src: vocab
+  - t: Cosmetic Dermatologist
+    src: vocab
+  - t: Critical Care Specialist
+    src: vocab
+  - t: Dermatologic Surgeon
+    src: vocab
+  - t: Dermatologist
+    src: vocab
+  - t: Diabetologist
+    src: vocab
+  - t: Emergency Medicine Specialist
+    src: vocab
+  - t: Endocrine Surgeon
+    src: vocab
+  - t: Endocrinologist
+    src: vocab
+  - t: ENT Specialist
+    src: vocab
+  - t: Epilepsy Specialist
+    src: vocab
+  - t: Family Medicine Specialist
+    src: vocab
+  - t: Foot and Ankle Surgeon
+    src: vocab
+  - t: Forensic Psychiatrist
+    src: vocab
+  - t: Gastroenterologist
+    src: vocab
+  - t: General Physician
+    src: vocab
+  - t: General Surgeon
+    src: vocab
+  - t: Geriatric Psychiatrist
+    src: vocab
+  - t: Geriatrician
+    src: vocab
+  - t: Glaucoma Specialist
+    src: vocab
+  - t: Gynaecological Oncologist
+    src: vocab
+  - t: Gynaecologist
+    src: vocab
+  - t: Haemato-Oncologist
+    src: vocab
+  - t: Haematologist
+    src: vocab
+  - t: Hand Surgeon
+    src: vocab
+  - t: Head and Neck Surgeon
+    src: vocab
+  - t: Heart Failure Specialist
+    src: vocab
+  - t: Hepatobiliary Surgeon
+    src: vocab
+  - t: Hepatologist
+    src: vocab
+  - t: Infectious Disease Specialist
+    src: vocab
+  - t: Internal Medicine Specialist
+    src: vocab
+  - t: Interventional Cardiologist
+    src: vocab
+  - t: Interventional Gastroenterologist
+    src: vocab
+  - t: Interventional Neurologist
+    src: vocab
+  - t: Interventional Pulmonologist
+    src: vocab
+  - t: Interventional Radiologist
+    src: vocab
+  - t: Joint Replacement Surgeon
+    src: vocab
+  - t: Laparoscopic Gynaecologist
+    src: vocab
+  - t: Laryngologist
+    src: vocab
+  - t: Maternal-Fetal Medicine Specialist
+    src: vocab
+  - t: Medical Oncologist
+    src: vocab
+  - t: Menopause Specialist
+    src: vocab
+  - t: Movement Disorder Specialist
+    src: vocab
+  - t: Neonatologist
+    src: vocab
+  - t: Nephrologist
+    src: train,vocab
+  - t: Neuro-Ophthalmologist
+    src: vocab
+  - t: Neurologist
+    src: vocab
+  - t: Neuropsychiatrist
+    src: vocab
+  - t: Neurosurgeon
+    src: rt,train,vocab
+  - t: Obstetrician
+    src: vocab
+  - t: Occupational Medicine Specialist
+    src: vocab
+  - t: Oculoplastic Surgeon
+    src: vocab
+  - t: Ophthalmologist
+    src: vocab
+  - t: Orthopedic
+    src: train
+  - t: Orthopedic Oncologist
+    src: vocab
+  - t: Orthopedic Surgeon
+    src: rt,vocab
+  - t: Orthopedic Trauma Surgeon
+    src: vocab
+  - t: Otologist
+    src: vocab
+  - t: Paediatric Cardiologist
+    src: vocab
+  - t: Paediatric Dermatologist
+    src: vocab
+  - t: Paediatric Endocrinologist
+    src: vocab
+  - t: Paediatric ENT Specialist
+    src: vocab
+  - t: Paediatric Gastroenterologist
+    src: vocab
+  - t: Paediatric Haematologist
+    src: vocab
+  - t: Paediatric Nephrologist
+    src: vocab
+  - t: Paediatric Neurologist
+    src: vocab
+  - t: Paediatric Neurosurgeon
+    src: vocab
+  - t: Paediatric Oncologist
+    src: vocab
+  - t: Paediatric Ophthalmologist
+    src: vocab
+  - t: Paediatric Orthopedic Surgeon
+    src: vocab
+  - t: Paediatric Pulmonologist
+    src: vocab
+  - t: Paediatric Rheumatologist
+    src: vocab
+  - t: Paediatric Surgeon
+    src: vocab
+  - t: Paediatric Urologist
+    src: vocab
+  - t: Paediatrician
+    src: vocab
+  - t: Pain Medicine Specialist
+    src: vocab
+  - t: Palliative Medicine Specialist
+    src: vocab
+  - t: Pancreatic Surgeon
+    src: vocab
+  - t: Plastic Surgeon
+    src: vocab
+  - t: Psychiatrist
+    src: rt,vocab
+  - t: Pulmonologist
+    src: vocab
+  - t: Radiation Oncologist
+    src: vocab
+  - t: Radiologist
+    src: vocab
+  - t: Reconstructive Surgeon
+    src: vocab
+  - t: Refractive Surgeon
+    src: vocab
+  - t: Rehabilitation Medicine Specialist
+    src: vocab
+  - t: Reproductive Medicine Specialist
+    src: vocab
+  - t: Retinal Specialist
+    src: vocab
+  - t: Rheumatologist
+    src: vocab
+  - t: Rhinologist
+    src: vocab
+  - t: Sleep Medicine Specialist
+    src: vocab
+  - t: Spine Surgeon
+    src: vocab
+  - t: Sports Medicine Specialist
+    src: vocab
+  - t: Stroke Specialist
+    src: vocab
+  - t: Surgeon
+    src: train
+  - t: Surgical Gastroenterologist
+    src: vocab
+  - t: Surgical Oncologist
+    src: vocab
+  - t: Transplant Nephrologist
+    src: vocab
+  - t: Transplant Surgeon
+    src: vocab
+  - t: Tropical Medicine Specialist
+    src: vocab
+  - t: Upper GI Surgeon
+    src: vocab
+  - t: Urogynaecologist
+    src: vocab
+  - t: Urological Oncologist
+    src: vocab
+  - t: Urologist
+    src: vocab
+  - t: Vascular Surgeon
+    src: vocab
+  - t: Venereologist
+    src: vocab
+  test:
+  - t: 24-Hour Urine Protein
+    src: vocab
+  - t: 2D Echo
+    src: sop
+  - t: 2D Echocardiography
+    src: vocab
+  - t: Abdominal X-Ray
+    src: vocab
+  - t: ACTH
+    src: vocab
+  - t: Activated Partial Thromboplastin Time
+    src: vocab
+  - t: Adrenal Biopsy
+    src: rt
+  - t: AFB Smear
+    src: vocab
+  - t: Alanine Aminotransferase
+    src: vocab
+  - t: Alkaline Phosphatase
+    src: vocab
+  - t: Alpha-Fetoprotein
+    src: vocab
+  - t: Ambulatory Blood Pressure Monitoring
+    src: vocab
+  - t: ANA
+    src: vocab
+  - t: ANCA
+    src: vocab
+  - t: Anomaly Scan
+    src: vocab
+  - t: Anti-CCP Antibody
+    src: vocab
+  - t: Anti-dsDNA Antibody
+    src: vocab
+  - t: Anti-HBc Antibody
+    src: vocab
+  - t: Anti-HBs Antibody
+    src: vocab
+  - t: Anti-HCV Antibody
+    src: vocab
+  - t: Anti-Mullerian Hormone
+    src: vocab
+  - t: Anti-Thyroglobulin Antibody
+    src: vocab
+  - t: Anti-Thyroid Peroxidase Antibody
+    src: vocab
+  - t: Arterial Blood Gas Analysis
+    src: vocab
+  - t: Ascitic Fluid Analysis
+    src: vocab
+  - t: Aspartate Aminotransferase
+    src: vocab
+  - t: Auditory Steady-State Response
+    src: vocab
+  - t: Beta-hCG
+    src: vocab
+  - t: Biophysical Profile
+    src: vocab
+  - t: Blood Culture
+    src: vocab
+  - t: Blood Grouping and Rh Typing
+    src: vocab
+  - t: Blood Urea
+    src: vocab
+  - t: Bone Marrow Aspiration
+    src: vocab
+  - t: Bone Marrow Biopsy
+    src: vocab
+  - t: Bone Scan
+    src: vocab
+  - t: Brainstem Auditory Evoked Response
+    src: vocab
+  - t: Bronchodilator Reversibility Test
+    src: vocab
+  - t: Bronchoscopy
+    src: vocab
+  - t: C-Peptide
+    src: vocab
+  - t: C-Reactive Protein
+    src: vocab
+  - t: CA 19-9
+    src: vocab
+  - t: CA-125
+    src: vocab
+  - t: Caloric Test
+    src: vocab
+  - t: Capsule Endoscopy
+    src: vocab
+  - t: Cardiac MRI
+    src: vocab
+  - t: Carotid Colour Doppler
+    src: vocab
+  - t: CBNAAT
+    src: vocab
+  - t: CEA
+    src: vocab
+  - t: Cervical Biopsy
+    src: vocab
+  - t: Cervical Spine X-Ray
+    src: vocab
+  - t: Chest X-Ray
+    src: vocab
+  - t: Cholesterol
+    src: train
+  - t: Colonoscopy
+    src: vocab
+  - t: Colour Doppler
+    src: rt
+  - t: Colour Vision Test
+    src: vocab
+  - t: Colposcopy
+    src: vocab
+  - t: Complement C3
+    src: vocab
+  - t: Complement C4
+    src: vocab
+  - t: Complete Blood Count
+    src: vocab
+  - t: Core Needle Biopsy
+    src: vocab
+  - t: Corneal Topography
+    src: vocab
+  - t: Coronary Angiography
+    src: vocab
+  - t: COVID-19 RT-PCR
+    src: vocab
+  - t: CSF Analysis
+    src: vocab
+  - t: CT Abdomen
+    src: vocab
+  - t: CT Brain
+    src: vocab
+  - t: CT Chest
+    src: vocab
+  - t: CT Coronary Angiography
+    src: vocab
+  - t: CT KUB
+    src: vocab
+  - t: CT Paranasal Sinuses
+    src: vocab
+  - t: CT Pulmonary Angiography
+    src: vocab
+  - t: CT scan
+    src: sop
+  - t: CT Urography
+    src: vocab
+  - t: Cystoscopy
+    src: vocab
+  - t: D-Dimer
+    src: vocab
+  - t: Dengue IgM Antibody
+    src: vocab
+  - t: Dengue NS1 Antigen
+    src: vocab
+  - t: Dermatoscopy
+    src: vocab
+  - t: DEXA Scan
+    src: vocab
+  - t: DHEAS
+    src: vocab
+  - t: Differential Leukocyte Count
+    src: vocab
+  - t: Diffusing Capacity Test
+    src: vocab
+  - t: Direct Bilirubin
+    src: vocab
+  - t: Direct Coombs Test
+    src: vocab
+  - t: Dix-Hallpike Test
+    src: vocab
+  - t: DMSA Scan
+    src: vocab
+  - t: Dobutamine Stress Echocardiography
+    src: vocab
+  - t: Doppler
+    src: train
+  - t: Doppler Echocardiography
+    src: vocab
+  - t: DTPA Renogram
+    src: vocab
+  - t: ECG
+    src: vocab
+  - t: EEG
+    src: vocab
+  - t: Electrophysiology Study
+    src: vocab
+  - t: EMG
+    src: vocab
+  - t: Endometrial Biopsy
+    src: vocab
+  - t: Endoscopic Ultrasound
+    src: vocab
+  - t: Endoscopy
+    src: rt
+  - t: ERCP
+    src: vocab
+  - t: Erythrocyte Sedimentation Rate
+    src: vocab
+  - t: Estimated Glomerular Filtration Rate
+    src: vocab
+  - t: Faecal Calprotectin
+    src: vocab
+  - t: Fasting Blood Sugar
+    src: rt,vocab
+  - t: Fasting Insulin
+    src: vocab
+  - t: Fine Needle Aspiration Cytology
+    src: vocab
+  - t: Flexible Laryngoscopy
+    src: vocab
+  - t: Flow Cytometry
+    src: vocab
+  - t: Foetal Doppler
+    src: vocab
+  - t: Foetal Echocardiography
+    src: vocab
+  - t: Foetal Growth Scan
+    src: vocab
+  - t: Foot X-Ray
+    src: vocab
+  - t: Free T3
+    src: vocab
+  - t: Free T4
+    src: vocab
+  - t: Free Testosterone
+    src: vocab
+  - t: FSH
+    src: vocab
+  - t: Fundus Examination
+    src: vocab
+  - t: Fundus Fluorescein Angiography
+    src: vocab
+  - t: Gamma-Glutamyl Transferase
+    src: vocab
+  - t: Gonioscopy
+    src: vocab
+  - t: Hand X-Ray
+    src: vocab
+  - t: HbA1c
+    src: sop,vocab
+  - t: HBsAg
+    src: vocab
+  - t: HBV DNA PCR
+    src: vocab
+  - t: HCV RNA PCR
+    src: vocab
+  - t: HDL Cholesterol
+    src: vocab
+  - t: Hemoglobin
+    src: rt,train,vocab
+  - t: High-Sensitivity C-Reactive Protein
+    src: vocab
+  - t: Hip X-Ray
+    src: vocab
+  - t: Histopathology
+    src: vocab
+  - t: HIV Screening Test
+    src: vocab
+  - t: HLA-B27
+    src: vocab
+  - t: Holter Monitoring
+    src: vocab
+  - t: Homocysteine
+    src: train
+  - t: HPV DNA Test
+    src: vocab
+  - t: HRCT Chest
+    src: vocab
+  - t: Hysterosalpingography
+    src: vocab
+  - t: Hysteroscopy
+    src: vocab
+  - t: Immunohistochemistry
+    src: vocab
+  - t: Impedance Audiometry
+    src: vocab
+  - t: Indirect Coombs Test
+    src: vocab
+  - t: INR
+    src: vocab
+  - t: Insulin-Like Growth Factor 1
+    src: vocab
+  - t: Interferon-Gamma Release Assay
+    src: vocab
+  - t: Kidney Function Test
+    src: vocab
+  - t: Knee X-Ray
+    src: vocab
+  - t: KOH Mount
+    src: vocab
+  - t: LDL Cholesterol
+    src: vocab
+  - t: LH
+    src: vocab
+  - t: Lipid Profile
+    src: vocab
+  - t: Liver Function Test
+    src: vocab
+  - t: Lower Limb Arterial Doppler
+    src: vocab
+  - t: Lower Limb Venous Doppler
+    src: vocab
+  - t: Lumbar Spine X-Ray
+    src: vocab
+  - t: Magnesium
+    src: train
+  - t: Malaria Antigen Test
+    src: vocab
+  - t: Malarial Parasite Smear
+    src: vocab
+  - t: Mammography
+    src: vocab
+  - t: Mini-Mental State Examination
+    src: vocab
+  - t: MR Angio
+    src: sop
+  - t: MR Angiography
+    src: vocab
+  - t: MR Venography
+    src: vocab
+  - t: MRCP
+    src: vocab
+  - t: MRI Brain
+    src: sop,vocab
+  - t: MRI Breast
+    src: vocab
+  - t: MRI Cervical Spine
+    src: vocab
+  - t: MRI Knee
+    src: vocab
+  - t: MRI Lumbar Spine
+    src: vocab
+  - t: MRI Pelvis
+    src: vocab
+  - t: MRI Shoulder
+    src: vocab
+  - t: Multiple Sleep Latency Test
+    src: vocab
+  - t: Myocardial Perfusion Scan
+    src: vocab
+  - t: Nasal Endoscopy
+    src: vocab
+  - t: Nerve Conduction Study
+    src: vocab
+  - t: NT Scan
+    src: vocab
+  - t: Obstetric Ultrasound
+    src: vocab
+  - t: Optical Coherence Tomography
+    src: vocab
+  - t: Oral Glucose Tolerance Test
+    src: vocab
+  - t: Otoacoustic Emissions
+    src: vocab
+  - t: Pachymetry
+    src: vocab
+  - t: Pap Smear
+    src: vocab
+  - t: Parathyroid Hormone
+    src: vocab
+  - t: Patch Test
+    src: vocab
+  - t: Peak Expiratory Flow Measurement
+    src: vocab
+  - t: Pelvis X-Ray
+    src: vocab
+  - t: Peripheral Blood Smear
+    src: vocab
+  - t: PET CT
+    src: sop
+  - t: PET-CT Scan
+    src: vocab
+  - t: Platelet Count
+    src: vocab
+  - t: Pleural Fluid Analysis
+    src: vocab
+  - t: Portal Venous Doppler
+    src: vocab
+  - t: Postprandial Blood Sugar
+    src: vocab
+  - t: Potassium
+    src: rt
+  - t: Prothrombin Time
+    src: vocab
+  - t: PSA
+    src: vocab
+  - t: Pulse Oximetry
+    src: vocab
+  - t: Pure Tone Audiometry
+    src: rt,vocab
+  - t: Random Blood Sugar
+    src: vocab
+  - t: Refraction Test
+    src: vocab
+  - t: Renal Artery Doppler
+    src: vocab
+  - t: Reticulocyte Count
+    src: vocab
+  - t: Rheumatoid Factor
+    src: vocab
+  - t: Schirmer Test
+    src: vocab
+  - t: Semen Analysis
+    src: vocab
+  - t: Serum Albumin
+    src: vocab
+  - t: Serum Amylase
+    src: vocab
+  - t: Serum Bicarbonate
+    src: vocab
+  - t: Serum Bilirubin
+    src: vocab
+  - t: Serum Calcium
+    src: vocab
+  - t: Serum Chloride
+    src: vocab
+  - t: Serum Cortisol
+    src: vocab
+  - t: Serum Creatinine
+    src: vocab
+  - t: Serum Estradiol
+    src: vocab
+  - t: Serum Ferritin
+    src: vocab
+  - t: Serum Fibrinogen
+    src: vocab
+  - t: Serum Folate
+    src: vocab
+  - t: Serum Free Light Chains
+    src: vocab
+  - t: Serum Iron
+    src: vocab
+  - t: Serum Lactate
+    src: vocab
+  - t: Serum Lipase
+    src: vocab
+  - t: Serum Magnesium
+    src: vocab
+  - t: Serum Osmolality
+    src: vocab
+  - t: Serum Phosphorus
+    src: vocab
+  - t: Serum Potassium
+    src: vocab
+  - t: Serum Progesterone
+    src: vocab
+  - t: Serum Prolactin
+    src: vocab
+  - t: Serum Protein Electrophoresis
+    src: vocab
+  - t: Serum Sodium
+    src: vocab
+  - t: Serum Total Protein
+    src: vocab
+  - t: Serum Triglycerides
+    src: vocab
+  - t: Serum Uric Acid
+    src: vocab
+  - t: Shoulder X-Ray
+    src: vocab
+  - t: Sigmoidoscopy
+    src: vocab
+  - t: Six-Minute Walk Test
+    src: vocab
+  - t: Skin Biopsy
+    src: vocab
+  - t: Skin Prick Test
+    src: vocab
+  - t: Sleep Study
+    src: rt,vocab
+  - t: Slit-Lamp Examination
+    src: vocab
+  - t: Somatosensory Evoked Potential
+    src: vocab
+  - t: Sonography
+    src: train
+  - t: Specular Microscopy
+    src: vocab
+  - t: Speech Audiometry
+    src: vocab
+  - t: Sperm DNA Fragmentation Test
+    src: vocab
+  - t: Spirometry
+    src: vocab
+  - t: Sputum Culture
+    src: vocab
+  - t: Stool Culture
+    src: vocab
+  - t: Stool Occult Blood Test
+    src: vocab
+  - t: Stool Routine and Microscopy
+    src: vocab
+  - t: Stress Echocardiography
+    src: vocab
+  - t: Sugar
+    src: train
+  - t: Synovial Fluid Analysis
+    src: vocab
+  - t: Throat Swab Culture
+    src: vocab
+  - t: Thyroid Function Test
+    src: vocab
+  - t: Thyroid Uptake Scan
+    src: vocab
+  - t: Tilt Table Test
+    src: vocab
+  - t: Tissue Transglutaminase IgA
+    src: vocab
+  - t: Tonometry
+    src: vocab
+  - t: Total Cholesterol
+    src: vocab
+  - t: Total IgE
+    src: vocab
+  - t: Total Iron-Binding Capacity
+    src: vocab
+  - t: Total Leukocyte Count
+    src: vocab
+  - t: Total Testosterone
+    src: vocab
+  - t: TPHA
+    src: vocab
+  - t: Transferrin Saturation
+    src: vocab
+  - t: Transoesophageal Echocardiography
+    src: vocab
+  - t: Transrectal Ultrasound
+    src: vocab
+  - t: Transvaginal Ultrasound
+    src: vocab
+  - t: Treadmill Test
+    src: vocab
+  - t: TSH
+    src: vocab
+  - t: TSH Receptor Antibody
+    src: vocab
+  - t: Tuberculin Skin Test
+    src: vocab
+  - t: Typhoid IgM Antibody
+    src: vocab
+  - t: Ultrasound Abdomen
+    src: rt,vocab
+  - t: Ultrasound Breast
+    src: vocab
+  - t: Ultrasound KUB
+    src: vocab
+  - t: Ultrasound Pelvis
+    src: vocab
+  - t: Ultrasound Scrotum
+    src: vocab
+  - t: Ultrasound Thyroid
+    src: vocab
+  - t: Upper GI Endoscopy
+    src: vocab
+  - t: Urine Albumin-Creatinine Ratio
+    src: vocab
+  - t: Urine Culture
+    src: vocab
+  - t: Urine Ketones
+    src: vocab
+  - t: Urine Pregnancy Test
+    src: vocab
+  - t: Urine Protein-Creatinine Ratio
+    src: vocab
+  - t: Urine R/M
+    src: sop
+  - t: Urine Routine and Microscopy
+    src: vocab
+  - t: Urodynamic Study
+    src: vocab
+  - t: Uroflowmetry
+    src: vocab
+  - t: VDRL
+    src: vocab
+  - t: Video EEG
+    src: vocab
+  - t: Videonystagmography
+    src: vocab
+  - t: Visual Acuity Test
+    src: vocab
+  - t: Visual Evoked Potential
+    src: vocab
+  - t: Visual Field Test
+    src: vocab
+  - t: Vitamin B12
+    src: vocab
+  - t: Vitamin D
+    src: vocab
+  - t: Widal Test
+    src: vocab
+  vital:
+  - t: Abdominal Girth
+    src: vocab
+  - t: ALT
+    src: vocab
+  - t: Ankle-Brachial Index
+    src: vocab
+  - t: AST
+    src: vocab
+  - t: Axial Length
+    src: vocab
+  - t: Blood Urea Nitrogen
+    src: vocab
+  - t: Body Fat Percentage
+    src: vocab
+  - t: Body Mass Index
+    src: vocab
+  - t: Body Surface Area
+    src: vocab
+  - t: Body Temperature
+    src: vocab
+  - t: Bone Mineral Density
+    src: vocab
+  - t: Calf Circumference
+    src: vocab
+  - t: Cardiac Output
+    src: vocab
+  - t: Central Corneal Thickness
+    src: vocab
+  - t: Central Venous Pressure
+    src: vocab
+  - t: Cervical Length
+    src: vocab
+  - t: Chest Circumference
+    src: vocab
+  - t: Corrected QT Interval
+    src: vocab
+  - t: Creatinine Clearance
+    src: vocab
+  - t: Diastolic Blood Pressure
+    src: vocab
+  - t: Ejection Fraction
+    src: vocab
+  - t: Endometrial Thickness
+    src: vocab
+  - t: Fetal Heart Rate
+    src: vocab
+  - t: Forced Expiratory Volume in One Second
+    src: vocab
+  - t: Forced Vital Capacity
+    src: vocab
+  - t: Fundal Height
+    src: vocab
+  - t: GGT
+    src: vocab
+  - t: Grip Strength
+    src: vocab
+  - t: Haematocrit
+    src: vocab
+  - t: Haemoglobin
+    src: vocab
+  - t: Head Circumference
+    src: vocab
+  - t: Hearing Threshold
+    src: vocab
+  - t: Heart Rate
+    src: rt,vocab
+  - t: Height
+    src: vocab
+  - t: Hip Circumference
+    src: vocab
+  - t: Intraocular Pressure
+    src: vocab
+  - t: Lean Body Mass
+    src: vocab
+  - t: Leg Length Discrepancy
+    src: vocab
+  - t: Limb Length
+    src: vocab
+  - t: Maximum Urinary Flow Rate
+    src: vocab
+  - t: Mean Arterial Pressure
+    src: vocab
+  - t: Mean Corpuscular Volume
+    src: vocab
+  - t: Mid-Upper Arm Circumference
+    src: vocab
+  - t: Muscle Mass
+    src: vocab
+  - t: Neck Circumference
+    src: vocab
+  - t: Non-HDL Cholesterol
+    src: vocab
+  - t: Ovarian Volume
+    src: vocab
+  - t: Oxygen Saturation
+    src: vocab
+  - t: Peak Expiratory Flow Rate
+    src: vocab
+  - t: Post-Void Residual Volume
+    src: vocab
+  - t: PR Interval
+    src: vocab
+  - t: Pulse Pressure
+    src: vocab
+  - t: Pulse Rate
+    src: rt,vocab
+  - t: Pupil Diameter
+    src: vocab
+  - t: QRS Duration
+    src: vocab
+  - t: QT Interval
+    src: vocab
+  - t: Range of Motion
+    src: vocab
+  - t: Red Blood Cell Count
+    src: vocab
+  - t: Refractive Error
+    src: vocab
+  - t: Respiratory Rate
+    src: vocab
+  - t: Saturation
+    src: rt
+  - t: Serum Beta-HCG
+    src: vocab
+  - t: Serum Phosphate
+    src: vocab
+  - t: Skinfold Thickness
+    src: vocab
+  - t: Speech Discrimination Score
+    src: vocab
+  - t: Standing Blood Pressure
+    src: vocab
+  - t: Stroke Volume
+    src: vocab
+  - t: Supine Blood Pressure
+    src: vocab
+  - t: Systolic Blood Pressure
+    src: vocab
+  - t: Thigh Circumference
+    src: vocab
+  - t: Tidal Volume
+    src: vocab
+  - t: Total Bilirubin
+    src: vocab
+  - t: Total Body Water
+    src: vocab
+  - t: Total Protein
+    src: vocab
+  - t: Total White Blood Cell Count
+    src: vocab
+  - t: Triglycerides
+    src: vocab
+  - t: Tumour Diameter
+    src: vocab
+  - t: Urine Albumin-To-Creatinine Ratio
+    src: vocab
+  - t: Urine Output
+    src: vocab
+  - t: Urine PH
+    src: vocab
+  - t: Urine Protein-To-Creatinine Ratio
+    src: vocab
+  - t: Urine Specific Gravity
+    src: vocab
+  - t: Visual Acuity
+    src: vocab
+  - t: Waist Circumference
+    src: vocab
+  - t: Waist-To-Height Ratio
+    src: vocab
+  - t: Waist-To-Hip Ratio
+    src: vocab
+  - t: Walking Speed
+    src: vocab
+  - t: Weight
+    src: rt,train,vocab
+keep_lowercase:
+  body_part:
+  - t: abdomen
+    src: rt,vocab
+  - t: abductor
+    src: train
+  - t: adductor
+    src: train
+  - t: adrenal
+    src: train
+  - t: adrenal gland
+    src: vocab
+  - t: ankle
+    src: vocab
+  - t: anus
+    src: vocab
+  - t: aorta
+    src: vocab
+  - t: aortic valve
+    src: vocab
+  - t: appendix
+    src: vocab
+  - t: areola
+    src: vocab
+  - t: artery
+    src: vocab
+  - t: atrium
+    src: vocab
+  - t: back
+    src: vocab
+  - t: bile duct
+    src: vocab
+  - t: bladder
+    src: train
+  - t: body
+    src: train
+  - t: brain
+    src: vocab
+  - t: brainstem
+    src: vocab
+  - t: breast
+    src: vocab
+  - t: bronchus
+    src: vocab
+  - t: caecum
+    src: vocab
+  - t: capillary
+    src: vocab
+  - t: cerebellum
+    src: vocab
+  - t: cerebrum
+    src: vocab
+  - t: cervix
+    src: vocab
+  - t: cheek
+    src: vocab
+  - t: chest
+    src: vocab
+  - t: chin
+    src: vocab
+  - t: clavicle
+    src: vocab
+  - t: clitoris
+    src: vocab
+  - t: coccyx
+    src: vocab
+  - t: cochlea
+    src: vocab
+  - t: colon
+    src: vocab
+  - t: conjunctiva
+    src: vocab
+  - t: cornea
+    src: rt,vocab
+  - t: coronary artery
+    src: vocab
+  - t: diaphragm
+    src: vocab
+  - t: duodenum
+    src: vocab
+  - t: ear
+    src: vocab
+  - t: ear canal
+    src: vocab
+  - t: eardrum
+    src: vocab
+  - t: elbow
+    src: vocab
+  - t: endometrium
+    src: vocab
+  - t: epididymis
+    src: vocab
+  - t: eye
+    src: vocab
+  - t: eyebrow
+    src: vocab
+  - t: eyelid
+    src: vocab
+  - t: face
+    src: vocab
+  - t: fallopian tube
+    src: vocab
+  - t: finger
+    src: vocab
+  - t: foot
+    src: vocab
+  - t: forearm
+    src: vocab
+  - t: forehead
+    src: vocab
+  - t: gallbladder
+    src: vocab
+  - t: gum
+    src: vocab
+  - t: hand
+    src: vocab
+  - t: head
+    src: vocab
+  - t: heart
+    src: vocab
+  - t: heel
+    src: vocab
+  - t: hip
+    src: vocab
+  - t: hypothalamus
+    src: vocab
+  - t: ileum
+    src: vocab
+  - t: inner ear
+    src: vocab
+  - t: intervertebral disc
+    src: vocab
+  - t: iris
+    src: vocab
+  - t: jaw
+    src: vocab
+  - t: jejunum
+    src: vocab
+  - t: kidney
+    src: rt,vocab
+  - t: knee
+    src: vocab
+  - t: kneecap
+    src: vocab
+  - t: lacrimal gland
+    src: vocab
+  - t: large intestine
+    src: vocab
+  - t: larynx
+    src: vocab
+  - t: lens
+    src: vocab
+  - t: lip
+    src: vocab
+  - t: liver
+    src: rt,vocab
+  - t: lung
+    src: vocab
+  - t: lymph node
+    src: vocab
+  - t: macula
+    src: vocab
+  - t: mesentery
+    src: vocab
+  - t: middle ear
+    src: vocab
+  - t: mitral valve
+    src: vocab
+  - t: mouth
+    src: vocab
+  - t: nasal septum
+    src: vocab
+  - t: neck
+    src: vocab
+  - t: nipple
+    src: vocab
+  - t: nose
+    src: vocab
+  - t: nostril
+    src: vocab
+  - t: oesophagus
+    src: vocab
+  - t: omentum
+    src: train
+  - t: optic nerve
+    src: vocab
+  - t: ovary
+    src: vocab
+  - t: palate
+    src: vocab
+  - t: pancreas
+    src: vocab
+  - t: parathyroid gland
+    src: vocab
+  - t: parotid gland
+    src: vocab
+  - t: pelvis
+    src: vocab
+  - t: penis
+    src: vocab
+  - t: pericardium
+    src: vocab
+  - t: peritoneum
+    src: vocab
+  - t: pharynx
+    src: vocab
+  - t: pituitary gland
+    src: vocab
+  - t: placenta
+    src: vocab
+  - t: pleura
+    src: vocab
+  - t: prostate
+    src: vocab
+  - t: pulmonary artery
+    src: vocab
+  - t: pulmonary valve
+    src: vocab
+  - t: pulmonary vein
+    src: vocab
+  - t: pupil
+    src: vocab
+  - t: rectum
+    src: vocab
+  - t: renal pelvis
+    src: vocab
+  - t: retina
+    src: vocab
+  - t: rib
+    src: vocab
+  - t: sacrum
+    src: vocab
+  - t: salivary gland
+    src: vocab
+  - t: scalp
+    src: vocab
+  - t: scapula
+    src: vocab
+  - t: sclera
+    src: vocab
+  - t: scrotum
+    src: vocab
+  - t: seminal vesicle
+    src: vocab
+  - t: shoulder
+    src: vocab
+  - t: sinus
+    src: vocab
+  - t: skin
+    src: vocab
+  - t: skull
+    src: vocab
+  - t: small intestine
+    src: vocab
+  - t: spinal cord
+    src: vocab
+  - t: spine
+    src: vocab
+  - t: spleen
+    src: vocab
+  - t: sternum
+    src: vocab
+  - t: stomach
+    src: vocab
+  - t: temple
+    src: vocab
+  - t: testicle
+    src: vocab
+  - t: thigh
+    src: vocab
+  - t: throat
+    src: vocab
+  - t: thumb
+    src: vocab
+  - t: thyroid
+    src: train
+  - t: thyroid gland
+    src: vocab
+  - t: tongue
+    src: vocab
+  - t: tonsil
+    src: vocab
+  - t: tooth
+    src: vocab
+  - t: trachea
+    src: vocab
+  - t: tricuspid valve
+    src: vocab
+  - t: upper arm
+    src: vocab
+  - t: ureter
+    src: vocab
+  - t: urethra
+    src: vocab
+  - t: urinary bladder
+    src: vocab
+  - t: uterus
+    src: vocab
+  - t: vagina
+    src: vocab
+  - t: valve
+    src: rt
+  - t: vas deferens
+    src: vocab
+  - t: vein
+    src: vocab
+  - t: veins
+    src: train
+  - t: vena cava
+    src: vocab
+  - t: ventricle
+    src: vocab
+  - t: vertebra
+    src: vocab
+  - t: vocal cord
+    src: vocab
+  - t: vulva
+    src: vocab
+  - t: wrist
+    src: vocab
+  everyday:
+  - t: hormonal imbalance
+    src: rt
+  - t: machine
+    src: engine,rt
+  - t: neurological recovery
+    src: rt
+  exam_method:
+  - t: auscultation
+    src: engine,rt
+  - t: inspection
+    src: engine
+  - t: palpation
+    src: engine
+  - t: percussion
+    src: engine
+  generic:
+  - t: admission
+    src: engine
+  - t: bed
+    src: engine
+  - t: capsule
+    src: engine
+  - t: check up
+    src: engine
+  - t: checkup
+    src: engine
+  - t: clinic
+    src: engine
+  - t: cream
+    src: engine
+  - t: defect
+    src: engine
+  - t: discharge
+    src: engine
+  - t: doctor
+    src: engine
+  - t: dose
+    src: engine
+  - t: drops
+    src: engine
+  - t: follow up
+    src: engine
+  - t: hospital
+    src: engine
+  - t: injection
+    src: engine
+  - t: lesion
+    src: engine
+  - t: lesions
+    src: engine
+  - t: medicine
+    src: engine
+  - t: medicines
+    src: engine
+  - t: ointment
+    src: engine
+  - t: operation
+    src: engine
+  - t: problem
+    src: engine
+  - t: report
+    src: engine
+  - t: reports
+    src: engine
+  - t: scan
+    src: engine
+  - t: syrup
+    src: engine
+  - t: tablet
+    src: engine
+  - t: tablets
+    src: engine
+  - t: test
+    src: engine
+  - t: tests
+    src: engine
+  - t: therapy
+    src: engine
+  - t: treatment
+    src: engine
+  - t: vaccine
+    src: engine
+  - t: ward
+    src: engine
+  laterality:
+  - t: anterior
+    src: engine
+  - t: bilateral
+    src: engine
+  - t: both
+    src: engine
+  - t: left
+    src: engine,rt
+  - t: lower
+    src: engine
+  - t: posterior
+    src: engine
+  - t: right
+    src: engine,rt
+  - t: upper
+    src: engine
+  symptom:
+  - t: abdominal distension
+    src: vocab
+  - t: abdominal pain
+    src: vocab
+  - t: acid reflux
+    src: vocab
+  - t: acne
+    src: vocab
+  - t: altered taste
+    src: vocab
+  - t: back pain
+    src: vocab
+  - t: belching
+    src: vocab
+  - t: black stools
+    src: vocab
+  - t: bleeding between periods
+    src: vocab
+  - t: bloating
+    src: vocab
+  - t: blood in stool
+    src: vocab
+  - t: blood in urine
+    src: vocab
+  - t: blurred vision
+    src: vocab
+  - t: body ache
+    src: vocab
+  - t: breast lump
+    src: vocab
+  - t: breathlessness
+    src: vocab
+  - t: chest pain
+    src: vocab
+  - t: chest tightness
+    src: vocab
+  - t: chills
+    src: vocab
+  - t: confusion
+    src: vocab
+  - t: constipation
+    src: vocab
+  - t: cough
+    src: vocab
+  - t: coughing up blood
+    src: vocab
+  - t: daytime sleepiness
+    src: vocab
+  - t: diarrhoea
+    src: vocab
+  - t: difficulty swallowing
+    src: vocab
+  - t: dizziness
+    src: vocab
+  - t: double vision
+    src: vocab
+  - t: dry cough
+    src: vocab
+  - t: dry eyes
+    src: vocab
+  - t: dry skin
+    src: vocab
+  - t: dysuria
+    src: rt,vocab
+  - t: ear discharge
+    src: vocab
+  - t: ear pain
+    src: vocab
+  - t: early satiety
+    src: vocab
+  - t: enlarged lymph nodes
+    src: vocab
+  - t: excessive sweating
+    src: vocab
+  - t: excessive thirst
+    src: vocab
+  - t: excessive urination
+    src: vocab
+  - t: exertional breathlessness
+    src: vocab
+  - t: eye discharge
+    src: vocab
+  - t: eye pain
+    src: vocab
+  - t: eye redness
+    src: vocab
+  - t: facial pain
+    src: vocab
+  - t: faecal incontinence
+    src: vocab
+  - t: fainting
+    src: vocab
+  - t: fatigue
+    src: vocab
+  - t: fever
+    src: vocab
+  - t: flank pain
+    src: vocab
+  - t: flashes of light
+    src: vocab
+  - t: flatulence
+    src: vocab
+  - t: floaters
+    src: vocab
+  - t: frequent urination
+    src: vocab
+  - t: frothy urine
+    src: vocab
+  - t: hair loss
+    src: vocab
+  - t: hallucinations
+    src: vocab
+  - t: headache
+    src: rt,vocab
+  - t: hearing loss
+    src: vocab
+  - t: heartburn
+    src: vocab
+  - t: heavy menstrual bleeding
+    src: vocab
+  - t: heel pain
+    src: vocab
+  - t: hives
+    src: vocab
+  - t: hoarseness
+    src: vocab
+  - t: hot flashes
+    src: vocab
+  - t: incomplete bladder emptying
+    src: vocab
+  - t: indigestion
+    src: vocab
+  - t: infertility
+    src: vocab
+  - t: insomnia
+    src: vocab
+  - t: irregular periods
+    src: vocab
+  - t: irritability
+    src: vocab
+  - t: itching
+    src: vocab
+  - t: jaundice
+    src: vocab
+  - t: joint pain
+    src: vocab
+  - t: joint stiffness
+    src: vocab
+  - t: joint swelling
+    src: vocab
+  - t: knee pain
+    src: vocab
+  - t: leg swelling
+    src: vocab
+  - t: limping
+    src: vocab
+  - t: loss of appetite
+    src: vocab
+  - t: loss of balance
+    src: vocab
+  - t: loss of smell
+    src: vocab
+  - t: loss of vision
+    src: vocab
+  - t: low back pain
+    src: vocab
+  - t: low mood
+    src: vocab
+  - t: malaise
+    src: vocab
+  - t: memory loss
+    src: vocab
+  - t: missed periods
+    src: vocab
+  - t: mood swings
+    src: vocab
+  - t: mucus in stool
+    src: vocab
+  - t: muscle cramps
+    src: vocab
+  - t: muscle pain
+    src: vocab
+  - t: muscle weakness
+    src: vocab
+  - t: nasal congestion
+    src: vocab
+  - t: nausea
+    src: vocab
+  - t: neck pain
+    src: vocab
+  - t: night sweats
+    src: vocab
+  - t: nipple discharge
+    src: vocab
+  - t: nocturia
+    src: vocab
+  - t: non-healing ulcer
+    src: vocab
+  - t: nosebleed
+    src: vocab
+  - t: numbness
+    src: vocab
+  - t: orthopnoea
+    src: vocab
+  - t: pain
+    src: rt
+  - t: pain during intercourse
+    src: vocab
+  - t: painful periods
+    src: vocab
+  - t: painful swallowing
+    src: vocab
+  - t: palpitations
+    src: vocab
+  - t: panic attacks
+    src: vocab
+  - t: pelvic pain
+    src: vocab
+  - t: photophobia
+    src: vocab
+  - t: poor concentration
+    src: vocab
+  - t: postmenopausal bleeding
+    src: vocab
+  - t: postnasal drip
+    src: vocab
+  - t: productive cough
+    src: vocab
+  - t: prolonged bleeding
+    src: vocab
+  - t: radiating pain
+    src: vocab
+  - t: rash
+    src: vocab
+  - t: rectal pain
+    src: vocab
+  - t: reduced libido
+    src: vocab
+  - t: reduced urine output
+    src: vocab
+  - t: restricted movement
+    src: vocab
+  - t: runny nose
+    src: vocab
+  - t: seizures
+    src: vocab
+  - t: shoulder pain
+    src: vocab
+  - t: skin discoloration
+    src: vocab
+  - t: skin peeling
+    src: vocab
+  - t: sneezing
+    src: vocab
+  - t: snoring
+    src: vocab
+  - t: sore throat
+    src: vocab
+  - t: suicidal thoughts
+    src: vocab
+  - t: swelling
+    src: rt
+  - t: tingling
+    src: vocab
+  - t: tinnitus
+    src: vocab
+  - t: tremor
+    src: vocab
+  - t: unexplained bruising
+    src: vocab
+  - t: urinary hesitancy
+    src: vocab
+  - t: urinary incontinence
+    src: vocab
+  - t: urinary retention
+    src: vocab
+  - t: urinary urgency
+    src: vocab
+  - t: vaginal discharge
+    src: vocab
+  - t: vaginal itching
+    src: vocab
+  - t: vertigo
+    src: rt,vocab
+  - t: vomiting
+    src: vocab
+  - t: vomiting blood
+    src: vocab
+  - t: watery eyes
+    src: vocab
+  - t: weak urine stream
+    src: vocab
+  - t: weakness
+    src: vocab
+  - t: weight gain
+    src: vocab
+  - t: weight loss
+    src: vocab
+  - t: wheezing
+    src: vocab
+needs_qc:
+- term: Physiotherapy
+  train_as_dictionary: 1
+  train_other_casing: 4
+  dictionary_says: capitalise
+  source:
+  - rt
+  - train
+  - vocab
+- term: Weight
+  train_as_dictionary: 1
+  train_other_casing: 3
+  dictionary_says: capitalise
+  source:
+  - rt
+  - train
+  - vocab
+- term: shoulder
+  train_as_dictionary: 0
+  train_other_casing: 4
+  dictionary_says: lowercase
+  source:
+  - vocab
+- term: abdomen
+  train_as_dictionary: 0
+  train_other_casing: 2
+  dictionary_says: lowercase
+  source:
+  - rt
+  - vocab
+- term: abductor
+  train_as_dictionary: 0
+  train_other_casing: 2
+  dictionary_says: lowercase
+  source:
+  - train
+- term: adductor
+  train_as_dictionary: 0
+  train_other_casing: 2
+  dictionary_says: lowercase
+  source:
+  - train
+- term: adrenal
+  train_as_dictionary: 0
+  train_other_casing: 2
+  dictionary_says: lowercase
+  source:
+  - train
+- term: thyroid
+  train_as_dictionary: 0
+  train_other_casing: 2
+  dictionary_says: lowercase
+  source:
+  - train
+dropped_conflicts: []
