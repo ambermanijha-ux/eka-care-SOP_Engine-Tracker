@@ -50,7 +50,59 @@ Running total LLM spend is tracked in `cache/llm_cache.sqlite` (table `spend`); 
 
 Spend at the end of Phase 2: **$1.21**.
 
-## Phase 3/4 iterations
+## Checkpoint decisions (user, 2026-11-29)
+- The 97% identity floor applies to the **lenient** identity rate; the strict rate is reported alongside.
+- Primary target: **sop_target_clean**; the literal sop_target is also reported.
+- Budget raised from $20 to **$50**.
+- "The SOP is the most important text, guardrail heavily": precision over recall.
+
+## Phase 3: engine v1
+
+Pipeline: `engine/pipeline.py`. Code normalizer → Gemini (language/script) → GPT (formats/heuristics) → guards on every edit → Sarvam verification judge → ≤1 retry → code normalizer again → review_writer → verdict.
+
+**Guards** (`engine/guards.py`, `engine/shapes.py`). Every LLM edit must pass all of these checks or it is dropped:
+- schema; rule id valid and owned by the stage; confidence ≥0.6
+- `before` is an exact, unambiguous substring on word boundaries, at most 120 characters
+- **rule shape**:
+  - a case rule changes only case; a join rule only removes a space; native joins use only the listed Gujarati postpositions; honorifics stay separate
+  - a punctuation rule changes only punctuation (commas only inserted, `?` only added)
+  - a script rule only rewrites an Indic-typed word in Latin letters that *sound the same* (consonant-skeleton transliteration check, so no translation)
+  - format rules keep the spoken words and touch brackets
+  - number words must have the same value and sit next to English context
+  - spelling rules only respell inside their own bracket side
+  - constraint rules (keep dialect, keep repeats, …) and DRUG_SPELLING can never edit; DRUG_SPELLING is a flag only
+- no lower-casing of a sentence start
+- **content preservation** over the whole text: Indic skeleton, number values, `<is>`
+- a whole-text check after all stages
+
+**Judge: Sarvam does not go through the LiteLLM endpoint**, so to respect "SOP only to LiteLLM" it never receives SOP or rulebook text. It answers one factual yes/no check per risky edit, written by code (e.g. "is the `ah` here a hesitation rather than a 'yes' reply?"). It fails closed: no answer means reject. It also scans for English words still written in Indic script, which feeds the ≤1 retry.
+- Calibration on train gold edits (`scripts/calibrate_judge.py`): a batched multi-edit judge prompt answered only the first item and made logic errors. One question per call was much better (6/8 on a probe; with reasoning on, 5/8). On 155 correct train edits the judge accepted only 59–63. A blanket veto would destroy correct fixes, so the veto is limited to semantic, risky families where it was reasonable (`judge_veto_rules` in config: AFFIRMATION, Telugu FILLER_AH_EH (19/24), LOWER_NON_MEDICAL (6/6), NUM_UNDER3_WORDS, SPOKEN_SIDE_VERBATIM, BRAND_FORMAT).
+
+**Few-shots** (`scripts/build_fewshots.py`): train only. They are filtered so each example applies exactly one rule, and curated against the Retraining doc (honorific joins, intonation commas and multi-rule GT edits are dropped; the Omega 3 example is relabelled DRUG_LETTERS). There are also 15 train AUDIO examples shown as "never do".
+
+**Advisory channel** (`scripts/learn_apply_policy.py` → `rules/apply_policy.yaml`, learned from a full *train* run `v1_train`, $5.06):
+- Reviewers enforce several Retraining rules only rarely: on train, missing commas after mid-sentence fillers were fixed 32% of the time and English word + Gujarati suffix splits 29%. Telugu `ah` became uh 21 times, ఆ 13 times and was kept 5 times.
+- Applying such rules made v1 (all rules applied) SOP-RER −0.19, P 0.36, identity 0.57.
+- Per (rule, language), an LLM rule may change the text only if its train precision is ≥0.5 (n≥2). With less evidence, the mechanical bracket/number/spelling families apply and everything else is advisory.
+- Advisory edits pass all guards but are **not applied**. They are returned as `suggestions` ("… (advisory)").
+- Advisory now: CAPS_MEDICAL, FILLER_PUNCT, QUESTION_MARK, COMMA_LIST and SUFFIX_JOIN_ENGLISH (both languages), plus Telugu FILLER_AH_EH and ENGLISH_WORD_LATIN_SCRIPT.
+
+**v1 on dev** (primary target clean; `experiments/runs/v1/report.md`). The first two rows are design runs on dev before the v1 freeze.
+
+| run | SOP-RER | P | R | F1 | identity strict / lenient | content changes | verdict acc | cost/row |
+|---|---|---|---|---|---|---|---|---|
+| code-only baseline | 0.143 | 0.882 | 0.208 | 0.337 | 0.929 / 1.000 | 0 | 0.608 | 0 |
+| all rules applied (design run) | −0.194 | 0.356 | 0.500 | 0.416 | 0.500 / 0.571 | 0 | 0.595 | 0.022 |
+| + advisory policy (design run) | 0.173 | 0.657 | 0.319 | 0.430 | 0.821 / 0.893 | 0 | 0.608 | 0.022 |
+| **v1** (+ native join = listed postpositions only) | **0.194** | **0.676** | **0.319** | **0.434** | 0.857 / **0.929** | 0 | 0.620 | 0.022 |
+
+The literal target for v1: SOP-RER 0.075, P 0.50, R 0.25.
+- The remaining v1 false positives are mostly fixes the Retraining doc requires but the GT skipped: `[ninty six]` → `[ninety six]` (the RT's own example), `[B P]{BP} ના` → `{BP}ના`, the Disperzyme CD pair. The two lenient-identity misses are of this kind (one each for SPOKEN_SIDE_VERBATIM and LOWER_NON_MEDICAL).
+- With 28 dev identity rows, ≥97% means **zero** changed rows.
+
+Spend at the end of Phase 3: about $8.7.
+
+## Phase 4 iterations
 
 | iter | hypothesis | change (file + prompt version) | dev metrics delta | kept/reverted | cost |
 |---|---|---|---|---|---|

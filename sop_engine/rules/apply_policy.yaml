@@ -1,0 +1,608 @@
+learned_from: v1_train
+min_n: 2
+min_precision: 0.5
+policy:
+  en: &id001
+    ACRONYM_SPACED:
+      apply: true
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    AFFIRMATION_NOT_FILLER:
+      apply: false
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    BRACKET_NOTATION:
+      apply: true
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    BRAND_FORMAT:
+      apply: true
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    CAPS_MEDICAL:
+      apply: false
+      basis: train precision
+      n: 29
+      precision: 0.45
+    CAPS_MONTH:
+      apply: true
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    COMMA_LIST:
+      apply: false
+      basis: train precision
+      n: 2
+      precision: 0.0
+    CONTENT_SENSITIVITY:
+      apply: false
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    DATE_FORMAT:
+      apply: true
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    DATE_SPOKEN_CASE:
+      apply: true
+      basis: family default (little train evidence)
+      n: 1
+      precision: 0.0
+    DIALECT_KEEP:
+      apply: false
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    DICTATION_MODE:
+      apply: false
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    DIMENSIONS:
+      apply: true
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    DOSAGE_SCHEDULE:
+      apply: true
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    DOUBLE_REP_DRUG_LETTERS:
+      apply: true
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    DOUBLE_REP_IDENTICAL_SIDES:
+      apply: true
+      basis: family default (little train evidence)
+      n: 1
+      precision: 1.0
+    DOUBLE_REP_NO_GLUE:
+      apply: true
+      basis: family default (little train evidence)
+      n: 1
+      precision: 1.0
+    DOUBLE_REP_SAID_AS_WORD:
+      apply: true
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    DOUBLE_REP_SAME_CODE:
+      apply: true
+      basis: family default (little train evidence)
+      n: 1
+      precision: 0.0
+    DOUBLE_REP_STRENGTH_SEPARATE:
+      apply: true
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    DOUBLE_REP_TEST_FULL:
+      apply: true
+      basis: train precision
+      n: 2
+      precision: 1.0
+    DRUG_SPELLING:
+      apply: false
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    DR_TO_DOCTOR:
+      apply: true
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    ENGLISH_MEDICAL_TERMS:
+      apply: false
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    ENGLISH_WORD_LATIN_SCRIPT:
+      apply: false
+      basis: family default (little train evidence)
+      n: 1
+      precision: 1.0
+    EXAM_SOUNDS:
+      apply: false
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    FILLER_AH_EH:
+      apply: false
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    FILLER_ALLOWED_SET:
+      apply: true
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    FILLER_PUNCT:
+      apply: false
+      basis: train precision
+      n: 5
+      precision: 0.0
+    GRADE_STAGE_CLASS:
+      apply: true
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    HALF_WORD_REPEAT_KEEP:
+      apply: false
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    HEIGHT_TEMP_RANGES:
+      apply: true
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    LOWER_NON_MEDICAL:
+      apply: true
+      basis: train precision
+      n: 3
+      precision: 0.67
+    MINUS_U2212:
+      apply: true
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    NUM_3PLUS_ANNOTATE:
+      apply: true
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    NUM_UNDER3_CLINICAL:
+      apply: true
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    NUM_UNDER3_WORDS:
+      apply: true
+      basis: train precision
+      n: 2
+      precision: 1.0
+    OBGY_FORMATS:
+      apply: true
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    ONCOLOGY_FORMATS:
+      apply: true
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    OPHTHAL_FORMATS:
+      apply: true
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    PROPER_NOUN_ENGLISH:
+      apply: false
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    QUERY_WORD:
+      apply: false
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    QUESTION_MARK:
+      apply: false
+      basis: train precision
+      n: 7
+      precision: 0.29
+    RANGE_NOTATION:
+      apply: true
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    SEMANTIC_FILLERS_KEEP:
+      apply: false
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    SENTENCE_BOUNDARY:
+      apply: false
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    SHORT_FORMS:
+      apply: false
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    SPINE_TOOTH_MISC:
+      apply: true
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    SPLIT_EXCEPTIONS:
+      apply: false
+      basis: family default (little train evidence)
+      n: 1
+      precision: 0.0
+    SPOKEN_SIDE_VERBATIM:
+      apply: true
+      basis: train precision
+      n: 2
+      precision: 1.0
+    SUFFIX_JOIN_BRACKET:
+      apply: true
+      basis: train precision
+      n: 4
+      precision: 1.0
+    SUFFIX_JOIN_ENGLISH:
+      apply: false
+      basis: train precision
+      n: 35
+      precision: 0.17
+    SUFFIX_JOIN_NATIVE:
+      apply: true
+      basis: train precision
+      n: 13
+      precision: 0.54
+    SYMBOL_PLUS:
+      apply: true
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    TELUGU_U_SUFFIX:
+      apply: false
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    TEMPERATURE_FORMAT:
+      apply: true
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    TIME_FORMAT:
+      apply: true
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    TINNITUS_QUI:
+      apply: false
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    UNITS:
+      apply: true
+      basis: family default (little train evidence)
+      n: 1
+      precision: 0.0
+    VERBATIM_NO_TRANSLATE:
+      apply: false
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+  gu: *id001
+  hi: *id001
+  te:
+    ACRONYM_SPACED:
+      apply: true
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    AFFIRMATION_NOT_FILLER:
+      apply: false
+      basis: family default (little train evidence)
+      n: 1
+      precision: 0.0
+    BRACKET_NOTATION:
+      apply: true
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    BRAND_FORMAT:
+      apply: true
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    CAPS_MEDICAL:
+      apply: false
+      basis: train precision
+      n: 36
+      precision: 0.25
+    CAPS_MONTH:
+      apply: true
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    COMMA_LIST:
+      apply: false
+      basis: train precision
+      n: 3
+      precision: 0.0
+    CONTENT_SENSITIVITY:
+      apply: false
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    DATE_FORMAT:
+      apply: true
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    DATE_SPOKEN_CASE:
+      apply: true
+      basis: train precision
+      n: 2
+      precision: 1.0
+    DIALECT_KEEP:
+      apply: false
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    DICTATION_MODE:
+      apply: false
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    DIMENSIONS:
+      apply: true
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    DOSAGE_SCHEDULE:
+      apply: true
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    DOUBLE_REP_DRUG_LETTERS:
+      apply: true
+      basis: train precision
+      n: 2
+      precision: 1.0
+    DOUBLE_REP_IDENTICAL_SIDES:
+      apply: true
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    DOUBLE_REP_NO_GLUE:
+      apply: true
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    DOUBLE_REP_SAID_AS_WORD:
+      apply: true
+      basis: family default (little train evidence)
+      n: 1
+      precision: 1.0
+    DOUBLE_REP_SAME_CODE:
+      apply: true
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    DOUBLE_REP_STRENGTH_SEPARATE:
+      apply: true
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    DOUBLE_REP_TEST_FULL:
+      apply: true
+      basis: train precision
+      n: 4
+      precision: 0.5
+    DRUG_SPELLING:
+      apply: false
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    DR_TO_DOCTOR:
+      apply: true
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    ENGLISH_MEDICAL_TERMS:
+      apply: false
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    ENGLISH_WORD_LATIN_SCRIPT:
+      apply: false
+      basis: train precision
+      n: 4
+      precision: 0.25
+    EXAM_SOUNDS:
+      apply: false
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    FILLER_AH_EH:
+      apply: false
+      basis: train precision
+      n: 38
+      precision: 0.39
+    FILLER_ALLOWED_SET:
+      apply: true
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    FILLER_PUNCT:
+      apply: false
+      basis: train precision
+      n: 49
+      precision: 0.12
+    GRADE_STAGE_CLASS:
+      apply: true
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    HALF_WORD_REPEAT_KEEP:
+      apply: false
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    HEIGHT_TEMP_RANGES:
+      apply: true
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    LOWER_NON_MEDICAL:
+      apply: false
+      basis: family default (little train evidence)
+      n: 1
+      precision: 0.0
+    MINUS_U2212:
+      apply: true
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    NUM_3PLUS_ANNOTATE:
+      apply: true
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    NUM_UNDER3_CLINICAL:
+      apply: true
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    NUM_UNDER3_WORDS:
+      apply: true
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    OBGY_FORMATS:
+      apply: true
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    ONCOLOGY_FORMATS:
+      apply: true
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    OPHTHAL_FORMATS:
+      apply: true
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    PROPER_NOUN_ENGLISH:
+      apply: false
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    QUERY_WORD:
+      apply: false
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    QUESTION_MARK:
+      apply: false
+      basis: train precision
+      n: 11
+      precision: 0.0
+    RANGE_NOTATION:
+      apply: true
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    SEMANTIC_FILLERS_KEEP:
+      apply: false
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    SENTENCE_BOUNDARY:
+      apply: false
+      basis: family default (little train evidence)
+      n: 1
+      precision: 0.0
+    SHORT_FORMS:
+      apply: false
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    SPINE_TOOTH_MISC:
+      apply: true
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    SPLIT_EXCEPTIONS:
+      apply: false
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    SPOKEN_SIDE_VERBATIM:
+      apply: true
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    SUFFIX_JOIN_BRACKET:
+      apply: true
+      basis: family default (little train evidence)
+      n: 1
+      precision: 0.0
+    SUFFIX_JOIN_ENGLISH:
+      apply: false
+      basis: train precision
+      n: 10
+      precision: 0.0
+    SUFFIX_JOIN_NATIVE:
+      apply: false
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    SYMBOL_PLUS:
+      apply: true
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    TELUGU_U_SUFFIX:
+      apply: false
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    TEMPERATURE_FORMAT:
+      apply: true
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    TIME_FORMAT:
+      apply: true
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    TINNITUS_QUI:
+      apply: false
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    UNITS:
+      apply: true
+      basis: family default (little train evidence)
+      n: 0
+      precision: null
+    VERBATIM_NO_TRANSLATE:
+      apply: false
+      basis: family default (little train evidence)
+      n: 0
+      precision: null

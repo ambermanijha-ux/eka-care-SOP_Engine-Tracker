@@ -1,0 +1,24 @@
+{"rule_id": "CAPS_MEDICAL", "lang": "gu", "before": "[H B S A G]{HBsAg} અને sugar. Sugar", "after": "[H B S A G]{HBsAg} અને Sugar. Sugar", "row": 31}
+{"rule_id": "CAPS_MEDICAL", "lang": "te", "before": "Ultrasound abdomen done on", "after": "Ultrasound Abdomen done on", "row": 395}
+{"rule_id": "CAPS_MEDICAL", "lang": "gu", "before": "એને Corneal opacity થઈ ગઈ", "after": "એને Corneal Opacity થઈ ગઈ", "row": 88}
+{"rule_id": "DATE_SPOKEN_CASE", "lang": "gu", "before": "completed on [Three June Twenty Five]{03/06/2025} બરાબર?", "after": "completed on [three june twenty five]{03/06/2025} બરાબર?", "row": 77}
+{"rule_id": "DATE_SPOKEN_CASE", "lang": "te", "before": "done on [twentieth may]{20 May} showed small", "after": "done on [twentieth May]{20 May} showed small", "row": 395}
+{"rule_id": "DOUBLE_REP_DRUG_LETTERS", "lang": "te", "before": "stop the Omega [three]{3} for some", "after": "stop the [Omega three]{Omega 3} for some", "row": 250}
+{"rule_id": "DOUBLE_REP_DRUG_LETTERS", "lang": "te", "before": "uh, Omega [three]{3} కొందరికి ఇట్లా", "after": "uh, [Omega three]{Omega 3} కొందరికి ఇట్లా", "row": 250}
+{"rule_id": "DOUBLE_REP_IDENTICAL_SIDES", "lang": "gu", "before": "[Vitamin B twelve]{Vitamin B12},[Vitamin D]{Vitamin D} ઓછું હોય", "after": "[Vitamin B twelve]{Vitamin B12},Vitamin D ઓછું હોય", "row": 24}
+{"rule_id": "DOUBLE_REP_SAID_AS_WORD", "lang": "te", "before": "[five point two]{5.2}, [C A P]{CAP} nine,", "after": "[five point two]{5.2}, CAP nine,", "row": 297}
+{"rule_id": "DOUBLE_REP_TEST_FULL", "lang": "gu", "before": ", તો [M R I]{MRI} brain with contrast", "after": ", તો [M R I brain]{MRI Brain} with contrast", "row": 97}
+{"rule_id": "DOUBLE_REP_TEST_FULL", "lang": "te", "before": ". Plan Upper [G I]{GI} Endoscopy with or", "after": ". Plan [Upper G I Endoscopy]{Upper GI Endoscopy} with or", "row": 319}
+{"rule_id": "DOUBLE_REP_TEST_FULL", "lang": "gu", "before": "જેવી રીતે [M R]{MR}angio છે,", "after": "જેવી રીતે [M R Angio]{MR Angio} છે,", "row": 200}
+{"rule_id": "FILLER_PUNCT", "lang": "te", "before": "umm బయటి foodఉ", "after": "umm, బయటి foodఉ", "row": 287}
+{"rule_id": "FILLER_PUNCT", "lang": "te", "before": "కూర్చోబెట్టుకున్నా పడిపోతామేమో, umm అని జాగ్రత్తగా", "after": "కూర్చోబెట్టుకున్నా పడిపోతామేమో . umm. అని జాగ్రత్తగా", "row": 352}
+{"rule_id": "FILLER_PUNCT", "lang": "te", "before": ". hmm దానికి test", "after": ". hmm, దానికి test", "row": 235}
+{"rule_id": "LOWER_NON_MEDICAL", "lang": "gu", "before": "total ચાર Valve આવતા હોય", "after": "total ચાર valve આવતા હોય", "row": 127}
+{"rule_id": "LOWER_NON_MEDICAL", "lang": "te", "before": "దాంతోటి కొంచెం Hormonal imbalance రావచ్చు", "after": "దాంతోటి కొంచెం hormonal imbalance రావచ్చు", "row": 353}
+{"rule_id": "LOWER_NON_MEDICAL", "lang": "gu", "before": "આ જે Valve છે એમાંથી", "after": "આ જે valve છે એમાંથી", "row": 127}
+{"rule_id": "NUM_UNDER3_WORDS", "lang": "te", "before": ". Almost 10 months అయిపోయింది", "after": ". Almost ten months అయిపోయింది", "row": 256}
+{"rule_id": "QUESTION_MARK", "lang": "gu", "before": ". બરોબર. એટલે એના", "after": ". બરોબર? એટલે એના", "row": 146}
+{"rule_id": "QUESTION_MARK", "lang": "gu", "before": "થાય છે. હા.", "after": "થાય છે? હા.", "row": 139}
+{"rule_id": "QUESTION_MARK", "lang": "gu", "before": "એના સિવાય.", "after": "એના સિવાય?", "row": 120}
+{"rule_id": "SPOKEN_SIDE_VERBATIM", "lang": "gu", "before": "લગભગ [ત્રણ]{3} [millimeter]{mm} જેવી size", "after": "લગભગ [ત્રણ]{3} [millimetre]{mm} જેવી size", "row": 85}
+{"rule_id": "SPOKEN_SIDE_VERBATIM", "lang": "te", "before": "[nineth July two thousand twenty five]{09/07/2025} showed [L S M]{LSM}", "after": "[ninth July two thousand twenty five]{09/07/2025} showed [L S M]{LSM}", "row": 297}

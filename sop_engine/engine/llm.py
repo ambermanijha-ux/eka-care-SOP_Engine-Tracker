@@ -81,7 +81,8 @@ class LLM:
         if row:
             with self._lock:
                 self.run_stats["cache_hits"] += 1
-            return {"json": parse_json(row[0]), "raw": row[0], "cached": True, "cost": 0.0, "latency_s": row[2]}
+            return {"json": parse_json(row[0]), "raw": row[0], "cached": True, "cost": 0.0, "cost_nominal": row[1],
+                    "latency_s": row[2]}
 
         with self._lock:
             if self.total_spend() >= self.budget:
@@ -120,7 +121,7 @@ class LLM:
                 if parsed is None and attempt < retries - 1:
                     last_err = "unparseable JSON"
                     continue
-                return {"json": parsed, "raw": content, "cached": False, "cost": cost, "latency_s": lat,
+                return {"json": parsed, "raw": content, "cached": False, "cost": cost, "cost_nominal": cost, "latency_s": lat,
                         "prompt_tokens": pt, "completion_tokens": ct}
             except BudgetExceeded:
                 raise

@@ -7,7 +7,7 @@ paths:
   retraining_pdf: ../SOP/Pulse_Annotator_Retraining.pdf
   cache_db: cache/llm_cache.sqlite
 
-budget_usd: 20.0          # hard cap across all LLM calls (tracked in cache db)
+budget_usd: 50.0          # hard cap across all LLM calls (raised from 20 at checkpoint, user-approved)
 seed: 1729
 max_concurrency: 8        # overridden by MAX_CONCURRENCY in .env if set
 request_timeout_s: 180
@@ -45,3 +45,9 @@ prompt_versions:
   labeler: v001
 
 splits: {train: 0.6, dev: 0.2, test: 0.2}
+
+# Sarvam verification judge: rules whose edits must pass a yes/no check (fail closed).
+# Chosen from train calibration (scripts/calibrate_judge.py, see LOG): the judge is only given a
+# veto where its acceptance of correct train edits was reasonable or the call is semantic/risky.
+judge_veto_rules: [AFFIRMATION_NOT_FILLER, FILLER_AH_EH, LOWER_NON_MEDICAL, NUM_UNDER3_WORDS,
+                   SPOKEN_SIDE_VERBATIM, BRAND_FORMAT]

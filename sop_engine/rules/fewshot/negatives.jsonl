@@ -1,0 +1,15 @@
+{"rule_id": "AUDIO_FILLER_PRESENCE", "lang": "gu", "before": "patient. Same surgery", "after": "patient. hmm. Same surgery", "row": 202}
+{"rule_id": "AUDIO_FILLER_PRESENCE", "lang": "te", "before": "అయింది. umm. దాంతో", "after": "అయింది. hmm. దాంతో", "row": 412}
+{"rule_id": "AUDIO_FILLER_PRESENCE", "lang": "gu", "before": "છે.", "after": "છે. hmm.", "row": 85}
+{"rule_id": "AUDIO_IS_PLACEMENT", "lang": "gu", "before": "are different.", "after": "are different. Patient <is>.", "row": 202}
+{"rule_id": "AUDIO_IS_PLACEMENT", "lang": "te", "before": "సరేనండి నేను afternoon", "after": "<is>సరేనండి నేను afternoon", "row": 408}
+{"rule_id": "AUDIO_IS_PLACEMENT", "lang": "gu", "before": "દેખાય છે, <is>.", "after": "દેખાય છે. દેખાઈ.", "row": 29}
+{"rule_id": "AUDIO_MISHEARD", "lang": "gu", "before": "મેં તમને જે કીધું ને", "after": "મેં તમને જેમ કીધું ને", "row": 209}
+{"rule_id": "AUDIO_MISHEARD", "lang": "te", "before": "baby form అయినంక అది మళ్ళా", "after": "baby form అయినక, అది మళ్ళా", "row": 410}
+{"rule_id": "AUDIO_MISHEARD", "lang": "gu", "before": "uh Diabetes એવું કઈ છે", "after": "uh Diabetes જેવું કઈ છે", "row": 24}
+{"rule_id": "AUDIO_MISSED", "lang": "gu", "before": "દવા લઉં? બરાબરને", "after": "દવા લઉં તમને પૂછો કેવુ છે? બરાબરને", "row": 210}
+{"rule_id": "AUDIO_MISSED", "lang": "te", "before": "sir అట్ల. మీకు", "after": "sir అట్ల, పడ్డాను. మీకు", "row": 288}
+{"rule_id": "AUDIO_MISSED", "lang": "gu", "before": "eating trigger. એટલે", "after": "eating trigger your Acne. એટલે", "row": 62}
+{"rule_id": "AUDIO_PROSODY", "lang": "gu", "before": "પાણીનો શેક આ જમણા", "after": "પાણીનો શેક. આ જમણા", "row": 1}
+{"rule_id": "AUDIO_PROSODY", "lang": "te", "before": ". Actually.", "after": ". Actually", "row": 252}
+{"rule_id": "AUDIO_PROSODY", "lang": "gu", "before": "ચાલે છે, ચાલે છે", "after": "ચાલે છે. ચાલે છે", "row": 36}

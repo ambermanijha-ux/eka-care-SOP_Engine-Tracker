@@ -13,6 +13,7 @@ Edits that violate are reverted one by one; reverts are counted as hallucination
 from __future__ import annotations
 
 import re
+import unicodedata
 
 from rapidfuzz.distance import Levenshtein
 
@@ -78,9 +79,47 @@ def content_ok(before: str, after: str, rule_id: str = "") -> tuple[bool, str]:
     return True, ""
 
 
-def apply_guarded_edits(text: str, edits: list[dict], valid_rules: set, owner_rules: set) -> tuple[str, list, list]:
+MAX_BEFORE_CHARS = 120
+
+
+def _wordish(ch: str) -> bool:
+    return unicodedata.category(ch)[0] in "LMN"
+
+
+def _on_word_boundary(text: str, a: int, b: int) -> bool:
+    """`before` must not start or end in the middle of a word (e.g. 'uh' inside 'much')."""
+    if a > 0 and _wordish(text[a]) and _wordish(text[a - 1]):
+        return False
+    if b < len(text) and _wordish(text[b - 1]) and _wordish(text[b]):
+        return False
+    return True
+
+
+def _lowercases_sentence_start(cur: str, new: str, pos: int) -> bool:
+    """True if the edit turns an upper-case letter that starts a sentence into lower case."""
+    for i in range(pos, min(len(cur), len(new))):
+        if cur[i] != new[i]:
+            if cur[i].isupper() and new[i].islower():
+                j = i
+                while j > 0 and cur[j - 1].isalpha():
+                    j -= 1
+                k = j - 1
+                while k >= 0 and cur[k] == " ":
+                    k -= 1
+                if k < 0 or cur[k] in ".?!":
+                    return True
+            break
+    return False
+
+
+def apply_guarded_edits(text: str, edits: list[dict], valid_rules: set, owner_rules: set, lang: str = "",
+                        min_conf: float = 0.0, stage: str = "") -> tuple[str, list, list]:
     """Re-apply an LLM's edit list one at a time against `text`, keeping only safe edits.
+    Each edit must pass, in order: schema -> rule id valid & owned by the stage -> confidence ->
+    `before` found (unambiguously) -> size limit -> rule shape (engine/shapes.py) -> content
+    preservation on the whole text (Indic skeleton, numbers, <is>).
     Returns (new_text, kept_edits, rejected[(edit, reason)])."""
+    from engine.shapes import shape_ok
     kept, rejected = [], []
     cur = text
     for e in edits or []:
@@ -94,18 +133,37 @@ def apply_guarded_edits(text: str, edits: list[dict], valid_rules: set, owner_ru
             rejected.append((e, "rule_not_owned_by_stage")); continue
         if not isinstance(b, str) or not isinstance(a, str) or not b or b == a:
             rejected.append((e, "empty_or_noop")); continue
-        if b not in cur:
+        try:
+            conf = float(e.get("confidence", 1.0))
+        except (TypeError, ValueError):
+            conf = 0.0
+        if conf < min_conf:
+            rejected.append((e, "low_confidence")); continue
+        if len(b) > MAX_BEFORE_CHARS:
+            rejected.append((e, "edit_too_large")); continue
+        cands = [m.start() for m in re.finditer(re.escape(b), cur) if _on_word_boundary(cur, m.start(), m.end())]
+        if not cands:
             rejected.append((e, "before_not_in_text")); continue
-        # locate occurrence: prefer char_start hint
-        pos = cur.find(b)
-        hint = e.get("char_start")
-        if isinstance(hint, int) and cur.count(b) > 1:
-            cands = [m.start() for m in re.finditer(re.escape(b), cur)]
-            pos = min(cands, key=lambda p: abs(p - hint))
+        if len(cands) > 1:
+            occ = e.get("occurrence")
+            hint = e.get("char_start")
+            if isinstance(occ, int) and 1 <= occ <= len(cands):
+                pos = cands[occ - 1]
+            elif isinstance(hint, int):
+                pos = min(cands, key=lambda p: abs(p - hint))
+            else:
+                rejected.append((e, "ambiguous_before")); continue
+        else:
+            pos = cands[0]
+        ok, why = shape_ok(rid, b, a, lang)
+        if not ok:
+            rejected.append((e, "shape:" + why)); continue
         new = cur[:pos] + a + cur[pos + len(b):]
+        if rid in ("LOWER_NON_MEDICAL", "CAPS_MEDICAL", "CAPS_MONTH") and _lowercases_sentence_start(cur, new, pos):
+            rejected.append((e, "lowercases_sentence_start")); continue
         ok, why = content_ok(cur, new, rid)
         if not ok:
             rejected.append((e, why)); continue
         cur = new
-        kept.append({**e, "char_start": pos})
+        kept.append({**e, "char_start": pos, "stage": stage or e.get("stage", "")})
     return cur, kept, rejected
