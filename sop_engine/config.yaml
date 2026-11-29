@@ -39,8 +39,8 @@ models:
     price_per_mtok: {in: 0.5, out: 1.5}     # no cost header from Sarvam; ESTIMATE
 
 prompt_versions:
-  gemini: v002
-  gpt: v003
+  gemini: v003
+  gpt: v004
   judge: v001
   labeler: v001
 
@@ -49,7 +49,8 @@ splits: {train: 0.6, dev: 0.2, test: 0.2}
 # Sarvam verification judge: rules whose edits must pass a yes/no check (fail closed).
 # Chosen from train calibration (scripts/calibrate_judge.py, see LOG): the judge is only given a
 # veto where its acceptance of correct train edits was reasonable or the call is semantic/risky.
-judge_veto_rules: [AFFIRMATION_NOT_FILLER, FILLER_AH_EH, LOWER_NON_MEDICAL, NUM_UNDER3_WORDS,
+judge_model: gemini   # QC sign-off 29 Nov 2026: Gemini replaces Sarvam as the verification judge (via the LiteLLM endpoint)
+judge_veto_rules: [AFFIRMATION_NOT_FILLER, SUFFIX_JOIN_NATIVE, FILLER_AH_EH, LOWER_NON_MEDICAL, NUM_UNDER3_WORDS,
                    SPOKEN_SIDE_VERBATIM, BRAND_FORMAT]
 
 # Filler lexicon (rules/filler_lexicon.json): which sources are applied automatically vs only suggested.
@@ -58,8 +59,8 @@ fillers:
   apply_sources: [SOP, QC_SHEET]
   suggest_sources: [PROPOSED]
 
-# Deterministic punctuation rules (engine/punctuation.py): apply | suggest | off.
-# filler_comma = comma after a filler that runs straight into a word (RT p1). Pending QC decision-sheet Q2.1:
-# set to apply once QC confirms the comma is always required.
+# QC decision sheet (29 Nov 2026): punctuation around fillers is an AUDIO FLAG (engine/qc_rules.py), so with the
+# default opts {"qc_rules": true} this block is unused. It only applies when qc_rules is switched off
+# (engine/punctuation.py: apply | suggest | off).
 punctuation:
   filler_comma: suggest

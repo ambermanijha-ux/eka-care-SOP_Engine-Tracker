@@ -109,6 +109,18 @@ Prompts: `prompts/gemini_lang_script_v002.md`, `prompts/gpt_format_heuristics_v0
 
 ## Results
 
+### After the QC sign-off (29 Nov 2026): fixed-or-flagged coverage
+Headline metric: **coverage** = the share of SOP errors the engine fixes, or suggests / flags at the right place. Audio-flag items and QC "not an error" items are scored separately. Train + dev only (the test split stays locked; a fresh ~100-row reviewed batch is needed as proof). Full tables: `experiments/qc_before_after.md`.
+
+| split | target | fix rate before → after | coverage before → after | precision before → after |
+|---|---|---|---|---|
+| dev | reviewer | 43.1% → **58.6%** | 77.6% → **81.0%** | 0.641 → 0.531 |
+| dev | QC-updated | 41.9% → **68.9%** | 82.4% → **86.5%** | 0.795 → 0.797 |
+| train | reviewer | 33.9% → **55.9%** | 78.5% → **78.0%** | 0.741 → 0.520 |
+| train | QC-updated | 29.6% → **65.0%** | 80.8% → **83.8%** | 0.835 → 0.780 |
+
+"Reviewer" = Batch-1 reviewer corrections. "QC-updated" = the same plus the QC code rules the reviewers skipped; it is circular for code rules, so QC must confirm it with `experiments/relabel_report.md` / `outputs/relabel_report.xlsx` (64 conflicting rows + a 25-row spot-check sample).
+
 ### How to read the results
 
 Each row of the results table combines **which data** the engine was scored on with **which version** of the engine was run.

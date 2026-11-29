@@ -6,7 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 
-HEAD = ["SOP_RER", "edit_P", "edit_R", "edit_F1", "identity_rate", "identity_rate_lenient", "content_changes",
+HEAD = ["SOP_coverage", "SOP_fix_rate", "SOP_RER", "edit_P", "edit_R", "edit_F1", "identity_rate", "identity_rate_lenient", "content_changes",
         "guard_reverts_per100", "plain_WER", "mWER", "PER", "lint_remaining", "verdict_acc_sop", "verdict_macroF1_sop",
         "verdict_acc_reviewer", "cost_per_row", "latency_per_row"]
 
@@ -35,6 +35,22 @@ def write_report(run_id: str, metrics: dict, outputs: dict, rows: dict, title: s
         for rid, o in outputs.items():
             f.write(json.dumps({"row": rid, **o}, ensure_ascii=False) + "\n")
     md = [f"# Run {run_id}", title, "", "## Metrics (vs sop_target)", metrics_table(metrics), ""]
+    md += ["## Coverage (QC buckets): an SOP error counts as covered if fixed, or suggested/flagged at its place",
+           "| lang | bucket | n | fixed | suggested/flagged | missed | fix rate | coverage |", "|---|---|---|---|---|---|---|---|"]
+    for g in ("gu", "te", "all"):
+        cv = metrics.get(g, {}).get("coverage", {})
+        for b in ("code", "llm", "audio_flag", "sop"):
+            v = cv.get(b)
+            if v:
+                md.append(f"| {g} | {b} | {v['n']} | {v['fixed']} | {v['flagged']} | {v['missed']} | "
+                          f"{fmt(v['fix_rate']) if v['fix_rate'] is not None else '-'} | "
+                          f"{fmt(v['coverage']) if v['coverage'] is not None else '-'} |")
+        for b in ("suggestions", "flags"):
+            v = cv.get(b)
+            if v:
+                md.append(f"| {g} | {b}: at an SOP error | {v['n']} | {v['at_an_error']} | | | | "
+                          f"{fmt(v['precision']) if v['precision'] is not None else '-'} |")
+    md += [""]
     md += ["## Per-category edit P/R (all)", "| category | tp | fp | fn | P | R |", "|---|---|---|---|---|---|"]
     for c, v in sorted(metrics["per_category"].items(), key=lambda x: -(x[1]["tp"] + x[1]["fn"] + x[1]["fp"])):
         md.append(f"| {c} | {v['tp']} | {v['fp']} | {v['fn']} | {fmt(v['P']) if v['P'] is not None else '-'} | "

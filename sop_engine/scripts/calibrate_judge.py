@@ -10,6 +10,8 @@ from engine.llm import LLM, load_config
 from engine.stages import check_question, run_judge
 from engine.normalizer import normalize
 cfg = load_config(); llm = LLM(cfg)
+llm.cfg["judge_veto_rules"] = [r["id"] for r in yaml.safe_load(open(ROOT / "rules/rulebook.yaml"))]  # judge every family
+print("judge model:", llm.cfg.get("judge_model", "sarvam"))
 owner = {r["id"]: r["owner"] for r in yaml.safe_load(open(ROOT / "rules/rulebook.yaml"))}
 rows = {r["row"]: r for r in map(json.loads, open(ROOT / "data/labeled/rows_labeled.jsonl"))}
 H = defaultdict(list)

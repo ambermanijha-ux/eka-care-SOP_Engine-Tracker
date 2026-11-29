@@ -63,3 +63,14 @@ These are not ambiguous in the text, but the Batch-1 GT contradicts them often e
 | Bracket + suffix glued (`[B P]{BP}ના`) | train 4/4, dev 3/7, test 0/4 | applied |
 | Emphatic `જ` glued (`એજ`, `પાણીજ`) | the GT does it, but it is not an RT-listed postposition | not done |
 | Clip-end full stop (RT: keep it) | 4 Telugu comments say "remove fullstop at last" | kept (RT) |
+
+## 7. Still open after the QC decision sheet (29 Nov 2026), left as TODOs in `engine/qc_rules.py`
+Answered items are implemented (see `rules/rulebook.yaml`, sources "QC decision sheet 29 Nov 2026"). Still open:
+- **Gujarati:** when may `ah`/`eh` stay as written? (QC: "yes, sometimes", no condition.) The engine never touches them and does not count them as errors.
+- **Gujarati:** confirm commas between clauses are flag-only (implemented as an audio flag).
+- **Gujarati:** `એ જ` → `એજ`, `X માટે` → `Xમાટે` are not on the approved list (suggestion only if the LLM proposes one). Batch-1 reviewers glued `જ` 2/54 times and `માટે` 0/17.
+- **Telugu Q2.3:** filler at the start/end of a transcript (flag only for now).
+- **Telugu Q3.2:** list scope (noun lists only; clause commas are flags).
+- **Telugu Q4.5:** which honorifics stay separate (`గారు` provisional, kept separate).
+- **Telugu:** a mid-sentence `ah` before a noun can be the word ఆ ("that"); the QC rule turns it into `uh`.
+- **Mansi's spacing request:** only the safe parts are code (collapse double spaces, one space after `.`/`,`/`?` before a word).

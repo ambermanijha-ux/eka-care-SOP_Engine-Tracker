@@ -96,21 +96,27 @@ flowchart LR
 ```mermaid
 flowchart TD
     IN[2une transcript + language] --> N1["① code normalizer · engine/normalizer.py<br/>always applied, deterministic"]
-    N1 --> G["② Gemini · language & script<br/>prompts/gemini_lang_script_v002.md<br/>+ linter hints + train few-shots"]
+    N1 --> FL["①a filler lexicon · engine/fillers.py<br/>①b medical dictionary · engine/medterms.py"]
+    FL --> QC["①c QC code rules · engine/qc_rules.py (29 Nov 2026)<br/>suffix/bracket/postposition joins, honorific + number splits,<br/>dictionary list commas, Telugu ah → uh, Gujarati final filler '.'"]
+    QC -- "reply-position ah / huh" --> QJ["Gemini judge: 'yes' reply?<br/>te: ఆ or uh · gu: હા or unchanged"]
+    QJ --> QC
+    QC --> G["② Gemini · language & script<br/>prompts/gemini_lang_script_v003.md<br/>+ linter hints + train few-shots"]
     G --> GU1{"guards<br/>engine/guards.py + shapes.py"}
     GU1 --> PO1{"apply policy<br/>rules/apply_policy.yaml"}
-    PO1 -- apply --> P["③ GPT · formats & heuristics<br/>prompts/gpt_format_heuristics_v003.md<br/>+ drug flags"]
+    PO1 -- apply --> P["③ GPT · formats & heuristics<br/>prompts/gpt_format_heuristics_v004.md<br/>+ drug flags"]
     PO1 -- advisory --> SUG[(suggestions)]
     P --> GU2{guards}
     GU2 --> PO2{apply policy}
     PO2 -- advisory --> SUG
-    PO2 -- apply --> J["④ Sarvam judge<br/>yes/no check per vetoable edit<br/>prompts/sarvam_judge_v001.md"]
+    PO2 -- apply --> J["④ Gemini judge (was Sarvam)<br/>yes/no check per vetoable edit<br/>prompts/sarvam_judge_v001.md"]
     J -- no / no answer --> DROP[(edit dropped)]
-    J -- yes --> SC["Sarvam scan: English words<br/>still in Indic script<br/>prompts/sarvam_scan_v001.md"]
+    J -- yes --> SC["judge scan: English words<br/>still in Indic script<br/>prompts/sarvam_scan_v001.md"]
     SC -- found --> RT["⑤ ≤1 retry of Gemini with those hints<br/>→ guards → policy → judge (no further scan)"]
     SC -- none --> WT
     RT --> WT["⑥ whole-text content check<br/>(drop LLM edits from the end until it passes)"]
     WT --> N2["⑦ code normalizer again"]
+    N2 --> AF["⑦b audio flags · engine/qc_rules.py<br/>filler punctuation (QC D1-D3), clause commas<br/>never applied, severity minor"]
+    AF --> OUT
     N2 --> RW["⑧ review_writer · engine/review_writer.py"]
     N2 --> VD["⑨ verdict · engine/verdict.py + rules/severity.yaml"]
     RW --> OUT[corrected text · review lines · suggestions · flags · verdict · edit log]
@@ -125,7 +131,7 @@ flowchart TD
 | code | 19: whitespace, brackets, decimals, X, units in braces, `ah`/`eh` → `uh` (gu), filler case, sentence caps, `।` → `.`, date/time braces, `<is>` format | always |
 | Gemini | 17 language/script rules (+ Telugu `ah`) | only rules marked `apply` in the policy |
 | GPT | 42 format/heuristic rules | only rules marked `apply`; DRUG_SPELLING is a flag only |
-| Sarvam | none | never edits; can only veto (accept/reject) |
+| judge (Gemini since the QC sign-off; Sarvam before) | none | never edits on its own; vetoes LLM edits and decides reply-position `ah`/`huh` |
 | audio | 6 | never (out of scope) |
 
 ### The guard chain (every LLM edit, in this order)
@@ -160,7 +166,7 @@ What each rule family's shape check (`engine/shapes.py`) allows:
 
 ### Judge design
 
-- The Sarvam endpoint is **not** the LiteLLM proxy, and the SOP may only be sent to LiteLLM. So Sarvam never receives SOP or rulebook text. It only gets the transcript, the change, and a factual question written by code (`engine/stages.py::check_question`).
+- Since the QC sign-off the judge is Gemini through the LiteLLM proxy (`config.yaml: judge_model`). Before that it was Sarvam, whose endpoint is **not** the LiteLLM proxy; the SOP may only be sent to LiteLLM, so the judge prompt never contains SOP or rulebook text either way. It only gets the transcript, the change, and a factual question written by code (`engine/stages.py::check_question`).
 - One call per question; the answer comes back as `{"reason", "answer"}`. Asking for the reason first improves consistency.
 - It fails closed: an unanswered check counts as a reject.
 - Only the edits listed in `config.yaml: judge_veto_rules` are judged. These were chosen by calibrating on train.
@@ -171,6 +177,7 @@ What each rule family's shape check (`engine/shapes.py`) allows:
 {"text": "...corrected...", "edits": [{"rule_id", "before", "after", "char_start", "stage"}],
  "review": ["combined word - દિવસથી"], "suggestions": ["Caps - Sugar (advisory)"],
  "suggestion_edits": [...], "flags": [{"drug", "reason"}], "verdict": "minor",
+ "audio_flags": [{"rule_id", "before", "after", "severity": "minor", "reason"}], "audio_flag_lines": ["flag (audio, minor) - umm, కానీ: ..."],
  "guard_reverts": 3, "cost_usd": 0.022, "latency_s": 10.4,
  "log": {"rejected": [...], "judge": [...], "retry": [...]}}
 ```

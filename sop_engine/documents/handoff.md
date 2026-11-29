@@ -44,11 +44,12 @@ There are two ways to reproduce:
 | `models.gemini` | `id_env: IRON_GEMINI_MODEL` (= `vertex_ai/gemini-3.5-flash`), key `IRON_GEMINI_API_KEY`, `params: {temperature: 0, reasoning_effort: low}` | |
 | `models.sarvam` | `id: sarvam-105b`, `SARVAM_API_BASE` + `SARVAM_API_KEY`, `params: {temperature: 0}` | reasoning made the judge worse (5/8 vs 6/8 on a probe) |
 | `price_per_mtok` | gpt 2/10, gemini 1.5/9, sarvam 0.5/1.5 | fallback only; the proxy's `x-litellm-response-cost` header is used when present. Sarvam has no header, so its cost is an estimate |
-| `prompt_versions` | `gemini: v002, gpt: v003, judge: v001, labeler: v001` | frozen versions (see `experiments/FROZEN`) |
+| `prompt_versions` | `gemini: v003, gpt: v004, judge: v001, labeler: v001` | v002/v003 are the frozen test versions (`experiments/FROZEN`); v003/v004 align the focus bullets with the QC sign-off (i10) |
 | `splits` | `train 0.6, dev 0.2, test 0.2` | |
 | `fillers.apply_sources` / `suggest_sources` | `[SOP, QC_SHEET]` / `[PROPOSED]` | which filler-lexicon mappings (`rules/filler_lexicon.json`) are applied vs only suggested |
-| `punctuation.filler_comma` | `suggest` | comma after a filler that runs straight into a word: `apply` / `suggest` / `off` (QC Q2.1) |
-| `judge_veto_rules` | `AFFIRMATION_NOT_FILLER, FILLER_AH_EH, LOWER_NON_MEDICAL, NUM_UNDER3_WORDS, SPOKEN_SIDE_VERBATIM, BRAND_FORMAT` | from judge calibration on train (step 3.3) |
+| `punctuation.filler_comma` | `suggest` | only used when opts `qc_rules` is off; with the QC rules on, punctuation around fillers is an audio flag |
+| `judge_model` | `gemini` | QC sign-off (i10): Gemini replaces Sarvam as the verification judge (train calibration 88/126 correct edits accepted vs Sarvam ~60/155) |
+| `judge_veto_rules` | `AFFIRMATION_NOT_FILLER, SUFFIX_JOIN_NATIVE, FILLER_AH_EH, LOWER_NON_MEDICAL, NUM_UNDER3_WORDS, SPOKEN_SIDE_VERBATIM, BRAND_FORMAT` | from judge calibration on train (step 3.3); SUFFIX_JOIN_NATIVE added at the QC sign-off (LLM ને/ના joins need a justification) |
 
 Constants in code:
 
@@ -58,9 +59,11 @@ Constants in code:
 | `engine/guards.py` | `MAX_BEFORE_CHARS` | 120 |
 | `engine/shapes.py` | transliteration match (`sounds_same`) | consonant-skeleton `fuzz.ratio` ≥ 60 (exact match if a skeleton is ≤ 2 characters) |
 | `engine/shapes.py` | respelling | same first letter, `fuzz.ratio` ≥ 70, plus `RT_RESPELL = {not/naught → nought}` |
-| `engine/shapes.py` | `GU_POSTPOSITIONS` | થી માં ને નો ની નું ના નાં |
+| `engine/shapes.py` | `GU_POSTPOSITIONS` / `GU_UNDECIDED_JOIN` | થી માં ને નો ની નું ના નાં / જ માટે (suggestion only) |
+| `engine/qc_rules.py` | `GU_JOIN_ALWAYS`, `GU_JOIN_AFTER_ENGLISH`, `TE_SUFFIXES` | થી માં નો ની નું નાં (always, also after a Gujarati word); ને ના (only after an English word / bracket, not before `?`/`,`, ના not before a verb); లో కి కు ని ను తో గా ఉ |
+| `engine/qc_rules.py` | `HONORIFICS`, `NUM_WORDS`, `GU_NEG_VERBS`, `LIST_CATS` | split exceptions, negation guard, list-comma dictionary categories (drug + drug pairs never split) |
 | `engine/linter.py` | number-word misspelling hint | `fuzz.ratio` ≥ 80 to an English number word (or `not`/`naught`) |
-| `engine/normalizer.py` | `ah_policy` | `uh_gu_only` (Gujarati `ah` → `uh` in code; Telugu is left to Gemini; `eh` → `uh` everywhere) |
+| `engine/normalizer.py` | `ah_policy` | `none` since the QC sign-off: Gujarati `ah`/`eh` stay; Telugu `ah`/`eh` are resolved in `engine/qc_rules.py` (mid-sentence → uh in code, reply position → judge ఆ/uh) |
 | `engine/normalizer.py` | `sent_start_cap` | on after `. ? !` |
 | `engine/normalizer.py` | `sent_start_cap_text_start` | off |
 | `eval/dataset.py` | misaligned ground truth | `fuzz.ratio(input, gt) < 40` |
@@ -331,6 +334,24 @@ Stop: 3 non-improvements. Train check (`final_train`): SOP-RER 0.204, P 0.747, R
   - `filler_comma`: "umm కానీ" → "umm, కానీ". Mode set in `config.yaml -> punctuation`; default `suggest` until QC answers Q2.1.
   - Try a mode without editing config: opts `{"punctuation_modes": {"filler_comma": "apply"}}`.
   - Switch the step off with opts `{"punctuation": false}`.
+
+## 7c. QC sign-off (decision sheet 29 Nov 2026, i10)
+The QC leads' answers (Gujarati and Telugu) are the source of truth over older SOP notes. Every rule is in one bucket:
+**code rule** (applied), **audio flag** (never applied, `audio_flags` output, own score bucket) or **not an error / undecided** (never edited, not counted).
+- **Code rules**, `engine/qc_rules.py`, pipeline step 1c, applied right to left through the guards (owner set `qc_owner`):
+  - English word / bracket pair + approved suffix → glued (gu: થી માં ને નો ની નું ના નાં; te: లో కి కు ని ను తో గా ఉ).
+  - Gujarati word + થી માં નો ની નું નાં → glued. Gujarati ને / ના after a Gujarati word are mostly the tag "right?"/"and" and the negation "no/not" (train: 52/52 and 32/32 left spaced), so they go to Gemini (SUFFIX_JOIN_NATIVE, judge-vetoed). Owner-approved.
+  - Name + honorific and number word + English noun → split (`Dineshભાઈ`, `બેtime`). Dialect forms kept.
+  - Telugu `ah`: mid-sentence → `uh` in code; reply position → judge ("yes/okay" → ఆ, else `uh`); `eh` → `uh`. `ah` never stays. Gujarati `ah`/`eh`: untouched.
+  - Gujarati "yes": reply-position `ah`/`huh` → `હા` only when the judge says yes (its reason is the justification).
+  - List commas between 2+ adjacent dictionary medical terms (drug + drug never split: one name). Clause commas never.
+  - `।`/`॥` → `.`; Gujarati transcript ending in a filler → `.`; Mansi's spacing = the existing WS rules.
+- **Audio flags** (severity minor): comma after a mid-sentence filler (D1), filler between sentences (D2), filler at start/end (D3; Telugu always flag), LLM list commas the judge calls clause commas (gu: QC B; te: Q3.2 open).
+- **Judge**: Gemini (`judge_model: gemini`), same yes/no prompt (no SOP text). Train calibration `scripts/calibrate_judge.py`: 88/126 correct edits accepted (Sarvam ~60/155).
+- **Scoring** (`eval/metrics.py`): gold hunks are bucketed `code | llm | audio_flag | not_error`; audio flags and not-errors are excluded from P/R; coverage = fixed, or suggested/flagged at the error (flags ±1 token: they sit on the filler). A secondary target `sop_target_qc` = reviewer target + QC code rules (circular for code rules; confirm with the re-labelling report).
+- **Checks**: `python tests/test_qc_rules.py` (all code rules, both languages, positive + negative), `python scripts/check_spoken_safety.py` (413 rows: zero spoken-word changes).
+- **Reports**: `python scripts/qc_before_after.py dev:i09_punct_suggest:i10_qc train:final_train:i10_qc_train` → `experiments/qc_before_after.md`; `python scripts/relabel_report.py` → `experiments/relabel_report.md` + `outputs/relabel_report.xlsx` (conflicts + 25-row QC sample).
+- **Test split**: not re-run after the QC changes (it is locked); a fresh set of about 100 newly reviewed rows is needed as proof.
 
 ## 8. Where everything is recorded
 - `experiments/LOG.md`: every decision, finding, iteration and cost, in order.

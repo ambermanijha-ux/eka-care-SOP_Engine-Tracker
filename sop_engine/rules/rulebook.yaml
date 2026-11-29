@@ -65,10 +65,10 @@
   statement: "In multi-dimension braces, space between number and unit: {23mm X 20mm} -> {23 mm X 20 mm}."
   examples: [{wrong: "{23mm X 20mm X 20mm}", right: "{23 mm X 20 mm X 20 mm}"}]
 - id: FILLER_AH_EH
-  source: RT p1 "Hesitation"
+  source: RT p1 "Hesitation"; QC decision sheet 29 Nov 2026 (Gujarati and Telugu QC leads) Q1.1/Q1.2
   owner: code
-  statement: "ah / eh are not SOP sounds; a hesitation ah/eh is written uh. (Context exception: Telugu/Gujarati 'yes' is ఆ/હા — handled by gemini AFFIRMATION_NOT_FILLER; code only converts when no affirmation reading applies — see normalizer.)"
-  examples: [{wrong: "So, ah, અત્યારે હું", right: "So, uh, અત્યારે હું"}, {wrong: "But eh, eh, if the", right: "But uh, uh, if the"}]
+  statement: "Telugu: ah/eh may never stay as written; hesitation ah/eh -> uh (code), ah that clearly means 'yes'/'okay' -> ఆ (judge with justification). Gujarati: ah/eh may stay as written (QC 'yes, sometimes', no condition given) -> never changed, never counted as an error."
+  examples: [{wrong: "నడుము ah నొప్పి", right: "నడుము uh నొప్పి"}]
 - id: FILLER_LOWERCASE
   source: RT p1 "Case"; RT p6 "Keep lowercase – Fillers"
   owner: code
@@ -82,7 +82,7 @@
 - id: DANDA_TO_STOP
   source: SOP p8 "Full stops ... in Latin, irrespective of spoken language"
   owner: code
-  statement: "Use Latin full stop '.', never the danda '।'."
+  statement: "Use Latin full stop '.', never the danda '।' or double danda '॥' (QC A3: whenever Devanagari appears)."
   examples: [{wrong: "હા।", right: "હા."}]
 - id: DATE_BRACE_FORMAT
   source: SOP p5 "Date Format"; RT p4 "Full date"
@@ -132,10 +132,10 @@
   statement: "Only these 7 sounds are fillers: uh, umm, hmm, umhm, uhuh, huh, tch — spelled in English even in Indic speech. Map other spellings (um, uhm, hm, mm, mhm, ahh, હમ્મ, ఉమ్) to the nearest allowed sound; do not change one allowed sound into another (needs audio)."
   examples: [{wrong: "um,", right: "umm,"}, {wrong: "હમ્મ.", right: "hmm."}]
 - id: AFFIRMATION_NOT_FILLER
-  source: RT p1 "Telugu yes / Gujarati yes"; RT p10 "Clip edges – affirmation"
+  source: RT p1 "Telugu yes / Gujarati yes"; RT p10; QC decision sheet 29 Nov 2026 (Gujarati and Telugu QC leads) Q1.3
   owner: gemini
-  statement: "ఆ (Telugu), હા (Gujarati), हां (Hindi) meaning 'yes' are words, not fillers. When 'ah'/'huh' is clearly used as the 'yes' reply, write ఆ/હા/हां; otherwise ah/eh hesitation -> uh."
-  examples: [{wrong: "ah, నెలసరి రాలేదండి", right: "ఆ, నెలసరి రాలేదండి"}, {wrong: "huh, વાત કરીશ", right: "હા, વાત કરીશ"}]
+  statement: "A 'yes' is a word, not a filler: Gujarati 'yes' is always હા (never huh/ah), Telugu 'yes'/'okay' is ఆ. Change only when the meaning is clearly 'yes', with a justification; ఆ is also a valid exam sound ('aa') and is never a misspelled filler."
+  examples: [{wrong: "huh, વાત કરીશ", right: "હા, વાત કરીશ"}]
 - id: EXAM_SOUNDS
   source: SOP p7 "Medical Examination Sounds"
   owner: gemini
@@ -162,29 +162,29 @@
   statement: "Words like 'like', 'you know', 'I mean', 'basically', 'actually' and semantic hmm/umhm are kept as-is."
   examples: [{wrong: "", right: "So, uh, your blood pressure is, umm, like really high, you know."}]
 - id: SUFFIX_JOIN_ENGLISH
-  source: RT p6 "English + Gujarati suffix", "Medical term + suffix"; SOP p8 (Sugarચી, checkच)
-  owner: gemini
-  statement: "An Indic suffix/postposition attached to an English word is written glued to it (no space)."
-  examples: [{wrong: "part માં", right: "partમાં"}, {wrong: "Radiation થી", right: "Radiationથી"}, {wrong: "Macular Hole ની", right: "Macular Holeની"}]
+  source: RT p6 "English + Gujarati suffix", "Medical term + suffix"; SOP p8; QC decision sheet 29 Nov 2026 (Gujarati and Telugu QC leads) Q4.1 (always)
+  owner: code
+  statement: "An approved suffix after an English word is always glued (no space). Gujarati: થી માં ને નો ની નું ના નાં (ના not when it means 'not' before a verb). Telugu: లో కి కు ని ను తో గా."
+  examples: [{wrong: "medical માં", right: "medicalમાં"}, {wrong: "Ultrasound లో", right: "Ultrasoundలో"}]
 - id: SUFFIX_JOIN_BRACKET
-  source: RT p6 "Bracket pair + suffix"
-  owner: gemini
-  statement: "An Indic suffix after a bracket pair is glued to the closing brace."
-  examples: [{wrong: "[T B]{TB} ના", right: "[T B]{TB}ના"}, {wrong: "[L five]{L5} વાળો", right: "[L five]{L5}વાળો"}]
+  source: RT p6 "Bracket pair + suffix"; QC decision sheet 29 Nov 2026 (Gujarati and Telugu QC leads) Q4.2 (always)
+  owner: code
+  statement: "An approved suffix after a bracket pair is always glued to the closing brace."
+  examples: [{wrong: "[B P]{BP} ના", right: "[B P]{BP}ના"}, {wrong: "[C T scan]{CT scan} માં", right: "[C T scan]{CT scan}માં"}]
 - id: SUFFIX_JOIN_NATIVE
-  source: RT p6 "Gujarati word + postposition"
+  source: RT p6 "Gujarati word + postposition"; QC decision sheet 29 Nov 2026 (Gujarati and Telugu QC leads) Q4.3 (always, 8 postpositions)
   owner: gemini
-  statement: "A Gujarati postposition (થી, માં, ને, નો/ની/નું, ના) after a Gujarati noun is glued to it."
-  examples: [{wrong: "દિવસ થી, નસ ને", right: "દિવસથી, નસને"}]
+  statement: "A Gujarati postposition after a Gujarati noun is glued: થી માં નો ની નું નાં (code, always); ને / ના only when they are the postposition (not the tag 'right?'/'and' ને, not the negation 'no/not' ના) - judged with a justification. એ જ, X માટે are NOT on the approved list: suggestion only."
+  examples: [{wrong: "દિવસ થી", right: "દિવસથી"}, {wrong: "વર્ષ થી", right: "વર્ષથી"}]
 - id: SPLIT_EXCEPTIONS
-  source: RT p6 "Two separate words", "Name + honorific"
-  owner: gemini
-  statement: "Exceptions to joining: a numeral word + English noun stays separate (બે time); a name + honorific stays separate (Sufiyan ભાઈ)."
-  examples: [{wrong: "બેtime", right: "બે time"}, {wrong: "Sufiyanભાઈ", right: "Sufiyan ભાઈ"}]
+  source: RT p6 "Two separate words", "Name + honorific"; QC decision sheet 29 Nov 2026 (Gujarati and Telugu QC leads) Q4.4/Q4.5
+  owner: code
+  statement: "Always separate: name + honorific (Sufiyan ભાઈ, Joshna બેન, Doctor સાહેબ / Doctor साहब; Telugu name + గారు provisional), number word + English noun (બે time). Dialect forms are kept (Doctor સાબ is not changed to Doctor સાહેબ)."
+  examples: [{wrong: "Dineshભાઈ", right: "Dinesh ભાઈ"}]
 - id: TELUGU_U_SUFFIX
-  source: RT p6 "Telugu -ఉ on English words (if heard)"
-  owner: gemini
-  statement: "Telugu -ఉ on an English word is glued to it (Profileఉ). Only join a ఉ that is already typed; adding a missing ఉ needs audio."
+  source: RT p6 "Telugu -ఉ on English words (if heard)"; QC decision sheet 29 Nov 2026 (Gujarati and Telugu QC leads) Q4 (te)
+  owner: code
+  statement: "A Telugu -ఉ already typed after an English word is glued to it (food ఉ -> foodఉ). A missing ఉ is never inserted (needs audio)."
   examples: [{wrong: "Profile ఉ", right: "Profileఉ"}]
 
 # ───────────────────────────── GPT (format rules + heuristics) ─────────────────────────────
@@ -379,15 +379,15 @@
   statement: "Mark '?' when a question is being asked (clear question words / tag questions such as કે?, కదా?, right?)."
   examples: [{wrong: "આ બે ત્રણ દિવસ થી એવું થાય છે.", right: "…એવું થાય છે?"}]
 - id: COMMA_LIST
-  source: SOP p8; RT p7 "List without commas"
+  source: SOP p8; RT p7 "List without commas"; QC decision sheet 29 Nov 2026 (Gujarati and Telugu QC leads) Q3.1 (always) / Q3.2
   owner: gpt
-  statement: "Separate list items with commas."
-  examples: [{wrong: "ઊંઘ depression, anxiety", right: "ઊંઘ, Depression, Anxiety"}]
+  statement: "Commas between list items, always. Code inserts them between 2+ adjacent medical terms; other noun lists are proposed with a justification. Gujarati lists include clauses, but a comma between clauses is an audio flag, never applied. Telugu: noun lists only."
+  examples: [{wrong: "injection steroid physiotherapy", right: "injection, steroid, physiotherapy"}]
 - id: FILLER_PUNCT
-  source: RT p1 "Filler on its own between sentences", "Filler inside a sentence"
-  owner: gpt
-  statement: "A filler inside a sentence is followed by a comma (umm, కానీ); a stand-alone filler between sentences gets its own full stop (…ఉంటుంది. hmm. ఇలా)."
-  examples: [{wrong: "umm కానీ", right: "umm, కానీ"}, {wrong: "…ఉంటుంది, hmm ఇలా", right: "…ఉంటుంది. hmm. ఇలా"}]
+  source: RT p1 "Filler on its own between sentences", "Filler inside a sentence"; QC decision sheet 29 Nov 2026 (Gujarati and Telugu QC leads) Q2.1-Q2.4
+  owner: audio
+  statement: "AUDIO FLAG (never applied): a comma after a mid-sentence filler only if a pause is heard (severity minor); a filler between two sentences is its own sentence only if heard as separate; filler at transcript start/end: comma depends on audio. CODE: a Gujarati transcript ending in a filler gets a full stop."
+  examples: [{wrong: "umm కానీ", right: "umm, కానీ (flag)"}, {wrong: "…ఉంటుంది, hmm ఇలా", right: "…ఉంటుంది. hmm. ఇలా (flag)"}]
 - id: SENTENCE_BOUNDARY
   source: SOP p8; RT p7 "Run-on sentences", "Sentence cut off at the clip end"
   owner: gpt

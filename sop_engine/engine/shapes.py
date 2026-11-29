@@ -48,6 +48,7 @@ def _lexicon_map() -> dict:
 
 AFFIRM = {"te": "ఆ", "gu": "હા", "hi": "हां"}
 GU_POSTPOSITIONS = {"થી", "માં", "ને", "નો", "ની", "નું", "ના", "નાં"}
+GU_UNDECIDED_JOIN = {"માટે", "જ"}  # QC: not approved -> allowed only as a suggestion (pipeline forces advisory)
 RT_RESPELL = {"not": "nought", "naught": "nought"}  # RT: [one not six] -> [one nought six]
 PUNCT_RX = re.compile(r"[.,?!;:]")
 LATIN_WORD = re.compile(r"[A-Za-z][A-Za-z'’-]*")
@@ -194,7 +195,7 @@ def shape_ok(rule_id: str, before: str, after: str, lang: str = "") -> tuple[boo
                 return False, "native_join_is_gujarati_only"
             # rulebook: only the listed postpositions (થી, માં, ને, નો/ની/નું, ના) are glued to a noun
             joined = [w for w in before.split() if w not in after.split()]
-            if not joined or any(re.sub(r"[.,?!]+$", "", w) not in GU_POSTPOSITIONS for w in joined[1:]):
+            if not joined or any(re.sub(r"[.,?!]+$", "", w) not in GU_POSTPOSITIONS | GU_UNDECIDED_JOIN for w in joined[1:]):
                 return False, "native_join_not_a_listed_postposition"
         return True, ""
     if r in SPLIT:
@@ -225,6 +226,8 @@ def shape_ok(rule_id: str, before: str, after: str, lang: str = "") -> tuple[boo
             if not any(PUNCT_RX.sub("", w).casefold() in FILLERS for w in before.split()):
                 return False, "filler_punct_without_filler"
         return True, ""
+    if r == "FILLER_AH_EH" and lang == "gu":
+        return False, "gu_ah_eh_not_an_error"  # QC 29 Nov 2026: Gujarati ah/eh may stay as written
     if r == "FILLER_AH_EH":
         bw, aw = _words(before), _words(after)
         if len(bw) != len(aw):

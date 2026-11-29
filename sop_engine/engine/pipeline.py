@@ -22,16 +22,18 @@ from engine.guards import apply_guarded_edits, content_ok
 from engine.llm import LLM, load_config
 from engine.fillers import apply_filler_lexicon
 from engine.punctuation import apply_punctuation, _is_filler_comma_only
+from engine import qc_rules as QC
 from engine.medterms import find_casing_issues
 from engine.normalizer import normalize
 from engine.review_writer import write_review
-from engine.stages import owned, run_judge, run_stage, lint_hints, valid_rule_ids
+from engine.stages import ask_judge, owned, run_judge, run_stage, lint_hints, valid_rule_ids
 from engine.tokens import script_counts
 from engine.verdict import verdict
+from engine.categories import RULE_CATEGORY
 
 ROOT = Path(__file__).resolve().parents[1]
 
-DEFAULT_OPTS = {"lint_hints": True, "judge": True, "retry": True, "advisory": True, "medical_dictionary": True, "filler_lexicon": True, "punctuation": True,
+DEFAULT_OPTS = {"lint_hints": True, "judge": True, "retry": True, "advisory": True, "medical_dictionary": True, "filler_lexicon": True, "punctuation": True, "qc_rules": True, "llm_stages": True,
                 "verdict_includes_advisory": False}
 
 
@@ -50,6 +52,12 @@ def _reapply(base: str, edits: list[dict], lang: str) -> tuple[str, list, list]:
 
 
 @lru_cache(maxsize=1)
+def _severity() -> dict:
+    d = yaml.safe_load(open(ROOT / "rules/severity.yaml"))
+    return {k: v.get("severity", "minor") for k, v in d.get("categories", {}).items()}
+
+
+@lru_cache(maxsize=1)
 def _policy() -> dict:
     f = ROOT / "rules/apply_policy.yaml"
     return yaml.safe_load(open(f))["policy"] if f.exists() else {}
@@ -61,9 +69,17 @@ def applies(rule_id: str, lang: str) -> bool:
     return p.get(rule_id, {"apply": True})["apply"] if p else True
 
 
+def _undecided(e: dict) -> bool:
+    """QC: Gujarati joins not on the approved list (એ જ -> એજ, X માટે -> Xમાટે) are suggestions only."""
+    if e["rule_id"] != "SUFFIX_JOIN_NATIVE":
+        return False
+    joined = [w for w in e["before"].split() if w not in e["after"].split()]
+    return any(w.rstrip(".,?!") in QC.UNDECIDED_JOIN for w in joined[1:])
+
+
 def _split_applied(base: str, kept: list[dict], lang: str):
-    app = [e for e in kept if applies(e["rule_id"], lang)]
-    adv = [{**e, "advisory": True} for e in kept if not applies(e["rule_id"], lang)]
+    app = [e for e in kept if applies(e["rule_id"], lang) and not _undecided(e)]
+    adv = [{**e, "advisory": True} for e in kept if not applies(e["rule_id"], lang) or _undecided(e)]
     if not adv:
         return None, app, adv
     text, app2, _ = _reapply(base, app, lang)
@@ -72,6 +88,8 @@ def _split_applied(base: str, kept: list[dict], lang: str):
 
 def process(text: str, lang: str, llm: LLM, cfg: dict, opts: dict | None = None, tag: str = "") -> dict:
     opts = {**DEFAULT_OPTS, **(opts or {})}
+    if not opts["llm_stages"]:  # code-only mode (tests, safety check): no model calls at all
+        opts["judge"] = False
     pv = cfg["prompt_versions"]
     t0 = time.time()
     log = {"rejected": [], "judge": [], "retry": []}
@@ -88,6 +106,8 @@ def process(text: str, lang: str, llm: LLM, cfg: dict, opts: dict | None = None,
         t_code, f_app, f_sug = apply_filler_lexicon(t_code, lang, apply_sources=tuple(fl.get("apply_sources", ["SOP", "QC_SHEET"])),
                                                     suggest_sources=tuple(fl.get("suggest_sources", ["PROPOSED"])))
         code_edits += f_app
+        if opts["qc_rules"]:  # QC: eh is code (Telugu -> uh) or not an error (Gujarati): no lexicon suggestion
+            f_sug = [e for e in f_sug if e["before"].casefold() != "eh"]
         suggestions += [{**e, "advisory": True} for e in f_sug]
 
     # 1b. medical-term casing from rules/medical_terms.yaml (CAPS_MEDICAL's source of truth; option B).
@@ -101,10 +121,64 @@ def process(text: str, lang: str, llm: LLM, cfg: dict, opts: dict | None = None,
         log["rejected"] += [{"stage": "dictionary", "edit": e, "reason": why} for e, why in rej]
         suggestions += [{**e, "stage": "dictionary", "advisory": True, "reason": "QC-flagged term"}
                         for e in find_casing_issues(t_code, include_qc=True, lowercase=False)]
+    # 1c. QC-approved code rules (engine/qc_rules.py; decision sheet 29 Nov 2026), applied through the guards,
+    #     right to left so position hints stay exact. Telugu reply-position `ah` and Gujarati reply-position
+    #     `ah`/`huh` are decided by the judge (justification = its reason); every other change is code.
+    audio_flags = []
+    if opts["qc_rules"]:
+        qc_owner = {"SUFFIX_JOIN_ENGLISH", "SUFFIX_JOIN_BRACKET", "SUFFIX_JOIN_NATIVE", "TELUGU_U_SUFFIX",
+                    "SPLIT_EXCEPTIONS", "COMMA_LIST", "FILLER_PUNCT", "FILLER_AH_EH", "AFFIRMATION_NOT_FILLER"}
+
+        def qc_apply(t, es):
+            es = sorted(es, key=lambda e: -e["char_start"])
+            t2, kept, rej = apply_guarded_edits(t, es, set(valid_rule_ids()), qc_owner, lang=lang, stage="code_qc")
+            log["rejected"].extend({"stage": "code_qc", "edit": e, "reason": why} for e, why in rej)
+            return t2, kept
+
+        def decide(e):
+            nonlocal cost, lat
+            if not opts["judge"]:
+                return False, "judge off"
+            r = ask_judge(llm, t_code, e, lang, pv["judge"], tag=f"{tag}:qc_judge")
+            cost += r["cost"]; lat += r["latency_s"]
+            log["judge"].append({"edit": e, "decision": "accept" if r["yes"] else "reject", "reason": r["reason"],
+                                 "question": r["question"]})
+            return r["yes"], r["reason"]
+
+        t_code, k = qc_apply(t_code, QC.split_honorific_edits(t_code, lang) + QC.join_edits(t_code, lang)
+                             + QC.list_comma_edits(t_code))
+        code_edits += k
+        suggestions += QC.join_suggestions(t_code, lang)
+        if lang == "te":
+            c, cand = QC.te_ah_split(t_code)
+            t_code, k = qc_apply(t_code, c + QC.te_ah_resolve(t_code, cand, decide))
+            code_edits += k
+            # a judged ah (reply position) is a call made without audio: apply it AND flag the other reading
+            for e in k:
+                if "judge" in e.get("reason", ""):
+                    alt = "uh" if e["after"] == "ఆ" else "ఆ"
+                    suggestions.append({"rule_id": "AFFIRMATION_NOT_FILLER" if alt == "ఆ" else "FILLER_AH_EH",
+                                        "before": e["after"], "after": alt, "char_start": e["char_start"],
+                                        "stage": "code", "advisory": True, "severity": "minor",
+                                        "reason": "judged without audio: if it is " + (
+                                            "a 'yes'/'okay' reply, write ఆ" if alt == "ఆ" else "a hesitation, write uh")})
+        if lang == "gu":
+            yes, unsure = [], []
+            for e in QC.gu_yes_candidates(t_code):
+                (yes if decide(e)[0] else unsure).append(e)
+            t_code, k = qc_apply(t_code, [{**e, "stage": "code", "confidence": 1.0,
+                                           "reason": "Gujarati 'yes' is the word હા (judge-confirmed)"} for e in yes])
+            code_edits += k
+            # QC B: not clearly "yes" -> flag it (never applied)
+            suggestions += [{**e, "stage": "code", "advisory": True, "severity": "minor",
+                             "reason": "if this is a 'yes' reply, it is the word હા (QC B); left as typed"}
+                            for e in unsure if e["before"] in t_code]
+            t_code, k = qc_apply(t_code, QC.gu_final_filler_stop(t_code))
+            code_edits += k
     cur = t_code
 
     # 2./3. Gemini then GPT
-    for stage in ("gemini", "gpt"):
+    for stage in (("gemini", "gpt") if opts["llm_stages"] else ()):
         hints = lint_hints(cur, lang, stage) if opts["lint_hints"] else None
         r = run_stage(llm, stage, cur, lang, pv[stage], hints, tag=f"{tag}:{stage}")
         cost += r["cost"]; lat += r["latency_s"]
@@ -141,7 +215,7 @@ def process(text: str, lang: str, llm: LLM, cfg: dict, opts: dict | None = None,
         log["rejected"] += [{"stage": "judge_reapply", "edit": e, "reason": why} for e, why in rej]
         return new, kept, j["missed"]
 
-    final, llm_edits, missed = judged(t_code, llm_edits, cur)
+    final, llm_edits, missed = judged(t_code, llm_edits, cur) if opts["llm_stages"] else (cur, [], [])
 
     # 5. <=1 retry of the owning stage on judge-reported misses
     if opts["retry"] and missed:
@@ -180,7 +254,24 @@ def process(text: str, lang: str, llm: LLM, cfg: dict, opts: dict | None = None,
     # 8. deterministic punctuation rules (engine/punctuation.py; modes in config.yaml -> punctuation).
     #    Runs on the final text so LLM inputs (and their cache) are unaffected; applied edits go through the guards.
     punct_edits = []
-    if opts["punctuation"]:
+    if opts["qc_rules"]:
+        # QC D: punctuation around fillers is an AUDIO FLAG (never applied, severity minor)
+        audio_flags += QC.filler_audio_flags(final, lang)
+        # LLM list commas: judge "list items vs clauses"; Gujarati clause commas -> audio flag, Telugu -> dropped
+        keep_sug = []
+        for e in suggestions:
+            if e.get("rule_id") == "COMMA_LIST" and e.get("stage") in ("gpt", "gemini"):
+                yes, why = decide({**e})
+                if yes:
+                    keep_sug.append(e)
+                else:  # gu: QC B (clause commas flag-only); te: list scope still open (Q3.2) -> flag, never applied
+                    audio_flags.append({**e, "kind": "audio_flag", "severity": "minor",
+                                        "reason": "comma between clauses: depends on the audio (QC B)" if lang == "gu"
+                                        else "comma between clauses: Telugu list scope open (QC Q3.2), flag only"})
+                continue
+            keep_sug.append(e)
+        suggestions = keep_sug
+    if opts["punctuation"] and not opts["qc_rules"]:
         modes = {**cfg.get("punctuation", {}), **opts.get("punctuation_modes", {})}  # opts override for experiments
         guard = lambda t, es: apply_guarded_edits(t, es, set(valid_rule_ids()), {"FILLER_PUNCT"}, lang=lang,
                                                   stage="code_punct")
@@ -191,6 +282,11 @@ def process(text: str, lang: str, llm: LLM, cfg: dict, opts: dict | None = None,
                                                           and _is_filler_comma_only(e))]
         suggestions += p_sug
     edits = code_edits + llm_edits + code2 + punct_edits
+    sev = _severity()
+    for e in suggestions:
+        e.setdefault("severity", sev.get(RULE_CATEGORY.get(e.get("rule_id", ""), ""), "minor"))
+    for e in audio_flags:
+        e.setdefault("severity", "minor")
     seen, uniq_flags = set(), []
     for f in flags:
         if f["drug"] not in seen:
@@ -198,6 +294,8 @@ def process(text: str, lang: str, llm: LLM, cfg: dict, opts: dict | None = None,
     sug_lines = [ln + " (advisory)" for ln in write_review(t_code, suggestions)]
     return {"text": final, "edits": edits, "review": write_review(final, edits, uniq_flags),
             "suggestions": sug_lines, "suggestion_edits": suggestions,
+            "audio_flags": audio_flags,
+            "audio_flag_lines": [f"flag (audio, {e['severity']}) - {e['after']}: {e['reason']}" for e in audio_flags],
             "verdict": verdict(edits + (suggestions if opts["verdict_includes_advisory"] else [])), "flags": uniq_flags, "guard_reverts": len(log["rejected"]),
             "cost_usd": cost, "latency_s": lat, "wall_s": time.time() - t0, "log": log}
 
@@ -232,6 +330,7 @@ def main():
     df["engine_corrected"] = [o["text"] for o in outs]
     df["engine_review"] = ["\n".join(o["review"]) for o in outs]
     df["engine_suggestions"] = ["\n".join(o.get("suggestions", [])) for o in outs]
+    df["engine_audio_flags"] = ["\n".join(o.get("audio_flag_lines", [])) for o in outs]
     df["engine_verdict"] = [o["verdict"] for o in outs]
     df["engine_edits"] = [json.dumps([{k: e.get(k) for k in ("rule_id", "before", "after", "stage")} for e in o["edits"]],
                                      ensure_ascii=False) for o in outs]

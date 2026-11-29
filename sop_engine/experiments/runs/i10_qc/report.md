@@ -1,0 +1,217 @@
+# Run i10_qc
+Engine on dev (primary target = sop_target_clean)
+
+## Metrics (vs sop_target)
+| metric | gu | te | all |
+|---|---|---|---|
+| rows | 40 | 39 | 79 |
+| SOP_coverage | 0.750 | 0.853 | 0.810 |
+| SOP_fix_rate | 0.625 | 0.559 | 0.586 |
+| SOP_RER | 0.042 | 0.240 | 0.143 |
+| edit_P | 0.469 | 0.594 | 0.531 |
+| edit_R | 0.625 | 0.559 | 0.586 |
+| edit_F1 | 0.536 | 0.576 | 0.557 |
+| identity_rate | 0.556 | 0.900 | 0.679 |
+| identity_rate_lenient | 0.611 | 1.000 | 0.750 |
+| content_changes | 0 | 0 | 0 |
+| guard_reverts_per100 | 2.500 | 20.513 | 11.392 |
+| plain_WER | 0.025 | 0.018 | 0.022 |
+| mWER | 0.179 | 0.096 | 0.129 |
+| PER | 0.031 | 0.051 | 0.041 |
+| lint_remaining | 8 | 0 | 8 |
+| verdict_acc_sop | 0.600 | 0.718 | 0.658 |
+| verdict_macroF1_sop | 0.636 | 0.485 | 0.657 |
+| verdict_acc_reviewer | 0.450 | 0.641 | 0.544 |
+| cost_per_row | 0.026 | 0.024 | 0.025 |
+| latency_per_row | 13.924 | 13.711 | 13.818 |
+| plain_WER (input) | 0.021 | 0.022 | 0.021 |
+| mWER (input) | 0.193 | 0.160 | 0.173 |
+| PER (input) | 0.034 | 0.077 | 0.055 |
+| lint_remaining (input) | 24 | 32 | 56 |
+
+## Coverage (QC buckets): an SOP error counts as covered if fixed, or suggested/flagged at its place
+| lang | bucket | n | fixed | suggested/flagged | missed | fix rate | coverage |
+|---|---|---|---|---|---|---|---|
+| gu | code | 19 | 13 | 2 | 4 | 0.684 | 0.789 |
+| gu | llm | 5 | 2 | 1 | 2 | 0.400 | 0.600 |
+| gu | audio_flag | 0 | 0 | 0 | 0 | - | - |
+| gu | sop | 24 | 15 | 3 | 6 | 0.625 | 0.750 |
+| gu | suggestions: at an SOP error | 19 | 5 | | | | 0.263 |
+| gu | flags: at an SOP error | 14 | 0 | | | | 0.000 |
+| te | code | 20 | 17 | 1 | 2 | 0.850 | 0.900 |
+| te | llm | 14 | 2 | 9 | 3 | 0.143 | 0.786 |
+| te | audio_flag | 7 | 0 | 5 | 2 | 0.000 | 0.714 |
+| te | sop | 34 | 19 | 10 | 5 | 0.559 | 0.853 |
+| te | suggestions: at an SOP error | 27 | 17 | | | | 0.630 |
+| te | flags: at an SOP error | 45 | 16 | | | | 0.356 |
+| all | code | 39 | 30 | 3 | 6 | 0.769 | 0.846 |
+| all | llm | 19 | 4 | 10 | 5 | 0.211 | 0.737 |
+| all | audio_flag | 7 | 0 | 5 | 2 | 0.000 | 0.714 |
+| all | sop | 58 | 34 | 13 | 11 | 0.586 | 0.810 |
+| all | suggestions: at an SOP error | 46 | 22 | | | | 0.478 |
+| all | flags: at an SOP error | 59 | 16 | | | | 0.271 |
+
+## Per-category edit P/R (all)
+| category | tp | fp | fn | P | R |
+|---|---|---|---|---|---|
+| filler error | 11 | 10 | 8 | 0.524 | 0.579 |
+| Caps | 5 | 5 | 10 | 0.500 | 0.333 |
+| combined word | 6 | 13 | 0 | 0.316 | 1.000 |
+| Extra space | 8 | 0 | 0 | 1.000 | 1.000 |
+| Double Representation | 2 | 1 | 1 | 0.667 | 0.667 |
+| Comma missed | 0 | 0 | 2 | - | 0.000 |
+| Spell error | 1 | 0 | 1 | 1.000 | 0.500 |
+| OTHER | 0 | 1 | 0 | 0.000 | - |
+| Punctuation | 0 | 0 | 1 | - | 0.000 |
+| Spacing | 1 | 0 | 0 | 1.000 | 1.000 |
+| code switch | 0 | 0 | 1 | - | 0.000 |
+
+## Review comments (category-level vs SOP-class reviewer entries): P=0.375 R=0.514 F1=0.434
+| category | tp | fp | fn |
+|---|---|---|---|
+| caps | 3 | 5 | 2 |
+| double_rep | 2 | 1 | 0 |
+| filler | 8 | 6 | 5 |
+| punct | 0 | 0 | 9 |
+| spacing | 4 | 14 | 0 |
+| spell | 1 | 4 | 1 |
+
+## 15 worst rows
+### row 51 (gu, minor) ed_in=7 ed_out=4 fp=3 fn=2 verdict gold/eng=major/minor
+- **input**: એ તારું ઊંઘ depression, anxiety એ બધું psychiatrist can handle. Blood pressure ની દેવા તારે [B P]{BP} ના doctor [B P]{BP} મપાવે છે ઘરે?
+- **output**: એ તારું ઊંઘ Depression, Anxiety એ બધું Psychiatrist can handle. Blood pressureની દેવા તારે [B P]{BP}ના doctor [B P]{BP} મપાવે છે ઘરે?
+- **sop_target**: એ તારું ઊંઘ, Depression, Anxiety એ બધું Psychiatrist can handle. Blood pressure ની દેવા તારે [B P]{BP}ના doctor, [B P]{BP} મપાવે છે ઘરે?
+- **edits**: [["CAPS_MEDICAL", "depression", "Depression"], ["CAPS_MEDICAL", "anxiety", "Anxiety"], ["CAPS_MEDICAL", "psychiatrist", "Psychiatrist"], ["SUFFIX_JOIN_BRACKET", "[B P]{BP} ના", "[B P]{BP}ના"], ["SUFFIX_JOIN_ENGLISH", "pressure ની", "pressureની"]]
+- **judge**: []
+
+### row 11 (gu, minor) ed_in=1 ed_out=4 fp=2 fn=0 verdict gold/eng=minor/minor
+- **input**: Correct. પણ બે ત્રણ વર્ષ થી આવું situation ચાલુ છે? હા, ચાલુ જ છે. Overall તમને એમ લાગે છે થોડું, થોડું worse જેવું, like stiffness જેવું વધારે જેવું લાગે છે? hmm. over the last થોડા months? અને મને શું [T V]{TV} કરતા આમાં બધી બે એક બે serial ને બધું પછી મને એમ થાય મેં આ mobile પકડ્યો હશે, એનાથી પછી stand લઈ આવી ને એના પર મૂકીને કરું.
+- **output**: Correct. પણ બે ત્રણ વર્ષથી આવું situation ચાલુ છે? હા, ચાલુ જ છે. Overall તમને એમ લાગે છે થોડું, થોડું worse જેવું, like stiffness જેવું વધારે જેવું લાગે છે? hmm. Over the last થોડા months? અને મને શું [T V]{TV} કરતા આમાં બધી બે એક બે serialને બધું પછી મને એમ થાય મેં આ mobile પકડ્યો હશે, એનાથી પછી stand લઈ આવી ને એના પર મૂકીને કરું.
+- **sop_target**: Correct. પણ બે ત્રણ વર્ષ થી આવું situation ચાલુ છે? હા, ચાલુ જ છે. Overall તમને એમ લાગે છે થોડું, થોડું worse જેવું, like stiffness જેવું વધારે જેવું લાગે છે? hmm. Over the last થોડા months? અને મને શું [T V]{TV} કરતા આમાં બધી બે એક બે serial ને બધું પછી મને એમ થાય મેં આ mobile પકડ્યો હશે, એનાથી પછી stand લઈ આવી ને એના પર મૂકીને કરું.
+- **edits**: [["SENT_START_CAP", ". over", ". Over"], ["SUFFIX_JOIN_ENGLISH", "serial ને", "serialને"], ["SUFFIX_JOIN_NATIVE", "વર્ષ થી", "વર્ષથી"]]
+- **judge**: []
+
+### row 125 (gu, correct) ed_in=0 ed_out=4 fp=2 fn=0 verdict gold/eng=correct/minor
+- **input**: અને એક જ light ચાલુ નહી થતી, તો possible છે, bulb ઉડી ગયો હોય, તો એના માટે આપણે technician ને તો બોલાવીએ નહી. So, આ બધું step by step, step by step જતું હોય. Same વસ્તુ medical માં હોય.
+- **output**: અને એક જ light ચાલુ નહી થતી, તો possible છે, bulb ઉડી ગયો હોય, તો એના માટે આપણે technicianને તો બોલાવીએ નહી. So, આ બધું step by step, step by step જતું હોય. Same વસ્તુ medicalમાં હોય.
+- **sop_target**: અને એક જ light ચાલુ નહી થતી, તો possible છે, bulb ઉડી ગયો હોય, તો એના માટે આપણે technician ને તો બોલાવીએ નહી. So, આ બધું step by step, step by step જતું હોય. Same વસ્તુ medical માં હોય.
+- **edits**: [["SUFFIX_JOIN_ENGLISH", "medical માં", "medicalમાં"], ["SUFFIX_JOIN_ENGLISH", "technician ને", "technicianને"]]
+- **judge**: []
+
+### row 198 (gu, major) ed_in=0 ed_out=4 fp=2 fn=0 verdict gold/eng=correct/minor
+- **input**: એ [બે હજાર બાવીસ]{2022}નો જયોને હમણા બતાવ્યો એ, એ તો [C T scan]{CT scan} છે. [M R I]{MRI} નથી. [M R I]{MRI} નથી. [M R I]{MRI} કરાવેલો નથી. [C T scan]{CT scan} માં ગાંઠ ના દેખાય. [C T scan]{CT scan} માં ખાલી દેખાય કે operation થયેલું છે. ગાંઠ ના દેખાય.
+- **output**: એ [બે હજાર બાવીસ]{2022}નો જયોને હમણા બતાવ્યો એ, એ તો [C T scan]{CT scan} છે. [M R I]{MRI} નથી. [M R I]{MRI} નથી. [M R I]{MRI} કરાવેલો નથી. [C T scan]{CT scan}માં ગાંઠ ના દેખાય. [C T scan]{CT scan}માં ખાલી દેખાય કે operation થયેલું છે. ગાંઠ ના દેખાય.
+- **sop_target**: એ [બે હજાર બાવીસ]{2022}નો જયોને હમણા બતાવ્યો એ, એ તો [C T scan]{CT scan} છે. [M R I]{MRI} નથી. [M R I]{MRI} નથી. [M R I]{MRI} કરાવેલો નથી. [C T scan]{CT scan} માં ગાંઠ ના દેખાય. [C T scan]{CT scan} માં ખાલી દેખાય કે operation થયેલું છે. ગાંઠ ના દેખાય.
+- **edits**: [["SUFFIX_JOIN_BRACKET", "[C T scan]{CT scan} માં", "[C T scan]{CT scan}માં"], ["SUFFIX_JOIN_BRACKET", "[C T scan]{CT scan} માં", "[C T scan]{CT scan}માં"]]
+- **judge**: []
+
+### row 220 (te, minor) ed_in=4 ed_out=4 fp=2 fn=0 verdict gold/eng=minor/minor
+- **input**: అలాగే ఇటు నుంచి వచ్చే problem కూడా ఉంది, ఉంది. ఉంది. Umm. So, ah, ah, అది ఉంది అంటే, మళ్ళీ same అలాగే injection మళ్ళీ ఇక్కడ కూడా చేయించుకోవాలి, మళ్ళీ repeat చేయాల్సి ఉంటుంది. ఇప్పుడు, అంటే sir ఇట్లా ఇప్పుడు ఇది లేదు గదా? Umm. దీని వరకు వస్తుంది కదా? దీని వరకు చూడాలంటే మళ్ళీ ఇదే Ultrasound లో check చేసుకొని, umm, ఏముందో చూడాలి. అది కాదు నాకు ఇదే ఎక్కువ problem ఉందంటే, first ఇది చేయించుకొని. ప్రస్తుతానికి ఇది చేయిండి sir. ఇది. Slow గా అది తర్వాత చూసుకోవాలి. ఇదేమైతుందంటే.
+- **output**: అలాగే ఇటు నుంచి వచ్చే problem కూడా ఉంది, ఉంది. ఉంది. umm. So, uh, uh, అది ఉంది అంటే, మళ్ళీ same అలాగే injection మళ్ళీ ఇక్కడ కూడా చేయించుకోవాలి, మళ్ళీ repeat చేయాల్సి ఉంటుంది. ఇప్పుడు, అంటే sir ఇట్లా ఇప్పుడు ఇది లేదు గదా? umm. దీని వరకు వస్తుంది కదా? దీని వరకు చూడాలంటే మళ్ళీ ఇదే Ultrasoundలో check చేసుకొని, umm, ఏముందో చూడాలి. అది కాదు నాకు ఇదే ఎక్కువ problem ఉందంటే, first ఇది చేయించుకొని. ప్రస్తుతానికి ఇది చేయిండి sir. ఇది. Slowగా అది తర్వాత చూసుకోవాలి. ఇదేమైతుందంటే.
+- **sop_target**: అలాగే ఇటు నుంచి వచ్చే problem కూడా ఉంది, ఉంది. ఉంది. umm. So, uh, uh, అది ఉంది అంటే, మళ్ళీ same అలాగే injection మళ్ళీ ఇక్కడ కూడా చేయించుకోవాలి, మళ్ళీ repeat చేయాల్సి ఉంటుంది. ఇప్పుడు, అంటే sir ఇట్లా ఇప్పుడు ఇది లేదు గదా? umm. దీని వరకు వస్తుంది కదా? దీని వరకు చూడాలంటే మళ్ళీ ఇదే Ultrasound లో check చేసుకొని, umm, ఏముందో చూడాలి. అది కాదు నాకు ఇదే ఎక్కువ problem ఉందంటే, first ఇది చేయించుకొని. ప్రస్తుతానికి ఇది చేయిండి sir. ఇది. Slow గా అది తర్వాత చూసుకోవాలి. ఇదేమైతుందంటే.
+- **edits**: [["FILLER_LOWERCASE", "Umm", "umm"], ["FILLER_LOWERCASE", "Umm", "umm"], ["SUFFIX_JOIN_ENGLISH", "Slow గా", "Slowగా"], ["SUFFIX_JOIN_ENGLISH", "Ultrasound లో", "Ultrasoundలో"], ["FILLER_AH_EH", "ah", "uh"], ["FILLER_AH_EH", "ah", "uh"]]
+- **judge**: [["AFFIRMATION_NOT_FILLER", "ah", "ఆ", "reject", "In the context of 'So, ah, ah, అది ఉంది అంటే', the 'ah' functions as a hesitation filler sound rather than an acknowledgement or 'yes' reply."], ["AFFIRMATION_NOT_FILLER", "ah", "ఆ", "reject", "In the context of 'So, ah, ah, అది ఉంది అంటే', the 'ah' functions as a hesitation filler sound rather than an acknowledgement or 'yes' reply."]]
+
+### row 333 (te, minor) ed_in=5 ed_out=5 fp=1 fn=1 verdict gold/eng=minor/minor
+- **input**: ah అంటే ఈ bone విరిగింది కదా ఇక్కడ umm ఇది ఇట్లా అతుక్కుని ఉంది అనుకో umm. ఇప్పుడు నువ్వు ఇట్లా తిప్పితే ఆ ఇప్పుడు umm బావుంది అనిపిస్తుంది. ఇటు తిప్పితే బావుంది అనిపిస్తుంది అంటే ఇటు చేస్తే బావుంది అనిపిస్తుంది. అదే మళ్ళీ నువ్వు ఇటు తిప్పావు అనుకో umm అరే tightగా ఉంది మళ్ళీ ఇటు తిప్పాలి. tch మళ్ళీ నాకు ఈ muscle కూడా ఇది ఇటు వచ్చి ఇక్కడ నన్ను తట్టుకుంటుంది.
+- **output**: uh అంటే ఈ bone విరిగింది కదా ఇక్కడ umm ఇది ఇట్లా అతుక్కుని ఉంది అనుకో umm. ఇప్పుడు నువ్వు ఇట్లా తిప్పితే ఆ ఇప్పుడు umm బావుంది అనిపిస్తుంది. ఇటు తిప్పితే బావుంది అనిపిస్తుంది అంటే ఇటు చేస్తే బావుంది అనిపిస్తుంది. అదే మళ్ళీ నువ్వు ఇటు తిప్పావు అనుకో umm అరే tightగా ఉంది మళ్ళీ ఇటు తిప్పాలి. tch మళ్ళీ నాకు ఈ muscle కూడా ఇది ఇటు వచ్చి ఇక్కడ నన్ను తట్టుకుంటుంది.
+- **sop_target**: ఆ అంటే ఈ bone విరిగింది కదా ఇక్కడ. umm. ఇది ఇట్లా అతుక్కుని ఉంది అనుకో umm. ఇప్పుడు నువ్వు ఇట్లా తిప్పితే ఆ ఇప్పుడు umm బావుంది అనిపిస్తుంది. ఇటు తిప్పితే బావుంది అనిపిస్తుంది అంటే ఇటు చేస్తే బావుంది అనిపిస్తుంది. అదే మళ్ళీ నువ్వు ఇటు తిప్పావు అనుకో. umm. అరే tightగా ఉంది మళ్ళీ ఇటు తిప్పాలి. tch మళ్ళీ నాకు ఈ muscle కూడా ఇది ఇటు వచ్చి ఇక్కడ నన్ను తట్టుకుంటుంది.
+- **edits**: [["FILLER_AH_EH", "ah", "uh"]]
+- **judge**: [["AFFIRMATION_NOT_FILLER", "ah", "ఆ", "reject", "The word 'ah' at the beginning of the sentence functions as an introductory filler or hesitation sound rather than an acknowledgement or 'yes' reply."]]
+
+### row 383 (te, minor) ed_in=3 ed_out=4 fp=2 fn=1 verdict gold/eng=minor/major
+- **input**: And Disperzyme [C D]{CD} morning, evening five daysఉ. ah శనగపిండి గాని, పెసరపప్పు, మినపప్పు వస్తువులు బంద్ చెసేయండి కన్ ఖచ్చితంగా rinse చెయ్యాలి, uh  okay.
+- **output**: And [Disperzyme C D]{Disperzyme CD} morning, evening five daysఉ. uh శనగపిండి గాని, పెసరపప్పు, మినపప్పు వస్తువులు బంద్ చెసేయండి కన్ ఖచ్చితంగా rinse చెయ్యాలి, uh okay.
+- **sop_target**: And Disperzyme [C D]{CD} morning, evening five daysఉ. ఆ, శనగపిండి గాని, పెసరపప్పు, మినపప్పు వస్తువులు బంద్ చెసేయండి కన్ ఖచ్చితంగా rinse చెయ్యాలి, uh okay.
+- **edits**: [["WS_DOUBLE_SPACE", "  ", " "], ["FILLER_AH_EH", "ah", "uh"], ["DOUBLE_REP_DRUG_LETTERS", "Disperzyme [C D]{CD}", "[Disperzyme C D]{Disperzyme CD}"]]
+- **judge**: [["AFFIRMATION_NOT_FILLER", "ah", "ఆ", "reject", "In this context, 'ah' is a filler or hesitation sound used while giving instructions, not an acknowledgement or 'yes' reply."]]
+
+### row 61 (gu, minor) ed_in=5 ed_out=5 fp=0 fn=1 verdict gold/eng=minor/correct
+- **input**: Okay. Okay. પછી પેશાપમાં કોઈ તકલીફ છે? ના ના. ઊંઘ કેવી છે હવે? દવા લો છો એ જ? ઊંઘ તો બહુ આવે છે. ઊંઘ તો આવે જ છે.
+- **output**: Okay. Okay. પછી પેશાપમાં કોઈ તકલીફ છે? ના ના. ઊંઘ કેવી છે હવે? દવા લો છો એ જ? ઊંઘ તો બહુ આવે છે. ઊંઘ તો આવે જ છે.
+- **sop_target**: Okay. Okay. પછી પેશાપમાં કોઈ તકલીફ છે? ના, ના. ઊંઘ કેવી છે હવે? દવા લો છો એજ? ઊંઘ તો બહુ આવે છે. ઊંઘ તો આવેજ છે.
+- **edits**: []
+- **judge**: []
+
+### row 305 (te, minor) ed_in=4 ed_out=3 fp=2 fn=1 verdict gold/eng=minor/minor
+- **input**: Hello Usha, ah ah లేదు, ఎంత డో?  లేదు madam. ah అదే వాడుతున్నాను madam dose ఎం తగ్గించలేదు. ఈసారీ Triglycerides కొంచం పెరిగాయి మీకు last time [ninety]{90} ఉండే అనుకుంటాను, ఇపుడు [one sixty nine]{169} ఉంది, ఏమన్నా fried foodఉ  అవేమన్నా తీస్కుంటున్నారా?
+- **output**: Hello Usha, uh uh లేదు, ఎంత డో? లేదు madam. uh అదే వాడుతున్నాను madam dose ఎం తగ్గించలేదు. ఈసారీ Triglycerides కొంచం పెరిగాయి మీకు last time [ninety]{90} ఉండే అనుకుంటాను, ఇపుడు [one sixty nine]{169} ఉంది, ఏమన్నా fried foodఉ అవేమన్నా తీస్కుంటున్నారా?
+- **sop_target**: Hello Usha, ఆ ఆ లేదు, ఎంత డో?  లేదు madam. ah అదే వాడుతున్నాను madam dose ఎం తగ్గించలేదు. ఈసారీ Triglycerides కొంచం పెరిగాయి మీకు last time [ninety]{90} ఉండే అనుకుంటాను, ఇపుడు [one sixty nine]{169} ఉంది, ఏమన్నా fried foodఉ  అవేమన్నా తీస్కుంటున్నారా?
+- **edits**: [["WS_DOUBLE_SPACE", "  ", " "], ["WS_DOUBLE_SPACE", "  ", " "], ["FILLER_AH_EH", "ah", "uh"], ["FILLER_AH_EH", "ah", "uh"], ["FILLER_AH_EH", "ah", "uh"]]
+- **judge**: [["AFFIRMATION_NOT_FILLER", "ah", "ఆ", "reject", "The 'ah' is followed immediately by 'లేదు' (no), indicating it is a hesitation or filler sound rather than an acknowledgement of 'yes'."], ["AFFIRMATION_NOT_FILLER", "ah", "ఆ", "reject", "The 'ah' is followed immediately by 'లేదు' (no), indicating it is a hesitation or filler sound rather than an acknowledgement of 'yes'."]]
+
+### row 327 (te, minor) ed_in=2 ed_out=2 fp=2 fn=2 verdict gold/eng=minor/minor
+- **input**: You are either right or wrong, good or bad. No difference in differences షెగ్. Grey అన్నది ah vacabulalyలో ah vocabularyలో లేదు.
+- **output**: You are either right or wrong, good or bad. No difference in differences షెగ్. Grey అన్నది uh vacabulalyలో uh vocabularyలో లేదు.
+- **sop_target**: You are either right or wrong, good or bad. No difference in differences షెగ్. Grey అన్నది ఆ vacabulalyలో ఆ vocabularyలో లేదు.
+- **edits**: [["FILLER_AH_EH", "ah", "uh"], ["FILLER_AH_EH", "ah", "uh"]]
+- **judge**: []
+
+### row 347 (te, minor) ed_in=3 ed_out=3 fp=1 fn=1 verdict gold/eng=minor/minor
+- **input**: Sugarకి ఏం medicines వాడడం అలాంటిదేంలేదు. మరి ఎక్కడికి ఎల్లేదంటన్నావు? అంటే three monthsఉ three monthsఉ test చేయించుకుండేదాన్ని, నాకు Thyroid ఉంది కదా, umhm. ah Thyroid దగ్గరకి ఎళ్ళేసరికి వాళ్లు Sugar test కూడా three months చేసేవాళ్ళు.
+- **output**: Sugarకి ఏం medicines వాడడం అలాంటిదేంలేదు. మరి ఎక్కడికి ఎల్లేదంటన్నావు? అంటే three monthsఉ three monthsఉ test చేయించుకుండేదాన్ని, నాకు Thyroid ఉంది కదా, umhm. uh Thyroid దగ్గరకి ఎళ్ళేసరికి వాళ్లు Sugar test కూడా three months చేసేవాళ్ళు.
+- **sop_target**: Sugarకి ఏం medicines వాడడం అలాంటిదేంలేదు. మరి ఎక్కడికి ఎల్లేదంటన్నావు? అంటే three monthsఉ three monthsఉ test చేయించుకుండేదాన్ని, నాకు Thyroid ఉంది కదా. umhm. ఆ. Thyroid దగ్గరకి ఎళ్ళేసరికి వాళ్లు Sugar test కూడా three months చేసేవాళ్ళు.
+- **edits**: [["FILLER_AH_EH", "ah", "uh"]]
+- **judge**: [["AFFIRMATION_NOT_FILLER", "ah", "ఆ", "reject", "In this context, 'ah' (ఆ) functions as a demonstrative pronoun meaning 'that' (referring to the Thyroid clinic/doctor mentioned previously) rather than an acknowledgement or 'yes' reply."]]
+
+### row 48 (gu, minor) ed_in=6 ed_out=2 fp=1 fn=0 verdict gold/eng=minor/minor
+- **input**: કેટલાક દિવસ થી માસિક નથી આવતા? અચ્છા, બે દિવસ થી માસિક નથી આવતા અને uh, બહુ time થી બહુ વધારે માસિક આવતા હતા. બે દિવસ થી બંધ થયા છે. uh, લોહી ઘટી ગયું છે, નબળાઈ આવે છે, બહુ જ પેઢુંમાં બહુ જ દુખાવો થઈ સફેદ પાણી પડે છે.
+- **output**: કેટલાક દિવસથી માસિક નથી આવતા? અચ્છા, બે દિવસથી માસિક નથી આવતા અને uh, બહુ timeથી બહુ વધારે માસિક આવતા હતા. બે દિવસથી બંધ થયા છે. uh, લોહી ઘટી ગયું છે, નબળાઈ આવે છે, બહુ જ પેઢુંમાં બહુ જ દુખાવો થઈ સફેદ પાણી પડે છે.
+- **sop_target**: કેટલાક દિવસથી માસિક નથી આવતા? અચ્છા, બે દિવસથી માસિક નથી આવતા અને uh, બહુ time થી બહુ વધારે માસિક આવતા હતા. બે દિવસથી બંધ થયા છે. uh, લોહી ઘટી ગયું છે, નબળાઈ આવે છે, બહુ જ પેઢુંમાં બહુ જ દુખાવો થઈ સફેદ પાણી પડે છે.
+- **edits**: [["SUFFIX_JOIN_NATIVE", "દિવસ થી", "દિવસથી"], ["SUFFIX_JOIN_ENGLISH", "time થી", "timeથી"], ["SUFFIX_JOIN_NATIVE", "દિવસ થી", "દિવસથી"], ["SUFFIX_JOIN_NATIVE", "દિવસ થી", "દિવસથી"]]
+- **judge**: []
+
+### row 118 (gu, correct) ed_in=3 ed_out=2 fp=1 fn=1 verdict gold/eng=minor/minor
+- **input**: ah, tablet છે ને Ceftum છે ને [પાન સો]{500} વાળી [B D]{BD} બે time જમ્યા પછી. tablet [Pantodac D S R]{Pantodac DSR} acidity ના થાય ને એટલે બેtime જમ્યા પહેલા. અને ખાંસી માટે Corex syrup છે ને બે બે ચમચી ત્રણ time લેજો અને [C T scan]{CT scan} કરાવીને પછી મને બતાવી જજો.
+- **output**: ah, tablet છે ને Ceftum છે ને [પાન સો]{500} વાળી [B D]{BD} બે time જમ્યા પછી. Tablet [Pantodac D S R]{Pantodac DSR} acidity ના થાય ને એટલે બે time જમ્યા પહેલા. અને ખાંસી માટે Corex syrup છે ને બે બે ચમચી ત્રણ time લેજો અને [C T scan]{CT scan} કરાવીને પછી મને બતાવી જજો.
+- **sop_target**: ah, tablet છે ને Ceftum છે ને [પાનસો]{500} વાળી [B D]{BD} બે time જમ્યા પછી. tablet [Pantodac D S R]{Pantodac DSR} acidity ના થાય ને એટલે બે time જમ્યા પહેલા. અને ખાંસી માટે Corex syrup છે ને બે બે ચમચી ત્રણ time લેજો અને [C T scan]{CT scan} કરાવીને પછી મને બતાવી જજો.
+- **edits**: [["SENT_START_CAP", ". tablet", ". Tablet"], ["SPLIT_EXCEPTIONS", "બેtime", "બે time"]]
+- **judge**: [["AFFIRMATION_NOT_FILLER", "ah", "હા", "reject", "In this context, 'ah' is used as a filler or hesitation sound as the doctor begins explaining the prescription, rather than an affirmative 'yes' or acknowledgement."]]
+
+### row 126 (gu, correct) ed_in=0 ed_out=2 fp=1 fn=0 verdict gold/eng=correct/minor
+- **input**: અત્યારે તમારું જે stage છે, તમે [stage three]{Stage 3} તરફ જઈ રહ્યા છો, એટલે તમારું આગળથી જે angles છે, બંને deep થઈ રહ્યા છે અને વચ્ચેથી માથાના central, crown portionમાંથી પણ વાળ ઓછા થઈ રહ્યા છે. Right? એટલે દવાથી આપણે આને stop કરી શકીએ અને થોડું reversal પણ આપણે કરી શકીએ. જો માનો તમે દવા નથી કરતા, તો આ વસ્તુ આગળ progress થશે અને આખી ટાલ ભવિષ્યના અંદર આવતા સાત થી દસ વર્ષના અંદર પડી જશે. એટલે અમુક.
+- **output**: અત્યારે તમારું જે stage છે, તમે [stage three]{Stage 3} તરફ જઈ રહ્યા છો, એટલે તમારું આગળથી જે angles છે, બંને deep થઈ રહ્યા છે અને વચ્ચેથી માથાના central, crown portionમાંથી પણ વાળ ઓછા થઈ રહ્યા છે. Right? એટલે દવાથી આપણે આને stop કરી શકીએ અને થોડું reversal પણ આપણે કરી શકીએ. જો માનો તમે દવા નથી કરતા, તો આ વસ્તુ આગળ progress થશે અને આખી ટાલ ભવિષ્યના અંદર આવતા સાતથી દસ વર્ષના અંદર પડી જશે. એટલે અમુક.
+- **sop_target**: અત્યારે તમારું જે stage છે, તમે [stage three]{Stage 3} તરફ જઈ રહ્યા છો, એટલે તમારું આગળથી જે angles છે, બંને deep થઈ રહ્યા છે અને વચ્ચેથી માથાના central, crown portionમાંથી પણ વાળ ઓછા થઈ રહ્યા છે. Right? એટલે દવાથી આપણે આને stop કરી શકીએ અને થોડું reversal પણ આપણે કરી શકીએ. જો માનો તમે દવા નથી કરતા, તો આ વસ્તુ આગળ progress થશે અને આખી ટાલ ભવિષ્યના અંદર આવતા સાત થી દસ વર્ષના અંદર પડી જશે. એટલે અમુક.
+- **edits**: [["SUFFIX_JOIN_NATIVE", "સાત થી", "સાતથી"]]
+- **judge**: []
+
+### row 163 (gu, minor) ed_in=4 ed_out=3 fp=0 fn=3 verdict gold/eng=minor/minor
+- **input**: દવા, injection, steroid, physiotherapy, machine કે જાદુ, જાદુ શબ્દ વાપરું છું.
+- **output**: દવા, injection, Steroid, physiotherapy, machine કે જાદુ, જાદુ શબ્દ વાપરું છું.
+- **sop_target**: દવા, Injection, Steroid, Physiotherapy, Machine કે જાદુ, જાદુ શબ્દ વાપરું છું.
+- **edits**: [["CAPS_MEDICAL", "steroid", "Steroid"]]
+- **judge**: []
+
+
+## Literal target (sop_target)
+| metric | gu | te | all |
+|---|---|---|---|
+| rows | 40 | 39 | 79 |
+| SOP_coverage | 0.696 | 0.833 | 0.774 |
+| SOP_fix_rate | 0.565 | 0.500 | 0.528 |
+| SOP_RER | -0.043 | 0.087 | 0.022 |
+| edit_P | 0.406 | 0.469 | 0.438 |
+| edit_R | 0.565 | 0.500 | 0.528 |
+| edit_F1 | 0.473 | 0.484 | 0.479 |
+| identity_rate | 0.556 | 0.900 | 0.679 |
+| identity_rate_lenient | 0.611 | 1.000 | 0.750 |
+| content_changes | 0 | 0 | 0 |
+| guard_reverts_per100 | 2.500 | 20.513 | 11.392 |
+| plain_WER | 0.025 | 0.018 | 0.022 |
+| mWER | 0.197 | 0.109 | 0.144 |
+| PER | 0.034 | 0.051 | 0.043 |
+| lint_remaining | 8 | 0 | 8 |
+| verdict_acc_sop | 0.600 | 0.718 | 0.658 |
+| verdict_macroF1_sop | 0.636 | 0.485 | 0.657 |
+| verdict_acc_reviewer | 0.450 | 0.641 | 0.544 |
+| cost_per_row | 0.026 | 0.024 | 0.025 |
+| latency_per_row | 13.924 | 13.711 | 13.818 |
+| plain_WER (input) | 0.021 | 0.022 | 0.021 |
+| mWER (input) | 0.184 | 0.140 | 0.158 |
+| PER (input) | 0.038 | 0.077 | 0.057 |
+| lint_remaining (input) | 24 | 32 | 56 |
+
+## Run info
+- rows 79, wall 2s, new spend $0.000, opts {}
+- prompt versions {"gemini": "v003", "gpt": "v004", "judge": "v001", "labeler": "v001"}
+- guard rejections by reason: {"lowercases_sentence_start": 6, "shape:script_rule_changed_suffix": 2, "before_not_in_text": 1}

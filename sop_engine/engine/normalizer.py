@@ -14,7 +14,7 @@ TARGET_CLEAN_RULES = {"WS_LINEBREAK", "WS_TRIM", "WS_DOUBLE_SPACE", "WS_SPACE_BE
                       "DANDA_TO_STOP", "IS_TAG_FORMAT"}
 
 DEFAULT_OPTS = {
-    "ah_policy": "uh_gu_only",
+    "ah_policy": "none",  # QC 29 Nov 2026: Gujarati ah/eh may stay (untouched); Telugu ah -> engine/qc_rules.py
     "eh_to_uh": False,  # rules/filler_lexicon.json marks eh->uh PROPOSED: suggested by engine/fillers.py instead  # te: ah is split uh vs ఆ (train: ~24 vs ~22) -> gemini decides
     "sent_start_cap": True,
     "sent_start_cap_text_start": False,
@@ -106,7 +106,7 @@ def normalize(text: str, lang: str = "", opts: dict | None = None) -> tuple[str,
     # --- whitespace / layout
     n.sub("WS_LINEBREAK", r"[ \t]*[\r\n]+[ \t]*", " ")
     n.sub("WS_TRIM", r"^\s+|\s+$", "")
-    n.sub("DANDA_TO_STOP", r"\s*।", ".")
+    n.sub("DANDA_TO_STOP", r"\s*[।॥]+", ".")
     n.sub("IS_TAG_FORMAT", r"<\s*[iI][sS]\s*>", "<is>")
     # --- brackets
     n.sub("BRACKET_BROKEN", r"(\[[^\[\]{}\n]*)[)}](?=\s?\{)", r"\1]")

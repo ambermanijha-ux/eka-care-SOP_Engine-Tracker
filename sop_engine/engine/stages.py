@@ -37,8 +37,10 @@ def valid_rule_ids() -> frozenset:
 
 def owned(stage: str, lang: str) -> set:
     ids = {r["id"] for r in rulebook() if r["owner"] == stage}
-    if stage == "gemini" and lang == "te":
-        ids.add("FILLER_AH_EH")  # Telugu ah: uh vs ఆ needs context (code converts only Gujarati ah)
+    # QC 29 Nov 2026: Telugu ah is resolved by code + judge (engine/qc_rules.py); Gujarati ah/eh is not an error.
+    ids.discard("FILLER_AH_EH")
+    if lang == "te":
+        ids.discard("AFFIRMATION_NOT_FILLER")
     return ids
 
 
@@ -119,14 +121,16 @@ def check_question(e: dict, lang: str) -> str | None:
                 f"Is `{b}` such an English word (or English/proper name) typed in {L} letters, so that `{a}` is the same "
                 f"word written in Latin letters (a {L} suffix may stay attached)?")
     if r == "AFFIRMATION_NOT_FILLER":
-        return f"In this context, is the `ah`/`huh` in `{b}` a 'yes'/acknowledgement reply (rather than a hesitation sound)?"
+        return f"In this context, is the `{b}` a 'yes' / 'okay' / acknowledgement reply (rather than a hesitation sound)?"
     if r == "FILLER_AH_EH" and lang == "te":
         return f"In this context, is the `ah` in `{b}` a hesitation sound (rather than a 'yes'/acknowledgement reply)?"
     if r == "SUFFIX_JOIN_NATIVE":
-        w = b.split()
-        if len(w) >= 2:
-            return (f"In `{b}`, is `{w[-1]}` a postposition / case marker (such as from, in, to, of) that grammatically "
-                    f"belongs to `{w[-2]}`, rather than an independent word?")
+        bw, aw = b.split(), a.split()
+        for i in range(len(bw) - 1):  # the pair the edit glues: bw[i] + bw[i+1] == one word of `after`
+            if bw[i] + bw[i + 1] in aw:
+                return (f"In `{b}`, is `{bw[i + 1]}` a postposition / case marker (such as from, in, to, of) that "
+                        f"grammatically belongs to the word `{bw[i]}` right before it - not the tag 'right?' / 'and', "
+                        f"not the negation 'no/not', not an emphasis particle, and not an independent word?")
         return None
     if r in ("SUFFIX_JOIN_ENGLISH", "SUFFIX_JOIN_BRACKET", "TELUGU_U_SUFFIX"):
         return f"In `{b}`, is the {L} piece after the English word/bracket a suffix or postposition attached to it (not a separate word, not an honorific after a name)?"
@@ -162,31 +166,43 @@ def _fill(t: str, m: dict) -> str:
     return t
 
 
+def judge_role(llm) -> str:
+    return llm.cfg.get("judge_model", "sarvam")
+
+
+def ask_judge(llm, text: str, e: dict, lang: str, version: str, tag: str = "", question: str | None = None) -> dict:
+    """One yes/no verification of edit `e` against `text`. Fails closed (no answer = no)."""
+    q = question or check_question(e, lang)
+    t = _fill(_prompt("judge", version), {"{{LANG_NAME}}": LANG_NAME.get(lang, lang), "{{TEXT}}": text,
+                                         "{{QUESTION}}": q, "{{BEFORE}}": e["before"], "{{AFTER}}": e["after"]})
+    res = llm.chat_json(judge_role(llm), [{"role": "user", "content": t}], prompt_version=f"judge_{version}", tag=tag,
+                        max_tokens=400)
+    js = res.get("json") if isinstance(res.get("json"), dict) else {}
+    ans = str(js.get("answer", "")).strip().lower()
+    return {"yes": ans == "yes", "answer": ans, "reason": js.get("reason", "judge gave no answer"), "ok": bool(js),
+            "question": q, "cost": res.get("cost_nominal", res.get("cost", 0.0)), "latency_s": res.get("latency_s", 0.0) or 0.0}
+
+
 def run_judge(llm, before_text: str, edits: list[dict], final_text: str, lang: str, version: str, tag="",
               scan: bool = True) -> dict:
-    """Verification judge (Sarvam): one yes/no call per edit that needs semantic verification, plus one
-    scan call for English words still in Indic script (feeds the <=1 retry). Never sees SOP text."""
+    """Verification judge (model: config `judge_model`, default gemini since QC sign-off 29 Nov 2026; was Sarvam):
+    one yes/no call per edit that needs semantic verification (reason first = the justification), plus one scan
+    call for English words still in Indic script (feeds the <=1 retry). The judge prompt quotes no SOP text."""
     L = LANG_NAME.get(lang, lang)
     veto = set(llm.cfg.get("judge_veto_rules", []))
     qs = [(i, check_question(e, lang)) for i, e in enumerate(edits) if e["rule_id"] in veto]
     qs = [(i, q) for i, q in qs if q]
     dec, cost, lat, ok = {}, 0.0, 0.0, True
     for i, q in qs:
-        t = _fill(_prompt("judge", version), {"{{LANG_NAME}}": L, "{{TEXT}}": before_text, "{{QUESTION}}": q,
-                                             "{{BEFORE}}": edits[i]["before"], "{{AFTER}}": edits[i]["after"]})
-        res = llm.chat_json("sarvam", [{"role": "user", "content": t}], prompt_version=f"judge_{version}", tag=tag,
-                            max_tokens=400)
-        cost += res.get("cost_nominal", res.get("cost", 0.0)); lat += res.get("latency_s", 0.0) or 0.0
-        js = res.get("json") if isinstance(res.get("json"), dict) else {}
-        ans = str(js.get("answer", "")).strip().lower()
-        if not js:
-            ok = False
-        dec[i] = {"decision": "accept" if ans == "yes" else "reject", "answer": ans,
-                  "reason": js.get("reason", "judge gave no answer"), "question": q}
+        r = ask_judge(llm, before_text, edits[i], lang, version, tag, question=q)
+        cost += r["cost"]; lat += r["latency_s"]
+        ok = ok and r["ok"]
+        dec[i] = {"decision": "accept" if r["yes"] else "reject", "answer": r["answer"], "reason": r["reason"],
+                  "question": q}
     missed = []
     if scan and INDIC_ANY.search(final_text):
         t = _fill(_prompt("scan", version), {"{{LANG_NAME}}": L, "{{TEXT}}": final_text})
-        res = llm.chat_json("sarvam", [{"role": "user", "content": t}], prompt_version=f"scan_{version}", tag=tag,
+        res = llm.chat_json(judge_role(llm), [{"role": "user", "content": t}], prompt_version=f"scan_{version}", tag=tag,
                             max_tokens=800)
         cost += res.get("cost_nominal", res.get("cost", 0.0)); lat += res.get("latency_s", 0.0) or 0.0
         js = res.get("json") if isinstance(res.get("json"), dict) else {}
