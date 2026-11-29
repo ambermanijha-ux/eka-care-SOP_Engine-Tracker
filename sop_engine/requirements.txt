@@ -1,0 +1,9 @@
+# Python 3.12 (tested with 3.12.13)
+openai==3.60.0
+pandas==3.1.1
+openpyxl==3.1.5
+rapidfuzz==3.14.6
+python-dotenv==1.2.4
+PyYAML==6.0.3
+pdfplumber==0.11.11
+numpy==2.5.5
