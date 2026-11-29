@@ -158,6 +158,10 @@ def apply_guarded_edits(text: str, edits: list[dict], valid_rules: set, owner_ru
         ok, why = shape_ok(rid, b, a, lang)
         if not ok:
             rejected.append((e, "shape:" + why)); continue
+        if rid == "FILLER_ALLOWED_SET":
+            from engine.fillers import _is_unit
+            if any(_is_unit(cur, pos + m.start(), m.group(0)) for m in re.finditer(r"[A-Za-z]+", b)):
+                rejected.append((e, "unit_not_filler(mm after a number)")); continue
         new = cur[:pos] + a + cur[pos + len(b):]
         if rid in ("LOWER_NON_MEDICAL", "CAPS_MEDICAL", "CAPS_MONTH") and _lowercases_sentence_start(cur, new, pos):
             rejected.append((e, "lowercases_sentence_start")); continue

@@ -20,6 +20,7 @@ import yaml
 
 from engine.guards import apply_guarded_edits, content_ok
 from engine.llm import LLM, load_config
+from engine.fillers import apply_filler_lexicon
 from engine.medterms import find_casing_issues
 from engine.normalizer import normalize
 from engine.review_writer import write_review
@@ -29,7 +30,7 @@ from engine.verdict import verdict
 
 ROOT = Path(__file__).resolve().parents[1]
 
-DEFAULT_OPTS = {"lint_hints": True, "judge": True, "retry": True, "advisory": True, "medical_dictionary": True,
+DEFAULT_OPTS = {"lint_hints": True, "judge": True, "retry": True, "advisory": True, "medical_dictionary": True, "filler_lexicon": True,
                 "verdict_includes_advisory": False}
 
 
@@ -78,6 +79,15 @@ def process(text: str, lang: str, llm: LLM, cfg: dict, opts: dict | None = None,
     # 1. deterministic normalizer
     t_code, code_edits = normalize(text, lang)
     llm_edits, flags, suggestions = [], [], []
+
+    # 1a. filler lexicon (rules/filler_lexicon.json): unconditional SOP/QC_SHEET mappings applied in code,
+    #     PROPOSED / conditional ones suggested only
+    if opts["filler_lexicon"]:
+        fl = cfg.get("fillers", {})
+        t_code, f_app, f_sug = apply_filler_lexicon(t_code, lang, apply_sources=tuple(fl.get("apply_sources", ["SOP", "QC_SHEET"])),
+                                                    suggest_sources=tuple(fl.get("suggest_sources", ["PROPOSED"])))
+        code_edits += f_app
+        suggestions += [{**e, "advisory": True} for e in f_sug]
 
     # 1b. medical-term casing from rules/medical_terms.yaml (CAPS_MEDICAL's source of truth; option B).
     #     Dictionary terms are applied through the guards; QC-flagged terms are only suggested.

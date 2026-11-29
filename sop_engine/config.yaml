@@ -51,3 +51,9 @@ splits: {train: 0.6, dev: 0.2, test: 0.2}
 # veto where its acceptance of correct train edits was reasonable or the call is semantic/risky.
 judge_veto_rules: [AFFIRMATION_NOT_FILLER, FILLER_AH_EH, LOWER_NON_MEDICAL, NUM_UNDER3_WORDS,
                    SPOKEN_SIDE_VERBATIM, BRAND_FORMAT]
+
+# Filler lexicon (rules/filler_lexicon.json): which sources are applied automatically vs only suggested.
+# QC_SHEET mappings are pending QC sign-off; move PROPOSED to apply_sources once QC approves them.
+fillers:
+  apply_sources: [SOP, QC_SHEET]
+  suggest_sources: [PROPOSED]

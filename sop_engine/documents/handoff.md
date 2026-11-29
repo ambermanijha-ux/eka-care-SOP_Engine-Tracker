@@ -46,6 +46,7 @@ There are two ways to reproduce:
 | `price_per_mtok` | gpt 2/10, gemini 1.5/9, sarvam 0.5/1.5 | fallback only; the proxy's `x-litellm-response-cost` header is used when present. Sarvam has no header, so its cost is an estimate |
 | `prompt_versions` | `gemini: v002, gpt: v003, judge: v001, labeler: v001` | frozen versions (see `experiments/FROZEN`) |
 | `splits` | `train 0.6, dev 0.2, test 0.2` | |
+| `fillers.apply_sources` / `suggest_sources` | `[SOP, QC_SHEET]` / `[PROPOSED]` | which filler-lexicon mappings (`rules/filler_lexicon.json`) are applied vs only suggested |
 | `judge_veto_rules` | `AFFIRMATION_NOT_FILLER, FILLER_AH_EH, LOWER_NON_MEDICAL, NUM_UNDER3_WORDS, SPOKEN_SIDE_VERBATIM, BRAND_FORMAT` | from judge calibration on train (step 3.3) |
 
 Constants in code:
@@ -315,6 +316,16 @@ Stop: 3 non-improvements. Train check (`final_train`): SOP-RER 0.204, P 0.747, R
   3. Add few-shots and a policy section.
 - **Changing models:** edit `config.yaml → models`, rerun `scripts/smoke_test.py`, recalibrate the judge if Sarvam changes, and re-learn the apply policy.
 - **Before every commit:** `python scripts/check_leakage.py && python scripts/check_secrets.py`.
+
+## 7b. Post-freeze additions (dev-only evidence; not in the reported test numbers)
+- **Medical-term dictionary** (`rules/medical_terms.yaml`, built by `scripts/build_medical_terms.py`, evaluated by `scripts/eval_medterms.py`).
+  - Pipeline step 1b applies it as the source of truth for CAPS_MEDICAL.
+  - QC-flagged terms are only suggested.
+  - Switch it off with opts `{"medical_dictionary": false}`.
+- **Filler lexicon** (`rules/filler_lexicon.json`, maintained with the annotation platform). Pipeline step 1a, `engine/fillers.py`.
+  - Edit the JSON to change mappings.
+  - Move `PROPOSED` into `fillers.apply_sources` once QC approves.
+  - Switch it off with opts `{"filler_lexicon": false}`.
 
 ## 8. Where everything is recorded
 - `experiments/LOG.md`: every decision, finding, iteration and cost, in order.

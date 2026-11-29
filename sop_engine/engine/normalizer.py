@@ -14,7 +14,8 @@ TARGET_CLEAN_RULES = {"WS_LINEBREAK", "WS_TRIM", "WS_DOUBLE_SPACE", "WS_SPACE_BE
                       "DANDA_TO_STOP", "IS_TAG_FORMAT"}
 
 DEFAULT_OPTS = {
-    "ah_policy": "uh_gu_only",  # te: ah is split uh vs ఆ (train: ~24 vs ~22) -> gemini decides
+    "ah_policy": "uh_gu_only",
+    "eh_to_uh": False,  # rules/filler_lexicon.json marks eh->uh PROPOSED: suggested by engine/fillers.py instead  # te: ah is split uh vs ఆ (train: ~24 vs ~22) -> gemini decides
     "sent_start_cap": True,
     "sent_start_cap_text_start": False,
 }
@@ -122,10 +123,11 @@ def normalize(text: str, lang: str = "", opts: dict | None = None) -> tuple[str,
     n.in_braces("TIME_BRACE_FORMAT", _pad_time)
     # --- fillers (outside brackets, Latin whole words)
     ah = n.opts["ah_policy"]
-    if ah == "uh" or (ah == "uh_gu_only" and lang == "gu"):
-        n.sub("FILLER_AH_EH", r"(?<![\w\[\]{}])([Aa]h|[Ee]h)(?![\w\]}])", lambda m: "uh", outside_brackets=True)
-    else:
-        n.sub("FILLER_AH_EH", r"(?<![\w\[\]{}])([Ee]h)(?![\w\]}])", lambda m: "uh", outside_brackets=True)
+    words = (["[Aa]h"] if ah == "uh" or (ah == "uh_gu_only" and lang == "gu") else []) + \
+        (["[Ee]h"] if n.opts["eh_to_uh"] else [])
+    if words:
+        n.sub("FILLER_AH_EH", r"(?<![\w\[\]{}])(" + "|".join(words) + r")(?![\w\]}])", lambda m: "uh",
+              outside_brackets=True)
     n.sub("FILLER_LOWERCASE", r"(?<![\w\[\]{}])(" + "|".join(f.capitalize() for f in FILLER_SET) + r"|UH|UMM|HMM)(?![\w\]}])",
           lambda m: m.group(1).lower(), outside_brackets=True)
     # --- spacing around punctuation

@@ -7,6 +7,7 @@ import re
 
 from rapidfuzz import fuzz
 
+from engine.fillers import _is_unit
 from engine.normalizer import normalize
 
 NUM_WORDS = set("zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen "
@@ -45,7 +46,8 @@ def lint(text: str, lang: str = "") -> list[dict]:
         for m in re.finditer(r"(?<![\w.:/])\d{3,}(?![\w])", seg):
             add("NUM_3PLUS_ANNOTATE", m, a)
         for m in re.finditer(r"\b(?:ah|eh|um|uhm|hm|mm|mhm)\b", seg, flags=re.I):
-            add("FILLER_ALLOWED_SET", m, a)
+            if not _is_unit(text, a + m.start(), m.group(0)):
+                add("FILLER_ALLOWED_SET", m, a)
         for m in re.finditer(r"\bDr\.", seg):
             add("DR_TO_DOCTOR", m, a)
         for m in re.finditer(r"\b(?:[Gg]rade|[Ss]tage|[Cc]lass) (?:one|two|three|four|five|I{1,3}V?)\b", seg):

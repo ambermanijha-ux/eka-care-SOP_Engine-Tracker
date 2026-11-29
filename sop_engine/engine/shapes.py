@@ -39,6 +39,13 @@ NEVER_EDIT = {"VERBATIM_NO_TRANSLATE", "HALF_WORD_REPEAT_KEEP", "DIALECT_KEEP", 
 
 FILLER_MAP = {"um": "umm", "uhm": "umm", "umm": "umm", "ummm": "umm", "hm": "hmm", "hmm": "hmm", "hmmm": "hmm",
               "mm": "hmm", "mhm": "umhm", "umhmm": "umhm", "uhh": "uh", "ahh": "uh", "ah": "uh", "eh": "uh"}
+def _lexicon_map() -> dict:
+    """variant -> canonical from rules/filler_lexicon.json (only unconditional SOP/QC_SHEET mappings)."""
+    from engine.fillers import _tables
+    _, apply_map, _, _, _ = _tables(("SOP", "QC_SHEET"), ("PROPOSED",))
+    return {k: v[0] for k, v in apply_map.items()}
+
+
 AFFIRM = {"te": "ఆ", "gu": "હા", "hi": "हां"}
 GU_POSTPOSITIONS = {"થી", "માં", "ને", "નો", "ની", "નું", "ના", "નાં"}
 RT_RESPELL = {"not": "nought", "naught": "nought"}  # RT: [one not six] -> [one nought six]
@@ -237,7 +244,7 @@ def shape_ok(rule_id: str, before: str, after: str, lang: str = "") -> tuple[boo
             if x == y:
                 continue
             xs, ys = PUNCT_RX.sub("", x).casefold(), PUNCT_RX.sub("", y)
-            if FILLER_MAP.get(xs) != ys or PUNCT_RX.findall(x) != PUNCT_RX.findall(y):
+            if _lexicon_map().get(xs) != ys or PUNCT_RX.findall(x) != PUNCT_RX.findall(y):
                 return False, "filler_map_violated"
         return True, ""
     if r == "AFFIRMATION_NOT_FILLER":
