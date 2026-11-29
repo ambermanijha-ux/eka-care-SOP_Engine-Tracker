@@ -11,7 +11,7 @@ ok, n, idn = Counter(), Counter(), Counter()
 for o in map(json.loads, open(ROOT / f"experiments/runs/{run}/outputs.jsonl")):
     r = rows[o["row"]]; assert r["split"] != "test"
     t = r[target]
-    for e in o["edits"]:
+    for e in o["edits"] + o.get("suggestion_edits", []):
         if e.get("stage") == "code": continue
         k = (e["stage"], e["rule_id"], r["lang"])
         n[k] += 1

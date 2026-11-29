@@ -104,5 +104,24 @@ Spend at the end of Phase 3: about $8.7.
 
 ## Phase 4 iterations
 
+Keep rule (`eval/compare.py`): SOP-RER or edit-F1 improves, precision drops ≤1 pt, lenient identity ≥ min(0.97, previous), content changes do not increase. Base = v1 (dev). One change per iteration. All decisions on dev; rule-policy evidence only from train runs.
+
 | iter | hypothesis | change (file + prompt version) | dev metrics delta | kept/reverted | cost |
 |---|---|---|---|---|---|
+| i01 | GPT misses the RT respelling of number words on the spoken side (`not`→`nought`, `ninty`) | `engine/linter.py`: linter hint for misspelt English number words / `not` inside a numeric `[..]{..}` (fed to GPT as a hint) | SOP-RER 0.194→0.204, P 0.676→0.686, R 0.319→0.333, F1 0.434→0.449, id-lenient 0.929 (=) | **kept** | $0.25 |
+| i02 | GPT over-capitalises generic nouns (train FPs: Test, Injection, Vaccine, Defect); stricter CAPS guidance raises precision enough to apply CAPS | `prompts/gpt_format_heuristics_v002.md` + CAPS_MEDICAL policy re-learned on train (`i02_train`: gu 0.45→0.61 → apply; te 0.25→0.38 → advisory) | SOP-RER 0.204→0.184, P 0.686→0.596, R +0.056, F1 +0.022, id-lenient 0.929→0.857 | **reverted** (precision −9 pt, identity ↓) | $3.99 (incl. train run) |
+| (i03a) | CAPS edits that also pass a Sarvam "specific named medical entity?" check are precise enough to apply | train-only offline analysis of the v1_train CAPS edits (no dev run) | train precision with judge filter: gu 0.54 (3 identity-row hits), te 0.21 | not pursued (same failure mode as i02) | $0.01 |
+| i03 | SPLIT_EXCEPTIONS (RT example `બેtime`→`બે time`; shape-certain: only a space inserted) is wrongly advisory because train had n=1 | `rules/apply_policy.yaml` + `scripts/learn_apply_policy.py`: SPLIT_EXCEPTIONS joins the mechanical apply-by-default family | SOP-RER 0.204→0.224, P 0.686→0.694, R 0.333→0.347, F1 0.449→0.463, id-lenient 0.929 (=) | **kept** | $0.01 |
+| i04 | the verdict should count advisory detections (they are real violations reviewers often flag) | `engine/pipeline.py` opt `verdict_includes_advisory` | edit metrics =; verdict acc (SOP) 0.633→0.608, macro-F1 0.616→0.625; reviewer-verdict acc 0.494→0.557 | **reverted** (keep rule needs an edit-metric gain; noted as a trade-off for the user) | $0 |
+| i05 | more GPT reasoning (`reasoning_effort` low→medium) finds more format violations | `config.yaml` gpt params | SOP-RER 0.224→0.194, P −2.8 pt, R −1.4 pt; 1 content-change flag (new `[બે]{2}` dose pairs) | **reverted** | $1.00 |
+| i06 | i05 showed that a new `[spoken]{digits}` pair's value was never checked against the spoken number words | `engine/shapes.py`: `new_pairs_values_ok` (en/gu/te number words; unknown values are not blocked) | identical to i03 (safety-only) | **kept as a safety guard** (no metric effect; deviation from the keep rule, documented) | $0 |
+
+**Stop**: 3 consecutive iterations without improvement (i04, i05, i06).
+
+**Train check (every 5 iterations; final config, `final_train`)**: SOP-RER 0.204, P 0.747, R 0.295, F1 0.423, id-lenient 0.926, content changes 0. Code-only on train: 0.122 / 0.814 / 0.159 / 0.266. Dev (0.224 / 0.694 / 0.347 / 0.463) and train agree, so there is no sign of dev overfitting.
+
+**Recall lost to guards on dev (i01 analysis)**: of 21 guard rejections, 0 were correct edits. The judge vetoed nothing correct on dev. Recall is lost to the advisory channel (CAPS 8/20 correct, Telugu ah→uh 6/14) and to edits that need audio.
+
+**Remaining dev FPs (i03/i06)**: 11. Ten are fixes the RT requires that the GT skipped (bracket-suffix joins ×5, `ninty`→`ninety`, Disperzyme CD pair, `વર્ષ થી` join, code `ah`→`uh`, code sentence-start cap). One is debatable (`Falx`→`falx`). The lenient identity floor (97% of 28 dev rows means 0 changed rows) is missed by exactly the `ninety` and `Falx` rows; reaching it would require suppressing an RT example.
+
+Spend at the end of Phase 4: **$14.60**.

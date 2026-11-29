@@ -125,6 +125,41 @@ def en_number_value(s: str) -> int | None:
     return _under100(ws)
 
 
+# Gujarati / Telugu number words (0-20, tens, hundred) for value checks of new [spoken]{digits} pairs
+_INDIC_NUM = {
+    "gu": {"શૂન્ય": 0, "એક": 1, "બે": 2, "ત્રણ": 3, "ચાર": 4, "પાંચ": 5, "છ": 6, "સાત": 7, "આઠ": 8, "નવ": 9, "દસ": 10,
+           "અગિયાર": 11, "બાર": 12, "તેર": 13, "ચૌદ": 14, "પંદર": 15, "સોળ": 16, "સત્તર": 17, "અઢાર": 18,
+           "ઓગણીસ": 19, "વીસ": 20, "ત્રીસ": 30, "ચાલીસ": 40, "પચાસ": 50, "સાઠ": 60, "સિત્તેર": 70, "એંસી": 80,
+           "નેવું": 90, "સો": 100},
+    "te": {"సున్నా": 0, "ఒకటి": 1, "ఒక": 1, "రెండు": 2, "మూడు": 3, "నాలుగు": 4, "ఐదు": 5, "ఆరు": 6, "ఏడు": 7,
+           "ఎనిమిది": 8, "తొమ్మిది": 9, "పది": 10, "ఇరవై": 20, "ముప్పై": 30, "నలభై": 40, "యాభై": 50, "అరవై": 60,
+           "డెబ్బై": 70, "ఎనభై": 80, "తొంబై": 90, "వంద": 100},
+}
+
+
+def spoken_value(sp: str, lang: str) -> int | None:
+    """Value of a spoken side made only of single number words (en / gu / te), else None (unknown)."""
+    ws = sp.split()
+    if len(ws) != 1:
+        return en_number_value(sp) if all(w.casefold() in _U or w.casefold() in _T for w in ws) else None
+    w = ws[0]
+    if w.casefold() in _U or w.casefold() in _T:
+        return en_number_value(w)
+    return _INDIC_NUM.get(lang, {}).get(w)
+
+
+def new_pairs_values_ok(before: str, after: str, lang: str) -> bool:
+    """Every [spoken]{n} pair created by the edit must have n == value(spoken) when that value is knowable."""
+    old = set(re.findall(r"\[[^\[\]{}]*\]\{[^{}]*\}", before))
+    for m in re.finditer(r"\[([^\[\]{}]*)\]\{(\d+)\}", after):
+        if m.group(0) in old:
+            continue
+        v = spoken_value(m.group(1).strip(), lang)
+        if v is not None and v != int(m.group(2)):
+            return False
+    return True
+
+
 # ---------------------------------------------------------------- the guard
 def shape_ok(rule_id: str, before: str, after: str, lang: str = "") -> tuple[bool, str]:
     r = rule_id
@@ -287,6 +322,8 @@ def shape_ok(rule_id: str, before: str, after: str, lang: str = "") -> tuple[boo
                     return False, "pair_drop_changed_words"
             else:
                 return False, "format_rule_changed_spoken_words"
+        if not new_pairs_values_ok(before, after, lang):
+            return False, "new_pair_value_differs_from_spoken_number"
         if INDIC_RX.sub("", "".join(re.findall(r"\{([^{}]*)\}", after))) != "".join(re.findall(r"\{([^{}]*)\}", after)):
             return False, "desired_side_contains_indic"
         return True, ""

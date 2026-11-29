@@ -5,7 +5,14 @@ from __future__ import annotations
 
 import re
 
+from rapidfuzz import fuzz
+
 from engine.normalizer import normalize
+
+NUM_WORDS = set("zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen "
+                "seventeen eighteen nineteen twenty thirty forty fifty sixty seventy eighty ninety hundred thousand "
+                "lakh lakhs crore point nought oh first second third fourth fifth sixth seventh eighth ninth tenth "
+                "eleventh twelfth twentieth thirtieth".split())
 
 MONTHS = "January|February|March|April|May|June|July|August|September|October|November|December"
 GU_SUFFIX = r"(?:માં|થી|ને|ની|નો|નું|ના|નાં|વાળો|વાળી|વાળા)"
@@ -64,6 +71,15 @@ def lint(text: str, lang: str = "") -> list[dict]:
             add("MINUS_U2212", m)
         if re.search(r"(?i)\b(?:" + MONTHS + r")\b", sp) and re.search(r"\b(?:" + MONTHS + r")\b", sp) is None:
             pass
+    # spoken side of a number pair: misspelt English number words / 'not' for nought (RT)
+    for m in re.finditer(r"\[([^\[\]{}]*)\]\{[^{}]*\d[^{}]*\}", text):
+        for w in re.findall(r"[A-Za-z]+", m.group(1)):
+            lw = w.casefold()
+            if lw in NUM_WORDS:
+                continue
+            if lw in ("not", "naught") or (len(lw) >= 4 and max(fuzz.ratio(lw, n) for n in NUM_WORDS) >= 80):
+                out.append({"rule_id": "SPOKEN_SIDE_VERBATIM", "pos": m.start(), "snippet": m.group(0)})
+                break
     for m in re.finditer(r"\][A-Za-z]|\}[A-Za-z]", text):
         add("DOUBLE_REP_NO_GLUE", m)
     return out

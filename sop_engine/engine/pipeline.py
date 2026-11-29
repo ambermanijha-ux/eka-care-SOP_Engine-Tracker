@@ -28,7 +28,8 @@ from engine.verdict import verdict
 
 ROOT = Path(__file__).resolve().parents[1]
 
-DEFAULT_OPTS = {"lint_hints": True, "judge": True, "retry": True, "advisory": True}
+DEFAULT_OPTS = {"lint_hints": True, "judge": True, "retry": True, "advisory": True,
+                "verdict_includes_advisory": False}
 
 
 def _reapply(base: str, edits: list[dict], lang: str) -> tuple[str, list, list]:
@@ -159,7 +160,7 @@ def process(text: str, lang: str, llm: LLM, cfg: dict, opts: dict | None = None,
     sug_lines = [ln + " (advisory)" for ln in write_review(t_code, suggestions)]
     return {"text": final, "edits": edits, "review": write_review(final, edits, uniq_flags),
             "suggestions": sug_lines, "suggestion_edits": suggestions,
-            "verdict": verdict(edits), "flags": uniq_flags, "guard_reverts": len(log["rejected"]),
+            "verdict": verdict(edits + (suggestions if opts["verdict_includes_advisory"] else [])), "flags": uniq_flags, "guard_reverts": len(log["rejected"]),
             "cost_usd": cost, "latency_s": lat, "wall_s": time.time() - t0, "log": log}
 
 

@@ -244,8 +244,8 @@ policy:
       n: 0
       precision: null
     SPLIT_EXCEPTIONS:
-      apply: false
-      basis: family default (little train evidence)
+      apply: true
+      basis: 'family default: RT example, shape-certain (space insertion only) [i03]'
       n: 1
       precision: 0.0
     SPOKEN_SIDE_VERBATIM:
@@ -547,8 +547,8 @@ policy:
       n: 0
       precision: null
     SPLIT_EXCEPTIONS:
-      apply: false
-      basis: family default (little train evidence)
+      apply: true
+      basis: 'family default: RT example, shape-certain (space insertion only) [i03]'
       n: 0
       precision: null
     SPOKEN_SIDE_VERBATIM:
