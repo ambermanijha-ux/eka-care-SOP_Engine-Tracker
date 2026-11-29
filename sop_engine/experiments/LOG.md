@@ -125,3 +125,15 @@ Keep rule (`eval/compare.py`): SOP-RER or edit-F1 improves, precision drops ≤1
 **Remaining dev FPs (i03/i06)**: 11. Ten are fixes the RT requires that the GT skipped (bracket-suffix joins ×5, `ninty`→`ninety`, Disperzyme CD pair, `વર્ષ થી` join, code `ah`→`uh`, code sentence-start cap). One is debatable (`Falx`→`falx`). The lenient identity floor (97% of 28 dev rows means 0 changed rows) is missed by exactly the `ninety` and `Falx` rows; reaching it would require suppressing an RT example.
 
 Spend at the end of Phase 4: **$14.60**.
+
+## Phase 5: freeze, test, deliverables
+- Before freezing, the Gemini and GPT prompts' "focus" bullets now cite their rulebook ids (brief: "every prompt rule must cite a rule_id"). The new versions are gemini v002 and gpt v003. Dev metrics are identical to i06 (`final_dev`), $1.76.
+- Frozen in `experiments/FROZEN` (prompt versions, models, sha256 of config, rules, prompts, engine, few-shots) and committed before the test run.
+- **Test, run once** (`final_test`, $1.77): clean target SOP-RER 0.031, P 0.583, R 0.292, F1 0.389, identity 0.839 / 0.968, content changes 0, verdict macro-F1 0.702.
+  - Same split, code-only: 0.167 / 0.773 / 0.236 / 0.362.
+  - The 71 never-seen rows: 0.058 / 0.625 / 0.303 / 0.408.
+  - The drop against dev is in Gujarati: SOP-RER −0.119. Test reviewers mostly did not make the RT-mandated native-postposition joins (2/7 matched) or bracket-suffix joins (0/4). See CONFLICTS B5 and OPEN_QUESTIONS §6.
+  - No tuning after the test run.
+- All 413 rows → `outputs/batch1_engine_output.xlsx` (not committed; outputs/ is gitignored), $5.53. The train rows ran fresh under the frozen prompt versions. Engine verdicts: correct 309, minor 84, major 19, empty 1.
+- README.md and rules/OPEN_QUESTIONS.md written.
+- **Total spend: $23.66 of the $50 budget** (GPT $16.26, Gemini $7.21, Sarvam about $0.19 estimated).

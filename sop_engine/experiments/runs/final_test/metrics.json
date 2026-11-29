@@ -1,0 +1,185 @@
+{
+  "gu": {
+    "rows": 43,
+    "SOP_RER": -0.11904761904761907,
+    "tokWER_in": 0.023542600896860985,
+    "tokWER_out": 0.026345291479820628,
+    "edit_P": 0.5185185185185185,
+    "edit_R": 0.4827586206896552,
+    "edit_F1": 0.5,
+    "tp": 14,
+    "fp": 13,
+    "fn": 15,
+    "identity_rate": 0.7619047619047619,
+    "identity_rate_lenient": 0.9523809523809523,
+    "identity_n": 21,
+    "guard_reverts_per100": 13.953488372093023,
+    "content_changes": 0,
+    "plain_WER": 0.024291497975708502,
+    "plain_WER_in": 0.0155195681511471,
+    "mWER": 0.12666666666666668,
+    "mWER_in": 0.16,
+    "PER": 0.022082018927444796,
+    "PER_in": 0.031545741324921134,
+    "lint_remaining": 14,
+    "lint_in": 35,
+    "verdict_acc_sop": 0.6976744186046512,
+    "verdict_macroF1_sop": 0.6618269812462189,
+    "verdict_acc_reviewer": 0.5581395348837209,
+    "verdict_macroF1_reviewer": 0.3732251521298175,
+    "cost_per_row": 0.02147164418604652,
+    "latency_per_row": 10.092749102171076
+  },
+  "all": {
+    "rows": 81,
+    "SOP_RER": 0.03125,
+    "tokWER_in": 0.03336809176225235,
+    "tokWER_out": 0.03232533889468196,
+    "edit_P": 0.5833333333333334,
+    "edit_R": 0.2916666666666667,
+    "edit_F1": 0.38888888888888895,
+    "tp": 21,
+    "fp": 15,
+    "fn": 51,
+    "identity_rate": 0.8387096774193549,
+    "identity_rate_lenient": 0.967741935483871,
+    "identity_n": 31,
+    "guard_reverts_per100": 22.22222222222222,
+    "content_changes": 0,
+    "plain_WER": 0.021267723102585488,
+    "plain_WER_in": 0.0158465387823186,
+    "mWER": 0.11452513966480447,
+    "mWER_in": 0.15083798882681565,
+    "PER": 0.06204379562043796,
+    "PER_in": 0.06751824817518248,
+    "lint_remaining": 30,
+    "lint_in": 60,
+    "verdict_acc_sop": 0.6049382716049383,
+    "verdict_macroF1_sop": 0.7018402049848591,
+    "verdict_acc_reviewer": 0.48148148148148145,
+    "verdict_macroF1_reviewer": 0.37543859649122807,
+    "cost_per_row": 0.02186422098765432,
+    "latency_per_row": 9.804611312018501
+  },
+  "te": {
+    "rows": 38,
+    "SOP_RER": 0.14814814814814814,
+    "tokWER_in": 0.04940530649588289,
+    "tokWER_out": 0.042086001829826164,
+    "edit_P": 0.7777777777777778,
+    "edit_R": 0.16279069767441862,
+    "edit_F1": 0.2692307692307693,
+    "tp": 7,
+    "fp": 2,
+    "fn": 36,
+    "identity_rate": 1.0,
+    "identity_rate_lenient": 1.0,
+    "identity_n": 10,
+    "guard_reverts_per100": 31.57894736842105,
+    "content_changes": 0,
+    "plain_WER": 0.016375545851528384,
+    "plain_WER_in": 0.016375545851528384,
+    "mWER": 0.10576923076923077,
+    "mWER_in": 0.14423076923076922,
+    "PER": 0.11688311688311688,
+    "PER_in": 0.11688311688311688,
+    "lint_remaining": 16,
+    "lint_in": 25,
+    "verdict_acc_sop": 0.5,
+    "verdict_macroF1_sop": 0.6174149659863946,
+    "verdict_acc_reviewer": 0.39473684210526316,
+    "verdict_macroF1_reviewer": 0.4047619047619047,
+    "cost_per_row": 0.022308452631578952,
+    "latency_per_row": 9.478560654740585
+  },
+  "per_category": {
+    "Caps": {
+      "tp": 1,
+      "fp": 3,
+      "fn": 11,
+      "P": 0.25,
+      "R": 0.08333333333333333
+    },
+    "Comma missed": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3,
+      "P": null,
+      "R": 0.0
+    },
+    "Double Representation": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "P": 1.0,
+      "R": 1.0
+    },
+    "Extra space": {
+      "tp": 10,
+      "fp": 2,
+      "fn": 0,
+      "P": 0.8333333333333334,
+      "R": 1.0
+    },
+    "Punctuation": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 14,
+      "P": null,
+      "R": 0.0
+    },
+    "Spacing": {
+      "tp": 2,
+      "fp": 1,
+      "fn": 0,
+      "P": 0.6666666666666666,
+      "R": 1.0
+    },
+    "combined word": {
+      "tp": 2,
+      "fp": 9,
+      "fn": 7,
+      "P": 0.18181818181818182,
+      "R": 0.2222222222222222
+    },
+    "filler error": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 16,
+      "P": 1.0,
+      "R": 0.2
+    }
+  },
+  "review": {
+    "P": 0.34782608695652173,
+    "R": 0.25,
+    "F1": 0.2909090909090909,
+    "per_category": {
+      "caps": {
+        "tp": 1,
+        "fp": 2,
+        "fn": 6
+      },
+      "double_rep": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "filler": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 7
+      },
+      "punct": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 10
+      },
+      "spacing": {
+        "tp": 2,
+        "fp": 13,
+        "fn": 1
+      }
+    }
+  }
+}
