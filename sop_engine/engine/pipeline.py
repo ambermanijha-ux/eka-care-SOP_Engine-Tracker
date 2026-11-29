@@ -20,6 +20,7 @@ import yaml
 
 from engine.guards import apply_guarded_edits, content_ok
 from engine.llm import LLM, load_config
+from engine.medterms import find_casing_issues
 from engine.normalizer import normalize
 from engine.review_writer import write_review
 from engine.stages import owned, run_judge, run_stage, lint_hints, valid_rule_ids
@@ -28,7 +29,7 @@ from engine.verdict import verdict
 
 ROOT = Path(__file__).resolve().parents[1]
 
-DEFAULT_OPTS = {"lint_hints": True, "judge": True, "retry": True, "advisory": True,
+DEFAULT_OPTS = {"lint_hints": True, "judge": True, "retry": True, "advisory": True, "medical_dictionary": True,
                 "verdict_includes_advisory": False}
 
 
@@ -76,8 +77,20 @@ def process(text: str, lang: str, llm: LLM, cfg: dict, opts: dict | None = None,
 
     # 1. deterministic normalizer
     t_code, code_edits = normalize(text, lang)
-    cur = t_code
     llm_edits, flags, suggestions = [], [], []
+
+    # 1b. medical-term casing from rules/medical_terms.yaml (CAPS_MEDICAL's source of truth; option B).
+    #     Dictionary terms are applied through the guards; QC-flagged terms are only suggested.
+    if opts["medical_dictionary"]:
+        sure = find_casing_issues(t_code, include_qc=False, lowercase=False)
+        t_code, kept, rej = apply_guarded_edits(t_code, [{**e, "confidence": 1.0} for e in sure],
+                                                set(valid_rule_ids()), {"CAPS_MEDICAL"}, lang=lang,
+                                                stage="dictionary")
+        code_edits += kept
+        log["rejected"] += [{"stage": "dictionary", "edit": e, "reason": why} for e, why in rej]
+        suggestions += [{**e, "stage": "dictionary", "advisory": True, "reason": "QC-flagged term"}
+                        for e in find_casing_issues(t_code, include_qc=True, lowercase=False)]
+    cur = t_code
 
     # 2./3. Gemini then GPT
     for stage in ("gemini", "gpt"):

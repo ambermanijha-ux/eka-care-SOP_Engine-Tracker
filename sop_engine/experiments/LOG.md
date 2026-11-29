@@ -137,3 +137,11 @@ Spend at the end of Phase 4: **$14.60**.
 - All 413 rows → `outputs/batch1_engine_output.xlsx` (not committed; outputs/ is gitignored), $5.53. The train rows ran fresh under the frozen prompt versions. Engine verdicts: correct 309, minor 84, major 19, empty 1.
 - README.md and rules/OPEN_QUESTIONS.md written.
 - **Total spend: $23.66 of the $50 budget** (GPT $16.26, Gemini $7.21, Sarvam about $0.19 estimated).
+
+## Post-freeze work (after the test run; not reflected in the reported test numbers)
+
+| iter | hypothesis | change | dev metrics delta (vs final_dev) | decision | cost |
+|---|---|---|---|---|---|
+| i07 | A medical-term dictionary makes CAPS_MEDICAL precise enough to apply (GPT CAPS train precision was only 0.45 gu / 0.25 te) | `rules/medical_terms.yaml` (1,398 capitalise / 358 keep-lowercase; sources RT > SOP > train > GPT vocabulary; built by `scripts/build_medical_terms.py`), `engine/medterms.py` (longest match, never inside brackets, never lower-cases), pipeline step 1b (option B: the dictionary is CAPS_MEDICAL's source of truth; edits are applied through the guards after the code normalizer; the 8 QC-flagged terms and GPT's own CAPS ideas stay advisory) | SOP-RER 0.224→0.255, P 0.694→0.674, R 0.347→0.403, F1 0.463→0.504, review F1 0.338→0.371, Caps tp 1→5; id-lenient 0.929→0.857 | **fails the keep rule** (P −2 pt, identity ↓). **Kept by user decision (option B).** Of the 3 new FPs: `depression`→`Depression` is a scoring artefact (the GT also inserted a comma), `steroid`→`Steroid` is an RT example on a row passed as correct, and `opacity`→`Opacity` is debatable (a single train-sourced word). Switch off with opts `{"medical_dictionary": false}` | $0.13 build + $0.12 dev |
+
+Offline dictionary evaluation (`scripts/eval_medterms.py`): train CAPS precision gu 0.93 (13/14), te 0.50 (9/18), recall 21/38 gold CAPS hunks. Most te "errors" are RT-mandated terms the GT left lowercase (Tumor, Heart Rate, Neurologist, Vitamin D). Dev: precision 6/8, recall 5/13. Dictionary lower-casing was unreliable (precision 0.21–0.50: words inside named terms such as Upper GI, Abductor), so it is left off.
