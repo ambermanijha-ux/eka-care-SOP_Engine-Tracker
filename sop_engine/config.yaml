@@ -39,8 +39,8 @@ models:
     price_per_mtok: {in: 0.5, out: 1.5}     # no cost header from Sarvam; ESTIMATE
 
 prompt_versions:
-  gemini: v001
-  gpt: v001
+  gemini: v002
+  gpt: v003
   judge: v001
   labeler: v001
 

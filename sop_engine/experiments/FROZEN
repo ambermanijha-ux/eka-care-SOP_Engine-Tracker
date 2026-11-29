@@ -1,0 +1,39 @@
+{
+  "frozen_at": "2026-11-29",
+  "prompt_versions": {
+    "gemini": "v002",
+    "gpt": "v003",
+    "judge": "v001",
+    "labeler": "v001"
+  },
+  "models": {
+    "gpt": "gpt-6.1-sol-litellm",
+    "gemini": "IRON_GEMINI_MODEL",
+    "sarvam": "sarvam-105b"
+  },
+  "sha256_16": {
+    "config.yaml": "ab54abff1b8e713e",
+    "rules/rulebook.yaml": "1e2d2ba0878202f0",
+    "rules/apply_policy.yaml": "94eec1cf4fe97aca",
+    "rules/severity.yaml": "cf762ad8176ec18c",
+    "prompts/gemini_lang_script_v002.md": "4153a9595f924a79",
+    "prompts/gpt_format_heuristics_v003.md": "a16dc8e7c74a5c0f",
+    "prompts/sarvam_judge_v001.md": "581d11828355de23",
+    "prompts/sarvam_scan_v001.md": "8b14194d34ef35e7",
+    "engine/__init__.py": "e3b0c44298fc1c14",
+    "engine/categories.py": "3be348732496c875",
+    "engine/guards.py": "c02d1fc04ef0d7de",
+    "engine/linter.py": "15a9c78608d82c98",
+    "engine/llm.py": "fdcb87ca0ab99a04",
+    "engine/normalizer.py": "6e84f510230add5d",
+    "engine/pipeline.py": "31f478c7eb6db64a",
+    "engine/review_writer.py": "fbd2d55c5d731f14",
+    "engine/shapes.py": "d3407ab6382804c9",
+    "engine/stages.py": "45a5bf6aa94f10c5",
+    "engine/tokens.py": "2b6f3b8035cb28e2",
+    "engine/verdict.py": "5adce30526af3394",
+    "rules/fewshot/gemini.jsonl": "a78de0b235f7f07c",
+    "rules/fewshot/gpt.jsonl": "155ce69638c5c9cb",
+    "rules/fewshot/negatives.jsonl": "d17bd2e643663e6c"
+  }
+}
