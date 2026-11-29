@@ -57,3 +57,9 @@ judge_veto_rules: [AFFIRMATION_NOT_FILLER, FILLER_AH_EH, LOWER_NON_MEDICAL, NUM_
 fillers:
   apply_sources: [SOP, QC_SHEET]
   suggest_sources: [PROPOSED]
+
+# Deterministic punctuation rules (engine/punctuation.py): apply | suggest | off.
+# filler_comma = comma after a filler that runs straight into a word (RT p1). Pending QC decision-sheet Q2.1:
+# set to apply once QC confirms the comma is always required.
+punctuation:
+  filler_comma: suggest

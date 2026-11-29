@@ -21,6 +21,7 @@ import yaml
 from engine.guards import apply_guarded_edits, content_ok
 from engine.llm import LLM, load_config
 from engine.fillers import apply_filler_lexicon
+from engine.punctuation import apply_punctuation, _is_filler_comma_only
 from engine.medterms import find_casing_issues
 from engine.normalizer import normalize
 from engine.review_writer import write_review
@@ -30,7 +31,7 @@ from engine.verdict import verdict
 
 ROOT = Path(__file__).resolve().parents[1]
 
-DEFAULT_OPTS = {"lint_hints": True, "judge": True, "retry": True, "advisory": True, "medical_dictionary": True, "filler_lexicon": True,
+DEFAULT_OPTS = {"lint_hints": True, "judge": True, "retry": True, "advisory": True, "medical_dictionary": True, "filler_lexicon": True, "punctuation": True,
                 "verdict_includes_advisory": False}
 
 
@@ -175,7 +176,21 @@ def process(text: str, lang: str, llm: LLM, cfg: dict, opts: dict | None = None,
     # 7. code normalizer again (idempotent mechanics after LLM edits)
     final2, code2 = normalize(final, lang)
     final = final2
-    edits = code_edits + llm_edits + code2
+
+    # 8. deterministic punctuation rules (engine/punctuation.py; modes in config.yaml -> punctuation).
+    #    Runs on the final text so LLM inputs (and their cache) are unaffected; applied edits go through the guards.
+    punct_edits = []
+    if opts["punctuation"]:
+        modes = {**cfg.get("punctuation", {}), **opts.get("punctuation_modes", {})}  # opts override for experiments
+        guard = lambda t, es: apply_guarded_edits(t, es, set(valid_rule_ids()), {"FILLER_PUNCT"}, lang=lang,
+                                                  stage="code_punct")
+        final, punct_edits, p_sug, p_rej = apply_punctuation(final, lang, modes, guard)
+        log["rejected"] += [{"stage": "code_punct", "edit": e, "reason": why} for e, why in p_rej]
+        if modes.get("filler_comma", "suggest") != "off":  # code owns comma-after-filler: drop LLM duplicates
+            suggestions = [e for e in suggestions if not (e.get("rule_id") == "FILLER_PUNCT" and e.get("stage") != "code"
+                                                          and _is_filler_comma_only(e))]
+        suggestions += p_sug
+    edits = code_edits + llm_edits + code2 + punct_edits
     seen, uniq_flags = set(), []
     for f in flags:
         if f["drug"] not in seen:

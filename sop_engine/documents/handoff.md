@@ -47,6 +47,7 @@ There are two ways to reproduce:
 | `prompt_versions` | `gemini: v002, gpt: v003, judge: v001, labeler: v001` | frozen versions (see `experiments/FROZEN`) |
 | `splits` | `train 0.6, dev 0.2, test 0.2` | |
 | `fillers.apply_sources` / `suggest_sources` | `[SOP, QC_SHEET]` / `[PROPOSED]` | which filler-lexicon mappings (`rules/filler_lexicon.json`) are applied vs only suggested |
+| `punctuation.filler_comma` | `suggest` | comma after a filler that runs straight into a word: `apply` / `suggest` / `off` (QC Q2.1) |
 | `judge_veto_rules` | `AFFIRMATION_NOT_FILLER, FILLER_AH_EH, LOWER_NON_MEDICAL, NUM_UNDER3_WORDS, SPOKEN_SIDE_VERBATIM, BRAND_FORMAT` | from judge calibration on train (step 3.3) |
 
 Constants in code:
@@ -326,6 +327,10 @@ Stop: 3 non-improvements. Train check (`final_train`): SOP-RER 0.204, P 0.747, R
   - Edit the JSON to change mappings.
   - Move `PROPOSED` into `fillers.apply_sources` once QC approves.
   - Switch it off with opts `{"filler_lexicon": false}`.
+- **Punctuation code rules** (`engine/punctuation.py`, pipeline step 8, after the final normalizer).
+  - `filler_comma`: "umm కానీ" → "umm, కానీ". Mode set in `config.yaml -> punctuation`; default `suggest` until QC answers Q2.1.
+  - Try a mode without editing config: opts `{"punctuation_modes": {"filler_comma": "apply"}}`.
+  - Switch the step off with opts `{"punctuation": false}`.
 
 ## 8. Where everything is recorded
 - `experiments/LOG.md`: every decision, finding, iteration and cost, in order.
