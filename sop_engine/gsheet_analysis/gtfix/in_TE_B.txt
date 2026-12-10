@@ -1,0 +1,384 @@
+### TE-071 | reviewer=R3 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: incorrect filler: ah > uh
+ORIGINAL: Ah అట్లా ఉంది. So weight side అసలు ఆయె ఇంకా పెరుగుతుందనే కానీ తగ్గట్లేదు. I am currently [seventy three]{73}.
+GT: uh అట్లా ఉంది. So weight side అసలు ఆయె ఇంకా పెరుగుతుందనే కానీ తగ్గట్లేదు. I am currently [seventy three]{73}.
+EARLIER NOTES (verify them, do not trust blindly):
+  - left in GT: filler inside sentence without comma: 'uh అట్లా ఉంది' (RT 'Filler inside a sentence – Follow it with a comma')
+
+### TE-073 | reviewer=R3 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: Capitalisation: Left Hip Replacement
+ORIGINAL: వాళ్లొక tablet ఇచ్చిండు sir. ఏత్తె కొంచెం అప్పుడు కొంచెం relief అనిపించింది sir. Part past history of left hip replacement three years back. Sir. Complaining of reflex symptoms.
+GT: వాళ్లొక tablet ఇచ్చిండు sir. ఏత్తె కొంచెం అప్పుడు కొంచెం relief అనిపించింది sir. Part past history of Left Hip Replacement three years back. Sir. Complaining of reflex symptoms.
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «left hip replacement» → «Left Hip Replacement» | capitalisation: procedure name incl. laterality (left hip replacement→Left Hip Replacement) | gt_ok=no | Capitalising Hip Replacement is right, but GT also capitalised laterality 'Left' – exactly the RT common mistake; correct is 'left Hip Replacement'.
+  - left in GT: 'Left Hip Replacement' should be 'left Hip Replacement' (RT laterality lowercase) – GT-introduced
+
+### TE-074 | reviewer=R3 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: Incorrect filler: ah? > uh? Missed letter: Kidney size > Kidney sizeఉ
+ORIGINAL: Recentగానే చేశాం Ultrasound. ఈ year ah?  I'll show you so you can see. Ultrasoundలో kidney size, liver చూసుకోవాలే.
+GT: Recentగానే చేశాం Ultrasound. ఈ year uh?  I'll show you so you can see. Ultrasoundలో kidney sizeఉ, liver చూసుకోవాలే.
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «ah?» → «uh?» | filler ah→uh (question tag 'ah?') | gt_ok=debatable | 'ఈ year ah?' is a question tag; 'huh?' or Telugu ఆ? fits better than hesitation 'uh?' – needs audio.
+  - left in GT: double space 'uh?  I'll' (RT 'Double space')
+
+### TE-075 | reviewer=R3 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: Comma missed: after అర్థమవుతుంది,
+ORIGINAL: So, ఆ ఆ ఆ micro nutrients అనేది మనం fix చేసుకుంటే, ఏదో అమ్మానాన్న నీకు చెప్పి నాకు చెప్పిస్తున్నారు కాదు, నాకు చూస్తేనే అర్థమవుతుంది I looked at the.
+GT: So, ఆ ఆ ఆ micro nutrients అనేది మనం fix చేసుకుంటే, ఏదో అమ్మానాన్న నీకు చెప్పి నాకు చెప్పిస్తున్నారు కాదు, నాకు చూస్తేనే అర్థమవుతుంది, I looked at the.
+
+### TE-076 | reviewer=R3 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: incorrect filler: ah > uh
+ORIGINAL: Hello, I am with patients anything urgent? ah, ఇయ్యలేదు మర్చిపోయిన. Okay madam, <is> okay, bye.
+GT: Hello, I am with patients anything urgent? uh, ఇయ్యలేదు మర్చిపోయిన. Okay madam, <is> okay, bye.
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «ah,» → «uh,» | filler ah→uh (reply after a question) | gt_ok=debatable | Reply after 'anything urgent?' could be ఆ(yes) or a hesitation; GT chose uh.
+
+### TE-077 | reviewer=R3 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: Punctuation: కొన్ని, ఎలా అండి మరీ? Structure > Okay. So ఈ weekకి ఇది discuss చేయాలి, ఆ weekకి అంటే, therapist పరంగా.Okay. So ఈ weekకి ఇది discuss చేయాలి, ఆ weekకి అంటే, therapist పరంగా. కొన్ని, ఎలా అండి మరీ? Structure ఉంటుంది ఆ structure పరంగా కొన్ని విషయాలు, అన్నీ ఒకేసారి discuss చేయకుండా, session threeకి ఇది, session fourకి అది అట్లా ఉంటది. కొన్ని, ఎలా అండి మరీ? Structure ఉంటుంది ఆ structure పరంగా కొన్ని విషయాలు, అన్నీ ఒకేసారి discuss చేయకుండా, session threeకి ఇది, session fourకి అది అట్లా ఉంటది.
+ORIGINAL: Okay. So ఈ weekకి ఇది discuss చేయాలి, ఆ weekకి అంటే, therapist పరంగా. కొన్ని, ఎలా అండి మరీ? Structure ఉంటుంది ఆ structure పరంగా కొన్ని విషయాలు, అన్నీ ఒకేసారి discuss చేయకుండా, session threeకి ఇది, session fourకి అది అట్లా ఉంటది.
+GT: Okay. So ఈ weekకి ఇది discuss చేయాలి, ఆ weekకి అంటే, therapist పరంగా. కొన్ని, ఎలా అండి మరీ? Structure ఉంటుంది ఆ structure పరంగా కొన్ని విషయాలు, అన్నీ ఒకేసారి discuss చేయకుండా, session threeకి ఇది, session fourకి అది అట్లా ఉంటది.
+EARLIER NOTES (verify them, do not trust blindly):
+  - left in GT: RT 'Break in the wrong place' example ('కొ, ఎలా అండి మరీ? Structure' → 'ఎలా అండి మరీ? కొ structure') – GT left 'కొన్ని, ఎలా అండి మరీ? Structure' unchanged although the (garbled, duplicated) reviewer comment flagged it; GT == ORIGINAL
+
+### TE-078 | reviewer=R3 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: incorrect filler: ah > uh comma missed after filler: umm,
+ORIGINAL: umm బయటి foodఉ. So that's showing up in the Cholesterol, because we are not giving you any medication for Cholesterol కదా? ah అవును. hmm, tch so the diet and no exercise part of it is a reflection of that.
+GT: umm, బయటి foodఉ. So that's showing up in the Cholesterol, because we are not giving you any medication for Cholesterol కదా? uh అవును. hmm, tch so the diet and no exercise part of it is a reflection of that.
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «ah» → «uh» | filler ah→uh (before అవును, answering a question) | gt_ok=debatable | After 'కదా?' and before 'అవును', ah is plausibly ఆ(yes); GT 'uh అవును' also lacks comma.
+  - left in GT: 'uh అవును' – filler without comma (RT)
+  - left in GT: 'hmm, tch so' – tch not followed by punctuation
+
+### TE-079 | reviewer=R3 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: missed word: పడ్డాను sir అట్ల, పడ్డాను. మీకు ఏమి కాదండీ.
+ORIGINAL: మొదలైంది ఎంత కాలం అయ్యి? మొదలైంది ఈ మధ్యలో ఒక one month back పడ్డాను sir అట్ల. మీకు ఎమ్మి కాదండీ. Sir sir.
+GT: మొదలైంది ఎంత కాలం అయ్యి? మొదలైంది ఈ మధ్యలో ఒక one month back పడ్డాను sir అట్ల, పడ్డాను. మీకు ఏమి కాదండీ. Sir sir.
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «ఎమ్మి» → «ఏమి» | misheard/misspelt word (ఎమ్మి→ఏమి) | gt_ok=debatable | Could be a dialect form that RT says to keep; only audio decides.
+
+### TE-085 | reviewer=R3 | verdict=major | dup_group=None
+REVIEWER_COMMENT: Incorrect tablet name: Glycomet [two fifty]{250} [m g]{mg} Tablet
+ORIGINAL: Glycemic[two fifty]{250}unit tablet ఉంటది అదిమాత్రం. Left tumor.
+GT: Glycomet [two fifty]{250} [m g]{mg} Tablet ఉంటది అదిమాత్రం. Left tumor.
+EARLIER NOTES (verify them, do not trust blindly):
+  - left in GT: 'Left tumor.' – diagnosis 'tumor' should be 'Tumor' (RT Diagnoses, common mistake 'tumor')
+
+### TE-088 | reviewer=R5 | verdict=major | dup_group=None
+REVIEWER_COMMENT: Spell error : ninth -> not nineth SOP not followed -> CAP is verbatim here , Weight -> capital (vital) Spell error : [one nought six]-> not [one not six]
+ORIGINAL: [nineth July two thousand twenty five]{09/07/2025} showed [L S M]{LSM} [five point two]{5.2}, [C A P]{CAP} nine, [two ninety six]{296}. He has increased weight from [one not six]{106}.
+GT: [ninth July two thousand twenty five]{09/07/2025} showed [L S M]{LSM} [five point two]{5.2}, CAP nine, [two ninety six]{296}. He has increased Weight from [one nought six]{106}.
+
+### TE-089 | reviewer=R3 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: Place <is> in place of అలాగజెప్
+ORIGINAL: Okay, అలాగజెప్.
+GT: Okay, <is>
+EARLIER NOTES (verify them, do not trust blindly):
+  - left in GT: no full stop after final '<is>' (RT example 'Twin? <is>.'; SOP full stop at sentence end)
+
+### TE-091 | reviewer=R3 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: incorrect filler: ah > uh filler in small letters: Umm > umm
+ORIGINAL: Okay, okay, ah. Online చూసుకొని. What weight, umm, is enough for you అని. Umm, initial, oh. First body movement body's, తోటి కూడా, hmm, strength training చేసుకోవచ్చు body weight.
+GT: Okay, okay, uh. Online చూసుకొని. What weight, umm, is enough for you అని. umm, initial, oh. First body movement body's, తోటి కూడా, hmm, strength training చేసుకోవచ్చు body weight.
+
+### TE-092 | reviewer=R4 | verdict=minor | dup_group=CH-0AD359620C791535BBCF4C4B9D935CAA
+REVIEWER_COMMENT: ah--->ఆ, umm---> hmm, punctuation: Okay, general---> Okay. General, చేస్తాము, okay.--->చేస్తాము. Okay.
+ORIGINAL: ah రేపు చేసేస్తా. umm, రేపు surgery morningఉ చేస్తాము, okay. ఒక గంటలో అయిపోతది. umm, full Anesthesia ఇచ్చి చేస్తాం. Okay, general anesthesia, hmm.
+GT: ఆ రేపు చేసేస్తా. hmm, రేపు surgery morningఉ చేస్తాము. Okay. ఒక గంటలో అయిపోతది. umm, full Anesthesia ఇచ్చి చేస్తాం. Okay. General Anesthesia. hmm.
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «ah» → «ఆ» | ah→ఆ affirmation (clip start) | gt_ok=debatable | Dup reviewer (TE-093) chose 'uh' for the same audio; 'ah రేపు చేసేస్తా' reads like 'yes, will do tomorrow'. No comma after ఆ.
+  - hunk «umm,» → «hmm,» | filler variant umm→hmm | gt_ok=debatable | TE-093 kept 'umm' (as 'umm.'); reviewers disagree – purely acoustic.
+  - left in GT: 'ఆ రేపు' – affirmation not followed by comma (RT 'ఆ, నెలసరి')
+  - left in GT: DUP-DISAGREE with TE-093 (same audio): h0 ఆ vs uh; h1 'hmm,' vs 'umm.'
+  - left in GT: Systemic: reviewer convention drives ah-mapping - R3 maps every ah->uh (TE-071/074/076/078/091/093), R4 maps ah->ఆ in 14 rows incl. mid-clause hesitations (TE-095 h1, TE-134 h0); TE-092(R4) vs TE-093(R3) same audio proves it. ah->ఆ/uh labels are reviewer-biased, not just audio-noisy.
+
+### TE-093 | reviewer=R3 | verdict=minor | dup_group=CH-0AD359620C791535BBCF4C4B9D935CAA
+REVIEWER_COMMENT: incorrect filler: ah > uh punctuation errors: umm, రేపు > umm. రేపు చేస్తాము, okay. ఒక > చేస్తాము. Okay. ఒక చేస్తాం. Okay, general anesthesia > చేస్తాం. Okay. General Anesthesia. hmm
+ORIGINAL: ah రేపు చేసేస్తా. umm, రేపు surgery morningఉ చేస్తాము, okay. ఒక గంటలో అయిపోతది. umm, full Anesthesia ఇచ్చి చేస్తాం. Okay, general anesthesia, hmm.
+GT: uh రేపు చేసేస్తా. umm. రేపు surgery morningఉ చేస్తాము. Okay. ఒక గంటలో అయిపోతది. umm, full Anesthesia ఇచ్చి చేస్తాం. Okay. General Anesthesia. hmm.
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «ah» → «uh» | filler ah→uh (clip start) | gt_ok=debatable | Dup TE-092 reviewer heard ఆ(yes); context 'ah రేపు చేసేస్తా' favours ఆ.
+  - hunk «umm,» → «umm.» | stand-alone filler: 'umm,' → 'umm.' | gt_ok=debatable | 'umm, రేపు surgery…' is a sentence-initial filler (RT says comma); TE-092 kept the comma.
+  - left in GT: 'uh రేపు' – filler without comma (RT)
+  - left in GT: DUP-DISAGREE with TE-092 (same audio): h0 uh vs ఆ; h1 'umm.' vs 'hmm,'
+
+### TE-095 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: incorrect words: ah--->ఆ. uh--->ఆ. punctuation> okay.
+ORIGINAL: Okay, గోలీలు రాసెయి sir మొత్తమైతే గోలీలు రాసేటిను. Okay sir, నేను medication మొత్తం మీకు రాసిచ్చేస్తా, okay. ah, just a minute sir. మళ్ళీ ఎప్పుడు రావాల sir మళ్ళీ? మళ్ళీ మీరూ, uh, ఒక రెండ్రోజుల తర్వాత రండి uh. ah. ఒక test కూడా రాసిస్తున్న, ఇలాగే గాని ఇలాగే గనక ఉంటే ఆ test చేపించుకొని ఆ report తీసుకొని రావాలి, okay?
+GT: Okay, గోలీలు రాసెయి sir మొత్తమైతే గోలీలు రాసేటిను. Okay sir, నేను medication మొత్తం మీకు రాసిచ్చేస్తా, okay. ఆ, just a minute sir. మళ్ళీ ఎప్పుడు రావాల sir మళ్ళీ? మళ్ళీ మీరూ, ఆ, ఒక రెండ్రోజుల తర్వాత రండి uh. ah. ఒక test కూడా రాసిస్తున్న, ఇలాగే గాని ఇలాగే గనక ఉంటే ఆ test చేపించుకొని ఆ report తీసుకొని రావాలి, okay.
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «uh,» → «ఆ,» | hesitation uh→ఆ mid-clause | gt_ok=no | 'మీరూ, uh, ఒక రెండ్రోజుల' is a mid-clause hesitation where 'yes' is implausible; changing correct uh to ఆ conflicts with RT.
+  - hunk «okay?» → «okay.» | tag question 'okay?' → 'okay.' | gt_ok=debatable | '…రావాలి, okay?' is a confirmation tag; removing '?' arguably contradicts SOP. 'రావాలి, okay?' vs 'okay.' is tag-question intonation; text identical either way (same row keeps 'రాసిచ్చేస్తా, okay.').
+  - left in GT: 'రండి uh. ah.' – non-SOP 'ah' left in GT (RT 'ah is not an SOP sound')
+
+### TE-096 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: ah ah--->ఆ ఆ,
+ORIGINAL: Hello Usha, ah ah లేదు, ఎంత డో?  లేదు madam. ah అదే వాడుతున్నాను madam dose ఎం తగ్గించలేదు. ఈసారీ Triglycerides కొంచం పెరిగాయి మీకు last time [ninety]{90} ఉండే అనుకుంటాను, ఇపుడు [one sixty nine]{169} ఉంది, ఏమన్నా fried foodఉ  అవేమన్నా తీస్కుంటున్నారా?
+GT: Hello Usha, ఆ ఆ లేదు, ఎంత డో?  లేదు madam. ah అదే వాడుతున్నాను madam dose ఎం తగ్గించలేదు. ఈసారీ Triglycerides కొంచం పెరిగాయి మీకు last time [ninety]{90} ఉండే అనుకుంటాను, ఇపుడు [one sixty nine]{169} ఉంది, ఏమన్నా fried foodఉ  అవేమన్నా తీస్కుంటున్నారా?
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «ah ah» → «ఆ ఆ» | ah ah → ఆ ఆ affirmation | gt_ok=no | Change itself plausible, but GT leaves the identical 'ah అదే వాడుతున్నాను' unfixed in the same row (internal inconsistency). Hunk itself plausible ('Hello Usha, ఆ ఆ లేదు' = reply); the remaining 'ah అదే' belongs in unfixed_in_gt, not a reason to fail this hunk.
+  - left in GT: 'ah అదే వాడుతున్నాను' – ah left
+  - left in GT: double spaces 'డో?  లేదు' and 'foodఉ  అవేమన్నా'
+  - left in GT: 'ఆ ఆ లేదు' – no comma after affirmation
+
+### TE-097 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: punctuation: రక్తంలో, Vitamin D----> రక్తంలో. Vitamin
+ORIGINAL: <is> తక్కువుంది కదా నీకు? ఇది రక్తంలో, Vitamin గురించి ఏదో tablet ఇచ్చారు sir. రక్తంలో, Vitamin D తక్కువ ఉందని ఏదో tablet ఇచ్చారు. అది ఇలా ఇయ్.
+GT: <is> తక్కువుంది కదా నీకు? ఇది రక్తంలో. Vitamin గురించి ఏదో tablet ఇచ్చారు sir. రక్తంలో, Vitamin D తక్కువ ఉందని ఏదో tablet ఇచ్చారు. అది ఇలా ఇయ్.
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «రక్తంలో,» → «రక్తంలో.» | run-on/false start: comma → full stop | gt_ok=debatable | Same string 'రక్తంలో, Vitamin D' later in the row keeps the comma; split depends on prosody.
+
+### TE-099 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: Incorrect word: అన్ని ఎక్కువ-> అదే ఎక్కువ, ఆరో---> బరువు, ఏంది బరువు---> బింది బరువు <is> missed: లేద్ sir only ఇంట్లో పనోకటి చేస్తా వెనక్కి తిరుగు---> లేద్ sir <is> వెనక్కి తిరుగు.
+ORIGINAL: బాగా ఎక్కువ ఇబ్బంది పెట్టేంతదేటి? చాలా ఇబ్బంది పడేతనానండి, అస్సలు బరించలేపోతున్నను. hmm. అన్ని ఎక్కువ నొప్పోచేతంది sirఊ. <is> పడుకోలేపోతున్నాను, కూచోలేపోతున్నాను. బరువు గట్ట ఎత్తేసావేటో ఏవో నువ్వ ఆరో. బరువు ఏం ఎత్తలేదు నేను. ఏంది బరువు గట్ట ఎత్తేశావు ఇలా నువ్ నిలబడు ఒకసారి. hmm. ఇంట్లో పనేనా ఇంకేం జేస్తావ్? ఇంట్లోపలే లేద్ sir only ఇంట్లో పనోకటి చేస్తా వెనక్కి తిరుగు.
+GT: బాగా ఎక్కువ ఇబ్బంది పెట్టేంతదేటి? చాలా ఇబ్బంది పడేతనానండి, అస్సలు బరించలేపోతున్నను. hmm.  అదే ఎక్కువ నొప్పోచేతంది sirఊ. <is> పడుకోలేపోతున్నాను, కూచోలేపోతున్నాను. బరువు గట్ట ఎత్తేసావేటో ఏవో నువ్వ బరువు, బరువు ఏం ఎత్తలేదు నేను. బింది బరువు గట్ట ఎత్తేశావు ఇలా నువ్ నిలబడు ఒకసారి. hmm. ఇంట్లో పనేనా ఇంకేం జేస్తావ్? ఇంట్లోపలే లేద్ sir <is> వెనక్కి తిరుగు.
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «ఏంది» → «బింది» | misheard word (ఏంది→బింది) | gt_ok=debatable | 'బింది' is not an obvious word – reviewer may be guessing where <is> would be safer. 'బింది' = Uttarandhra dialect of బిందె (water pot); 'బింది బరువు గట్ట ఎత్తేశావు' fits the dialect of the row (ఏటి/ఎత్తేసావేటో) - not a guess.
+  - left in GT: double space after 'hmm.' (GT-introduced)
+
+### TE-100 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: ఏమన్నా అట్లాఏమీలేదు ఏంలేదు అవుతుందా?---> ఏమన్నా <is> అవుతుందా? <is>
+ORIGINAL: ఇప్పుడు కూడా ఇంకా BowelLoops కుడా ఉన్నాయి madamకి. మీకూ only Omentum ఉంది. మీకు ఎమన్నా నొప్పి రావడము, suddenగా అట్లా cough చేస్తు పెద్దగా అవ్వడము అట్లా ఏమన్నా అట్లాఏమీలేదు ఏంలేదు అవుతుందా?
+GT: ఇప్పుడు కూడా ఇంకా BowelLoops కుడా ఉన్నాయి madamకి. మీకూ only Omentum ఉంది. మీకు ఎమన్నా నొప్పి రావడము, suddenగా అట్లా cough చేస్తు పెద్దగా అవ్వడము అట్లా ఏమన్నా <is> అవుతుందా? <is>
+EARLIER NOTES (verify them, do not trust blindly):
+  - left in GT: 'BowelLoops' – two words glued (RT 'Two separate words')
+  - left in GT: no final full stop after '<is>'
+  - left in GT: Unfixed in GT: 'Omentum' (and 'BowelLoops') capitalised body parts - RT 'Body parts lowercase' -> 'omentum', 'bowel loops'.
+
+### TE-101 | reviewer=R5 | verdict=major | dup_group=None
+REVIEWER_COMMENT: Spell error: [one nought two]-> not [one not two]
+ORIGINAL: Fasting Glucose [one not two]{102}, Postprandial [one fifty eight]{158}, కొంచుం, I mean you're maintaining it. hmm. As Diabetesఉ and you're, ఏం medication తీస్కుంటున్నారు మీరు?
+GT: Fasting Glucose [one nought two]{102}, Postprandial [one fifty eight]{158}, కొంచుం, I mean you're maintaining it. hmm. As Diabetesఉ and you're, ఏం medication తీస్కుంటున్నారు మీరు?
+
+### TE-103 | reviewer=R4 | verdict=correct | dup_group=None
+REVIEWER_COMMENT: 
+ORIGINAL: Redotil వేసుకున్నాక్కూడా motionలు ఆగకపోతే. Okay. Pulse Rate అది బానే ఉంది [ninety four]{94} [per minute]{/min}ఉ, okay. Okay sir. Mainఉ Probiotic ఒకటి start చెయ్యండి.
+GT: Fasting Glucose [one naught  two]{102}, Postprandial [one fifty eight]{158}, కొంచుం, I mean you're maintaining it. hmm. As Diabetesఉ and you're, ఏం medication తీస్కుంటున్నారు మీరు?
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «Redotil వేసుకున్నాక్కూడా motionలు ఆగకపోతే. Okay. Pulse Rate అది బానే ఉంది [ninety four]{94} [per minute]{/min}ఉ, okay. Okay sir. Mainఉ Probiotic ఒకటి start చెయ్యండి.» → «Fasting Glucose [one naught two]{102}, Postprandial [one fifty eight]{158}, కొంచుం, I mean you're maintaining it. hmm. As Diabetesఉ and you're, ఏం medication తీస్కుంటున్నారు మీరు?» | GT error: GT misaligned – GT text belongs to another chunk (TE-101 content) | gt_ok=no | verdict=correct, so ORIGINAL is presumably fine; GT cell is a copy of TE-101 text ('naught  two') – exclude from training/eval. Verified: GT equals TE-101 GT except 'naught  two' vs 'nought two' - it is TE-101's chunk text.
+  - left in GT: GT is from a different chunk (TE-101 text, '[one naught  two]' with double space)
+
+### TE-106 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: బాగే వుంది.---> బానే వుంది. పెద్దగా అంటే మా--->పెద్దగా <is>
+ORIGINAL: వినబడుతుందా? బాగే వుంది. ఇప్పుడు? No. ఏదీ పెద్దదిగా వుంది? ముందుదా? వెనకదా? ముందుది పెద్ద, పెద్దగా ఉంది. పెద్దగా అంటే మా.
+GT: వినబడుతుందా? బానే వుంది. ఇప్పుడు? No. ఏదీ పెద్దదిగా వుంది? ముందుదా? వెనకదా? ముందుది పెద్ద, పెద్దగా ఉంది. పెద్దగా <is>
+EARLIER NOTES (verify them, do not trust blindly):
+  - left in GT: no full stop after final '<is>'
+
+### TE-107 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: a, ah th---> uh uh uh, ah --->uh,
+ORIGINAL: hmm. Three months తర్వాత కలవొచ్చు. మీరు reintroduction మాత్రము, ఒక one month తర్వాత try చేయండి. But in a, ah th qualified, ah dieticians ah guidance. Under qualified dieticians guidance you can do it. Meghana. hmm. ఈ Curcumin, ఒక bottle ఉంది వాడేన అండి?
+GT: hmm. Three months తర్వాత కలవొచ్చు. మీరు reintroduction మాత్రము, ఒక one month తర్వాత try చేయండి. But in uh uh uh, qualified, uh, dieticians ah guidance. Under qualified dieticians guidance you can do it. Meghana. hmm. ఈ Curcumin, ఒక bottle ఉంది వాడేన అండి?
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «ah» → «uh,» | filler ah→uh mid-sentence (+comma) | gt_ok=no | GT leaves identical 'dieticians ah guidance' unfixed in the same row. Hunk 'qualified, ah dieticians' -> 'qualified, uh, dieticians' is correct per RT; leftover 'ah guidance' is an unfixed item.
+  - left in GT: 'dieticians ah guidance' – ah left
+  - left in GT: 'uh uh uh,' – repeated fillers without commas (RT 'But uh, uh, if the')
+
+### TE-110 | reviewer=R5 | verdict=major | dup_group=None
+REVIEWER_COMMENT: double representation error: [Upper G I Endoscopy]{Upper GI Endoscopy} ->Procedure name together Capitalisation error : Antral and Body Biopsies. -> Procedure name
+ORIGINAL: Complaining of odynophagia to food for last seven days, on Pan D for last three days with no improvement. Plan Upper [G I]{GI} Endoscopy with or without antral and body Biopsies.
+GT: Complaining of odynophagia to food for last seven days, on Pan D for last three days with no improvement. Plan [Upper G I Endoscopy]{Upper GI Endoscopy} with or without Antral and Body Biopsies.
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «antral» → «Antral» | capitalisation: anatomy word in procedure name over-capitalised (antral→Antral) | gt_ok=no | GT introduces exactly the RT common mistake; ORIGINAL was correct (reviewer comment wrong).
+  - hunk «body» → «Body» | capitalisation: anatomy word in procedure name over-capitalised (body→Body) | gt_ok=no | Same as h1.
+  - left in GT: 'Antral and Body Biopsies' should be 'antral and body Biopsies' (RT) – GT-introduced
+
+### TE-112 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: ah--->uh, umhm--->hmm
+ORIGINAL: But ah nothing to worry about and Ultrasound చేశారు అన్నీ normal ఉంది అన్నారు liverఉ, liverలో Fatty Liver ఉంది అనని చెప్పారు. Post Void Cannula Iron Mandrin కూడా [thirty]{30} [percent]{%} అన్నారు. [Grade one]{Grade 1} రాశారు. ah, Post Void. Post Voidఉ [thirty]{30} [c c]{cc}. umhm, ah, Post Void Residue చ్.
+GT: But uh nothing to worry about and Ultrasound చేశారు అన్నీ normal ఉంది అన్నారు liverఉ, liverలో Fatty Liver ఉంది అనని చెప్పారు. Post Void Cannula Iron Mandrin కూడా [thirty]{30} [percent]{%} అన్నారు. [Grade one]{Grade 1} రాశారు. uh, Post Void. Post Voidఉ [thirty]{30} [c c]{cc}. hmm, uh, Post Void Residue చ్.
+EARLIER NOTES (verify them, do not trust blindly):
+  - left in GT: 'But uh nothing' – filler without commas (RT 'So, uh,')
+  - left in GT: Unfixed in GT: clip-final 'Residue చ్.' looks like a tongue click typed in Telugu script; SOP sounds are English-only -> 'tch' (unless a cut-off word; audio).
+
+### TE-113 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: incorrect word : umm--->hmm, <is> missed: తీస్తాను, uh sir, X ray---->తీస్తాను <is> X ray
+ORIGINAL: Urine పోసుకుంటే మంట రాడం? అలాంటివి ఏంలేదు sir. Sugarఉ, [B P]{BP}, Thyroid, Asthama. అలాంటివి ఏం లేవు sir. umhm X ray తీస్తాను, uh sir, X ray Lumbar spine, Dorsal Lumbar spine, [A P]{AP} Lateral view. umm then [C B P]{CBP}, [S R C R P]{Sr CRP}, Cholecalciferol and కా Calcium, Magnesium.
+GT: Urine పోసుకుంటే మంట రాడం? అలాంటివి ఏంలేదు sir. Sugarఉ, [B P]{BP}, Thyroid, Asthama. అలాంటివి ఏం లేవు sir. umhm X ray తీస్తాను <is> X ray Lumbar spine, Dorsal Lumbar spine, [A P]{AP} Lateral view. hmm then [C B P]{CBP}, [S R C R P]{Sr CRP}, Cholecalciferol and కా Calcium, Magnesium.
+EARLIER NOTES (verify them, do not trust blindly):
+  - left in GT: 'umhm X ray' and 'hmm then' – fillers without following punctuation (RT)
+
+### TE-114 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: incorrect words: ah---> ఆ, umm--->hmm, surgery. Okay.--->surgery. hmm, తర్వాత uh---> తర్వాత
+ORIGINAL: ah, Monday admit చేస్తాను, Tuesday చేస్తాను surgery. Okay. Okay? So ఎందుకనంటే Monday వచ్చి admit అయిన తర్వాత [two D Echo]{2D Echo} అంటే anesthesia doctor గారు కూడా ఇవన్నీ చూస్తారు files. umm. So.
+GT: ఆ, Monday admit చేస్తాను, Tuesday చేస్తాను surgery. hmm. Okay? So ఎందుకనంటే Monday వచ్చి admit అయిన తర్వాత uh [two D Echo]{2D Echo} అంటే anesthesia doctor గారు కూడా ఇవన్నీ చూస్తారు files. hmm. So.
+EARLIER NOTES (verify them, do not trust blindly):
+  - left in GT: 'తర్వాత uh [two D Echo]' – filler without commas (RT)
+
+### TE-115 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: ah okay.--> ఆ, ah--->ఆ
+ORIGINAL: Leftకి కానీ rightకి గాని తిప్పండి. ah okay. నొప్పోస్తే చెప్పండి. ah, pain ఉంది madam. ఎటుపక్కా? Left ah, right ah? Left గంటే left.
+GT: Leftకి కానీ rightకి గాని తిప్పండి. ఆ, నొప్పోస్తే చెప్పండి. ఆ,  pain ఉంది madam. ఎటుపక్కా? Left ah, right ah? Left గంటే left.
+EARLIER NOTES (verify them, do not trust blindly):
+  - left in GT: 'Left ah, right ah?' – non-SOP 'ah' left (likely Telugu question particle ఆ)
+  - left in GT: double space 'ఆ,  pain'
+
+### TE-118 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: ah---> ఆ
+ORIGINAL: You are either right or wrong, good or bad. No difference in differences షెగ్. Grey అన్నది ah vacabulalyలో ah vocabularyలో లేదు.
+GT: You are either right or wrong, good or bad. No difference in differences షెగ్. Grey అన్నది ఆ vacabulalyలో ఆ vocabularyలో లేదు.
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «ah» → «ఆ» | ah→ఆ mid-sentence (possibly demonstrative 'that') | gt_ok=debatable | 'ఆ vocabularyలో' may be demonstrative ఆ ('that'), else hesitation → uh per RT. ఆ as demonstrative 'that': 'Grey అన్నది ఆ vocabularyలో లేదు' = not in that vocabulary; natural reading.
+  - hunk «ah» → «ఆ» | ah→ఆ mid-sentence (possibly demonstrative 'that') | gt_ok=debatable | Same as h0. Same as h0 (repeat of 'ఆ vocabulary' after mispronunciation).
+
+### TE-119 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: punctuation: చేసినామో hmm uh---> చేసినామో. hmm. ఆ, Okay అదైతే---> Okay. అదైతే, అనిపియట్లేదు. ah---->అనిపియట్లేదు. ఆ, remove extra spaces incorrect word: uh---> ఆ
+ORIGINAL: uh నాకైతే ఇప్పుడు దేనికోసం అయితే, surgery చేసినామో  hmm uh Mucus Retention Cyst అంటారు దాన్ని. Okay  అదైతే ఉన్నట్లు ఏమీ అనిపియట్లేదు.  ah అది ఏమీలేదు sir అలా. అది generalగా transparentగా,  translucentగా ఉంటది.
+GT: ఆ నాకైతే ఇప్పుడు దేనికోసం అయితే, surgery చేసినామో. hmm. ఆ, Mucus Retention Cyst అంటారు దాన్ని. Okay. అదైతే, అనిపియట్లేదు.  అనిపియట్లేదు. అది ఏమీలేదు sir అలా. అది generalగా transparentగా,  translucentగా ఉంటది.
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «Okay అదైతే ఉన్నట్లు ఏమీ» → «Okay. అదైతే, అనిపియట్లేదు.» | GT error: run-on 'Okay' split, but GT deletes 'ఉన్నట్లు ఏమీ' and duplicates 'అనిపియట్లేదు' | gt_ok=no | Reviewer-comment context was pasted into GT, yielding 'అదైతే, అనిపియట్లేదు.  అనిపియట్లేదు.'. Hunk deletes spoken words 'ఉన్నట్లు ఏమీ' (and duplicates అనిపియట్లేదు) - word removal is audio by definition; GT corrupt.
+  - hunk «ah» → «» | GT error: ah deleted instead of ah→ఆ | gt_ok=no | Comment said ah→ఆ; GT dropped the token entirely.
+  - left in GT: GT duplicates 'అనిపియట్లేదు.' and loses 'ఉన్నట్లు ఏమీ'
+  - left in GT: double spaces remain ('అనిపియట్లేదు.  అనిపియట్లేదు', 'transparentగా,  translucentగా')
+  - left in GT: 'ఆ నాకైతే' – no comma after affirmation
+
+### TE-120 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: ఒచ్చి ---> ఒకటొచ్చి
+ORIGINAL: నా preferable ఒచ్చి no surgery is the best surgery for you. If it is, if it is on అంటే నీకు దేవుడు అన్నీ కల్పిస్తే? అది అతుక్కుపోయేటట్టు చేస్తే, అంతే.
+GT: నా preferable ఒకటొచ్చి no surgery is the best surgery for you. If it is, if it is on అంటే నీకు దేవుడు అన్నీ కల్పిస్తే? అది అతుక్కుపోయేటట్టు చేస్తే, అంతే.
+
+### TE-121 | reviewer=R5 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: No hifen : {Thioblis A 8}
+ORIGINAL: Before breakfast for thirty tablets. Tablet [Thioblis A eight]{Thioblis A-8} one per day after lunch.
+GT: Before breakfast for thirty tablets. Tablet [Thioblis A eight]{Thioblis A 8} one per day after lunch.
+
+### TE-124 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: incorrect words: ah -->ఆ, umm--->hmm punctuation: ఇక్కడ umm ఇది---> ఇక్కడ. hmm. ఇది, అనుకో umm అరే---> అనుకో. hmm. అరే <is> missed: ఇప్పుడు umm బావుంది అనిపిస్తుంది. ఇటు---> ఇప్పుడు <is> బావుంది అనిపిస్తుంది. hmm
+ORIGINAL: ah అంటే ఈ bone విరిగింది కదా ఇక్కడ umm ఇది ఇట్లా అతుక్కుని ఉంది అనుకో umm. ఇప్పుడు నువ్వు ఇట్లా తిప్పితే ఆ ఇప్పుడు umm బావుంది అనిపిస్తుంది. ఇటు తిప్పితే బావుంది అనిపిస్తుంది అంటే ఇటు చేస్తే బావుంది అనిపిస్తుంది. అదే మళ్ళీ నువ్వు ఇటు తిప్పావు అనుకో umm అరే tightగా ఉంది మళ్ళీ ఇటు తిప్పాలి. tch మళ్ళీ నాకు ఈ muscle కూడా ఇది ఇటు వచ్చి ఇక్కడ నన్ను తట్టుకుంటుంది.
+GT: ఆ అంటే ఈ bone విరిగింది కదా ఇక్కడ. hmm. ఇది ఇట్లా అతుక్కుని ఉంది అనుకో hmm. ఇప్పుడు నువ్వు ఇట్లా తిప్పితే ఆ ఇప్పుడు <is> బావుంది అనిపిస్తుంది. hmm తిప్పితే బావుంది అనిపిస్తుంది అంటే ఇటు చేస్తే బావుంది అనిపిస్తుంది. అదే మళ్ళీ నువ్వు ఇటు తిప్పావు అనుకో. hmm. అరే tightగా ఉంది మళ్ళీ ఇటు తిప్పాలి. tch మళ్ళీ నాకు ఈ muscle కూడా ఇది ఇటు వచ్చి ఇక్కడ నన్ను తట్టుకుంటుంది.
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «umm» → «<is>» | missed <is>: filler typed over speech | gt_ok=debatable | Reviewer heard speech where annotator typed umm. Reviewer-added <is> has same evidence level as other <is> hunks p1 rated yes (TE-089/099/100/113); SOP 'use <is> when in doubt'.
+  - hunk «ఇటు» → «hmm» | GT error: word ఇటు overwritten by hmm | gt_ok=no | Comment asked to add 'hmm' after 'అనిపిస్తుంది.'; GT overwrote 'ఇటు' leaving 'hmm తిప్పితే' – auto SCRIPT class wrong.
+  - left in GT: 'అనుకో hmm. ఇప్పుడు' – missing full stop before stand-alone hmm
+  - left in GT: 'hmm తిప్పితే' – filler without punctuation
+  - left in GT: 'tch మళ్ళీ' – tch without punctuation
+  - left in GT: 'ఆ అంటే' – no comma after affirmation
+
+### TE-125 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: ah--->hmm
+ORIGINAL: Altonil [ten]{10} [m g]{mg} night time వాడొచ్చు నిద్రకి. ah. Melocure గాని Altonil [ten]{10} [m g]{mg}.
+GT: Altonil [ten]{10} [m g]{mg} night time వాడొచ్చు నిద్రకి. hmm. Melocure గాని Altonil [ten]{10} [m g]{mg}.
+
+### TE-126 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: punctuation: ఉంటుంది, hmm ఇలా ---->ఉంటుంది. hmm. ఇలా, చేయాలంటే, hmm, okay--->చేయాలంటే. hmm. Okay incorrect word: uh--> ఆ
+ORIGINAL: <is>. కూర్చోడానికి ఇబ్బందిగానే ఉంటుంది, hmm ఇలా కూర్చొని పని చేయాలంటే, hmm, okay. అదే అదే <is> మొన్న neurologist రాశారు sir. uhuh. <is> తగ్గింది sir ఇపుడు. uh.
+GT: <is>. కూర్చోడానికి ఇబ్బందిగానే ఉంటుంది. hmm. ఇలా కూర్చొని పని చేయాలంటే. hmm. Okay. అదే అదే <is> మొన్న neurologist రాశారు sir. uhuh. <is> తగ్గింది sir ఇపుడు.ఆ .
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «ఇపుడు. uh.» → «ఇపుడు.ఆ .» | uh→ఆ affirmation at clip end (GT spacing broken) | gt_ok=no | Value change plausible but GT 'ఇపుడు.ఆ .' violates both RT spacing rules.
+  - left in GT: 'ఇపుడు.ఆ .' – no space after full stop and space before full stop (GT-introduced)
+
+### TE-127 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: punctuation: కూర్చొని, hmm వాళ్ళకి ---> కూర్చొని. hmm. వాళ్ళకి
+ORIGINAL: ఇది కష్టం అవుతుంది అని చెప్తది. hmm ఇప్పుడు గూడా వీళ్ళు మాట్లాడతా వున్నారు నా కూతురు పక్కన కూర్చొని, hmm వాళ్ళకి explain చేయాలంటే కష్టంగా, ఎందుకు మాట్లాడాల అనిపిస్తది.
+GT: ఇది కష్టం అవుతుంది అని చెప్తది. hmm ఇప్పుడు గూడా వీళ్ళు మాట్లాడతా వున్నారు నా కూతురు పక్కన కూర్చొని. hmm. వాళ్ళకి explain చేయాలంటే కష్టంగా, ఎందుకు మాట్లాడాల అనిపిస్తది.
+EARLIER NOTES (verify them, do not trust blindly):
+  - left in GT: 'చెప్తది. hmm ఇప్పుడు' – stand-alone hmm not followed by full stop
+
+### TE-128 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: incorrect word: ah---> ఆ, uhuh--->అహ, సరె--->సరే, uh--->ఆ, Actually ఐతే ఎక్కువ---> As usualగా వేసకోవాలి. punctuation: patientకి uh---> patientకి. ఆ, <is> missed: Yeah something. Ten----> Yeah <is> Ten
+ORIGINAL: Testsసుసు తర్వత రావాలి కదా? Yeah something. Ten ten days actually [twenty sixth March]{26 March}, ah అవును, అప్పుడు blood test కావాలి. uhuh నేనొక్క పని చేద్దాము సరె. నేనొక్క tablet extra ten days కోసం రాస్తా. రాయండి sir, అప్పుడు తీస్కరండి patientకి uh. So ఇవి tablets అన్నీ నడుస్తాయి. Actually ఐతే ఎక్కువ, ఇదీ అంటే నరాల problem ఎకువైనై బట్టి దానికి వేరే tablet రాస్తున్నాను.
+GT: Testsసుసు తర్వత రావాలి కదా? Yeah <is> Ten ten days actually [twenty sixth March]{26 March}, ఆ అవును, అప్పుడు blood test కావాలి.  అహ నేనొక్క పని చేద్దాము సరే. నేనొక్క tablet extra ten days కోసం రాస్తా. రాయండి sir, అప్పుడు తీస్కరండి patientకి. ఆ, So ఇవి tablets అన్నీ నడుస్తాయి. As usualగా వేసకోవాలి. ఇదీ అంటే నరాల problem ఎకువైనై బట్టి దానికి వేరే tablet రాస్తున్నాను.
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «uhuh» → «అహ» | agreement sound uhuh → Telugu-script 'అహ' | gt_ok=no | Agreement sound should stay 'uhuh' unless a Telugu word was said; GT also inserts a double space. 'అహ' may be a Telugu interjection (cf. RT ఆ / હા as words); without audio can't call it a wrong script for 'uhuh'.
+  - left in GT: double space 'కావాలి.  అహ'
+
+### TE-129 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: ah-->ఆ extra word: ఈ Lipase---> Lipase
+ORIGINAL: నేనే చెప్పిన కదా మీకు Elastase సంగతి.  ఈ  Lipase ఇచ్చిండ్రు, మీకు Elastase చేయించిండ్రా అంటే చేయించలేదన్నారు. చేయించలేదు. Correct, correct. నాకు గుర్తు వచ్చి నేను enquiry చేస్తుండే ఇవ్విగొండి different labsఉ. ah.
+GT: నేనే చెప్పిన కదా మీకు Elastase సంగతి. Lipase ఇచ్చిండ్రు, మీకు Elastase చేయించిండ్రా అంటే చేయించలేదన్నారు. చేయించలేదు. Correct, correct. నాకు గుర్తు వచ్చి నేను enquiry చేస్తుండే ఇవ్విగొండి different labsఉ. ఆ.
+
+### TE-133 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: incorrect words: ah--->ఆ, చెప్పండి మనకి---> చప్పరియా మనీ, huh--->hmm punctuation: రాసిస్తాను, ఇది ---> రాసిస్తాను. ఇది, ఏసుకోవచ్చు, huh--->ఏసుకోవచ్చు. hmm, ఇచ్చిండ్రు, ah---> ఇచ్చిండ్రు. ఆ
+ORIGINAL: వి మరి నెల రోజుల్ రాసిండ్రు వద్దు మనకు నేను వేరే గోలీ రాసిస్తాను, ఇది ఏందో చెప్పండి మనకి <is>, ఇది Vitamin D కొనుక్కున్నారు గాబట్టి ఏసుకోవచ్చు, huh, దీంతోటి ఏం problem ఏమి ఉండది ఇదేంటి ఇది, Nyle [sixty K]{60k} ఎన్ని ఇచ్చిండ్రు అమ్మ ఇవి? అవి నాలుగు ఇచ్చిండ్రు, ah ఏసుకోండి ఏం కాదు వారానికొ.
+GT: వి మరి నెల రోజుల్ రాసిండ్రు వద్దు మనకు నేను వేరే గోలీ రాసిస్తాను. ఇది, ఏందో చప్పరియా మనీ <is>, ఇది Vitamin D కొనుక్కున్నారు గాబట్టి ఏసుకోవచ్చు. hmm, దీంతోటి ఏం problem ఏమి ఉండది ఇదేంటి ఇది, Nyle [sixty K]{60k} ఎన్ని ఇచ్చిండ్రు అమ్మ ఇవి? అవి నాలుగు ఇచ్చిండ్రు. ఆ ఏసుకోండి ఏం కాదు వారానికొ.
+EARLIER NOTES (verify them, do not trust blindly):
+  - left in GT: 'ఆ ఏసుకోండి' – no comma after affirmation (RT 'ఆ, నెలసరి')
+
+### TE-134 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: ah--->ఆ
+ORIGINAL: So ఈలోపు ఏదైనా ఇబ్బంది ఉంటే మాకు message చేయండి మేము మీకు, ah, get back అవుతాం. Okay అండి. Okay, ah, ఏదైనా ఒకవేళు నిద్ర గనక ఒస్తే అది వాడిన తర్వాతా, night timeకి మార్చండి.
+GT: So ఈలోపు ఏదైనా ఇబ్బంది ఉంటే మాకు message చేయండి మేము మీకు, ఆ, get back అవుతాం. Okay అండి. Okay, ఆ, ఏదైనా ఒకవేళు నిద్ర గనక ఒస్తే అది వాడిన తర్వాతా, night timeకి మార్చండి
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «ah,» → «ఆ,» | hesitation ah→ఆ mid-clause | gt_ok=no | 'మేము మీకు, ah, get back' is a hesitation; RT says uh.
+  - hunk «ah,» → «ఆ,» | ah→ఆ affirmation (after Okay,) | gt_ok=debatable | 'Okay, ah, ఏదైనా…' could be yes or hesitation.
+  - hunk «మార్చండి.» → «మార్చండి» | GT error: final full stop removed | gt_ok=no | Reverse of SOP; ORIGINAL was right. GT error (final full stop deleted): no ORIGINAL-text rule yields this GT; correct action = no change. n/a.
+  - left in GT: missing final full stop after 'మార్చండి' (GT-introduced)
+
+### TE-136 | reviewer=R4 | verdict=correct | dup_group=None
+REVIEWER_COMMENT: 
+ORIGINAL: Olanzapine [five]{5} [m g]{mg} once daily at night. Tablet.
+GT: అది చేయదానికి vitamin D is very important. So, we will replace your vitamin D. ah, ఎవరు మీ function Akshay ah, okay he gives very high doses అమ్మ. అంత high doses మనం ఇవ్వరాదు. I don't believe in that and there is no validation in that. So, మనం మీకు ఎంత అవసరం మీకు ఏమి ఇచ్చాడు?
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «Olanzapine [five]{5} [m g]{mg} once daily at night. Tablet.» → «అది చేయదానికి vitamin D is very important. So, we will replace your vitamin D. ah, ఎవరు మీ function Akshay ah, okay he gives very high doses అమ్మ. అంత high doses మనం ఇవ్వరాదు. I don't believe in that and there is no validation in that. So, మనం మీకు ఎంత అవసరం మీకు ఏమి ఇచ్చాడు?» | GT error: GT misaligned – GT text belongs to another chunk (TE-137 content) | gt_ok=no | verdict=correct; GT cell is TE-137's original text – exclude from training/eval. Verified: GT is byte-identical to TE-137 ORIGINAL.
+  - left in GT: GT is from a different chunk (TE-137 text, still containing 'ah,')
+
+### TE-137 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: ah--->ఆ, మీకు ఏమి ఇచ్చాడు---> మీకేమిచ్చాడు
+ORIGINAL: అది చేయదానికి vitamin D is very important. So, we will replace your vitamin D. ah, ఎవరు మీ function Akshay ah, okay he gives very high doses అమ్మ. అంత high doses మనం ఇవ్వరాదు. I don't believe in that and there is no validation in that. So, మనం మీకు ఎంత అవసరం మీకు ఏమి ఇచ్చాడు?
+GT: అది చేయదానికి vitamin D is very important. So, we will replace your vitamin D. ఆ, ఎవరు మీ function Akshay ah, okay he gives very high doses అమ్మ. అంత high doses మనం ఇవ్వరాదు. I don't believe in that and there is no validation in that. So, మనం మీకు ఎంత అవసరం మీకేమిచ్చాడు?
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «ah,» → «ఆ,» | ah→ఆ affirmation (sentence start) | gt_ok=no | Change plausible, but identical 'ah,' left at 'Akshay ah, okay' in the same row. Sentence-initial doctor 'ah,' after 'replace your vitamin D.' reads as hesitation; R4 maps nearly every ah->ఆ (reviewer habit), so debatable; leftover 'Akshay ah' is an unfixed item, not a hunk failure.
+  - left in GT: 'Akshay ah,' – ah left
+  - left in GT: 'vitamin D' lowercase ×2 (RT drug/test capitalisation; TE-097 GT uses 'Vitamin D')
+
+### TE-138 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: Punctuation: కదా, umhm. ah----> కదా. umhm. ఆ.
+ORIGINAL: Sugarకి ఏం medicines వాడడం అలాంటిదేంలేదు. మరి ఎక్కడికి ఎల్లేదంటన్నావు? అంటే three monthsఉ three monthsఉ test చేయించుకుండేదాన్ని, నాకు Thyroid ఉంది కదా, umhm. ah Thyroid దగ్గరకి ఎళ్ళేసరికి వాళ్లు Sugar test కూడా three months చేసేవాళ్ళు.
+GT: Sugarకి ఏం medicines వాడడం అలాంటిదేంలేదు. మరి ఎక్కడికి ఎల్లేదంటన్నావు? అంటే three monthsఉ three monthsఉ test చేయించుకుండేదాన్ని, నాకు Thyroid ఉంది కదా. umhm. ఆ. Thyroid దగ్గరకి ఎళ్ళేసరికి వాళ్లు Sugar test కూడా three months చేసేవాళ్ళు.
+
+### TE-141 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: uhuh--->hmm
+ORIGINAL: ఉమ్ము బయటకొచ్చేసిన తర్వాత ఈ వాపు కూడా తగ్గిపోతది. uhuh. Okayనా? Diagnosis Acute, Right Parotitis.
+GT: ఉమ్ము బయటకొచ్చేసిన తర్వాత ఈ వాపు కూడా తగ్గిపోతది. hmm. Okayనా? Diagnosis Acute, Right Parotitis
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «Parotitis.» → «Parotitis» | GT error: final full stop removed | gt_ok=no | Reverse of SOP; ORIGINAL was right. GT error (final full stop deleted); n/a.
+  - left in GT: missing final full stop after 'Parotitis' (GT-introduced)
+  - left in GT: 'Right Parotitis' – laterality should be lowercase (RT 'left / right … right eye')
+
+### TE-143 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: Incorrect words: ah--->ఆ, umm --->hmm punctuation: ఏమన్నా తగిలిద్దేమో అని, ah తెలుసు ---> ఏమన్నా తగిలిద్దేమో అని. ఆ తెలుసు, పడిపోతామేమో, umm అని ---->పడిపోతామేమో. hmm. అని , ఎప్పడైనా తగిల్నా, ఇప్పుడు---->ఎప్పడైనా తగిల్నా. ఇప్పుడు <is> missed: umm వాడికి వాడే ఉంటాడు, ఏమన్నా ----> hmm <is> ఏమన్నా
+ORIGINAL: ah, కానీ emotional regulations లేదు. So అది లేదు. Safety awareness? అంటే భయం ఉంటది, umm వాడికి వాడే ఉంటాడు, ఏమన్నా తగిలిద్దేమో అని, ah తెలుసు umm little care. ఎప్పడైనా తగిల్నా, ఇప్పుడు బండి మీద వెనకమాల కూర్చోబెట్టుకున్నా పడిపోతామేమో, umm అని జాగ్రత్తగా పట్టు.
+GT: ఆ, కానీ emotional regulations లేదు. So అది లేదు. Safety awareness? అంటే భయం ఉంటది, hmm <is> ఏమన్నా తగిలిద్దేమో అని. ఆ తెలుసు hmm little care. ఎప్పడైనా తగిల్నా. ఇప్పుడు బండి మీద వెనకమాల కూర్చోబెట్టుకున్నా పడిపోతామేమో. hmm. అని జాగ్రత్తగా పట్టు.
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «పడిపోతామేమో, umm» → «పడిపోతామేమో. hmm.» | filler variant umm→hmm + comma before stand-alone filler → full stop | gt_ok=debatable | Variant acoustic; punctuation part is text_rule (see extra). Variant umm->hmm is audio, but '. hmm. అని' breaks the clause 'పడిపోతామేమో అని జాగ్రత్తగా పట్టు'.
+  - left in GT: 'ఆ తెలుసు hmm little care' – affirmation/filler without commas
+  - left in GT: 'ఉంటది, hmm <is>' – comma before filler, no full stop
+
+### TE-144 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: incorrect word: umm--->hmm, uh--->hmm. punctuation: Hormonal ----> hormonal
+ORIGINAL: Generalగా ఏమవుతుందంటే when you change your schedules and all that, కొంచెము timings will be altered. uh. You sleep pattern is డిస్చా I mean change. umm. Then your stress levels are increase. So దాంతోటి కొంచెం Hormonal imbalance రావచ్చు. Okay.
+GT: Generalగా ఏమవుతుందంటే when you change your schedules and all that, కొంచెము timings will be altered. hmm. You sleep pattern is డిస్చా I mean change. hmm. Then your stress levels are increase. So దాంతోటి కొంచెం hormonal imbalance రావచ్చు. Okay.
+
+### TE-145 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: incorrect word: umm--->hmm
+ORIGINAL: Healthy food తినాలి, oily food తినద్దు red meet తినద్దు, umm. Fishఉ eggsఉ అయి తినోచ్చా mam?
+GT: Healthy food తినాలి, oily food తినద్దు red meet తినద్దు, hmm. Fishఉ eggsఉ అయి తినోచ్చా mam?
+EARLIER NOTES (verify them, do not trust blindly):
+  - left in GT: 'red meet' → 'red meat' (English misspelling)
+
+### TE-147 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: incorrect word: umm--->hmm, ah--->ఆ.
+ORIGINAL: ఇప్పుడేమైందది ball బయట సగం ఉంది. umm. Joint లోపలికి లేదు. నేనేం చెప్తున్నాను, దాన్ని లోపలికి తోసిపెట్టురా అని చెప్తున్నాను. Okay. అర్థమైందా? ఉంచితే నీకు ఎంతవరకు అవుతుందో. ఒకవేళ పంతొమ్, పజ్జేనిమిదేళ్ళు పంతొమ్మిదేళ్ళకి, ప్రతి ఒక మూడు నెలలకో ఆరు నెలలకో ఒకసారి కనపడాలి. ఎలా ఉందో చూస్తా నేను. Okay. So, ah ఇది, బయటికి వచ్చి ఉండేది, ఇలా లోపలికి వెళ్తూ ఉందనుకో, very good, operations అవసరం లేదు. లేదంటే ప్రతిసారి.
+GT: ఇప్పుడేమైందది ball బయట సగం ఉంది. hmm. Joint లోపలికి లేదు. నేనేం చెప్తున్నాను, దాన్ని లోపలికి తోసిపెట్టురా అని చెప్తున్నాను. Okay. అర్థమైందా? ఉంచితే నీకు ఎంతవరకు అవుతుందో. ఒకవేళ పంతొమ్, పజ్జేనిమిదేళ్ళు పంతొమ్మిదేళ్ళకి, ప్రతి ఒక మూడు నెలలకో ఆరు నెలలకో ఒకసారి కనపడాలి. ఎలా ఉందో చూస్తా నేను. Okay. So, ఆ. ఇది, బయటికి వచ్చి ఉండేది, ఇలా లోపలికి వెళ్తూ ఉందనుకో, very good, operations అవసరం లేదు. లేదంటే ప్రతిసారి
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «ప్రతిసారి.» → «ప్రతిసారి» | GT error: final full stop removed at clip end | gt_ok=no | Directly contradicts RT; ORIGINAL was right. GT error (final full stop deleted, contradicts RT 'keep the full stop'); n/a.
+  - left in GT: missing final full stop after 'ప్రతిసారి' (GT-introduced)
+
+### TE-148 | reviewer=R5 | verdict=minor | dup_group=CH-1476E77E10B6F43466D21F9E71CA71FB
+REVIEWER_COMMENT: Capitalisation error: Physiotherapy (procedure name) Filler word : uh not eh -> But uh, uh,
+ORIGINAL: Frozen Shoulder. But why can't physio can help, no? I had twice doctor, physio helped me. If it is a very little amount of Frozen Shoulder, huh, you could do it by physiotherapy. Okay. Okay? huh. But eh, eh, if the, oh freeze is so bad, hmm, physiotherapy it will only, add more pain to it. So watch. So why this in calf rotation and you don't need to see this, you know what it is. Yeah, yeah, I'll do it. I mean I'll have a look at it. Okay. There would be other things associated.
+GT: Frozen Shoulder. But why can't physio can help, no? I had twice doctor, physio helped me. If it is a very little amount of Frozen Shoulder, huh, you could do it by Physiotherapy. Okay. Okay? huh. But uh, uh, if the, oh freeze is so bad, hmm, physiotherapy it will only, add more pain to it. So watch. So why this in calf rotation and you don't need to see this, you know what it is. Yeah, yeah, I'll do it. I mean I'll have a look at it. Okay. There would be other things associated.
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «physiotherapy.» → «Physiotherapy.» | capitalisation: therapy name (physiotherapy→Physiotherapy) | gt_ok=no | Lexicon trigger 'physiotherapy'→'Physiotherapy'; GT fixes one instance but leaves 'physiotherapy it will only' lowercase (dup TE-149 left both). Hunk is correct per RT (Physiotherapy). Rule note: lexicon trigger fires 4x (TE-148 x2, TE-149 x2), GT applied 1/4 - GT-inconsistent; other instance belongs in unfixed.
+  - left in GT: 'physiotherapy it will only' – lowercase (RT)
+  - left in GT: DUP-DISAGREE with TE-149 (same audio): TE-148 fixes eh→uh and one Physiotherapy, keeps commas around 'huh'/'hmm'; TE-149 changes those to full stops but leaves 'eh, eh,' and lowercase physiotherapy
+
+### TE-149 | reviewer=R4 | verdict=minor | dup_group=CH-1476E77E10B6F43466D21F9E71CA71FB
+REVIEWER_COMMENT: punctuation: bad, hmm--->bad. hmm, of Frozen Shoulder, huh, you---->of frozen shoulder. huh. You
+ORIGINAL: Frozen Shoulder. But why can't physio can help, no? I had twice doctor, physio helped me. If it is a very little amount of Frozen Shoulder, huh, you could do it by physiotherapy. Okay. Okay? huh. But eh, eh, if the, oh freeze is so bad, hmm, physiotherapy it will only, add more pain to it. So watch. So why this in calf rotation and you don't need to see this, you know what it is. Yeah, yeah, I'll do it. I mean I'll have a look at it. Okay. There would be other things associated.
+GT: Frozen Shoulder. But why can't physio can help, no? I had twice doctor, physio helped me. If it is a very little amount of Frozen Shoulder. huh. You could do it by physiotherapy. Okay. Okay? huh. But eh, eh, if the, oh freeze is so bad. hmm, physiotherapy it will only, add more pain to it. So watch. So why this in calf rotation and you don't need to see this, you know what it is. Yeah, yeah, I'll do it. I mean I'll have a look at it. Okay. There would be other things associated.
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «Shoulder, huh, you» → «Shoulder. huh. You» | mid-sentence filler 'huh' split into stand-alone sentence | gt_ok=debatable | '…Frozen Shoulder, huh, you could do it…' is mid-sentence; split creates fragments; dup TE-148 kept commas. Reviewer comment asked lowercase 'frozen shoulder' (contradicts RT) but GT kept caps.
+  - hunk «bad,» → «bad.» | comma → full stop before filler hmm | gt_ok=debatable | GT 'bad. hmm, physiotherapy' is half-applied; TE-148 kept the comma.
+  - left in GT: 'But eh, eh,' – the exact RT wrong example left (should be 'uh, uh,')
+  - left in GT: 'physiotherapy' lowercase ×2 (RT)
+  - left in GT: DUP-DISAGREE with TE-148 (see TE-148)

@@ -1,0 +1,6 @@
+### GU-219  reviewer=R2 verdict=minor dup_group=None
+REVIEWER_COMMENT: Spelling error ગયી -> ગઈ
+ORIGINAL: કઈ વાગ્યું તું ખરું માથામાં? ના. ક્યારે બેભાન થઈ ગયી કે એવું કશું? ના ના.
+GT      : કઈ વાગ્યું તું ખરું માથામાં? ના. ક્યારે બેભાન થઈ ગઈ કે એવું કશું? ના ના.
+word_errors=1 ref_words=15
+  h0 [LEX_SUB/different words (sim 0.33)] «ગયી» -> «ગઈ»   ctx: થઈ … કે

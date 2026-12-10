@@ -1,0 +1,498 @@
+===== PAGE 1 =====
+SOP for Project Pulse
+PROPRIETARY & CONFIDENTIAL
+File-Level Annotation Guidelines
+1. Reject Audio
+Audio files with extremely poor quality that cannot be annotated due to excessive background noise,
+other significant audio disturbances, or complete silence should be marked as Reject.
+These files will be checked again for the correct marking again.
+2. Deferred Audio
+Audio files that have been reviewed but are extremely difficult to annotate due to poor audio quality,
+requiring significantly more time than usual or preventing the annotator from completing the
+annotation, should be marked as Deferred.
+• These files may be revisited later.
+• If two annotators independently review the same audio file and mark it as Deferred, the file can
+be moved to the Reject category.
+Important: For files marked as Reject or Deferred, ensure that the annotation text box is completely
+empty before saving the file.
+Core Transcription Principles
+1. Verbatim Transcription in Original Language
+All transcripts must be verbatim in the original language spoken. Do not translate or paraphrase any
+content.
+Examples:
+• Hindi: “आपको कैसा लग रहा है?”
+• Mixed language: “Your blood pressure है high”
+• English: “Take this medication twice daily”
+2. Mixed Language Handling
+When phrases contain both English and local language terms, transcribe exactly as spoken, while
+maintaining both languages. Terms relating to symptoms and diagnosis, if spoken in English, should be
+transcribed in English.
+Examples:
+• “आपका Blood Sugar level बहुत high है”
+===== PAGE 2 =====
+• “Take Paracetamol के साथ plenty of water”
+• “Your Cholesterol का level check करना होगा”
+• Examination shows, [R S]{RS} [Rhonchi plus]{Rhonchi +}, [Cardiomegaly plus]{Cardiomegaly +}
+A space follows a WORD — {Rhonchi +}, {Cardiomegaly +}. No space follows a DIGIT — {Urine Protein
+3+}, {Ketones +++}, {4+/5}, {37+6 weeks}
+3. Medical Value Annotation System
+For phrases that need a standardized medical display format, use the bracket-brace notation with NO
+SPACES: [spoken format]{desired format}.
+Examples:
+Type Example
+Temperature “आपका Temperature [एक सो दो degree point two]{102°.2} celsius है”
+Blood Pressure “[one twenty by eighty]{120/80} [m m h g]{mmHg}”
+Weight “[सौ]{100} [kilogram]{kg}”
+Lab Values “[H B A one C]{HbA1c} की value [seven point five]{7.5} [percent]{%} है”
+Dosage “Dolo [six fifty]{650} [m g]{mg}”
+Volume “[ढाई]{2.5} [m l]{ml}”
+4. Additional Medical Annotations
+Time Ranges
+• Spoken: “what time the patient sleeps, patient responds ten-ten thirty”
+• Transcribed: [ten-ten thirty]{10:00-10:30}
+Medical Tests
+• Hemoglobin A1c → [hemoglobin A one C]{HbA1c}
+• Platelet count → [four point five lakhs]{450000}
+Medical Assessments
+• Power assessment: [four plus by five]{4+/5}, Left sided power [three plus by five]{3+/5}
+• Pronunciation corrections: [A B duction]{abduction} (when the doctor says ‘a’ ‘b’ duction and not
+abduction)
+• Gestation: [thirty seven plus six weeks]{37+6 weeks}
+Medical Procedures
+• Tooth number: Tooth number [two four]{24}
+• Biopsy staging: [P T one B N X M X]{pT1bNXMX}
+• Dates: [उन्नीस पांच]{19 May}
+Type | Example
+Temperature | “आपका Temperature [एक सो दो degree point two]{102°.2} celsius है”
+Blood Pressure | “[one twenty by eighty]{120/80} [m m h g]{mmHg}”
+Weight | “[सौ]{100} [kilogram]{kg}”
+Lab Values | “[H B A one C]{HbA1c} की value [seven point five]{7.5} [percent]{%} है”
+Dosage | “Dolo [six fifty]{650} [m g]{mg}”
+Volume | “[ढाई]{2.5} [m l]{ml}”
+===== PAGE 3 =====
+• Plus minus notation: [Upper G I Endoscopy plus minus Biopsy]{Upper GI Endoscopy ± Biopsy}
+• Minus should be used in its relevant scenarios, like in Ophthalmology. The unicode to be used is
+U+2212. Not Hyphen.
+• Spine notation: [L five S one Spine]{L5 S1 Spine}
+Units and Measurements
+• Weight: [k g]{kg}s
+• Units will not be expanded — if the doctor says “6.2 feet”, annotate without expanding it to [six
+point two feet]{6.2} feet.
+• Height in feet and inches: when the doctor says “5 4” meaning 5 feet 4 inches, annotate as [5
+4]{5 feet 4 inches}.
+• Temperature ranges: when the doctor says “102-3 Fahrenheit”, annotate as [102-3
+Fahrenheit]{102-103 Fahrenheit}.
+• [teaspoon]{tsp}
+• [tablespoon]{tbsp}
+• [kilograms]{kg}
+• [T S F]{tsf}
+5. Acronym Handling
+Acronyms, when spoken, should be retained and represented with spacing between the alphabets,
+following the Value Annotation System with square brackets and curly brackets.
+Examples:
+• HbA1c (Spoken) → [H B A one C]{HbA1c}
+• Double Acronym: [U S G T V S]{USG TVS}
+• “आपका [E C G]{ECG} normal है”
+• “आपका [B P]{BP} [one twenty by eighty]{120/80} है”
+• “[S G O T]{SGOT} का level check करना होगा”
+• “[C B C]{CBC} report में कोई problem नही ंहै”
+• X ray Left Foot [A P]{AP} and lateral
+• [C T scan]{CT scan} of Chest
+• [M R I Brain]{MRI Brain}
+More OBGY examples:
+• [G one]{G1} [F T N D F C H]{FTND FCH} two years live and well.
+• [U S G]{USG} by [E D D]{EDD} [twenty fifth January two thousand twenty six]{25/01/2026}
+• Uterus [twenty two to twenty six weeks]{22-26 weeks}
+Common medical acronyms to retain in English:
+• ECG/EKG, BP, HR (vital signs)
+• SGOT, SGPT, CBC, HbA1c (lab tests)
+• CT, MRI, USG, X ray (imaging)
+• ICU, OPD, ER (departments)
+• IV, IM, PO (administration routes)
+===== PAGE 4 =====
+Even non-medical acronyms will be annotated similarly:
+• [O P D]{OPD}
+• [NEET P G]{NEET PG}
+• [N G O]{NGO}
+• [two D Echo]{2D Echo}
+6. Proper Noun Handling
+All proper nouns including city names, person names, hospital names, and geographic locations should
+be transcribed in English, regardless of the spoken language.
+Examples:
+• City names: “म ैंMumbai से आया हूँ” → “म ैंMumbai से आया हूँ”
+• Person names: “Dr. Sharma ने कहा था” → “Doctor Sharma ने कहा था”
+• Hospital names: “मझु ेAIIMS जाना है” → “मझु ेAIIMS जाना है”
+• Geographic locations: “Punjab में रहता हूँ” → “Punjab में रहता हूँ”
+• पण्ु याला → Puneला
+• [NEET P G]{NEET PG}
+Number Handling Guidelines
+Complete Numerical Transcription
+ALL numbers must be spelled out in the spoken format, with the numerical value provided in curly
+braces when it needs standardized representation.
+Numbers with 3 or More Than 3 Digits
+Any numerical value with 3 or more than 3 digits MUST ALWAYS be represented in both square and curly
+brackets, regardless of context.
+Hindi Examples:
+• Hospital Bill: “आपका bill [पांच हजार दो सौ पचास]{5250} रुपये है”
+• Lab Report: “आपका [T L C]{TLC} count [बारह हजार आठ सौ]{12800} है, जो normal range से ज़्यादा
+है”
+• Platelet [one point five lakh]{150000}
+Tamil Examples:
+• Medical Expense: “ [ ]{4500}
+உங்கமருத்துவெசலவு நான்காயிரத்துஐநூறு ரூபாய்
+”
+ஆகும்
+Telugu Examples:
+• Treatment Cost: “ [ ]{7300} ”
+మీచికిత్సఖర ఏడువేలమూడువందలు రూపాయలుఅవుతుంది
+English Examples:
+===== PAGE 5 =====
+• Medical Bill: “Your total medical bill comes to [four thousand eight hundred seventy five]{4875}
+dollars”
+Numbers Less Than 3 Digits
+Numerical values with fewer than 3 digits (e.g., 22, 45) should be transcribed verbatim, with no double
+representation — no square-bracket/curly-brace annotation is required.
+Exception: Double representation must still be used when the number is a medical lab value or a
+clinically relevant reading (e.g., a vital sign, dosage, or lab result), even when it has fewer than 3 digits.
+Examples:
+• Verbatim only — “मेरी उम्र बाईस साल है” stays as spoken (no {22}).
+• Verbatim only — “I have two tablets left” stays as spoken.
+• Clinically relevant — [H D L]{HDL} value [fourty five]{45} [m g per d l]{mg/dl}.
+• Clinically relevant — Pulse is [eighty two]{82} [per min]{/min}.
+Decimal Number Format
+Always use the leading-zero format (0.25) rather than the plain decimal format (.25) for all decimal
+numbers.
+Date Format
+Dates within curly brackets are always represented in DD/MM/YYYY format: {dd/mm/yyyy}, irrespective
+of how they are spoken. Complete dates are written DD/MM/YYYY. Where only part of a date is spoken,
+do not infer the missing component.
+Examples:
+• “पद्रं ह जनवरी दो हजार चौबीस” → “[पद्रं ह जनवरी दो हजार चौबीस]{15/01/2024}”
+• “March tenth twenty twenty four” → “[March tenth twenty twenty four]{10/03/2024}”
+• [July twenty twenty five]{July 2025}
+• [seventh of November]{07 November}
+• [अठ्ठावीस October]{28 October}
+• [two thousand four January]{January 2004}
+• [Jan fifteenth]{15 Jan}
+• [twenty first Jan twenty two]{21/01/2022}
+If only date is spoken without mention of month or year keep it verbatim.
+Time Format
+Time is denoted in the regular format such as {04:00}, separated by “:”. Spoken time will be represented
+within square brackets, and the desired representation within the {} curly brackets. AM or PM will be
+mentioned only if spoken.
+Examples:
+• [eight A M]{08:00 AM} in the morning
+===== PAGE 6 =====
+• fever from [three O clock]{03:00} in the afternoon
+• [तीन चार बजे]{03:00-04:00}
+• [ढाई बजे]{02:30}
+• [two fifteen]{02:15} afternoon
+Special Handling Rules
+Incomprehensible Speech — <is> Tag
+The <is> tag is used when the annotator cannot decipher the exact words spoken — due to overlapping
+speech, poor audio quality, or other factors — indicating that the segment is incomprehensible.
+While there may be some variation between annotators, our stance is to use the <is> tag when in
+doubt, rather than transcribing an incorrect word.
+Overlapping Speech
+When multiple speakers overlap:
+• Spoken: When there is an overlap of more than 1-2 words, that part of the conversation is
+marked <is> (short for incomprehensible); when it is less than 1-2 words the annotation is done
+one after the other.
+• However, if something is cut mid-word, annotate whatever is heard or tag <is> if it is not a
+coherent word.
+Dictation Mode
+In dictation mode, if a doctor says or is reading punctuation, then annotate as is, verbatim. No need for
+double representation.
+E.g., “Full stop”, “comma”, “slash”, “dot next line” will be annotated as spoken.
+Special Terms and Abbreviations
+Query Handling: The word “query”, when spoken by the doctor, should be annotated as such and not as
+“?”.
+Short Forms: Short forms like “Trop”, “Creat” will not be expanded in the annotations and will be
+transcribed verbatim.
+Transcription Quality Standards
+1. Filler Word Handling
+Fillers are annotated as-is, without any additional tagging. The reference for the spelling of fillers should
+always be in English, irrespective of the language spoken, as per the Sound Representations list below.
+Sound Representations (all represented in English only): hmm, umhm, uhuh, huh, tch, uh, umm
+Note: These sounds should be represented in English even when spoken in a local language.
+===== PAGE 7 =====
+Semantic vs. non-semantic fillers:
+• Words like “hmm”, “umhm”, etc., when they carry semantic meaning (e.g., agreement), should
+still be transcribed as-is.
+• Words like “like”, “you know”, “I mean”, “basically”, “actually” should be transcribed as-is.
+Examples:
+• Spoken: “So, uh, your blood pressure is, umm, like really high, you know.”
+• Transcribed: “So, uh, your blood pressure is, umm, like really high, you know.”
+2. Medical Examination Sounds
+When the doctor instructs the patient to open their mouth or make sounds during examination,
+annotate in the primary language spoken:
+Language Sounds
+English “aa”, “ee”
+Hindi “आ”, “ई”
+Tamil “ ”, “ ”
+ஆ ஈ
+Telugu “ ”, “ ”
+ఆ ఈ
+Marathi “आ”, “ई”
+Bengali “আ”, “ঈ”
+Gujarati “ ”, “ ”
+આ ઈ
+Malayalam “ആ”, “ഈ”
+Examples:
+• Spoken “Open your mouth and say aaa” → Transcribed “Open your mouth and say aa”
+• “qui” sound is used to represent tinnitus or ringing in the ear when spoken in English and गईंु →
+Hindi
+• Doctor says “मँहु खोलए और आ कहए” → “मँहु खोलए और आ कहए”
+• Doctor says “ ” → “ ”
+வாய்திறந்துஆெசால்லுங்க வாய்திறந்துஆெசால்லுங்க
+• When the doctor says “Open your mouth, say aaaah — aaaaaaaaaaaa”, use “aa” for English and
+“आ” for Hindi.
+• When the doctor says “ohhhh” → use “oh”.
+3. Repetition Handling
+Transcribe repetitions as-is to preserve natural speech patterns. Incomplete or half-pronounced
+repetitions will be kept verbatim in primary spoken language, example - doc Doctor → English, पे पे
+patient → Hindi.
+Examples:
+Language | Sounds
+English | “aa”, “ee”
+Hindi | “आ”, “ई”
+Tamil | “ ”, “ ”
+ஆ ஈ
+Telugu | “ ”, “ ”
+ఆ ఈ
+Marathi | “आ”, “ई”
+Bengali | “আ”, “ঈ”
+Gujarati | “ ”, “ ”
+આ ઈ
+Malayalam | “ആ”, “ഈ”
+===== PAGE 8 =====
+• “Doctor, doctor, I have pain in my chest”
+• “My head, my head is aching badly”
+4. Punctuation Standards
+Question marks (?), commas (,) and full stops (.) are all to be explicitly marked wherever applicable in the
+transcription.
+• Mark a question mark (?) explicitly whenever a question is being asked in the conversation.
+• Full stops should be carefully transcribed at the end of sentences in Latin, irrespective of spoken
+language.
+• Commas should be used for natural pauses or to separate items, based on the annotator’s
+discretion and grammar rules.
+• In mixed-language utterances, punctuation does not need to follow the language of the last
+spoken word.
+5. Capitalization Standards
+Non-medical concepts will not be capitalized too actively. Follow medical-document capitalization
+conventions where relevant if they don’t fall under the curly-braces annotations.
+• Diagnoses, Examination findings, Drug names, Test names should have initial capital letters.
+• Anatomical body parts, laterality, and symptoms should not be capitalized.
+6. Pronunciation Corrections
+For obvious mispronunciations, google the medical terms when in doubt. Retain the mispronounced
+word as is. Refer to online drug brand names to correct and confirm mispronounced drug names.
+Retain dialect and regional variations:
+• Regional pronunciations of common words should be kept as-is.
+• Local variations of medical terms should be preserved.
+• Cultural expressions and colloquialisms should be maintained.
+• But an English word will be written only in English in mixed language (Doctor साहब, Sugarची,
+check करो).
+Examples of dialect handling:
+• “डॉक्टर साब” — Doctor साहब
+• डाक्टर साब — Doctor साब (retain exact spoken dialect form)
+• “शगु रची गोळी द्या” → “Sugarची गोळी द्या”
+• “बीपीच ंकाही चेकच केल ंनाही” → “[B P]{BP}च ंकाही checkच केल ंनाही”
+7. Drug Name Verification
+Verify drug spellings through reliable medical sources. Use Google or any standard medical database like
+1 mg, Apollo, Netmed for the correct spelling of drugs.
+Process:
+===== PAGE 9 =====
+1. Listen carefully to the pronunciation.
+2. Search medical databases or Google for the correct spelling.
+3. Use standard capitalization (e.g., “Tab Montair LC”, not “tab montair lc”).
+Content Sensitivity Guidelines
+Tag content related to psychiatric history or harassment while maintaining the full transcription.
+Sound Representations
+All sounds should be represented in English only: hmm, umhm, uhuh, huh, tch, uh — even when spoken
+in a local language.
+Symbol Representations
+When depicting symbols +, +++, 3+, etc.:
+• On examination, scattered [Rhonchi plus]{Rhonchi +}
+• [Urine Protein three plus]{Urine Protein 3+}
+• [Ketones plus plus plus]{Ketones +++}
+A space follows a WORD — {Rhonchi +}, {Cardiomegaly +}. No space follows a DIGIT — {Urine Protein
+3+}, {Ketones +++}, {4+/5}, {37+6 weeks}
+Punctuation in Dictation
+When the doctor says “Full Stop” or “Period” at the end of a sentence, keep it as-is, verbatim. The same
+applies to “comma”:
+• This young girl has a history of Left Knee Injury, after fall two years ago full stop.
+• Do Urine routine comma [L F T]{LFT} comma [C B C]{CBC} comma [K F T]{KFT}.
+Medical Classifications
+Grade, Stage, and Class will be in numerals always:
+• [N Y H A]{NYHA} [Class three]{Class 3}
+• Mild Hepatomegaly with [Grade one]{Grade 1} Fatty Liver
+• [Stage two A]{Stage 2A} Breast Cancer
+Medical History Notation
+Enter [Para one]{Para 1}, [Living one]{Living 1}, [Abortion one]{Abortion 1} (not as P1L1A1).
+Measurements and Dimensions
+• One Fibroid in the fundal region is [six into five]{6 X 5} [centimeters]{cm}
+• Increase dose of Syndopa to [one and half, one, one and half, one]{1.5-1-1.5-1}
+• Tab Naltrexone [fifty]{50} [m g]{mg} [one zero zero]{1-0-0}
+===== PAGE 10 =====
+Range Notation
+My Blood pressure is between [one twenty to one thirty by seventy five to eighty]{120-130/75-80} in this
+range.
+Currency
+• [hundred]{100} rupees
+• [दस हजार]{10000} रुपये
+Specialty-Specific Annotation Guidelines
+Oncology Annotations
+Molecular Markers
+HER2/neu Marker: Always represent as “HER2/neu” (with forward slash, not hyphen).
+• Doctor says “Her two neu positive” → Transcribed: HER2/neu positive.
+BRCA Genes:
+• Spoken: “Braca one and two” → [BRCA one]{BRCA 1} and [BRCA two]{BRCA 2}.
+PDL1 Marker:
+• Spoken: “P D L one” → Transcribed: [P D L one]{PDL1}.
+VEGF Inhibitors:
+• Spoken: “anti vegf” → Transcribed: [Anti V E G F]{Anti VEGF}.
+• Always capitalize VEGF.
+Cancer Staging Notation
+Tumor staging follows the TNM classification system with specific formatting requirements.
+Format Rules:
+• Clinical staging: use lowercase ‘c’ prefix (cT, cN, cM).
+• Pathological staging: use lowercase ‘p’ prefix (pT, pN, pM).
+• Categories: uppercase T, N, M.
+• Unknown/unevaluated: use uppercase ‘X’.
+• No spaces between components in curly brackets.
+Examples:
+• Clinical stage: [C T three N two M zero]{cT3N2M0}
+• Pathological stage: [P T two N one M zero]{pT2N1M0}
+• With unknown factors: [P T one B N X M X]{pT1bNXMX}
+===== PAGE 11 =====
+Ophthalmology Annotations
+Visual Acuity Measurements
+Visual acuity follows Snellen notation format.
+Standard Format:
+• Use a forward slash between numbers.
+• Maintain as spoken in square brackets, standardize in curly brackets.
+Examples:
+• [six by six]{6/6} — normal vision
+• [six thirty six]{6/36} — reduced vision
+• [six nine]{6/9}
+Complete Context Examples:
+• “Unaided vision is [six thirty six]{6/36} Partial in the Right eye, [six thirty six]{6/36} in the Left
+eye.”
+• “With pinhole, he improves to [six by six]{6/6}.”
+Refractive Error Notation
+Sphere Power:
+• Format: [spoken format]{numerical value D}
+• Always include sign (+ or −) and “D” for diopter.
+• Use two decimal places in curly brackets.
+Examples: Minus should be used in its relevant scenarios, like in Ophthalmology. The unicode to be used
+is U+2212. Not Hyphen.
+• [minus two diopter]{−2.00 D}
+• [plus one point five diopter]{+1.50 D}
+Cylinder Power:
+• Same format as sphere power.
+• Always accompanied by axis measurement.
+Examples: Minus should be used in its relevant scenarios, like in Ophthalmology. The unicode to be used
+is U+2212. Not Hyphen.
+• [minus half diopter]{−0.50 D}
+• [minus point two five diopter]{−0.25 D}
+Axis:
+• Format: [spoken format]{numerical value°}
+• Always use degree symbol (°).
+• Range: 0° to 180°.
+===== PAGE 12 =====
+Examples:
+• [one sixty degrees]{160°}
+• [twenty degrees]{20°}
+Complete Prescription Examples:
+• “Examination findings are [minus two diopter]{−2.00 D} Spherical, [minus half diopter]{−0.50 D}
+Cylinder at [one sixty degrees]{160°} Right eye.”
+• “[minus one point five]{−1.50 D} with [minus point two five]{−0.25 D} at [twenty degrees]{20°}
+in the Left eye.”
+Obstetrics and Gynecology (OBGY) Annotations
+Obstetric History Notation
+GPAL System (Gravida, Para, Living, Abortion): When transcribing obstetric history, use the expanded
+format with proper annotation.
+Correct Format:
+• [G three P two L one A zero]{G3 P2 L1 A0}
+• Alternatively: [Gravida three]{Gravida 3} [Para two]{Para 2} [Living one]{Living 1} [Abortion
+zero]{Abortion 0}
+Important: Do NOT use abbreviated format like P1L1A1 without the bracket notation.
+Examples:
+• [Para one]{Para 1}, [Living one]{Living 1}, [Abortion one]{Abortion 1}
+• [G one]{G1} [F T N D F C H]{FTND FCH} two years live and well.
+Gestational Age
+Weeks Plus Days Format: Use plus (+) notation to indicate weeks and additional days.
+Examples:
+• [thirty seven plus six weeks]{37+6 weeks}
+• [fifteen plus three weeks]{15+3 weeks}
+Complete Context Example:
+“और अभी तम्ु हारे हो गए ये आज, uh, fifteen plus सात <is>. [thirty seven plus six weeks]{37+6 weeks} हो
+गए। है ना?”
+Ultrasound Dating
+USG by EDD Format — Key Points:
+• Always use DD/MM/YYYY format in curly brackets.
+• Maintain acronym spacing in square brackets.
+Example: [U S G]{USG} by [E D D]{EDD} [twenty fifth January two thousand twenty six]{25/01/2026}
+===== PAGE 13 =====
+Uterine Size:
+• Transcribe range as spoken.
+• Use a hyphen for the range in curly brackets.
+Example: “Uterus [twenty two to twenty six weeks]{22-26 weeks}”
+Measurements and Dimensions
+Multi-dimensional Measurements: Use ‘X’ (multiplication symbol with spaces) to separate dimensions.
+Format: [spoken format]{numerical X numerical X numerical} [unit]{unit}
+Examples:
+• Fibroid: “One Fibroid in the fundal region is [six into five]{6 X 5} [centimeters]{cm}”
+• Multiple dimensions: “Intrauterine Fibroid measuring [three into two into one point five]{3 X 2 X
+1.5} [centimetre]{cm}”
+• Cyst: “Left Ovarian Cyst measuring [three point two centimeter into one point five
+centimeter]{3.2 cm X 1.5 cm}”
+Key Principles:
+• Always use capital ‘X’ with spaces (not ‘x’ or ‘*’).
+• Maintain dimension order as spoken.
+Menstrual History
+Cycle Length: When describing menstrual cycle patterns, transcribe verbatim without bracket notation.
+Example: “Menstrual cycle length of twenty five to thirty days” (verbatim only, no additional annotation
+needed).
+Common OBGY Acronyms
+Apply the standard Value Annotation System to these acronyms:
+Annotation Meaning
+[F T N D]{FTND} Full Term Normal Delivery
+[F C H]{FCH} Fetal Cardiac Heart / Fetal Heart (context-dependent)
+[E D D]{EDD} Expected Date of Delivery
+[U S G]{USG} Ultrasonography
+[L S C S]{LSCS} Lower Segment Caesarean Section
+[D N C]{D&C} Dilation and Curettage
+Complete Clinical Example:
+Annotation | Meaning
+[F T N D]{FTND} | Full Term Normal Delivery
+[F C H]{FCH} | Fetal Cardiac Heart / Fetal Heart (context-dependent)
+[E D D]{EDD} | Expected Date of Delivery
+[U S G]{USG} | Ultrasonography
+[L S C S]{LSCS} | Lower Segment Caesarean Section
+[D N C]{D&C} | Dilation and Curettage
+===== PAGE 14 =====
+“[G one]{G1} [F T N D F C H]{FTND FCH} two years live and well. [U S G]{USG} by [E D D]{EDD} [twenty
+fifth January two thousand twenty six]{25/01/2026}. Uterus [twenty two to twenty six weeks]{22-26
+weeks}.”
+Reference Examples
+• आप का temperature [एक सो दो degree point two]{102°.2} celsius है
+• आप का [B P]{BP} [one twenty by eighty]{120/80} [m m h g]{mmHg} है
+• आपका वजन [सौ]{100} [kilogram]{kg} है
+• आपके [H B A one C]{HbA1c} की value [seven point five]{7.5} [percent]{%} है
+• Your FeNO is [thirty]{30} [percent]{%}
+• आप Dolo [six fifty]{650} दन में दो बार ले लीिजए [ढाई]{2.5} [m l]{ml}
+• You take Tab [Montair L C]{Montair LC} दन में दो बार आपका
+• [H D L]{HDL} value [forty five]{45} [milligram per deciliter]{mg/dl} है
+• आपका [H D L]{HDL} value [forty five]{45} [m g per d l]{mg/dl} है
+• [Interleukin one]{Interleukin 1}
+• [D M T two]{DMT2} high है
+• [Vitamin B twelve]{Vitamin B12} is [forty five]{45}
+• Pulse is [eighty two]{82} [per min]{/min}.
+• Take Tab Pan D [forty]{40} [m g]{mg} one tab in morning empty stomach for five days.
+• Absolute Basophil [ten]{10} [cells per cubic millimeter]{cells/cu mm}
+• Vaults are closed with [Vicryl number one]{Vicryl 1}, skin is closed with [Monocryl three
+zero]{Monocryl 3-0}
+Doctor spells out drug name:
+• [U D A P A]{Udapa}, [O N E T R A L A]{Onetrala} [G L I Z I D X R]{Glizid XR}
+CONFIDENTIAL — Proprietary. Do not copy or distribute.

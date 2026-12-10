@@ -1,0 +1,18 @@
+{"rule_id": "AFFIRMATION_NOT_FILLER", "lang": "te", "before": "ah రేపు చేసేస్తా", "after": "ఆ రేపు చేసేస్తా", "row": 301}
+{"rule_id": "AFFIRMATION_NOT_FILLER", "lang": "te", "before": "చెప్తాను మీకు huh. Okay", "after": "చెప్తాను మీకు ఆ. Okay", "row": 374}
+{"rule_id": "AFFIRMATION_NOT_FILLER", "lang": "te", "before": "ah, కానీ", "after": "ఆ, కానీ", "row": 352}
+{"rule_id": "ENGLISH_WORD_LATIN_SCRIPT", "lang": "gu", "before": "એ સાત નંબરની નસનો problem", "after": "એ સાત numberની નસનો problem", "row": 16}
+{"rule_id": "ENGLISH_WORD_LATIN_SCRIPT", "lang": "te", "before": "cartilage కోసం sacchetsవి ఇస్తాను,", "after": "cartilage కోసం sachetsవి ఇస్తాను,", "row": 255}
+{"rule_id": "FILLER_AH_EH", "lang": "te", "before": "అయింది. ah అదే okay", "after": "అయింది. uh అదే okay", "row": 412}
+{"rule_id": "FILLER_AH_EH", "lang": "te", "before": "Ah అట్లా ఉంది", "after": "uh అట్లా ఉంది", "row": 281}
+{"rule_id": "FILLER_AH_EH", "lang": "te", "before": "కదా? ah అవును.", "after": "కదా? uh అవును.", "row": 287}
+{"rule_id": "FILLER_ALLOWED_SET", "lang": "te", "before": "నిద్రకి. ah. Melocure", "after": "నిద్రకి. hmm. Melocure", "row": 334}
+{"rule_id": "SUFFIX_JOIN_BRACKET", "lang": "gu", "before": "છે એ [L five]{L5} વાળો area છે", "after": "છે એ [L five]{L5}વાળો area છે", "row": 72}
+{"rule_id": "SUFFIX_JOIN_BRACKET", "lang": "gu", "before": "છે. [L five]{L5} વાળો area હોય", "after": "છે. [L five]{L5}વાળો area હોય", "row": 72}
+{"rule_id": "SUFFIX_JOIN_BRACKET", "lang": "gu", "before": "એટલે એમાં [T B]{TB} ના જંતુ પહેલા", "after": "એટલે એમાં [T B]{TB}ના જંતુ પહેલા", "row": 19}
+{"rule_id": "SUFFIX_JOIN_ENGLISH", "lang": "gu", "before": "? આ season માં. Okay", "after": "? આ seasonમાં. Okay", "row": 69}
+{"rule_id": "SUFFIX_JOIN_ENGLISH", "lang": "gu", "before": "એક પડદાના doctor ને બતાવી દઈએ", "after": "એક પડદાના doctorને બતાવી દઈએ", "row": 66}
+{"rule_id": "SUFFIX_JOIN_ENGLISH", "lang": "gu", "before": "મતલબ આ season માં અત્યાર?", "after": "મતલબ આ seasonમાં અત્યાર?", "row": 69}
+{"rule_id": "SUFFIX_JOIN_NATIVE", "lang": "gu", "before": ". ત્રીસ દિવસ ની. ત્રીસ", "after": ". ત્રીસ દિવસની. ત્રીસ", "row": 160}
+{"rule_id": "SUFFIX_JOIN_NATIVE", "lang": "gu", "before": "કોઈ દસ દિવસ ની. હવે", "after": "કોઈ દસ દિવસની. હવે", "row": 160}
+{"rule_id": "SUFFIX_JOIN_NATIVE", "lang": "gu", "before": "કોઈને પાંચ દિવસ ની જરૂર હોય", "after": "કોઈને પાંચ દિવસની જરૂર હોય", "row": 160}

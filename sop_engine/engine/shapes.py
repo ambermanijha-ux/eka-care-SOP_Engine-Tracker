@@ -19,7 +19,7 @@ from engine.tokens import FILLERS, spoken
 # ---------------------------------------------------------------- rule families
 CASE_ONLY = {"CAPS_MEDICAL", "CAPS_MONTH", "LOWER_NON_MEDICAL", "DATE_SPOKEN_CASE"}
 JOIN = {"SUFFIX_JOIN_ENGLISH", "SUFFIX_JOIN_BRACKET", "SUFFIX_JOIN_NATIVE", "TELUGU_U_SUFFIX"}
-SPLIT = {"SPLIT_EXCEPTIONS"}
+SPLIT = {"SPLIT_EXCEPTIONS", "BRACKET_PAIR_SPACING"}  # space insertion only
 PUNCT_ONLY = {"FILLER_PUNCT", "QUESTION_MARK", "COMMA_LIST", "SENTENCE_BOUNDARY"}
 SCRIPT = {"ENGLISH_WORD_LATIN_SCRIPT", "ENGLISH_MEDICAL_TERMS", "PROPER_NOUN_ENGLISH"}
 # bracket / number formats: the spoken words must survive unchanged (case may change)

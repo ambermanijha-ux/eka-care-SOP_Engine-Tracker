@@ -1,0 +1,116 @@
+{
+ "Gujarati": {
+  "wer": 0.08928571428571429,
+  "text_rule & gt_ok=yes": {
+   "hunks": 59,
+   "wer_if_fixed": 0.06514084507042253,
+   "share": 0.2704225352112676
+  },
+  "text_rule (any gt_ok)": {
+   "hunks": 71,
+   "wer_if_fixed": 0.05835010060362173,
+   "share": 0.3464788732394366
+  },
+  "text_lm & gt_ok=yes": {
+   "hunks": 23,
+   "wer_if_fixed": 0.07821931589537223,
+   "share": 0.12394366197183099
+  },
+  "text_rule+text_lm, gt_ok=yes": {
+   "hunks": 82,
+   "wer_if_fixed": 0.05407444668008048,
+   "share": 0.39436619718309857
+  },
+  "audio": {
+   "hunks": 83,
+   "wer_if_fixed": 0.04678068410462777,
+   "share": 0.476056338028169
+  },
+  "gt_ok=no (GT contradicts SOP/RT)": {
+   "hunks": 22,
+   "wer_if_fixed": 0.07268611670020121,
+   "share": 0.18591549295774648
+  },
+  "n/a (corrupt GT row)": {
+   "hunks": 0,
+   "wer_if_fixed": 0.08928571428571429,
+   "share": 0.0
+  }
+ },
+ "Telugu": {
+  "wer": 0.14185063410051668,
+  "text_rule & gt_ok=yes": {
+   "hunks": 17,
+   "wer_if_fixed": 0.13621418506341004,
+   "share": 0.039735099337748346
+  },
+  "text_rule (any gt_ok)": {
+   "hunks": 23,
+   "wer_if_fixed": 0.13433536871770785,
+   "share": 0.052980132450331126
+  },
+  "text_lm & gt_ok=yes": {
+   "hunks": 41,
+   "wer_if_fixed": 0.12588069516204792,
+   "share": 0.11258278145695365
+  },
+  "text_rule+text_lm, gt_ok=yes": {
+   "hunks": 58,
+   "wer_if_fixed": 0.12024424612494129,
+   "share": 0.152317880794702
+  },
+  "audio": {
+   "hunks": 232,
+   "wer_if_fixed": 0.04861437294504462,
+   "share": 0.6572847682119205
+  },
+  "gt_ok=no (GT contradicts SOP/RT)": {
+   "hunks": 48,
+   "wer_if_fixed": 0.0927665570690465,
+   "share": 0.34602649006622516
+  },
+  "n/a (corrupt GT row)": {
+   "hunks": 5,
+   "wer_if_fixed": 0.12329732268670737,
+   "share": 0.13079470198675497
+  }
+ },
+ "ALL": {
+  "wer": 0.11646830216176828,
+  "text_rule & gt_ok=yes": {
+   "hunks": 76,
+   "wer_if_fixed": 0.1018945834345397,
+   "share": 0.1251303441084463
+  },
+  "text_rule (any gt_ok)": {
+   "hunks": 94,
+   "wer_if_fixed": 0.09764391547243138,
+   "share": 0.1616266944734098
+  },
+  "text_lm & gt_ok=yes": {
+   "hunks": 64,
+   "wer_if_fixed": 0.10286616468302162,
+   "share": 0.11678832116788321
+  },
+  "text_rule+text_lm, gt_ok=yes": {
+   "hunks": 140,
+   "wer_if_fixed": 0.08829244595579305,
+   "share": 0.24191866527632952
+  },
+  "audio": {
+   "hunks": 315,
+   "wer_if_fixed": 0.047728928831673546,
+   "share": 0.5901981230448383
+  },
+  "gt_ok=no (GT contradicts SOP/RT)": {
+   "hunks": 70,
+   "wer_if_fixed": 0.08307019674520282,
+   "share": 0.2867570385818561
+  },
+  "n/a (corrupt GT row)": {
+   "hunks": 5,
+   "wer_if_fixed": 0.10687393733300947,
+   "share": 0.08237747653806048
+  }
+ }
+}

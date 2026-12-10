@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pulse SOP live tracker – reference review panel</title>
+<!-- Reference implementation for the platform team: the same look and accept/reject behaviour as
+     preview_docs/Pulse QC Review (offline).html, but fed live by this service's API (docs/API.md).
+     Plain HTML + JS, no build step, no external requests. Copy the logic, not necessarily the markup. -->
+<style>
+:root{color-scheme:light;--bg:#fff;--ink:#111827;--mut:#6b7280;--zone:#f7f8fa;--line:#e5e7eb;--cob:#1d4ed8;--maj:#c00000;--min:#b45309;--chk:#1d4ed8;--ok:#0f7a3d;--okbg:#ecf8f0}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--zone);color:var(--ink);font:14px/1.45 Inter,"Noto Sans Gujarati","Noto Sans Telugu",system-ui,sans-serif}
+button,select,input,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--cob);outline-offset:2px}
+.strip{background:#fff;border-bottom:1px solid var(--line);padding:12px max(3vw,14px);display:flex;flex-wrap:wrap;gap:8px 28px;align-items:flex-end;justify-content:space-between}
+.strip h1{margin:0;font-size:19px;font-weight:600}.strip p{margin:2px 0 0;color:var(--mut);font-size:12.5px;max-width:80ch}
+.lbl{font-size:12px;color:var(--mut)}
+main{padding:12px max(3vw,14px) 40px;max-width:1240px;margin:0 auto;display:grid;gap:12px}
+.card,.slip{border:1px solid var(--line);border-radius:8px;background:#fff;overflow:hidden}
+.card{padding:10px 12px;display:grid;gap:8px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+select,input[type=text],input[type=password]{border:1px solid var(--line);background:#fff;border-radius:8px;padding:6px 8px;min-height:34px;font-size:14px}
+textarea{width:100%;min-height:96px;border:1px solid var(--line);border-radius:8px;padding:10px;font-size:15px;line-height:1.5;background:#fff}
+textarea.ed{border-color:var(--cob)}
+.btn{border:1px solid var(--line);background:#fff;border-radius:7px;padding:6px 11px;min-height:34px;cursor:pointer;font-weight:500;font-size:13px}
+.btn.pri{background:var(--cob);border-color:var(--cob);color:#fff}.btn.good{color:var(--ok)}.btn.bad{color:var(--maj)}
+.btn:disabled{opacity:.45;cursor:default}
+.sp{flex:1}
+.sh{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;padding:6px 12px;border-bottom:1px solid var(--line);font-size:12.5px;color:var(--mut)}
+.sh b{color:var(--ink)}
+.tag{border-radius:4px;padding:1px 7px;font-size:12px;font-weight:600;border:1px solid currentColor;white-space:nowrap}
+.M{color:var(--maj)}.m{color:var(--min)}.C{color:var(--chk)}.K{color:var(--mut)}.OK{color:var(--ok)}
+.run{display:inline-flex;gap:6px;align-items:center;color:var(--cob)}
+.run i{width:10px;height:10px;border-radius:50%;border:2px solid currentColor;border-right-color:transparent;animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.run i{animation:none}}
+.body{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
+.col{padding:9px 12px}.col+.col{border-left:1px solid var(--line)}
+.cap{font-size:12px;color:var(--mut);margin:0 0 4px;display:flex;justify-content:space-between;gap:8px}
+.tx{white-space:pre-wrap;overflow-wrap:anywhere;font-size:14.5px;line-height:1.6}
+.tx mark{background:none;color:inherit;font-weight:600;text-decoration:underline 2px;text-underline-offset:3px}
+.tx mark.M{color:var(--maj)}.tx mark.m{color:var(--min)}.tx mark.C{color:var(--chk)}
+.tx ins{background:#fde68a;color:#111;text-decoration:none;font-weight:700;border-radius:3px;padding:0 3px;box-shadow:inset 0 -2px 0 #0f7a3d}
+.tx ins.sp{padding:0 4px}
+.tx del{background:#fde2e2;color:#c00000;text-decoration:line-through 2px;border-radius:3px;padding:0 2px}
+.grp{font-size:12px;font-weight:600;color:var(--mut);margin:10px 0 2px;text-transform:uppercase;letter-spacing:.03em}
+.iss{list-style:none;margin:4px 0 0;padding:0;display:grid;gap:4px}
+.iss li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 10px;align-items:start;padding:5px 8px;border:1px solid var(--line);border-radius:6px;font-size:13px}
+.iss li.a{background:var(--okbg);border-color:transparent}.iss li.r{opacity:.55}
+.iss .k{font-weight:600}.iss .src{font-size:11px;color:var(--mut)}
+.iss .fx{grid-column:2;font-size:12.5px;color:var(--mut)}.iss .fx code{color:var(--ink);background:var(--zone);padding:0 4px;border-radius:3px}
+.dec{display:flex;gap:4px;grid-row:span 2}
+.dec button{min-width:34px;min-height:30px;border:1px solid var(--line);background:#fff;border-radius:7px;cursor:pointer;font-weight:600}
+.dec button.on.ac{background:var(--ok);color:#fff;border-color:var(--ok)}.dec button.on.rj{background:var(--maj);color:#fff;border-color:var(--maj)}
+.acts{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.chg{font-size:12px;color:var(--mut);margin:0 0 4px}.chg b{color:#111;background:#fde68a;padding:0 4px;border-radius:3px}
+.warn{font-size:12.5px;color:var(--min);margin:6px 0 0}
+.done{background:var(--okbg);border-radius:8px;padding:8px 10px;font-size:13px}
+pre{background:var(--zone);border-radius:6px;padding:8px;overflow:auto;font-size:12px;max-height:360px}
+.empty{padding:28px 10px;text-align:center;color:var(--mut)}
+.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 16px;border-radius:8px;z-index:30}
+.toast[hidden]{display:none}
+@media(max-width:760px){.body{grid-template-columns:minmax(0,1fr)}.col+.col{border-left:0;border-top:1px solid var(--line)}}
+</style>
+</head>
+<body>
+<header class="strip">
+  <div>
+    <h1>Pulse SOP live tracker · reference review panel</h1>
+    <p>What the annotator sees after pressing Submit: the SOP engine's fixes, suggestions and listen-flags on their transcript. Accept or reject each one, then confirm. This page is the reference for the platform UI.</p>
+  </div>
+  <div class="lbl" id="svc">connecting…</div>
+</header>
+<main>
+  <section class="card" aria-label="Simulated platform submit">
+    <div class="row">
+      <input type="text" id="chunk" placeholder="Chunk ID" value="CH-DEMO-0001" aria-label="Chunk ID">
+      <select id="lang" aria-label="Language"><option value="auto">Language: auto</option><option value="gu">Gujarati</option><option value="te">Telugu</option></select>
+      <input type="text" id="who" placeholder="Annotator" value="demo-annotator" aria-label="Annotator">
+      <select id="sample" aria-label="Sample"><option value="">Load a sample…</option><option value="gu">Gujarati sample</option><option value="te">Telugu sample</option></select>
+      <span class="sp"></span>
+      <input type="password" id="key" placeholder="API key" aria-label="API key" hidden>
+    </div>
+    <textarea id="text" aria-label="Transcript" placeholder="Type or paste the annotator's transcript"></textarea>
+    <div class="row">
+      <button class="btn" id="draftB" title="POST /v1/prefetch – what the platform calls on 'Draft saved'">Save draft (pre-check)</button>
+      <button class="btn pri" id="submitB" title="POST /v1/check – what the platform calls on Submit">Submit → check</button>
+      <span class="lbl" id="note"></span>
+    </div>
+  </section>
+  <section id="out"><p class="empty">Submit a transcript to see the review.</p></section>
+</main>
+<div class="toast" id="toast" hidden></div>
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const SEV={M:'Major',m:'Minor',C:'Check'};
+const KIND={fix:'Fixes (in the corrected version)',suggestion:'Suggestions',listen:'Listen to the audio',flag:'Verify'};
+const KORDER=['fix','suggestion','listen','flag'];
+const SAMPLES={
+  gu:'uh patient નો report normal છે . પછી sugar check કરાવ્યું, huh બસ. એ દિવસ થી દુખાવો છે  ને Rameshભાઈ એ  medicine લીધી.',
+  te:'ah doctor గారు చెప్పారు . report లో sugar ఎక్కువ ఉంది. hour కు ఒక సారి uh tablet వేసుకోవాలి'
+};
+const toast=m=>{const t=$('toast');t.textContent=m;t.hidden=false;clearTimeout(toast.h);toast.h=setTimeout(()=>t.hidden=true,3000)};
+
+// Issue positions are Unicode code points (Python string indices). Slice with code points, not UTF-16 units.
+const cps=s=>Array.from(s);
+const sub=(arr,a,b)=>arr.slice(a,b).join('');
+
+let key=localStorage.getItem('sopTrackerKey')||'';
+async function api(path,opt={}){
+  const h={'Content-Type':'application/json'};if(key)h['Authorization']='Bearer '+key;
+  const r=await fetch(path,{...opt,headers:h});
+  if(r.status===401){$('key').hidden=false;$('key').focus();throw new Error('API key required – type it in the key box')}
+  if(!r.ok)throw new Error(r.status+' '+(await r.text()).slice(0,200));
+  return r.json();
+}
+$('key').value=key;$('key').onchange=e=>{key=e.target.value.trim();localStorage.setItem('sopTrackerKey',key)};
+$('sample').onchange=e=>{if(e.target.value){$('text').value=SAMPLES[e.target.value];$('lang').value=e.target.value}e.target.value=''};
+
+api('/v1/info').then(i=>{$('svc').textContent=`engine ${i.engine_version} · LLM ${i.llm_enabled?'on':'off'} · ${i.languages.join(' + ')}`;if(i.auth_required&&!key)$('key').hidden=false}).catch(e=>$('svc').textContent='service unreachable: '+e.message);
+
+// ---------------- state of the current review
+let C=null;            // the check (API response)
+let dec={};            // issue id -> 'a' | 'r'
+let edit=null;         // hand-edited final text, or null
+let editing=false, submitted=null, pollT=null;
+
+function finalText(){
+  if(edit!=null)return edit;
+  // same rule as the server (service/adapter.py apply_decisions): right to left, skip overlaps
+  const t=cps(C.original_text);
+  const acc=C.issues.filter(x=>x.replacement!=null&&x.start!=null&&dec[x.id]==='a').sort((p,q)=>q.start-p.start||q.end-p.end);
+  let out=t,lo=Infinity;
+  for(const x of acc){if((x.end>lo&&x.start!==x.end)||x.start>lo)continue;out=[...out.slice(0,x.start),...cps(x.replacement),...out.slice(x.end)];lo=x.start}
+  return out.join('');
+}
+function markOrig(){
+  const t=cps(C.original_text),sv=new Array(t.length).fill(null),rank={M:0,m:1,C:2};
+  C.issues.forEach(x=>{if(x.highlight_start==null)return;const a=x.highlight_start,b=Math.max(x.highlight_end,a+1);for(let k=Math.max(0,a);k<Math.min(t.length,b);k++)if(sv[k]==null||rank[x.sv]<rank[sv[k]])sv[k]=x.sv});
+  let h='',k=0;while(k<t.length){let j=k;while(j<t.length&&sv[j]===sv[k])j++;const seg=esc(sub(t,k,j));h+=sv[k]?`<mark class="${sv[k]}">${seg}</mark>`:seg;k=j}
+  return h;
+}
+function diff(a,b){ // word-level diff for display
+  const A=a.match(/\s+|[^\s]+/g)||[],B=b.match(/\s+|[^\s]+/g)||[],n=A.length,m=B.length;
+  if(n*m>250000){ // very long text: show one changed region (common prefix/suffix) instead of a full diff
+    let p=0;while(p<a.length&&p<b.length&&a[p]===b[p])p++;let s=0;while(s<a.length-p&&s<b.length-p&&a[a.length-1-s]===b[b.length-1-s])s++;
+    const gone=a.slice(p,a.length-s),mid=b.slice(p,b.length-s);
+    return esc(b.slice(0,p))+(gone?`<del>${esc(gone)}</del>`:'')+(mid?`<ins>${esc(mid)}</ins>`:'')+esc(b.slice(b.length-s));
+  }
+  const L=Array.from({length:n+1},()=>new Uint16Array(m+1));
+  for(let i=n-1;i>=0;i--)for(let j=m-1;j>=0;j--)L[i][j]=A[i]===B[j]?L[i+1][j+1]+1:Math.max(L[i+1][j],L[i][j+1]);
+  let h='',i=0,j=0,dl='',ad='';
+  const flush=()=>{if(dl.trim())h+=`<del>${esc(dl)}</del>`;if(ad)h+=ad.trim()?`<ins>${esc(ad)}</ins>`:'<ins class="sp" title="space added">␣</ins>';dl='';ad=''};
+  while(i<n||j<m){if(i<n&&j<m&&A[i]===B[j]){flush();h+=esc(A[i]);i++;j++}else if(j<m&&(i>=n||L[i][j+1]>=L[i+1][j])){ad+=B[j];j++}else{dl+=A[i];i++}}
+  flush();return h;
+}
+function fixLine(x){
+  const show=s=>s===''?'(nothing)':s.replace(/ /g,'␣');
+  if(x.replacement==null)return x.kind==='flag'?'Check it, then edit by hand if needed':'No automatic fix – listen and edit by hand if needed';
+  const b=x.before_text!=null?x.before_text:x.original,a=x.after_text!=null?x.after_text:x.replacement;
+  return `<code>${esc(show(b))}</code> → <code>${esc(show(a))}</code>`+(x.kind==='listen'?' · only if that is what you hear':'');
+}
+function render(){
+  if(!C){$('out').innerHTML='<p class="empty">Submit a transcript to see the review.</p>';return}
+  const pending=C.status==='pending';
+  const cnt={M:0,m:0,C:0};C.issues.forEach(x=>cnt[x.sv]++);
+  const tags=Object.entries(cnt).filter(e=>e[1]).map(([k,n])=>`<span class="tag ${k}">${n} ${SEV[k]}</span>`).join(' ')||'<span class="tag OK">No issues</span>';
+  const llm=C.llm||{};
+  const st=pending?'<span class="run"><i></i>AI checks running – code-rule results shown; more may appear</span>'
+     :llm.status==='ok'?'<span class="lbl">Full check (rules + AI)</span>'
+     :llm.status==='disabled'?'<span class="lbl">Rules only (AI off)</span>'
+     :`<span class="lbl" title="${esc((llm.errors||[]).join(' | '))}">Rules ${C.tier==='full'?'+ AI (partial)':'only'} · AI ${esc(llm.status)}</span>`;
+  const groups=KORDER.map(k=>{const L=C.issues.filter(x=>x.kind===k);if(!L.length)return'';
+    return `<p class="grp">${KIND[k]} · ${L.length}</p><ul class="iss">${L.map(x=>{const d=dec[x.id]||'';
+      return `<li class="${d}"><span class="tag ${x.sv}">${SEV[x.sv]}</span><span><span class="k">${esc(x.category)}</span> – ${esc(x.message)} <span class="src">${x.source==='llm'?'· AI':''}</span></span>
+      <span class="dec"><button class="ac ${d==='a'?'on':''}" data-d="a" data-i="${x.id}" aria-pressed="${d==='a'}" title="Accept" ${x.replacement==null?'disabled':''}>✓</button><button class="rj ${d==='r'?'on':''}" data-d="r" data-i="${x.id}" aria-pressed="${d==='r'}" title="Reject / ignore">✕</button></span>
+      <span class="fx">${fixLine(x)}</span></li>`}).join('')}</ul>`}).join('');
+  const nAcc=C.issues.filter(x=>dec[x.id]==='a').length;
+  const right=editing?`<textarea class="ed" id="ta">${esc(finalText())}</textarea><div class="acts"><button class="btn pri" id="saveEd">Save edit</button><button class="btn" id="cancelEd">Cancel</button></div>`
+    :`${edit!=null?'<p class="chg"><b>highlighted</b> = changed by your hand edit</p>':nAcc?`<p class="chg"><b>highlighted</b> = ${nAcc} accepted change(s)</p>`:''}<div class="tx">${diff(C.original_text,finalText())}</div>
+      ${edit!=null?'<p class="warn">Hand-edited: Accept/Reject no longer change this text. “Undo hand edit” goes back.</p>':''}
+      <div class="acts"><button class="btn good" id="accFix" ${C.counts.fix?'':'disabled'}>Accept all fixes</button><button class="btn bad" id="rejAll">Reject all</button><button class="btn" id="edB">Edit text</button>${edit!=null?'<button class="btn bad" id="unEd">Undo hand edit</button>':''}</div>
+      <div class="acts"><button class="btn pri" id="confirmB">Confirm &amp; submit final text</button></div>`;
+  $('out').innerHTML=`<article class="slip"><div class="sh"><b>${esc(C.chunk_id||'')}</b><span>${esc(C.language)}</span><span>verdict: ${esc(C.verdict)}</span>${tags}<span class="sp"></span>${st}</div>
+  <div class="body"><div class="col"><p class="cap"><span>Annotator's transcript</span><span>${C.issues.length} issue(s)</span></p><div class="tx">${markOrig()}</div>${groups}</div>
+  <div class="col"><p class="cap"><span>Final version</span><span>${edit!=null?'hand-edited':''}</span></p>${right}
+  ${submitted?`<div class="done" style="margin-top:10px"><b>Submitted.</b> Final text stored with ${Object.keys(submitted.req.decisions).length} decision(s).<details><summary>Response</summary><pre>${esc(JSON.stringify(submitted.res,null,2))}</pre></details></div>`:''}
+  </div></div><details style="padding:6px 12px"><summary class="lbl">API response (check)</summary><pre>${esc(JSON.stringify(C,null,2))}</pre></details></article>`;
+}
+document.addEventListener('click',async e=>{
+  const b=e.target.closest('button');if(!b||!C&&!['draftB','submitB'].includes(b.id))return;
+  if(b.dataset.i){const i=b.dataset.i;dec[i]=dec[i]===b.dataset.d?undefined:b.dataset.d;if(!dec[i])delete dec[i];render();return}
+  if(b.id==='accFix'){C.issues.forEach(x=>{if(x.kind==='fix')dec[x.id]='a'});render();return}
+  if(b.id==='rejAll'){C.issues.forEach(x=>dec[x.id]='r');render();return}
+  if(b.id==='edB'){editing=true;render();$('ta').focus();return}
+  if(b.id==='cancelEd'){editing=false;render();return}
+  if(b.id==='saveEd'){edit=$('ta').value;editing=false;render();return}
+  if(b.id==='unEd'){edit=null;render();return}
+  if(b.id==='confirmB'){
+    const req={decisions:Object.fromEntries(Object.entries(dec).map(([k,v])=>[k,v==='a'?'accepted':'rejected'])),annotator_id:$('who').value||null};
+    if(edit!=null)req.final_text=edit;
+    try{const res=await api(`/v1/checks/${C.check_id}/decisions`,{method:'POST',body:JSON.stringify(req)});
+      if(edit==null&&res.final_text!==finalText())toast('Note: server final text differs from the preview');
+      submitted={req,res};render();toast('Submitted')}catch(err){toast(err.message)}
+    return}
+});
+$('draftB').onclick=async()=>{
+  const text=$('text').value;if(!text.trim())return toast('Type a transcript first');
+  try{const r=await api('/v1/prefetch',{method:'POST',body:JSON.stringify({text,language:$('lang').value,chunk_id:$('chunk').value||null})});
+    $('note').textContent=r.cached?'Already checked – Submit will be instant':r.queued?'Pre-check started in the background':'Pre-check not needed (AI off or unsupported language)'}catch(err){toast(err.message)}
+};
+$('submitB').onclick=async()=>{
+  const text=$('text').value;if(!text.trim())return toast('Type a transcript first');
+  clearTimeout(pollT);dec={};edit=null;editing=false;submitted=null;$('note').textContent='Checking…';
+  const t0=performance.now();
+  try{C=await api('/v1/check',{method:'POST',body:JSON.stringify({text,language:$('lang').value,chunk_id:$('chunk').value||null,annotator_id:$('who').value||null,round:'demo'})});
+    $('note').textContent=`First answer in ${Math.round(performance.now()-t0)} ms (${C.tier==='full'?'full check':'rules; AI still running'})`;render();
+    if(C.status==='pending')poll(t0)}catch(err){$('note').textContent='';toast(err.message)}
+};
+async function poll(t0){
+  // long-poll: the server answers as soon as the full result is ready (or after wait_ms)
+  try{const id=C.check_id;const r=await api(`/v1/checks/${id}?wait_ms=10000`);if(!C||C.check_id!==id)return;
+    const before=new Set(C.issues.map(x=>x.id));C=r;
+    // decisions on issues that are still there are kept; new issues start pending
+    const now=new Set(C.issues.map(x=>x.id));for(const k of Object.keys(dec))if(!now.has(k))delete dec[k];
+    if(C.status==='pending'){render();pollT=setTimeout(()=>poll(t0),300);return}
+    const added=C.issues.filter(x=>!before.has(x.id)).length;
+    $('note').textContent+=` · full check after ${((performance.now()-t0)/1000).toFixed(1)} s (${added} new issue(s))`;render()}
+  catch(err){toast(err.message);pollT=setTimeout(()=>poll(t0),3000)}
+}
+render();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,822 @@
+{
+ "SPACE_AFTER_PUNCT (x.y → x. y, not numbers/brackets)": {
+  "fires": 5,
+  "good": 3,
+  "bad": 2,
+  "neutral": 0,
+  "rows": 3,
+  "delta_word_errors_all_applied": -3,
+  "precision_vs_gt": 0.6,
+  "examples": {
+   "good": [
+    "GU-109: «ઈ? નઈ પછી નથ થઈ.hmm, સમજાય ગયું» → «. »",
+    "GU-109: « ગયું.[B P]{BP},Diabetes એવું ક» → «, »",
+    "GU-178: «તમારી જોડે?  હા.Diclocause અને » → «. »"
+   ],
+   "bad": [
+    "GU-109: «eady થઈ ગયું તુ.umhm. પછી નથી થ» → «. »",
+    "TE-003: «<is>.Tablet {Calvoli» → «. »"
+   ],
+   "neutral": []
+  },
+  "canonical_gt": {
+   "good": 4,
+   "bad": 1,
+   "neutral": 0,
+   "precision": 0.8
+  }
+ },
+ "SPACE_BEFORE_PUNCT removed (x . → x.)": {
+  "fires": 2,
+  "good": 0,
+  "bad": 2,
+  "neutral": 0,
+  "rows": 2,
+  "delta_word_errors_all_applied": 3,
+  "precision_vs_gt": 0.0,
+  "examples": {
+   "good": [],
+   "bad": [
+    "GU-032: «ણ માય હું બધાને .» → «.»",
+    "GU-142: «ે તયે કરાઈ દેજો .» → «.»"
+   ],
+   "neutral": []
+  },
+  "canonical_gt": {
+   "good": 1,
+   "bad": 1,
+   "neutral": 0,
+   "precision": 0.5
+  }
+ },
+ "NATIVE+LATIN glued → space (બેtime)": {
+  "fires": 2,
+  "good": 1,
+  "bad": 1,
+  "neutral": 0,
+  "rows": 2,
+  "delta_word_errors_all_applied": -1,
+  "precision_vs_gt": 0.5,
+  "examples": {
+   "good": [
+    "GU-123: «ા થાય ને એટલે બેtime જમ્યા પહેલા» → «ે t»"
+   ],
+   "bad": [
+    "TE-011: «లేదని చూస్తున్నాtch. umhm. అది చ» → «ా t»"
+   ],
+   "neutral": []
+  },
+  "canonical_gt": {
+   "good": 1,
+   "bad": 1,
+   "neutral": 0,
+   "precision": 0.5
+  }
+ },
+ "FILLER_LOWERCASE (Umm/Uh/Hmm…)": {
+  "fires": 8,
+  "good": 7,
+  "bad": 1,
+  "neutral": 0,
+  "rows": 6,
+  "delta_word_errors_all_applied": -6,
+  "precision_vs_gt": 0.875,
+  "examples": {
+   "good": [
+    "GU-150: «escription છે. Umhm. The patient i» → «umhm»",
+    "GU-210: «Uh second is risk» → «uh»",
+    "TE-010: «ి, ఉంది. ఉంది. Umm. So, ah, ah, అ» → «umm»",
+    "TE-010: « ఇది లేదు గదా? Umm. దీని వరకు వస్» → «umm»",
+    "TE-016: «Umm మరదే. మీ time » → «umm»",
+    "TE-042: «ve to look at. Hmm. Other things » → «hmm»"
+   ],
+   "bad": [
+    "GU-150: « and headache. Uh, advise [C B C» → «uh»"
+   ],
+   "neutral": []
+  },
+  "canonical_gt": {
+   "good": 8,
+   "bad": 0,
+   "neutral": 0,
+   "precision": 1.0
+  }
+ },
+ "AH/EH → uh (Gujarati)": {
+  "fires": 9,
+  "good": 8,
+  "bad": 1,
+  "neutral": 0,
+  "rows": 8,
+  "delta_word_errors_all_applied": -7,
+  "precision_vs_gt": 0.8888888888888888,
+  "examples": {
+   "good": [
+    "GU-045: « pregnant. So, ah, અત્યારે હું એ» → «uh»",
+    "GU-045: «[R M]{R/M} અને ah.» → «uh»",
+    "GU-073: «ah, they will giv» → «uh»",
+    "GU-104: «ં કંઈ? હા. હા. ah, તાવ કે એવું ક» → «uh»",
+    "GU-105: «ં કંઈ? હા. હા. ah, તાવ કે એવું ક» → «uh»",
+    "GU-142: «ેશાબમાં બળતરા? ah, રાત્રે પેશાબ » → «uh»"
+   ],
+   "bad": [
+    "GU-123: «ah, tablet છે ને » → «uh»"
+   ],
+   "neutral": []
+  },
+  "canonical_gt": {
+   "good": 9,
+   "bad": 0,
+   "neutral": 0,
+   "precision": 1.0
+  }
+ },
+ "AH/EH → uh (Telugu)": {
+  "fires": 96,
+  "good": 37,
+  "bad": 9,
+  "neutral": 50,
+  "rows": 63,
+  "delta_word_errors_all_applied": -28,
+  "precision_vs_gt": 0.8043478260869565,
+  "examples": {
+   "good": [
+    "TE-005: «అన్నీ చే ఇప్పు ah రాసుకోవచ్చు. ల» → «uh»",
+    "TE-010: «ఉంది. Umm. So, ah, ah, అది ఉంది » → «uh»",
+    "TE-010: «. Umm. So, ah, ah, అది ఉంది అంటే» → «uh»",
+    "TE-013: «అదిఏంటి నడుము ah నొప్పోస్తందండి» → «uh»",
+    "TE-017: «. ఇదేంటంటే you ah నువ్వు ah యాప్» → «uh»",
+    "TE-017: « you ah నువ్వు ah యాప్ నువ్వు ఎప» → «uh»"
+   ],
+   "bad": [
+    "TE-095: «ర్వాత రండి uh. ah. ఒక test కూడా » → «uh»",
+    "TE-096: «?  లేదు madam. ah అదే వాడుతున్నా» → «uh»",
+    "TE-107: « ah dieticians ah guidance. Unde» → «uh»",
+    "TE-115: «ఎటుపక్కా? Left ah, right ah? Lef» → «uh»",
+    "TE-115: «Left ah, right ah? Left గంటే lef» → «uh»",
+    "TE-137: «unction Akshay ah, okay he gives» → «uh»"
+   ],
+   "neutral": [
+    "TE-027: «e అవ్వచ్చు but ah గొడవ అయ్యిన తర» → «uh»",
+    "TE-032: «ది పిల్లలు నీ. ah ah నెలసరి రాలే» → «uh»",
+    "TE-032: «పిల్లలు నీ. ah ah నెలసరి రాలేదండ» → «uh»",
+    "TE-043: «gnosis, query, ah, Spondylolysis» → «uh»",
+    "TE-048: «చెప్తాను sir.  ah మీరు explain జ» → «uh»",
+    "TE-056: « I will speak. ah doctor నాకు కా» → «uh»"
+   ]
+  },
+  "canonical_gt": {
+   "good": 46,
+   "bad": 0,
+   "neutral": 50,
+   "precision": 1.0
+  }
+ },
+ "EH → uh (all)": {
+  "fires": 4,
+  "good": 2,
+  "bad": 2,
+  "neutral": 0,
+  "rows": 2,
+  "delta_word_errors_all_applied": 0,
+  "precision_vs_gt": 0.5,
+  "examples": {
+   "good": [
+    "TE-148: «Okay? huh. But eh, eh, if the, o» → «uh»",
+    "TE-148: «? huh. But eh, eh, if the, oh fr» → «uh»"
+   ],
+   "bad": [
+    "TE-149: «Okay? huh. But eh, eh, if the, o» → «uh»",
+    "TE-149: «? huh. But eh, eh, if the, oh fr» → «uh»"
+   ],
+   "neutral": []
+  },
+  "canonical_gt": {
+   "good": 4,
+   "bad": 0,
+   "neutral": 0,
+   "precision": 1.0
+  }
+ },
+ "'? ah' → '? ఆ' (Telugu)": {
+  "fires": 6,
+  "good": 0,
+  "bad": 0,
+  "neutral": 6,
+  "rows": 5,
+  "delta_word_errors_all_applied": 0,
+  "precision_vs_gt": null,
+  "examples": {
+   "good": [],
+   "bad": [],
+   "neutral": [
+    "TE-039: «olio ఒచ్చింది? ah అదే కనబడుతుంది» → «ఆ»",
+    "TE-076: «ything urgent? ah, ఇయ్యలేదు మర్చ» → «ఆ»",
+    "TE-078: «olesterol కదా? ah అవును. hmm, tc» → «ఆ»",
+    "TE-171: «్గాను. అంతేనా? ah, అంతే. Non-dia» → «ఆ»",
+    "TE-171: « వేసుకుంటలేదా? ah, [B P]{BP} ఎసు» → «ఆ»",
+    "TE-183: «్ర బానే ఉంటదా? ah, బాగుంటది ah, » → «ఆ»"
+   ]
+  },
+  "canonical_gt": {
+   "good": 0,
+   "bad": 0,
+   "neutral": 6,
+   "precision": null
+  }
+ },
+ "huh (not ?) → હા (Gujarati)": {
+  "fires": 6,
+  "good": 3,
+  "bad": 0,
+  "neutral": 3,
+  "rows": 3,
+  "delta_word_errors_all_applied": -3,
+  "precision_vs_gt": 1.0,
+  "examples": {
+   "good": [
+    "GU-177: « આયી ગયો અંદર? huh, વાત કરીશ, તો » → «હા»",
+    "GU-177: «ે જ કર લે વાત. huh. કે Vachhani H» → «હા»",
+    "GU-218: « છેને. huh huh huh. તો હવે કઈ દવા» → «હા»"
+   ],
+   "bad": [],
+   "neutral": [
+    "GU-167: «ર આવું જ પડશે, huh. <is>. હા basi» → «હા»",
+    "GU-218: «એવું છેને. huh huh huh. તો હવ» → «હા»",
+    "GU-218: «એવું છેને. huh huh huh. તો હવે કઈ» → «હા»"
+   ]
+  },
+  "canonical_gt": {
+   "good": 3,
+   "bad": 0,
+   "neutral": 3,
+   "precision": 1.0
+  }
+ },
+ "FILLER + word → add comma": {
+  "fires": 69,
+  "good": 7,
+  "bad": 35,
+  "neutral": 27,
+  "rows": 42,
+  "delta_word_errors_all_applied": 28,
+  "precision_vs_gt": 0.16666666666666666,
+  "examples": {
+   "good": [
+    "TE-014: «ు prescription hmm ఇస్తే you can » → «hmm,»",
+    "TE-025: «Okay, okay. hmm దానికి test అద» → «hmm,»",
+    "TE-033: «సింది ఇప్పుడు. umm కానీ అప్పుడు c» → «umm,»",
+    "TE-039: «న్నాయా చేతులు? umm బానున్నాయి sir» → «umm,»",
+    "TE-041: «uh ఒక two days ba» → «uh,»",
+    "TE-064: «ed to what you uh were doing wha» → «uh,»"
+   ],
+   "bad": [
+    "GU-004: «માં એવું થાય,  hmm કે જ્યારે પણ o» → «hmm,»",
+    "GU-026: «e થયો છે. Okay uh Diabetes એવું » → «uh,»",
+    "GU-040: «તો uh આ doctor uh Sa» → «uh,»",
+    "GU-040: «તો uh આ doctor uh Sanjeev Bhatia» → «uh,»",
+    "GU-073: «will give you, uh uh, grounding » → «uh,»",
+    "GU-141: «ક tube છે. હા. uh એની tip છે, no» → «uh,»"
+   ],
+   "neutral": [
+    "GU-036: «ing ચાલતું હોય hmm hmm અને માથું » → «hmm,»",
+    "GU-036: «ચાલતું હોય hmm hmm અને માથું દુખત» → «hmm,»",
+    "GU-041: «ાજુનું મગજ છે. hmm આ ડાબી sideનું» → «hmm,»",
+    "GU-218: «એવું છેને. huh huh huh. તો હવ» → «huh,»",
+    "GU-218: «એવું છેને. huh huh huh. તો હવે કઈ» → «huh,»",
+    "TE-005: «రు గదా? వాళ్ళు hmm readings అన్నీ» → «hmm,»"
+   ]
+  },
+  "canonical_gt": {
+   "good": 42,
+   "bad": 0,
+   "neutral": 27,
+   "precision": 1.0
+  }
+ },
+ "', F word' → '. F. Word' standalone filler": {
+  "fires": 13,
+  "good": 4,
+  "bad": 7,
+  "neutral": 2,
+  "rows": 10,
+  "delta_word_errors_all_applied": 5,
+  "precision_vs_gt": 0.36363636363636365,
+  "examples": {
+   "good": [
+    "TE-126: «ందిగానే ఉంటుంది, hmm ఇలా కూర్చొని పన» → «. hmm. »",
+    "TE-127: « పక్కన కూర్చొని, hmm వాళ్ళకి explain» → «. hmm. »",
+    "TE-143: «్నా పడిపోతామేమో, umm అని జాగ్రత్తగా » → «. umm. »",
+    "TE-162: «లేదమ్మ, Aspirin, hmm మనకు, especi, అ» → «. hmm. »"
+   ],
+   "bad": [
+    "GU-073: «y will give you, uh uh, grounding t» → «. uh. »",
+    "GU-214: «મેરો હોય, બરાબર, hmm [E E G]{EEG} સત» → «. hmm. »",
+    "TE-078: «? ah అవును. hmm, tch so the diet and» → «. tch. »",
+    "TE-143: « అంటే భయం ఉంటది, umm వాడికి వాడే ఉంట» → «. umm. »",
+    "TE-162: «ప్పుడన్నా heart, uh Strokeఉ, ఉన్న P» → «. uh. »",
+    "TE-168: «t after dinnerఉ, hmm five minutes wa» → «. hmm. »"
+   ],
+   "neutral": [
+    "TE-113: « X ray తీస్తాను, uh sir, X ray Lumb» → «. uh. »",
+    "TE-183: «ర్పియ్యాలి. umm, umm road safety, fi» → «. umm. »"
+   ]
+  },
+  "canonical_gt": {
+   "good": 10,
+   "bad": 1,
+   "neutral": 2,
+   "precision": 0.9090909090909091
+  }
+ },
+ "', F.' → '. F.'": {
+  "fires": 14,
+  "good": 3,
+  "bad": 9,
+  "neutral": 2,
+  "rows": 13,
+  "delta_word_errors_all_applied": 6,
+  "precision_vs_gt": 0.25,
+  "examples": {
+   "good": [
+    "GU-167: « પર આવું જ પડશે, huh. <is>. હા basic» → «. huh.»",
+    "TE-138: «hyroid ఉంది కదా, umhm. ah Thyroid దగ్» → «. umhm.»",
+    "TE-172: «S C R P]{hsCRP}, umm. And [C B P]{CB» → «. umm.»"
+   ],
+   "bad": [
+    "GU-022: «t મૂક્યા હોય ને, hmm. તો છ મહિના માટ» → «. hmm.»",
+    "GU-214: « પકડાઈ જાય. hmm, hmm.» → «. hmm.»",
+    "TE-027: «istic. <is> umm, umm. So, తక్కువ fre» → «. umm.»",
+    "TE-041: «గా పప్పేసి, hmm, hmm. అప్పుడు కూడ బా» → «. hmm.»",
+    "TE-041: «క మళ్ళ ఉదయాన్నే, hmm. ఇట్లే.» → «. hmm.»",
+    "TE-051: «టిగా, పర్వాలేదు, umm. గట్టిగా మరల పట» → «. umm.»"
+   ],
+   "neutral": [
+    "TE-092: «eral anesthesia, hmm.» → «. hmm.»",
+    "TE-093: «eral anesthesia, hmm.» → «. hmm.»"
+   ]
+  },
+  "canonical_gt": {
+   "good": 12,
+   "bad": 0,
+   "neutral": 2,
+   "precision": 1.0
+  }
+ },
+ "OKAY/OH at sentence start → Okay/Oh": {
+  "fires": 2,
+  "good": 2,
+  "bad": 0,
+  "neutral": 0,
+  "rows": 2,
+  "delta_word_errors_all_applied": -2,
+  "precision_vs_gt": 1.0,
+  "examples": {
+   "good": [
+    "GU-119: «ficate હોય ને. oh. તો એને extens» → «Oh»",
+    "GU-135: « કોઈ તકલીફ નઈ. okay. અને આ બધું કર» → «Okay»"
+   ],
+   "bad": [],
+   "neutral": []
+  },
+  "canonical_gt": {
+   "good": 2,
+   "bad": 0,
+   "neutral": 0,
+   "precision": 1.0
+  }
+ },
+ "', okay.' → '. Okay.'": {
+  "fires": 10,
+  "good": 5,
+  "bad": 5,
+  "neutral": 0,
+  "rows": 9,
+  "delta_word_errors_all_applied": 0,
+  "precision_vs_gt": 0.5,
+  "examples": {
+   "good": [
+    "TE-036: «్నారు not eight, okay. Eight years ను» → «. Okay.»",
+    "TE-092: «rningఉ చేస్తాము, okay. ఒక గంటలో అయిపో» → «. Okay.»",
+    "TE-093: «rningఉ చేస్తాము, okay. ఒక గంటలో అయిపో» → «. Okay.»",
+    "TE-178: «ే అలా అరిగిపోలా, okay. మధ్యలో నేను చె» → «. Okay.»",
+    "TE-178: «గా అయిపోతా ఉంది, okay. కొంచమూ, దాన్ని» → «. Okay.»"
+   ],
+   "bad": [
+    "GU-059: «Okay, okay. બરાબર. જે disc» → «. Okay.»",
+    "GU-103: «. હમણાં જ. Okay, okay. હવે એક વખત પડદ» → «. Okay.»",
+    "TE-025: «Okay, okay. hmm దానికి tes» → «. Okay.»",
+    "TE-051: « మరల పట్టుకోండి, okay. స్పర్శ ఎలా ఉంద» → «. Okay.»",
+    "TE-095: «కు రాసిచ్చేస్తా, okay. ah, just a min» → «. Okay.»"
+   ],
+   "neutral": []
+  },
+  "canonical_gt": {
+   "good": 10,
+   "bad": 0,
+   "neutral": 0,
+   "precision": 1.0
+  }
+ },
+ "FIRST WORD Latin lowercase → capital (non-filler)": {
+  "fires": 1,
+  "good": 1,
+  "bad": 0,
+  "neutral": 0,
+  "rows": 1,
+  "delta_word_errors_all_applied": -1,
+  "precision_vs_gt": 1.0,
+  "examples": {
+   "good": [
+    "TE-172: «and [H S C R P]{» → «A»"
+   ],
+   "bad": [],
+   "neutral": []
+  },
+  "canonical_gt": {
+   "good": 1,
+   "bad": 0,
+   "neutral": 0,
+   "precision": 1.0
+  }
+ },
+ "AFTER '. ' Latin lowercase → capital (non-filler)": {
+  "fires": 5,
+  "good": 3,
+  "bad": 2,
+  "neutral": 0,
+  "rows": 5,
+  "delta_word_errors_all_applied": -1,
+  "precision_vs_gt": 0.6,
+  "examples": {
+   "good": [
+    "GU-013: « લાગે છે? hmm. over the last થો» → «O»",
+    "GU-119: «ficate હોય ને. oh. તો એને exten» → «O»",
+    "GU-135: « કોઈ તકલીફ નઈ. okay. અને આ બધું» → «O»"
+   ],
+   "bad": [
+    "GU-123: «ime જમ્યા પછી. tablet [Pantodac» → «T»",
+    "TE-180: « ఇచ్చానా మీకు? last time. లేదండ» → «L»"
+   ],
+   "neutral": []
+  },
+  "canonical_gt": {
+   "good": 5,
+   "bad": 0,
+   "neutral": 0,
+   "precision": 1.0
+  }
+ },
+ "SPECIALIST titles → Title Case": {
+  "fires": 7,
+  "good": 6,
+  "bad": 1,
+  "neutral": 0,
+  "rows": 5,
+  "delta_word_errors_all_applied": -6,
+  "precision_vs_gt": 0.8571428571428571,
+  "examples": {
+   "good": [
+    "GU-022: «અહીંયા regular cardiologist કોણ છે?» → «Cardiologist»",
+    "GU-024: «ા. Suppose તમે orthopedic surgeon પાસે જાઓ તો અલ» → «Orthopedic Surgeon»",
+    "GU-024: «બ્દ વાપરે. એમા neurosurgeon અલગ શબ્દ વાપરે» → «Neurosurgeon»",
+    "GU-024: «આ Hitesh છે, એ anaesthetist છે એટલે anaest» → «Anaesthetist»",
+    "GU-040: «anjeev Bhatia, cardiologist સાહેબ છે, એમણે» → «Cardiologist»",
+    "GU-053: «anxiety એ બધું psychiatrist can handle. Bl» → «Psychiatrist»"
+   ],
+   "bad": [
+    "TE-126: «అదే <is> మొన్న neurologist రాశారు sir. uh» → «Neurologist»"
+   ],
+   "neutral": []
+  },
+  "canonical_gt": {
+   "good": 7,
+   "bad": 0,
+   "neutral": 0,
+   "precision": 1.0
+  }
+ },
+ "DRUG CLASS/therapy → Capital": {
+  "fires": 8,
+  "good": 5,
+  "bad": 3,
+  "neutral": 0,
+  "rows": 5,
+  "delta_word_errors_all_applied": -2,
+  "precision_vs_gt": 0.625,
+  "examples": {
+   "good": [
+    "GU-155: « કરાવતા હોય તો antibiotic લઈને જજો એની t» → «Antibiotic»",
+    "GU-170: «વા, injection, steroid, physiotherapy» → «Steroid»",
+    "GU-170: «tion, steroid, physiotherapy, machine કે જા» → «Physiotherapy»",
+    "GU-212: « બી સારું હશે, homeopathy એ સારું હશે, પ» → «Homeopathy»",
+    "TE-148: «could do it by physiotherapy. Okay. Okay? h» → «Physiotherapy»"
+   ],
+   "bad": [
+    "TE-148: «s so bad, hmm, physiotherapy it will only, » → «Physiotherapy»",
+    "TE-149: «could do it by physiotherapy. Okay. Okay? h» → «Physiotherapy»",
+    "TE-149: «s so bad, hmm, physiotherapy it will only, » → «Physiotherapy»"
+   ],
+   "neutral": []
+  },
+  "canonical_gt": {
+   "good": 8,
+   "bad": 0,
+   "neutral": 0,
+   "precision": 1.0
+  }
+ },
+ "MONTH inside [..] → capital": {
+  "fires": 1,
+  "good": 1,
+  "bad": 0,
+  "neutral": 0,
+  "rows": 1,
+  "delta_word_errors_all_applied": -1,
+  "precision_vs_gt": 1.0,
+  "examples": {
+   "good": [
+    "TE-187: « on [twentieth may]{20 May} showe» → «May»"
+   ],
+   "bad": [],
+   "neutral": []
+  },
+  "canonical_gt": {
+   "good": 1,
+   "bad": 0,
+   "neutral": 0,
+   "precision": 1.0
+  }
+ },
+ "BODY PART capitalised mid-sentence → lower": {
+  "fires": 3,
+  "good": 2,
+  "bad": 1,
+  "neutral": 0,
+  "rows": 2,
+  "delta_word_errors_all_applied": -1,
+  "precision_vs_gt": 0.6666666666666666,
+  "examples": {
+   "good": [
+    "GU-132: «ે એમ total ચાર Valve આવતા હોય હૃદયન» → «valve»",
+    "GU-132: «g હતું કે આ જે Valve છે એમાંથી લોહી» → «valve»"
+   ],
+   "bad": [
+    "TE-112: « liverలో Fatty Liver ఉంది అనని చెప్» → «liver»"
+   ],
+   "neutral": []
+  },
+  "canonical_gt": {
+   "good": 3,
+   "bad": 0,
+   "neutral": 0,
+   "precision": 1.0
+  }
+ },
+ "[X]{X} identical sides → X": {
+  "fires": 1,
+  "good": 1,
+  "bad": 0,
+  "neutral": 0,
+  "rows": 1,
+  "delta_word_errors_all_applied": -3,
+  "precision_vs_gt": 1.0,
+  "examples": {
+   "good": [
+    "GU-026: «]{Vitamin B12},[Vitamin D]{Vitamin D} ઓછું હોય તો થા» → «Vitamin D»"
+   ],
+   "bad": [],
+   "neutral": []
+  },
+  "canonical_gt": {
+   "good": 1,
+   "bad": 0,
+   "neutral": 0,
+   "precision": 1.0
+  }
+ },
+ "not → nought inside number [..]": {
+  "fires": 2,
+  "good": 2,
+  "bad": 0,
+  "neutral": 0,
+  "rows": 2,
+  "delta_word_errors_all_applied": -2,
+  "precision_vs_gt": 1.0,
+  "examples": {
+   "good": [
+    "TE-088: «ight from [one not six]{106}.» → «nought»",
+    "TE-101: «g Glucose [one not two]{102}, Pos» → «nought»"
+   ],
+   "bad": [],
+   "neutral": []
+  },
+  "canonical_gt": {
+   "good": 2,
+   "bad": 0,
+   "neutral": 0,
+   "precision": 1.0
+  }
+ },
+ "nineth/ninty spelling": {
+  "fires": 1,
+  "good": 1,
+  "bad": 0,
+  "neutral": 0,
+  "rows": 1,
+  "delta_word_errors_all_applied": -1,
+  "precision_vs_gt": 1.0,
+  "examples": {
+   "good": [
+    "TE-088: «[nineth July two thous» → «ninth»"
+   ],
+   "bad": [],
+   "neutral": []
+  },
+  "canonical_gt": {
+   "good": 1,
+   "bad": 0,
+   "neutral": 0,
+   "precision": 1.0
+  }
+ },
+ "1–2 digit count + months/days/years → words": {
+  "fires": 2,
+  "good": 2,
+  "bad": 0,
+  "neutral": 0,
+  "rows": 2,
+  "delta_word_errors_all_applied": -2,
+  "precision_vs_gt": 1.0,
+  "examples": {
+   "good": [
+    "TE-046: «roblem. Almost 10 months అయిపోయింది ఇప్» → «ten months»",
+    "TE-047: «roblem. Almost 10 months అయిపోయింది ఇప్» → «ten months»"
+   ],
+   "bad": [],
+   "neutral": []
+  },
+  "canonical_gt": {
+   "good": 2,
+   "bad": 0,
+   "neutral": 0,
+   "precision": 1.0
+  }
+ },
+ "segment [n]{n} → word": {
+  "fires": 1,
+  "good": 1,
+  "bad": 0,
+  "neutral": 0,
+  "rows": 1,
+  "delta_word_errors_all_applied": -1,
+  "precision_vs_gt": 1.0,
+  "examples": {
+   "good": [
+    "GU-083: «ons in segment [three]{3} and [four]{4} » → «three»"
+   ],
+   "bad": [],
+   "neutral": []
+  },
+  "canonical_gt": {
+   "good": 1,
+   "bad": 0,
+   "neutral": 0,
+   "precision": 1.0
+  }
+ },
+ "દિવસ + થી/માં join": {
+  "fires": 10,
+  "good": 8,
+  "bad": 2,
+  "neutral": 0,
+  "rows": 6,
+  "delta_word_errors_all_applied": -12,
+  "precision_vs_gt": 0.8,
+  "examples": {
+   "good": [
+    "GU-005: «ચાર દિવસ થી તાવ આવે છે, બે» → «દિવસથી»",
+    "GU-005: «તાવ આવે છે, બે દિવસ થી માથું દુખે છે.» → «દિવસથી»",
+    "GU-005: «650} લેવાની છે દિવસ માં બે વાર.» → «દિવસમાં»",
+    "GU-045: «ix fifty]{650} દિવસ માં બે વાર લેવાની.» → «દિવસમાં»",
+    "GU-050: «કેટલાક દિવસ થી માસિક નથી આવતા» → «દિવસથી»",
+    "GU-050: «વતા? અચ્છા, બે દિવસ થી માસિક નથી આવતા» → «દિવસથી»"
+   ],
+   "bad": [
+    "GU-062: «દાડા પહેલા. બે દિવસ થી. હા. કેવો આવે?» → «દિવસથી»",
+    "GU-144: «પડે. આ બે ત્રણ દિવસ થી એવું થાય છે. હ» → «દિવસથી»"
+   ],
+   "neutral": []
+  },
+  "canonical_gt": {
+   "good": 10,
+   "bad": 0,
+   "neutral": 0,
+   "precision": 1.0
+  }
+ },
+ "Latin word + GU postposition (માં/થી/ની/નો/નું) join": {
+  "fires": 18,
+  "good": 7,
+  "bad": 11,
+  "neutral": 0,
+  "rows": 13,
+  "delta_word_errors_all_applied": 8,
+  "precision_vs_gt": 0.3888888888888889,
+  "examples": {
+   "good": [
+    "GU-004: « થઈ જાય. એ part માં paralysis થવાન» → «માં»",
+    "GU-026: «કહેવાય, english માં  Stye  કહેવાય.» → «માં»",
+    "GU-028: «ેમ કે Radiation થી tumor ગાયબ નહી» → «થી»",
+    "GU-072: «પછી spicy માં અત્યારે જે પણ » → «માં»",
+    "GU-072: «. મતલબ આ season માં અત્યાર? આ seas» → «માં»",
+    "GU-072: «ત્યાર? આ season માં. Okay. અત્યારથ» → «માં»"
+   ],
+   "bad": [
+    "GU-024: «hopedic surgery માં જે spine ની tr» → «માં»",
+    "GU-024: «ry માં જે spine ની training લીધી » → «ની»",
+    "GU-032: «nts ને exercise નો phase આવે ને એ» → «નો»",
+    "GU-050: «ને uh, બહુ time થી બહુ વધારે માસિ» → «થી»",
+    "GU-053: « Blood pressure ની દેવા તારે [B P» → «ની»",
+    "GU-075: «area છે. આ calf માં હોય. hmm. ઠીક » → «માં»"
+   ],
+   "neutral": []
+  },
+  "canonical_gt": {
+   "good": 18,
+   "bad": 0,
+   "neutral": 0,
+   "precision": 1.0
+  }
+ },
+ "'}' + GU postposition join": {
+  "fires": 14,
+  "good": 6,
+  "bad": 7,
+  "neutral": 1,
+  "rows": 9,
+  "delta_word_errors_all_applied": 2,
+  "precision_vs_gt": 0.46153846153846156,
+  "examples": {
+   "good": [
+    "GU-021: « એમાં [T B]{TB} ના જંતુ પહેલા કરત» → «ના»",
+    "GU-053: « તારે [B P]{BP} ના doctor [B P]{B» → «ના»",
+    "GU-075: «વે [L five]{L5} નો જે supply હોય » → «નો»",
+    "GU-075: « એ [L five]{L5} વાળો area છે. આ cal» → «વાળો»",
+    "GU-075: «ે. [L five]{L5} વાળો area હોય. જી, » → «વાળો»",
+    "GU-115: «[P C O D]{PCOD} ના. તો તમને તકલીફ» → «ના»"
+   ],
+   "bad": [
+    "GU-029: «milligrams]{mg} વાળી રાત્રે એક, Amb» → «વાળી»",
+    "GU-040: « તમને [B P]{BP} ની દવા લખી આપે અત» → «ની»",
+    "GU-040: «મળીને [B P]{BP} ની દવા જે આઘી પાછ» → «ની»",
+    "GU-188: « L five]{L4 L5} માં problem થોડો. » → «માં»",
+    "GU-188: «L5} [S one]{S1} માં [દસ]{10} [m m]» → «માં»",
+    "GU-206: « scan]{CT scan} માં ગાંઠ ના દેખાય.» → «માં»"
+   ],
+   "neutral": [
+    "GU-123: «ે [પાન સો]{500} વાળી [B D]{BD} બે t» → «વાળી»"
+   ]
+  },
+  "canonical_gt": {
+   "good": 14,
+   "bad": 0,
+   "neutral": 0,
+   "precision": 1.0
+  }
+ },
+ "GU word + postposition join (any)": {
+  "fires": 21,
+  "good": 12,
+  "bad": 9,
+  "neutral": 0,
+  "rows": 13,
+  "delta_word_errors_all_applied": -6,
+  "precision_vs_gt": 0.5714285714285714,
+  "examples": {
+   "good": [
+    "GU-005: «ચાર દિવસ થી તાવ આવે છે, બે» → «થી»",
+    "GU-005: «આવે છે, બે દિવસ થી માથું દુખે છે.» → «થી»",
+    "GU-005: « લેવાની છે દિવસ માં બે વાર.» → «માં»",
+    "GU-045: «ifty]{650} દિવસ માં બે વાર લેવાની.» → «માં»",
+    "GU-046: « પછી ખોટું મોઢા નું Paralysis પડી » → «નું»",
+    "GU-050: «કેટલાક દિવસ થી માસિક નથી આવતા» → «થી»"
+   ],
+   "bad": [
+    "GU-004: «વાર અમુક દર્દીઓ માં એવું થાય,  hmm» → «માં»",
+    "GU-004: «.  અને કોઈક ભાગ માં blood vessel મ» → «માં»",
+    "GU-013: «પણ બે ત્રણ વર્ષ થી આવું situation» → «થી»",
+    "GU-031: « પણ દિવસમાં ચાર થી છ કલાક એ compu» → «થી»",
+    "GU-046: «ી જાય કે હાથ પગ નું Paralysis પડી » → «નું»",
+    "GU-062: « પહેલા. બે દિવસ થી. હા. કેવો આવે?» → «થી»"
+   ],
+   "neutral": []
+  },
+  "canonical_gt": {
+   "good": 21,
+   "bad": 0,
+   "neutral": 0,
+   "precision": 1.0
+  }
+ }
+}

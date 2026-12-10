@@ -1,0 +1,185 @@
+101 harmful CASE atoms, 52 distinct words
+
+[6] dilatation
+   GU-080/original: શુ. હા. એ પ્રમાણે ⟦dilatation⟧ કરશે. બરાબર?  →  Dilatation
+   GU-080/original: oscopy અને guided ⟦dilatation.⟧ Doctor Bhavesh Th  →  Dilatation.
+
+[6] surgery
+   GU-110/original: gery થઈ જાય. એટલે ⟦surgery⟧ એટલા માટે નથી કરવ  →  Surgery
+   GU-110/original: થાય, life saving ⟦surgery⟧ થઈ જાય. એટલે Surg  →  Surgery
+
+[6] physio
+   TE-148/original: had twice doctor, ⟦physio⟧ helped me. If it  →  Physio
+   TE-148/original: er. But why can't ⟦physio⟧ can help, no? I h  →  Physio
+
+[4] doctor
+   GU-040/ground_truth: તો uh આ ⟦doctor⟧ uh Sanjeev Bhatia  →  Doctor
+   GU-158/original: ોઈ ભી બીમારી હોય, ⟦doctor⟧ પાસે જઈએ તો એ કહે  →  Doctor
+
+[4] ray
+   GU-112/original: Bloodના report, X ⟦ray,⟧ [E C G]{ECG}, ને  →  Ray,
+   GU-112/ground_truth: Bloodના report, X ⟦ray,⟧ [E C G]{ECG}, ને  →  Ray,
+
+[4] dieticians
+   TE-107/original: . Under qualified ⟦dieticians⟧ guidance you can  →  Dieticians
+   TE-107/original: th qualified, ah ⟦dieticians⟧ ah guidance. Unde  →  Dieticians
+
+[3] test
+   TE-128/original: ను, అప్పుడు blood ⟦test⟧ కావాలి. uhuh నేనొ  →  Test
+   TE-128/ground_truth: ను, అప్పుడు blood ⟦test⟧ కావాలి. అహ నేనొక్  →  Test
+
+[3] scan
+   TE-181/ground_truth: icine కొంచెం రాసి ⟦scan⟧ రాస్తే మళ్ళా Vizi  →  Scan
+   TE-181/ground_truth: ్మ. Sir ఇప్పుడు ఏ ⟦scan⟧ medicine కొంచెం ర  →  Scan
+
+[3] fiber
+   TE-190/ground_truth: ేశారు. ఈ Guar gum ⟦fiber,⟧ gut issues ఉన్నోళ  →  Fiber,
+   TE-190/ground_truth: ఉంటది. మీరు వేరే ⟦Fiber⟧ use చేశారు. ఈ Gua  →  fiber
+
+[2] anaesthesiaના
+   GU-024/original: esthetist છે એટલે ⟦anaesthesiaના⟧ doctor છે. umhm.  →  Anaesthesiaના
+   GU-024/ground_truth: esthetist છે એટલે ⟦anaesthesiaના⟧ doctor છે. umhm.  →  Anaesthesiaના
+
+[2] surgeryમાં
+   GU-024/original: n એટલે Orthopedic ⟦surgeryમાં⟧ જે spineની traini  →  Surgeryમાં
+   GU-024/ground_truth: n એટલે Orthopedic ⟦surgeryમાં⟧ જે spineની traini  →  Surgeryમાં
+
+[2] operation
+   GU-033/ground_truth: ખાલી અમારું minor ⟦operation⟧ કહેવાય, તો એના [C  →  Operation
+   GU-121/ground_truth: અને ⟦operation⟧ કરાવું પડે વારાફર  →  Operation
+
+[2] pressureની
+   GU-053/original: can handle. Blood ⟦pressureની⟧ દેવા તારે [B P]{B  →  Pressureની
+   GU-053/ground_truth: can handle. Blood ⟦pressureની⟧ દવા તારે [B P]{BP  →  Pressureની
+
+[2] injection
+   GU-145/original: હા. કે જેથી આપણે ⟦injection⟧ આપવું હોય તો કોઈક  →  Injection
+   GU-145/ground_truth: હા. કે જેથી આપણે ⟦injection⟧ આપવું હોય તો કોઈક  →  Injection
+
+[2] sacralization
+   GU-188/original: આમાં [L five]{L5} ⟦sacralization⟧ આવ્યું છે. તો [L  →  Sacralization
+   GU-188/ground_truth: આમાં [L five]{L5} ⟦sacralization⟧ આવ્યું છે. તો [L  →  Sacralization
+
+[2] drops
+   GU-191/original: l એવા lubricating ⟦drops⟧ prescribe કરું છુ  →  Drops
+   GU-191/ground_truth: l એવા Lubricating ⟦drops⟧ prescribe કરું છુ  →  Drops
+
+[2] lesions
+   TE-018/original: tebral body lytic ⟦lesions⟧ with Adrenal Biop  →  Lesions
+   TE-018/ground_truth: ebral body, lytic ⟦lesions⟧ with Adrenal Biop  →  Lesions
+
+[2] lytic
+   TE-018/original: Vertebral body ⟦lytic⟧ Lesions with Adre  →  Lytic
+   TE-018/ground_truth: Vertebral body, ⟦lytic⟧ Lesions with Adre  →  Lytic
+
+[2] score
+   TE-031/original: fect ఏం కాలేదు. T ⟦score⟧ [one point three]  →  Score
+   TE-031/ground_truth: fect ఏం కాలేదు. T ⟦score⟧ [one point three]  →  Score
+
+[2] timeలో
+   TE-052/original: శినా వెంటనే, ఉదయం ⟦timeలో.⟧ తల ఇసిరి అండి లెగ  →  Timeలో.
+   TE-052/ground_truth: శినా వెంటనే, ఉదయం ⟦timeలో.⟧ తల ఇసిరి అండి లెగ  →  Timeలో.
+
+[2] vaccine
+   TE-053/original: ్తుంది. కానీ మీరు ⟦vaccine⟧ వేసుకోలేదు, మీకు  →  Vaccine
+   TE-053/original: B V]{HBV}కి మీరు ⟦vaccine⟧ ఏసుకుంటే. దానిలో  →  Vaccine
+
+[2] weight
+   TE-071/original: Ah అట్లా ఉంది. So ⟦weight⟧ side అసలు ఆయె ఇంక  →  Weight
+   TE-071/ground_truth: uh అట్లా ఉంది. So ⟦weight⟧ side అసలు ఆయె ఇంక  →  Weight
+
+[2] anesthesia
+   TE-114/original: ho]{2D Echo} అంటే ⟦anesthesia⟧ Doctor గారు కూడా  →  Anesthesia
+   TE-114/ground_truth: ho]{2D Echo} అంటే ⟦anesthesia⟧ Doctor గారు కూడా  →  Anesthesia
+
+[2] blood
+   TE-128/original: ah అవును, అప్పుడు ⟦blood⟧ Test కావాలి. uhuh  →  Blood
+   TE-128/ground_truth: ఆ అవును, అప్పుడు ⟦blood⟧ Test కావాలి. అహ న  →  Blood
+
+[2] gum
+   TE-190/ground_truth: se చేశారు. ఈ Guar ⟦gum⟧ Fiber, gut issues  →  Gum
+   TE-190/ground_truth: hmm. Guar ⟦gum⟧ Fiber ఉంటది. మీరు  →  Gum
+
+[2] count
+   TE-202/original: ase అయింది. Sperm ⟦count⟧ చూస్తే [వంద]{100}  →  Count
+   TE-202/ground_truth: ase అయింది. Sperm ⟦count⟧ చూస్తే [వంద]{100}  →  Count
+
+[2] attacks
+   TE-204/ground_truth: meలో. Ma'am panic ⟦attacks⟧ ఇంకా అప్పుడు కాదు  →  Attacks
+   TE-204/ground_truth: ో పాటు మనకు panic ⟦attacks⟧ కూడా ఆ timeలో. Ma  →  Attacks
+
+[2] panic
+   TE-204/ground_truth: ా ఆ timeలో. Ma'am ⟦panic⟧ Attacks ఇంకా అప్ప  →  Panic
+   TE-204/ground_truth: , దాంతో పాటు మనకు ⟦panic⟧ Attacks కూడా ఆ ti  →  Panic
+
+[1] englishમાં
+   GU-026/original: માં આંજણી કહેવાય, ⟦englishમાં⟧ Stye કહેવાય. એક D  →  Englishમાં
+
+[1] timeમાં
+   GU-031/ground_truth: એ ⟦timeમાં⟧ ભલે પછી એ [T V]{T  →  Timeમાં
+
+[1] minor
+   GU-033/ground_truth: કેવું ખાલી અમારું ⟦minor⟧ Operation કહેવાય,  →  Minor
+
+[1] guided
+   GU-080/ground_truth: થી. Endoscopy અને ⟦guided⟧ Dilatation. Docto  →  Guided
+
+[1] screening
+   GU-101/ground_truth: rast and cervical ⟦screening.⟧ પેલા સાહેબને કીધુ  →  Screening.
+
+[1] cervical
+   GU-101/ground_truth: with contrast and ⟦cervical⟧ Screening. પેલા સ  →  Cervical
+
+[1] surgeryનું
+   GU-110/original: થી કરવાની હોતી કે ⟦surgeryનું⟧ જોખમ ઓછું છે. Sur  →  Surgeryનું
+
+[1] saving
+   GU-110/original: ે એ શું થાય, life ⟦saving⟧ Surgery થઈ જાય. એ  →  Saving
+
+[1] life
+   GU-110/original: કેમ કે એ શું થાય, ⟦life⟧ Saving Surgery થઈ  →  Life
+
+[1] advise
+   GU-150/original: and headache. uh, ⟦advise⟧ [C B C]{CBC}, [E  →  Advise
+
+[1] exercise
+   GU-167/original: અવાશે અહીંયા ⟦exercise⟧ માટે? પર આવું જ પ  →  Exercise
+
+[1] lotion
+   GU-182/ground_truth: જ જમ્યા પછી રોજ, ⟦lotion⟧ તો આ જ લગાવો. આ ત  →  Lotion
+
+[1] check
+   GU-193/original: ાસા આપશે તો. આપણે ⟦check⟧ up કરી લઈએ. જી si  →  Check
+
+[1] proteinuria
+   TE-014/ground_truth: o wait until your ⟦proteinuria⟧ settles or do you  →  Proteinuria
+
+[1] testని
+   TE-025/original: ది చేయాలి. ah Pus ⟦testని⟧ uh వేరే testలు అన  →  Testని
+
+[1] sir
+   TE-039/original: ు? umm బానున్నాయి ⟦sir.⟧ hmm ఎల్ ఏది చూడ్న  →  Sir.
+
+[1] antibodies
+   TE-053/original: ఏసుకుంటే. దానిలో ⟦antibodies⟧ మీ bodyలొ ఉంటుంది  →  Antibodies
+
+[1] spacer
+   TE-055/original: umm. Titanium ⟦spacer⟧ పెట్టగానే అది set  →  Spacer
+
+[1] just
+   TE-095/ground_truth: ్చేస్తా, okay. ఆ, ⟦just⟧ a minute sir. మళ్  →  Just
+
+[1] emotional
+   TE-143/ground_truth: ఆ, కానీ ⟦emotional⟧ regulations లేదు.  →  Emotional
+
+[1] first
+   TE-150/original: మీరు ⟦first⟧ evaluation చేయించ  →  First
+
+[1] gall
+   TE-154/original: umm, ఇది ⟦gall⟧ bladderఉ stoneకి  →  Gall
+
+[1] operationలు
+   TE-160/original: అంతే. దీనికి ఏమీ ⟦operationలు⟧ అంత పెద్ద పెద్ద ఏ  →  Operationలు
+
+[1] hy
+   TE-186/ground_truth: చ్చింది, Senocoba ⟦hy,⟧ Rosubus Gold, Rab  →  Hy,

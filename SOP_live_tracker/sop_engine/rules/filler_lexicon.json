@@ -1,0 +1,94 @@
+{
+  "_meta": {
+    "name": "Pulse SOP filler lexicon",
+    "version": "2026-11-29",
+    "source_legend": {
+      "SOP": "stated in the Pulse SOP",
+      "QC_SHEET": "proposed mapping from the QC decision sheet (Q1.4), pending QC sign-off",
+      "PROPOSED": "not in the SOP; applies the SOP rule 'represented in English even when spoken in a local language' - verify with QC before enabling"
+    },
+    "global_rules": [
+      "Fillers are written in English (Latin script) only, whatever the spoken language. [SOP]",
+      "Fillers are annotated as-is with no extra tagging and no [..]{..} notation. [SOP]",
+      "Fillers that carry meaning (e.g. an agreeing hmm/umhm) are still transcribed as-is, not replaced by a word. [SOP]",
+      "Discourse fillers (like, you know, I mean, basically, actually) are kept verbatim. [SOP]",
+      "Fillers are lowercase, even at the start of a sentence. [inferred: SOP list is lowercase; non-medical words not capitalized]",
+      "uhuh is its own filler: never collapse it to uh. [SOP list]"
+    ]
+  },
+
+  "canonical_fillers": [
+    {"form": "hmm",  "type": "non-lexical", "source": "SOP"},
+    {"form": "umhm", "type": "non-lexical (often agreement)", "source": "SOP"},
+    {"form": "uhuh", "type": "non-lexical (often negation)", "source": "SOP"},
+    {"form": "huh",  "type": "non-lexical", "source": "SOP"},
+    {"form": "tch",  "type": "non-lexical (click)", "source": "SOP"},
+    {"form": "uh",   "type": "non-lexical (hesitation)", "source": "SOP"},
+    {"form": "umm",  "type": "non-lexical (hesitation)", "source": "SOP"}
+  ],
+
+  "discourse_fillers_keep_verbatim": [
+    {"form": "like",      "source": "SOP"},
+    {"form": "you know",  "source": "SOP"},
+    {"form": "I mean",    "source": "SOP"},
+    {"form": "basically", "source": "SOP"},
+    {"form": "actually",  "source": "SOP"}
+  ],
+
+  "variant_to_canonical": [
+    {"variant": "um",     "canonical": "umm",  "source": "QC_SHEET"},
+    {"variant": "uhm",    "canonical": "umm",  "source": "QC_SHEET"},
+    {"variant": "hm",     "canonical": "hmm",  "source": "QC_SHEET"},
+    {"variant": "mm",     "canonical": "hmm",  "source": "QC_SHEET"},
+    {"variant": "mhm",    "canonical": "umhm", "source": "QC_SHEET"},
+    {"variant": "umhmm",  "canonical": "umhm", "source": "QC_SHEET"},
+    {"variant": "ahh",    "canonical": "uh",   "source": "QC_SHEET"},
+    {"variant": "uhh",    "canonical": "uh",   "source": "QC_SHEET"},
+    {"variant": "ah",     "canonical": "uh",   "source": "QC_SHEET", "condition": "hesitation only; a 'yes' ah is a word -> local-language yes (e.g. Telugu ఆ). Needs context/audio."},
+    {"variant": "eh",     "canonical": "uh",   "source": "PROPOSED", "condition": "hesitation only"},
+    {"variant": "hmmm+",  "canonical": "hmm",  "source": "PROPOSED", "condition": "regex ^h+m{2,}$ (elongation)"},
+    {"variant": "ummm+",  "canonical": "umm",  "source": "PROPOSED", "condition": "regex ^u+m{2,}$ (elongation)"}
+  ],
+
+  "indic_script_to_canonical": {
+    "_note": "PROPOSED. SOP says fillers spoken in a local language are still written in English. Only map when the token is a non-lexical sound, not a real word (e.g. Hindi हाँ / Gujarati હા / Telugu అవును = 'yes' are words and stay).",
+    "hi": [
+      {"variant": "हम्म", "canonical": "hmm"},
+      {"variant": "हम",  "canonical": "hmm", "condition": "only as standalone sound, NOT the pronoun हम ('we') - needs context"},
+      {"variant": "उम्म", "canonical": "umm"},
+      {"variant": "अं",   "canonical": "umm"},
+      {"variant": "उह",  "canonical": "uh"},
+      {"variant": "अह",  "canonical": "uh"}
+    ],
+    "gu": [
+      {"variant": "હમ્મ", "canonical": "hmm"},
+      {"variant": "ઉમ્મ", "canonical": "umm"},
+      {"variant": "અં",   "canonical": "umm"},
+      {"variant": "ઉહ",  "canonical": "uh"}
+    ],
+    "te": [
+      {"variant": "హ్మ్",  "canonical": "hmm"},
+      {"variant": "ఉమ్",  "canonical": "umm"},
+      {"variant": "అ",   "canonical": "uh",  "condition": "standalone hesitation only"}
+    ]
+  },
+
+  "not_fillers_language_specific_sounds": {
+    "_note": "Examination sounds are written in the PRIMARY SPOKEN LANGUAGE (opposite of fillers). Elongations collapse to the short form. [SOP]",
+    "exam_sounds": {
+      "en": ["aa", "ee"],
+      "hi": ["आ", "ई"],
+      "ta": ["ஆ", "ஈ"],
+      "te": ["ఆ", "ఈ"],
+      "mr": ["आ", "ई"],
+      "bn": ["আ", "ঈ"],
+      "gu": ["આ", "ઈ"],
+      "ml": ["ആ", "ഈ"]
+    },
+    "elongation_rules": [
+      {"spoken": "aaa / aaaah / aaaaaaaaaa", "en": "aa", "hi": "आ", "source": "SOP"},
+      {"spoken": "ohhhh", "written": "oh", "source": "SOP"}
+    ],
+    "tinnitus_sound": {"en": "qui", "hi": "गुईं", "source": "SOP"}
+  }
+}

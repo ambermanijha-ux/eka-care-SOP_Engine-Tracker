@@ -1,0 +1,523 @@
+87 disagreements (⟦ ⟧ marks the changed span)
+
+### GU-024 (Gujarati) — engine rule B_CASE [B] applied to original
+ENGINE BEFORE: esthetist છે એટલે ⟦anaesthesiaના⟧ doctor છે. umhm.
+ENGINE AFTER : esthetist છે એટલે ⟦Anaesthesiaના⟧ doctor છે. umhm.
+RULE REF/REASON: Capitalize medical therapies/specialties like Anaesthesia. | SOP: capitalise names of medical therapies.
+GT_FIXED (full): બરાબર? એ શબ્દ બધા અલગ અલગ છે. હા. Suppose તમે Orthopedic Surgeon પાસે જાઓ તો અલગ શબ્દ વાપરે. Spine Surgeon. Spine Surgeon એટલે Orthopedic surgeryમાં જે spineની training લીધી હોય, એ અલગ શબ્દ વાપરે. એમા Neurosurgeon અલગ શબ્દ વાપરે. hmm. આ Hitesh છે, એ Anaesthetist છે એટલે anaesthesiaના doctor છે. umhm.
+
+### GU-024 (Gujarati) — engine rule B_CASE [B] applied to original
+ENGINE BEFORE: n એટલે Orthopedic ⟦surgeryમાં⟧ જે spineની traini
+ENGINE AFTER : n એટલે Orthopedic ⟦Surgeryમાં⟧ જે spineની traini
+RULE REF/REASON: Capitalize medical specialties/procedures like Orthopedic Surgery. | SOP: capitalise every main word of a multi-word medical term.
+GT_FIXED (full): બરાબર? એ શબ્દ બધા અલગ અલગ છે. હા. Suppose તમે Orthopedic Surgeon પાસે જાઓ તો અલગ શબ્દ વાપરે. Spine Surgeon. Spine Surgeon એટલે Orthopedic surgeryમાં જે spineની training લીધી હોય, એ અલગ શબ્દ વાપરે. એમા Neurosurgeon અલગ શબ્દ વાપરે. hmm. આ Hitesh છે, એ Anaesthetist છે એટલે anaesthesiaના doctor છે. umhm.
+
+### GU-026 (Gujarati) — engine rule B_CASE [B] applied to original
+ENGINE BEFORE: માં આંજણી કહેવાય, ⟦englishમાં⟧ Stye કહેવાય. એક D
+ENGINE AFTER : માં આંજણી કહેવાય, ⟦Englishમાં⟧ Stye કહેવાય. એક D
+RULE REF/REASON: Capitalise English as it is a language name and the first Latin-script word of a sentence/clause. | SOP: capitalise the first Latin-script word of a sentence.
+GT_FIXED (full): Okay. જય સ્વામિનારાયણ. હા જય સ્વામિનારાયણ. આ ક્યારનું થયું છે આ? આ ઝાઝો time થયો છે. Okay uh Diabetes જેવું કઈ છે? Diabetes છે. એક તો જો આને છેને સાદી ભાષામાં આંજણી કહેવાય, englishમાં Stye કહેવાય. એક Diabetes હોય તો થાય, [Vitamin B twelve]{Vitamin B12}, Vitamin D ઓછું હોય તો થાય, માથાનો dandruff આંખમાં જતો હોય તો થાય. Okay.
+
+### GU-031 (Gujarati) — engine rule B_CASE [B] applied to ground_truth
+ENGINE BEFORE: એ ⟦timeમાં⟧ ભલે પછી એ [T V]{T
+ENGINE AFTER : એ ⟦Timeમાં⟧ ભલે પછી એ [T V]{T
+RULE REF/REASON: Capitalise the first Latin-script word of a sentence as per SOP. | SOP: capitalise the first Latin-script word of a sentence.
+GT_FIXED (full): એ timeમાં ભલે પછી એ [T V]{TV} ભી જોતી, કંઈ story book વાંચે, phone જુએ, જે ભી કરે. પણ દિવસમાં ચાર થી છ કલાક એ compulsory કરવાનું છે, એ નહીં કરે, કારણ કે એને જમણી આંખથી નથી દેખાતું, પણ એ તમારે જબરજસ્તી કરાવું પડશે, કારણ કે જે તમે કરશો ને, એ કેવુ અત્યારે ભી એ જેમ કે એક આંખ બંધ કરવાનું કહે તો એ નહીં કરે, કારણ કે એને એનાથી જ દેખાય છે. દેખાઈ.
+
+### GU-032 (Gujarati) — engine rule B_SENTENCE_BREAK [B] applied to original
+ENGINE BEFORE: ા કરવા compulsory ⟦છે⟧ તમે કોઈ પણ ગોળી લ
+ENGINE AFTER : ા કરવા compulsory ⟦છે.⟧ તમે કોઈ પણ ગોળી લ
+RULE REF/REASON: Splits two complete sentences to avoid a run-on sentence. | SOP: two complete sentences meet at an obvious run-on boundary.
+GT_FIXED (full): આટલું ત્રણ વસ્તુ કરશો, એ like તમારો જે pain છે એ ફરીથી પાછો ના આવે. તમારે આ આખા ત્રણે phase પૂરા કરવા compulsory છે તમે કોઈ પણ ગોળી લો, તેનો dose ખતમ કરો. હા. ને એના માટે. I know થોડું અમુક ઘણી વાર બધા patientsને exerciseનો phase આવે ને એટલે એવું થાય કે હવે કંટાળો આવે છે pain જતું રહ્યું છે પણ માય હું બધાને.
+
+### GU-033 (Gujarati) — engine rule B_CASE [B] applied to ground_truth
+ENGINE BEFORE: ખાલી અમારું minor ⟦operation⟧ કહેવાય, તો એના [C
+ENGINE AFTER : ખાલી અમારું minor ⟦Operation⟧ કહેવાય, તો એના [C
+RULE REF/REASON: Capitalize procedures and diagnoses as per CASE rules. | SOP: capitalise every main word of a procedure name.
+GT_FIXED (full): કઈશું. કે જે અમારે કેવું ખાલી અમારું minor operation કહેવાય, તો એના [C B C]{CBC} pre op minor કરીને જ થશે report. તો [C B C]{CBC}, [H I V]{HIV}, [H B S A G]{HBsAg} અને Sugar. Sugar પણ random timeવાળું ચાલશે કે તમે જેમ કે Diabetesએ નથી. <is> normal check up. હા, તો એ normal timeમાં મારા ચાર report જોઈશે. એ કોઈ બી laboratoryમાં કરાય.
+
+### GU-033 (Gujarati) — engine rule B_CASE [B] applied to ground_truth
+ENGINE BEFORE: કેવું ખાલી અમારું ⟦minor⟧ Operation કહેવાય,
+ENGINE AFTER : કેવું ખાલી અમારું ⟦Minor⟧ Operation કહેવાય,
+RULE REF/REASON: Capitalize procedures and diagnoses as per CASE rules. | SOP: capitalise every main word of a procedure name.
+GT_FIXED (full): કઈશું. કે જે અમારે કેવું ખાલી અમારું minor operation કહેવાય, તો એના [C B C]{CBC} pre op minor કરીને જ થશે report. તો [C B C]{CBC}, [H I V]{HIV}, [H B S A G]{HBsAg} અને Sugar. Sugar પણ random timeવાળું ચાલશે કે તમે જેમ કે Diabetesએ નથી. <is> normal check up. હા, તો એ normal timeમાં મારા ચાર report જોઈશે. એ કોઈ બી laboratoryમાં કરાય.
+
+### GU-040 (Gujarati) — engine rule B_CASE [B] applied to ground_truth
+ENGINE BEFORE: તો uh આ ⟦doctor⟧ uh Sanjeev Bhatia
+ENGINE AFTER : તો uh આ ⟦Doctor⟧ uh Sanjeev Bhatia
+RULE REF/REASON: Capitalise specialist and professional titles like Doctor. | Capitalise the first non-filler Latin-script word of the sentence; fillers remain lowercase.
+GT_FIXED (full): તો uh આ doctor uh Sanjeev Bhatia, Cardiologist સાહેબ છે, એમણે જોયેલું જ છે. એમને બતાડજો. તો પછી એ Bhatia સાહેબ તમને [B P]{BP}ની દવા લખી આપે અત્યારે. અને પછી આગળની દવા તમારે જો [B P]{BP} normal રહેતું હોય તો ચાલુ રાખજો નઇતર પછી તમારે મહિના પછી ત્યાં સાહેબને મળીને [B P]{BP}ની દવા જે આઘી પાછી કરવી હોય એ કરાઈ દેજો.
+
+### GU-053 (Gujarati) — engine rule B_CASE [B] applied to original
+ENGINE BEFORE: can handle. Blood ⟦pressureની⟧ દેવા તારે [B P]{B
+ENGINE AFTER : can handle. Blood ⟦Pressureની⟧ દેવા તારે [B P]{B
+RULE REF/REASON: Capitalise every main word of multi-word medical terms/vitals. | SOP capitalises every main word of a vital name.
+GT_FIXED (full): એ તારું ઊંઘ, Depression, Anxiety એ બધું Psychiatrist can handle. Blood pressureની દવા તારે [B P]{BP}ના doctor, [B P]{BP} મપાવે છે ઘરે?
+
+### GU-053 (Gujarati) — engine rule B_CASE [B] applied to ground_truth
+ENGINE BEFORE: can handle. Blood ⟦pressureની⟧ દવા તારે [B P]{BP
+ENGINE AFTER : can handle. Blood ⟦Pressureની⟧ દવા તારે [B P]{BP
+RULE REF/REASON: Capitalise every main word of multi-word medical terms/vitals like Blood Pressure. | SOP requires every main word of a vital name to be capitalised.
+GT_FIXED (full): એ તારું ઊંઘ, Depression, Anxiety એ બધું Psychiatrist can handle. Blood pressureની દવા તારે [B P]{BP}ના doctor, [B P]{BP} મપાવે છે ઘરે?
+
+### GU-064 (Gujarati) — engine rule B_SENTENCE_BREAK [B] applied to original
+ENGINE BEFORE: ે તું identify કર ⟦try⟧ to cut it short. 
+ENGINE AFTER : ે તું identify કર ⟦Try⟧ to cut it short. 
+RULE REF/REASON: Split the run-on sentence where two complete sentences meet and capitalize the first Latin-script word of the new sentence. | RT: split two complete instructions and capitalise the following Latin-script word.
+GT_FIXED (full): Periods trigger your Acne. Stress, binge eating trigger her Acne. એટલે એ triggerને તું identify કર try to cut it short. Okay. જે food sure short કરાવે છે for example અથાણું.
+
+### GU-064 (Gujarati) — engine rule B_SENTENCE_BREAK [B] applied to original
+ENGINE BEFORE: erને તું identify ⟦કર⟧ Try to cut it sho
+ENGINE AFTER : erને તું identify ⟦કર.⟧ Try to cut it sho
+RULE REF/REASON: Split the run-on sentence where two complete sentences meet and capitalize the first Latin-script word of the new sentence. | RT: split two complete instructions and capitalise the following Latin-script word.
+GT_FIXED (full): Periods trigger your Acne. Stress, binge eating trigger her Acne. એટલે એ triggerને તું identify કર try to cut it short. Okay. જે food sure short કરાવે છે for example અથાણું.
+
+### GU-075 (Gujarati) — engine rule B_JOIN_SUFFIX [B] applied to original
+ENGINE BEFORE:  supply હોય ને, આ ⟦રીત ના⟧ અહીંયા પાછો જતો હ
+ENGINE AFTER :  supply હોય ને, આ ⟦રીતના⟧ અહીંયા પાછો જતો હ
+RULE REF/REASON: Joined the Gujarati genitive suffix 'ના' to the preceding word 'રીત' as per the JOIN_SUFFIX rule. | SOP: remove the space before Gujarati ના when it is a case marker.
+GT_FIXED (full): હવે [L five]{L5}નો જે supply હોય ને, આ રીત ના અહીંયા પાછો જતો હોય. Okay. જે [L five]{L5} છે ને color બતાવે. hmm. કે આ color છે એ [L five]{L5}વાળો area છે. આ calfમાં હોય. hmm. ઠીક છે? So specific એનું connection calfમાં તમે કહો છો ને પગમાં દુખાવો થોડો થાય છે. Okay. પગ પકડાય જાય છે. [L five]{L5}વાળો area હોય. જી, જી, જી. જે પકડાય જાય. [L five]{L5}.
+
+### GU-080 (Gujarati) — engine rule B_CASE [B] applied to original
+ENGINE BEFORE: શુ. હા. એ પ્રમાણે ⟦dilatation⟧ કરશે. બરાબર?
+ENGINE AFTER : શુ. હા. એ પ્રમાણે ⟦Dilatation⟧ કરશે. બરાબર?
+RULE REF/REASON: Dilatation is a medical procedure and should be capitalized. | Capitalise the procedure name.
+GT_FIXED (full): બરાબર છે? હવે તો Radiationને બી ખાસો time થઈ ગયો. Radiationને આપડે six month થઈ ગયા. છ મહિના થઈ જશે. Novemberમાં six month થશે. [ત્રણ છ]{03/06}એ, Radiation completed on [three June twenty five]{03/06/2025} બરાબર? હાં. એટલે now we can go for dilatation. કોઈ વાંધો નથી. Endoscopy અને guided dilatation. Doctor Bhavesh Thakkarને બતાઈ દેશુ. હા. એ પ્રમાણે dilatation કરશે. બરાબર?
+
+### GU-080 (Gujarati) — engine rule B_CASE [B] applied to original
+ENGINE BEFORE: oscopy અને guided ⟦dilatation.⟧ Doctor Bhavesh Th
+ENGINE AFTER : oscopy અને guided ⟦Dilatation.⟧ Doctor Bhavesh Th
+RULE REF/REASON: Dilatation is a medical procedure and should be capitalized. | Capitalise every main word of a multi-word procedure name.
+GT_FIXED (full): બરાબર છે? હવે તો Radiationને બી ખાસો time થઈ ગયો. Radiationને આપડે six month થઈ ગયા. છ મહિના થઈ જશે. Novemberમાં six month થશે. [ત્રણ છ]{03/06}એ, Radiation completed on [three June twenty five]{03/06/2025} બરાબર? હાં. એટલે now we can go for dilatation. કોઈ વાંધો નથી. Endoscopy અને guided dilatation. Doctor Bhavesh Thakkarને બતાઈ દેશુ. હા. એ પ્રમાણે dilatation કરશે. બરાબર?
+
+### GU-080 (Gujarati) — engine rule B_CASE [B] applied to original
+ENGINE BEFORE: now we can go for ⟦dilatation.⟧ કોઈ વાંધો નથી. En
+ENGINE AFTER : now we can go for ⟦Dilatation.⟧ કોઈ વાંધો નથી. En
+RULE REF/REASON: Dilatation is a medical procedure and should be capitalized. | Capitalise the first Latin-script word of the sentence and the procedure name.
+GT_FIXED (full): બરાબર છે? હવે તો Radiationને બી ખાસો time થઈ ગયો. Radiationને આપડે six month થઈ ગયા. છ મહિના થઈ જશે. Novemberમાં six month થશે. [ત્રણ છ]{03/06}એ, Radiation completed on [three June twenty five]{03/06/2025} બરાબર? હાં. એટલે now we can go for dilatation. કોઈ વાંધો નથી. Endoscopy અને guided dilatation. Doctor Bhavesh Thakkarને બતાઈ દેશુ. હા. એ પ્રમાણે dilatation કરશે. બરાબર?
+
+### GU-080 (Gujarati) — engine rule B_CASE [B] applied to ground_truth
+ENGINE BEFORE: થી. Endoscopy અને ⟦guided⟧ Dilatation. Docto
+ENGINE AFTER : થી. Endoscopy અને ⟦Guided⟧ Dilatation. Docto
+RULE REF/REASON: Capitalise every main word of multi-word medical procedures like Guided Dilatation. | Capitalise every main word of a multi-word procedure name.
+GT_FIXED (full): બરાબર છે? હવે તો Radiationને બી ખાસો time થઈ ગયો. Radiationને આપડે six month થઈ ગયા. છ મહિના થઈ જશે. Novemberમાં six month થશે. [ત્રણ છ]{03/06}એ, Radiation completed on [three June twenty five]{03/06/2025} બરાબર? હાં. એટલે now we can go for dilatation. કોઈ વાંધો નથી. Endoscopy અને guided dilatation. Doctor Bhavesh Thakkarને બતાઈ દેશુ. હા. એ પ્રમાણે dilatation કરશે. બરાબર?
+
+### GU-101 (Gujarati) — engine rule B_CASE [B] applied to ground_truth
+ENGINE BEFORE: rast and cervical ⟦screening.⟧ પેલા સાહેબને કીધુ
+ENGINE AFTER : rast and cervical ⟦Screening.⟧ પેલા સાહેબને કીધુ
+RULE REF/REASON: Capitalise every main word of a test or procedure name. | Capitalise each main word of a medical test name.
+GT_FIXED (full): અહીંયા દુખાવો એવું અહિયા જ રે છે. hmm. તો પછી એક કામ કરીએ ને બહુ sir, જો [M R I]{MRI} કરવાનો હોય ને. હા. આપણે આનું કરીએ, તો જો ગરદનનું બી કરાઈ લઈએ. હા, જે કરાવાનું. હા, તો પછી હું આમાં લખી દઉં છું. હા, લખી દો. હા, તો [M R I Brain]{MRI Brain} with contrast and cervical screening. પેલા સાહેબને કીધું હતું Malhar સાહેબને.
+
+### GU-101 (Gujarati) — engine rule B_CASE [B] applied to ground_truth
+ENGINE BEFORE: with contrast and ⟦cervical⟧ Screening. પેલા સ
+ENGINE AFTER : with contrast and ⟦Cervical⟧ Screening. પેલા સ
+RULE REF/REASON: Capitalise every main word of a test or procedure name. | Capitalise each main word of a medical test name.
+GT_FIXED (full): અહીંયા દુખાવો એવું અહિયા જ રે છે. hmm. તો પછી એક કામ કરીએ ને બહુ sir, જો [M R I]{MRI} કરવાનો હોય ને. હા. આપણે આનું કરીએ, તો જો ગરદનનું બી કરાઈ લઈએ. હા, જે કરાવાનું. હા, તો પછી હું આમાં લખી દઉં છું. હા, લખી દો. હા, તો [M R I Brain]{MRI Brain} with contrast and cervical screening. પેલા સાહેબને કીધું હતું Malhar સાહેબને.
+
+### GU-109 (Gujarati) — engine rule A03_SPACE_AFTER_PUNCT [A] applied to original
+ENGINE BEFORE:  ready થઈ ગયું તુ.⟦⟧umhm. પછી નથી થઈ? 
+ENGINE AFTER :  ready થઈ ગયું તુ.⟦ ⟧umhm. પછી નથી થઈ? 
+RULE REF/REASON: RT p6 No space after punctuation
+GT_FIXED (full): પછી પાછી યાંથી મેં તો ready થઈ ગયુંતુ. hmm. પછી નથી થઈ? નઈ પછી નથ થઈ. hmm, સમજાય ગયું. [B P]{BP}, Diabetes એવું કંઈ છે? નહીં. એવું કાઈ નથી.
+
+### GU-110 (Gujarati) — engine rule B_CASE [B] applied to original
+ENGINE BEFORE: થી કરવાની હોતી કે ⟦surgeryનું⟧ જોખમ ઓછું છે. Sur
+ENGINE AFTER : થી કરવાની હોતી કે ⟦Surgeryનું⟧ જોખમ ઓછું છે. Sur
+RULE REF/REASON: Capitalise medical procedures like Surgery as per SOP. | RT/SOP: capitalise the medical procedure term without changing its suffix.
+GT_FIXED (full): કેમ કે એ શું થાય, life saving surgery થઈ જાય. એટલે surgery એટલા માટે નથી કરવાની હોતી કે surgeryનું જોખમ ઓછું છે. hmm. Surgery એટલા માટે કરવાની હોય છે કેમ કે જરૂરી છે.
+
+### GU-110 (Gujarati) — engine rule B_CASE [B] applied to original
+ENGINE BEFORE: gery થઈ જાય. એટલે ⟦surgery⟧ એટલા માટે નથી કરવ
+ENGINE AFTER : gery થઈ જાય. એટલે ⟦Surgery⟧ એટલા માટે નથી કરવ
+RULE REF/REASON: Capitalise medical procedures like Surgery as per SOP. | RT/SOP: capitalise medical procedure terms.
+GT_FIXED (full): કેમ કે એ શું થાય, life saving surgery થઈ જાય. એટલે surgery એટલા માટે નથી કરવાની હોતી કે surgeryનું જોખમ ઓછું છે. hmm. Surgery એટલા માટે કરવાની હોય છે કેમ કે જરૂરી છે.
+
+### GU-110 (Gujarati) — engine rule B_CASE [B] applied to original
+ENGINE BEFORE:  થાય, life saving ⟦surgery⟧ થઈ જાય. એટલે Surg
+ENGINE AFTER :  થાય, life saving ⟦Surgery⟧ થઈ જાય. એટલે Surg
+RULE REF/REASON: Capitalise multi-word medical procedures/therapies as per SOP. | RT/SOP: capitalise every main word of a multi-word medical procedure term.
+GT_FIXED (full): કેમ કે એ શું થાય, life saving surgery થઈ જાય. એટલે surgery એટલા માટે નથી કરવાની હોતી કે surgeryનું જોખમ ઓછું છે. hmm. Surgery એટલા માટે કરવાની હોય છે કેમ કે જરૂરી છે.
+
+### GU-110 (Gujarati) — engine rule B_CASE [B] applied to original
+ENGINE BEFORE: ે એ શું થાય, life ⟦saving⟧ Surgery થઈ જાય. એ
+ENGINE AFTER : ે એ શું થાય, life ⟦Saving⟧ Surgery થઈ જાય. એ
+RULE REF/REASON: Capitalise multi-word medical procedures/therapies as per SOP. | RT/SOP: capitalise every main word of a multi-word medical procedure term.
+GT_FIXED (full): કેમ કે એ શું થાય, life saving surgery થઈ જાય. એટલે surgery એટલા માટે નથી કરવાની હોતી કે surgeryનું જોખમ ઓછું છે. hmm. Surgery એટલા માટે કરવાની હોય છે કેમ કે જરૂરી છે.
+
+### GU-110 (Gujarati) — engine rule B_CASE [B] applied to original
+ENGINE BEFORE: કેમ કે એ શું થાય, ⟦life⟧ Saving Surgery થઈ
+ENGINE AFTER : કેમ કે એ શું થાય, ⟦Life⟧ Saving Surgery થઈ
+RULE REF/REASON: Capitalise multi-word medical procedures/therapies as per SOP. | RT/SOP: capitalise every main word of a multi-word medical procedure term.
+GT_FIXED (full): કેમ કે એ શું થાય, life saving surgery થઈ જાય. એટલે surgery એટલા માટે નથી કરવાની હોતી કે surgeryનું જોખમ ઓછું છે. hmm. Surgery એટલા માટે કરવાની હોય છે કેમ કે જરૂરી છે.
+
+### GU-112 (Gujarati) — engine rule B_CASE [B] applied to original
+ENGINE BEFORE: Bloodના report, X ⟦ray,⟧ [E C G]{ECG}, ને 
+ENGINE AFTER : Bloodના report, X ⟦Ray,⟧ [E C G]{ECG}, ને 
+RULE REF/REASON: Capitalise medical tests like X Ray as per the CASE rule. | Capitalise every main word of a medical test name per SOP.
+GT_FIXED (full): તો કદાચ એની લીધે પણ દુખાવો હોઈ શકે, તો આની કદાચ surgery કરવાની જરૂરત પડશે. આટલા report કરીને બતાવો. Bloodના report, X ray, [E C G]{ECG}, ને Sonography જોઈને પછી આગળ નક્કી કરીએ.
+
+### GU-121 (Gujarati) — engine rule B_CASE [B] applied to ground_truth
+ENGINE BEFORE: અને ⟦operation⟧ કરાવું પડે વારાફર
+ENGINE AFTER : અને ⟦Operation⟧ કરાવું પડે વારાફર
+RULE REF/REASON: Capitalise procedures (Operation) per CASE rules. | SOP: capitalise the first Latin-script word of a sentence.
+GT_FIXED (full): અને operation કરાવું પડે વારાફરથી વારો. પહેલા ડાબી આંખ, પછી જમણી આંખ. Cataract બંને આંખમાં છે. અને પડદો check કરી લીધો, normal છે બધું જ. Okay? એટલે ચિંતાનો કોઈ સવાલ નથી.
+
+### GU-142 (Gujarati) — engine rule A02_SPACE_BEFORE_PUNCT [A] applied to original
+ENGINE BEFORE: ય ને તયે કરાઈ દેજો⟦ ⟧.
+ENGINE AFTER : ય ને તયે કરાઈ દેજો⟦⟧.
+RULE REF/REASON: RT p6 Space before punctuation
+GT_FIXED (full): પેશાબમાં બળતરા? uh, રાત્રે પેશાબ મારે કરવા ઉઠવું પડે છે. મતલબ કે બે થી ત્રણ વાર વધારે ઉઠવું પડે એવું લાગે છે મને. Sonography કે કોઈ report કરાવ્યા હતા પહેલા? ના sir, Sonographyનો report નોતો કરાયો. સાહેબે કીધું તમારી પાહે જાય ને તયે કરાઈ દેજો સાહેબે.
+
+### GU-145 (Gujarati) — engine rule B_CASE [B] applied to original
+ENGINE BEFORE:  હા. કે જેથી આપણે ⟦injection⟧ આપવું હોય તો કોઈક
+ENGINE AFTER :  હા. કે જેથી આપણે ⟦Injection⟧ આપવું હોય તો કોઈક
+RULE REF/REASON: Capitalise drug classes/therapies like Injection as per CASE rules. | SOP capitalises medical procedures.
+GT_FIXED (full): Injection આપવાથી આ ફાયદો જલદી થાય. બરાબર? એટલે અત્યારે હું તમને દવા ચાલુ કરું છું. એ દવા ચાલુ કરી બે ત્રણ દિવસમાં જો તમને ફરક ના પડે, તો પાછા આવજો. કોઈને લઈને આવજો. હા. કે જેથી આપણે injection આપવું હોય તો કોઈકની હાજરી જોઈશે.
+
+### GU-150 (Gujarati) — engine rule B_CASE [B] applied to original
+ENGINE BEFORE: and headache. uh, ⟦advise⟧ [C B C]{CBC}, [E 
+ENGINE AFTER : and headache. uh, ⟦Advise⟧ [C B C]{CBC}, [E 
+RULE REF/REASON: Capitalise the first Latin-script word of a sentence, ignoring preceding fillers. | Capitalise the first Latin-script word of the sentence; leave the filler and its punctuation unchanged.
+GT_FIXED (full): ને, તો અહીંયા જ્યારે recording ચાલુ થઈ જશે ને, એક minute, recording ચાલુ થઈ ગયુંને, એ patientનું નથી સાંભળ. ખાલી તમને જ બોલવાનું હોય કે તમને શું શું છે, અહીં તમે બોલી નાખો prescription છે. umhm. The patient is suffering from fever and headache. uh, advise [C B C]{CBC}, [E S R]{ESR} અને treatment, Tablet Dolo [six fifty]{650} અને [S O S]{SOS}. Follow up tomorrow.
+
+### GU-157 (Gujarati) — engine rule B_QUESTION_MARK [B] applied to original
+ENGINE BEFORE: ? પેટમાં એટલે શું ⟦મને.⟧
+ENGINE AFTER : ? પેટમાં એટલે શું ⟦મને?⟧
+RULE REF/REASON: The sentence contains the question word 'શું' (what) making it a direct question, so it should end with a question mark instead of a period. | શુ઼ં is a question word; SOP permits a question mark for a direct question.
+GT_FIXED (full): પછી વળી પેટ uh પેટ માટે પાછા આ એની દવા કરી. એની દવા કરી એટલે ખંજવાળ ચાલું થઈ. પેટમાં પેટમાં શું થયું? પેટમાં એટલે શું મને.
+
+### GU-158 (Gujarati) — engine rule B_CASE [B] applied to original
+ENGINE BEFORE: ોઈ ભી બીમારી હોય, ⟦doctor⟧ પાસે જઈએ તો એ કહે
+ENGINE AFTER : ોઈ ભી બીમારી હોય, ⟦Doctor⟧ પાસે જઈએ તો એ કહે
+RULE REF/REASON: Capitalise specialist titles and medical professionals like Doctor as per CASE rules. | SOP: capitalise the first Latin-script word of a sentence.
+GT_FIXED (full): હંમેશા આપણે જ્યારે કોઈ ભી બીમારી હોય, doctor પાસે જઈએ તો એ કહે કે હા, હારું થઈ જશે, હારું થઈ જશે. જો સારું થયું નથી તો કહે, ચલો આપણે injection લઈએ. આપણે હંમેશા પેલા shortcut શોધતા હોઈયે. હા.
+
+### GU-167 (Gujarati) — engine rule B_CASE [B] applied to original
+ENGINE BEFORE: અવાશે અહીંયા ⟦exercise⟧ માટે? પર આવું જ પ
+ENGINE AFTER : અવાશે અહીંયા ⟦Exercise⟧ માટે? પર આવું જ પ
+RULE REF/REASON: Capitalise therapies and medical procedures like Exercise. | Capitalise the first Latin-script word of a sentence.
+GT_FIXED (full): અવાશે અહીંયા exercise માટે? તો આવું જ પડશે. તો આવું જ પડશે <is>. હા basically શું છે કે તમારા caseમાં minimum thirty, હું આમ તો શું હોય, કોઈને પાંચ દિવસની જરૂર હોય, કોઈ દસ દિવસની. હવે તમારો thirty yearsથી છે, તો treatment અમારી જેવા minimum thirty sessions તો compulsory થશે. ત્રીસ દિવસની. ત્રીસ દિવસ તો compulsory થશે. એક બે દિવસ તમને હું.
+
+### GU-182 (Gujarati) — engine rule B_CASE [B] applied to ground_truth
+ENGINE BEFORE:  જ જમ્યા પછી રોજ, ⟦lotion⟧ તો આ જ લગાવો. આ ત
+ENGINE AFTER :  જ જમ્યા પછી રોજ, ⟦Lotion⟧ તો આ જ લગાવો. આ ત
+RULE REF/REASON: Capitalize drug classes, formulations, and therapies such as Lotion. | SOP: capitalise the first Latin-script word of a sentence.
+GT_FIXED (full): રોજ સવારે એક જ જમ્યા પછી રોજ, lotion તો આ જ લગાવો. આ ત્રીસ ગોળી રાખો. આ ચહેરા ઉપર ચાલુ રાખજો Aadi બા. જેટલી વાર લગાઈ શકો એટલી વાર. ચાર પાંચ વખત લગાવો. હોવ. કાલથી ચાલુ કર્યુ છે. તમે કીધું તરત પછી. hmm. જેટલી વાર લાગે એટલી વાર. hmm. ખાલી face પર.
+
+### GU-188 (Gujarati) — engine rule B_CASE [B] applied to original
+ENGINE BEFORE: આમાં [L five]{L5} ⟦sacralization⟧ આવ્યું છે. તો [L 
+ENGINE AFTER : આમાં [L five]{L5} ⟦Sacralization⟧ આવ્યું છે. તો [L 
+RULE REF/REASON: Capitalise medical findings and diagnoses like Sacralization. | SOP requires capitalization of diagnosis names.
+GT_FIXED (full): અને આમાં [L five]{L5} sacralization આવ્યું છે. તો [L four L five]{L4 L5}માં problem થોડો. [L five]{L5} જુઓ. Okay. આમાં [L five]{L5} means? પાંચમાં મણકામાં. આ એક [વીસ]{20} છે, આ [વીસ]{20} છે, [અઢાર]{18}, આ [પંદર]{15} અને આ [દસ]{10}. hmm hmm hmm. એટલે આમાં સૌથી [L five]{L5} [S one]{S1}માં [દસ]{10} [m m]{mm} થઈ ગયેલી છે જગ્યા. ગાદી પરની જે હોય ને. Okay.
+
+### GU-191 (Gujarati) — engine rule B_CASE [B] applied to original
+ENGINE BEFORE: l એવા lubricating ⟦drops⟧ prescribe કરું છુ
+ENGINE AFTER : l એવા lubricating ⟦Drops⟧ prescribe કરું છુ
+RULE REF/REASON: Capitalise drug classes and therapies like Lubricating Drops. | SOP capitalises drug classes/therapies and every main word of multi-word medical terms.
+GT_FIXED (full): Okay. તેના માટે તમે normal એવા Lubricating drops prescribe કરું છું, એ regular basis પર use કરી શકો. hmm. સાથે કે જ્યારે બી screen time તમારો રહેતો હોય તો continuous screen પર નહીં જોવાનું.
+
+### GU-193 (Gujarati) — engine rule B_CASE [B] applied to original
+ENGINE BEFORE: ાસા આપશે તો. આપણે ⟦check⟧ up કરી લઈએ. જી si
+ENGINE AFTER : ાસા આપશે તો. આપણે ⟦Check⟧ up કરી લઈએ. જી si
+RULE REF/REASON: Capitalise medical procedures and examinations like Check Up. | SOP: capitalise the first Latin-script word of a sentence.
+GT_FIXED (full): પછી મેં Sensitive Pro Relief જે છે ને Colgate ખરીદી એટલે મને sensitivity જતી રહી. દુખાવાની દવા લેવી પડે છે? ના sir, મેં દવા નહોતી લીધી. મેં કીધું જતો આવું સાહેબ પાસે એમ. આપણે check up કરી લઈએ. જી sir.
+
+### TE-011 (Telugu) — engine rule A10_NATIVE_LATIN_SPLIT [A] applied to original
+ENGINE BEFORE: ట్లేదని చూస్తున్నా⟦⟧tch. umhm. అది చూస
+ENGINE AFTER : ట్లేదని చూస్తున్నా⟦ ⟧tch. umhm. అది చూస
+RULE REF/REASON: RT p6 Two separate words (બેtime)
+GT_FIXED (full): వాళ్ళు ఈరోజు success కావచ్చేమో కానీ రేపు success అవ్వట్లేదు. umm. అది నేను success కావట్లేదని చూస్తున్నా. umm. అది చూస్తున్నా. ఈ professionలోకి వచ్చేవాళ్ళు కూడా రేపూ ఒక ఇద్దరు కొడితే తంతే కూడా తీసుకో, చెప్పు వాళ్ళకి, అవును నువ్వు కొట్టేదానికి కూడా ready కొట్టు ఏం problem లేదు అనుకోని readyగా ఉండాలి, అయ్యి దానితో చెప్పాలి. umm.
+
+### TE-014 (Telugu) — engine rule B_CASE [B] applied to ground_truth
+ENGINE BEFORE: o wait until your ⟦proteinuria⟧ settles or do you
+ENGINE AFTER : o wait until your ⟦Proteinuria⟧ settles or do you
+RULE REF/REASON: Capitalise diagnoses and medical findings like Proteinuria. | SOP capitalises diagnoses.
+GT_FIXED (full): Do you want me to wait until your proteinuria settles or do you want me to do it now? అని వాళ్ళు prescription, hmm, ఇస్తే you can get it done in insurance right? umhm. So అలా I will write my prescription and send it to you. So you can also have an informed discussion with your Nephrologist when you meet them.
+
+### TE-018 (Telugu) — engine rule B_CASE [B] applied to original
+ENGINE BEFORE: tebral body lytic ⟦lesions⟧ with Adrenal Biop
+ENGINE AFTER : tebral body lytic ⟦Lesions⟧ with Adrenal Biop
+RULE REF/REASON: Capitalise findings and diagnoses as per CASE rules. | SOP capitalises every main word of a medical finding.
+GT_FIXED (full): Vertebral body, lytic lesions with Adrenal Biopsy showed, Disseminated Histoplasmosis and also an evaluation had Cirrhosis, etiology likely.
+
+### TE-018 (Telugu) — engine rule B_CASE [B] applied to original
+ENGINE BEFORE: Vertebral body ⟦lytic⟧ Lesions with Adre
+ENGINE AFTER : Vertebral body ⟦Lytic⟧ Lesions with Adre
+RULE REF/REASON: Capitalise findings and diagnoses as per CASE rules. | SOP capitalises every main word of a medical finding.
+GT_FIXED (full): Vertebral body, lytic lesions with Adrenal Biopsy showed, Disseminated Histoplasmosis and also an evaluation had Cirrhosis, etiology likely.
+
+### TE-025 (Telugu) — engine rule B_CASE [B] applied to original
+ENGINE BEFORE: ది చేయాలి. ah Pus ⟦testని⟧ uh వేరే testలు అన
+ENGINE AFTER : ది చేయాలి. ah Pus ⟦Testని⟧ uh వేరే testలు అన
+RULE REF/REASON: Capitalise medical tests as per SOP. Keep the Telugu suffix attached. | RT/SOP: capitalise every main word of a medical test name.
+GT_FIXED (full): Okay, okay. hmm, దానికి test అది చేయాలి. uh Pus testని uh వేరే testలు అది చేయాలి ఆ test పేరు కూడా రాస్తాను. ఒకసారి చర్మం doctor దగ్గర చూయిచ్చుకోండి.
+
+### TE-031 (Telugu) — engine rule B_CASE [B] applied to original
+ENGINE BEFORE: fect ఏం కాలేదు. T ⟦score⟧ [one point three]
+ENGINE AFTER : fect ఏం కాలేదు. T ⟦Score⟧ [one point three]
+RULE REF/REASON: Capitalise every main word of multi-word medical terms/tests like T Score. | Capitalise every main word of the medical measurement term.
+GT_FIXED (full): ఇంట్లో four months నుంచి చాలా జాగ్రత్తగా ఉంటున్నా. Okay so uh basically దీంట్లో మీరు చూసిన దాంట్లో మీకు fat ఎక్కువగా ఉంది అని చెప్తుంది అంతే. దాని bone అయితే మీకు ఏమి effect ఏం కాలేదు. T score [one point three]{1.3} చూపెడుతుంది. So that's not a problem. uh [V A T]{VAT} area అనేదే.
+
+### TE-039 (Telugu) — engine rule B_CASE [B] applied to original
+ENGINE BEFORE: ు? umm బానున్నాయి ⟦sir.⟧ hmm ఎల్ ఏది చూడ్న
+ENGINE AFTER : ు? umm బానున్నాయి ⟦Sir.⟧ hmm ఎల్ ఏది చూడ్న
+RULE REF/REASON: Capitalise specialist titles and honorifics like Sir when used in a medical context. | Capitalise the first non-filler Latin-script word of the sentence.
+GT_FIXED (full): చేతులిలగ ఆడించు. బానేఉన్నాయా చేతులు? umm, బానేఉన్నాయి sir. hmm ఎల్ ఏది చూడ్ని, చేతులు ఇలా చాపు. ఏది ఇలగీ. ఇదేంటిది Polio ఒచ్చింది? uh అదే కనబడుతుంది. ఇది చిన్నప్పటి నుంచి <is>. Correct. Mild Poliomyelitis of the left upper limb. Post-Polio Residual Paralysis [P P R P]{PPRP}.
+
+### TE-052 (Telugu) — engine rule B_CASE [B] applied to original
+ENGINE BEFORE: శినా వెంటనే, ఉదయం ⟦timeలో.⟧ తల ఇసిరి అండి లెగ
+ENGINE AFTER : శినా వెంటనే, ఉదయం ⟦Timeలో.⟧ తల ఇసిరి అండి లెగ
+RULE REF/REASON: Capitalise English words representing time/vitals/medical concepts in mixed script, but keep the Telugu suffix lowercase. | SOP capitalises the first Latin-script word of a sentence.
+GT_FIXED (full): ఉదయాన్నే లేశినా వెంటనే, ఉదయం timeలో. తల ఇసిరి అండి లెగ్ లేగనే నిలబడితే ఇసిరిసి దగ్గున సతకబడిపోయారండి. ఎన్ని రోజులు అయింది? పది రోజులు అయిందండి. మా పాపకాడ Karnatakaలో ఉండిపోయాము అందుకే అక్కడ సూపం మామూల్గా tabletలు ఒడిసి వచ్చేసింది. hmm.
+
+### TE-053 (Telugu) — engine rule B_CASE [B] applied to original
+ENGINE BEFORE: ్తుంది. కానీ మీరు ⟦vaccine⟧ వేసుకోలేదు, మీకు 
+ENGINE AFTER : ్తుంది. కానీ మీరు ⟦Vaccine⟧ వేసుకోలేదు, మీకు 
+RULE REF/REASON: Capitalize drug classes and therapies like Vaccine per CASE SOP. | Capitalise Vaccine as a drug class/preventive therapy and the first Latin-script word of the sentence.
+GT_FIXED (full): Okay mam, check చేసుకుంట. umm, [H B V]{HBV}కి మీరు vaccine ఏసుకుంటే. దానిలో antibodies మీ bodyలొ ఉంటుంది కాబట్టి అప్పుడు అది మీకు [పది]{10} పైన చూపిస్తుంది. కానీ మీరు vaccine వేసుకోలేదు, మీకు జబ్బు కూడా రాలేదుకాబట్టి, మీ bodyలొ umm antibodies అనేది ఉండవు కాబట్టి అది తక్కువగానే చూపిస్తుంది.
+
+### TE-053 (Telugu) — engine rule B_CASE [B] applied to original
+ENGINE BEFORE:  ఏసుకుంటే. దానిలో ⟦antibodies⟧ మీ bodyలొ ఉంటుంది
+ENGINE AFTER :  ఏసుకుంటే. దానిలో ⟦Antibodies⟧ మీ bodyలొ ఉంటుంది
+RULE REF/REASON: Capitalize medical terms and findings like Antibodies per CASE SOP. | Capitalise the first Latin-script word of a sentence.
+GT_FIXED (full): Okay mam, check చేసుకుంట. umm, [H B V]{HBV}కి మీరు vaccine ఏసుకుంటే. దానిలో antibodies మీ bodyలొ ఉంటుంది కాబట్టి అప్పుడు అది మీకు [పది]{10} పైన చూపిస్తుంది. కానీ మీరు vaccine వేసుకోలేదు, మీకు జబ్బు కూడా రాలేదుకాబట్టి, మీ bodyలొ umm antibodies అనేది ఉండవు కాబట్టి అది తక్కువగానే చూపిస్తుంది.
+
+### TE-053 (Telugu) — engine rule B_CASE [B] applied to original
+ENGINE BEFORE:  B V]{HBV}కి మీరు ⟦vaccine⟧ ఏసుకుంటే. దానిలో 
+ENGINE AFTER :  B V]{HBV}కి మీరు ⟦Vaccine⟧ ఏసుకుంటే. దానిలో 
+RULE REF/REASON: Capitalize drug classes and therapies like Vaccine per CASE SOP. | Capitalise Vaccine as a drug class/preventive therapy.
+GT_FIXED (full): Okay mam, check చేసుకుంట. umm, [H B V]{HBV}కి మీరు vaccine ఏసుకుంటే. దానిలో antibodies మీ bodyలొ ఉంటుంది కాబట్టి అప్పుడు అది మీకు [పది]{10} పైన చూపిస్తుంది. కానీ మీరు vaccine వేసుకోలేదు, మీకు జబ్బు కూడా రాలేదుకాబట్టి, మీ bodyలొ umm antibodies అనేది ఉండవు కాబట్టి అది తక్కువగానే చూపిస్తుంది.
+
+### TE-055 (Telugu) — engine rule B_CASE [B] applied to original
+ENGINE BEFORE: umm. Titanium ⟦spacer⟧ పెట్టగానే అది set
+ENGINE AFTER : umm. Titanium ⟦Spacer⟧ పెట్టగానే అది set
+RULE REF/REASON: Capitalise medical devices, implants, and procedures as per the CASE rules in the SOP. | SOP capitalises every main word of a multi-word medical term.
+GT_FIXED (full): umm. Titanium spacer పెట్టగానే అది settle అయిపోతుంది. umhm. అంతే. చేయకుండా అవ్వదు మీకు అలాగా. అంటే ఆ [R X]{Rx} ఏమైనా పెరోగొచ్చు అనేసి doubtగా ఉంది sir. Surgical Profileఉ చేయించుకోండి ముందు Profileఉ. Surgical Profileఉ andఉ.
+
+### TE-071 (Telugu) — engine rule B_CASE [B] applied to original
+ENGINE BEFORE: Ah అట్లా ఉంది. So ⟦weight⟧ side అసలు ఆయె ఇంక
+ENGINE AFTER : Ah అట్లా ఉంది. So ⟦Weight⟧ side అసలు ఆయె ఇంక
+RULE REF/REASON: Capitalise vitals such as Weight according to the SOP. | SOP capitalises vitals, including Weight.
+GT_FIXED (full): uh అట్లా ఉంది. So weight side అసలు ఆయె ఇంకా పెరుగుతుందనే కానీ తగ్గట్లేదు. I am currently [seventy three]{73}.
+
+### TE-091 (Telugu) — engine rule B_QUESTION_MARK [B] applied to original
+ENGINE BEFORE: is enough for you ⟦అని.⟧ umm, initial, oh.
+ENGINE AFTER : is enough for you ⟦అని?⟧ umm, initial, oh.
+RULE REF/REASON: The sentence contains the direct question word 'What', so it should end with a question mark. | The words 'What weight ... is enough for you' form a direct question; SOP permits a final question mark.
+GT_FIXED (full): Okay, okay, uh. Online చూసుకొని. What weight, umm, is enough for you అని. umm, initial, oh. First body movement body's, తోటి కూడా, hmm, strength training చేసుకోవచ్చు body weight.
+
+### TE-092 (Telugu) — engine rule B_CASE [B] applied to original
+ENGINE BEFORE: సేస్తా. umm, రేపు ⟦surgery⟧ morningఉ చేస్తాము
+ENGINE AFTER : సేస్తా. umm, రేపు ⟦Surgery⟧ morningఉ చేస్తాము
+RULE REF/REASON: Capitalise medical procedures and surgeries as per SOP. | SOP capitalises procedure terms.
+GT_FIXED (full): ఆ రేపు చేసేస్తా. hmm, రేపు surgery morningఉ చేస్తాము. Okay. ఒక గంటలో అయిపోతది. umm, full Anesthesia ఇచ్చి చేస్తాం. Okay. General Anesthesia. hmm.
+
+### TE-093 (Telugu) — engine rule B_CASE [B] applied to original
+ENGINE BEFORE: సేస్తా. umm, రేపు ⟦surgery⟧ morningఉ చేస్తాము
+ENGINE AFTER : సేస్తా. umm, రేపు ⟦Surgery⟧ morningఉ చేస్తాము
+RULE REF/REASON: Capitalise procedures like Surgery as per SOP. | SOP capitalises procedure names.
+GT_FIXED (full): uh రేపు చేసేస్తా. umm. రేపు surgery morningఉ చేస్తాము. Okay. ఒక గంటలో అయిపోతది. umm, full Anesthesia ఇచ్చి చేస్తాం. Okay. General Anesthesia. hmm.
+
+### TE-095 (Telugu) — engine rule B_CASE [B] applied to ground_truth
+ENGINE BEFORE: ్చేస్తా, okay. ఆ, ⟦just⟧ a minute sir. మళ్
+ENGINE AFTER : ్చేస్తా, okay. ఆ, ⟦Just⟧ a minute sir. మళ్
+RULE REF/REASON: Capitalise the first Latin-script word of a sentence. | SOP: capitalise the first Latin-script word of a sentence.
+GT_FIXED (full): Okay, గోలీలు రాసెయి sir మొత్తమైతే గోలీలు రాసేటిను. Okay sir, నేను medication మొత్తం మీకు రాసిచ్చేస్తా, okay. ఆ, just a minute sir. మళ్ళీ ఎప్పుడు రావాల sir మళ్ళీ? మళ్ళీ మీరూ, ఆ, ఒక రెండ్రోజుల తర్వాత రండి uh. ah. ఒక test కూడా రాసిస్తున్న, ఇలాగే గాని ఇలాగే గనక ఉంటే ఆ test చేపించుకొని ఆ report తీసుకొని రావాలి, okay.
+
+### TE-107 (Telugu) — engine rule B_CASE [B] applied to original
+ENGINE BEFORE: . Under qualified ⟦dieticians⟧ guidance you can 
+ENGINE AFTER : . Under qualified ⟦Dieticians⟧ guidance you can 
+RULE REF/REASON: Capitalise specialist titles like Dietician as per CASE rules. | SOP capitalises specialist titles.
+GT_FIXED (full): hmm. Three months తర్వాత కలవొచ్చు. మీరు reintroduction మాత్రము, ఒక one month తర్వాత try చేయండి. But in uh uh uh, qualified, uh, dieticians ah guidance. Under qualified dieticians guidance you can do it. Meghana. hmm. ఈ Curcumin, ఒక bottle ఉంది వాడేన అండి?
+
+### TE-107 (Telugu) — engine rule B_CASE [B] applied to original
+ENGINE BEFORE:  th qualified, ah ⟦dieticians⟧ ah guidance. Unde
+ENGINE AFTER :  th qualified, ah ⟦Dieticians⟧ ah guidance. Unde
+RULE REF/REASON: Capitalise specialist titles like Dietician as per CASE rules. | SOP capitalises specialist titles.
+GT_FIXED (full): hmm. Three months తర్వాత కలవొచ్చు. మీరు reintroduction మాత్రము, ఒక one month తర్వాత try చేయండి. But in uh uh uh, qualified, uh, dieticians ah guidance. Under qualified dieticians guidance you can do it. Meghana. hmm. ఈ Curcumin, ఒక bottle ఉంది వాడేన అండి?
+
+### TE-113 (Telugu) — engine rule B_CASE [B] applied to original
+ENGINE BEFORE: స్తాను, uh sir, X ⟦ray⟧ Lumbar Spine, Dor
+ENGINE AFTER : స్తాను, uh sir, X ⟦Ray⟧ Lumbar Spine, Dor
+RULE REF/REASON: Capitalise medical tests and procedures as per CASE rule. | SOP capitalises every main word of multi-word medical test names.
+GT_FIXED (full): Urine పోసుకుంటే మంట రాడం? అలాంటివి ఏంలేదు sir. Sugarఉ, [B P]{BP}, Thyroid, Asthama. అలాంటివి ఏం లేవు sir. umhm X ray తీస్తాను <is> X ray Lumbar Spine, Dorsal Lumbar Spine, [A P]{AP} Lateral view. hmm then [C B P]{CBP}, [S R C R P]{Sr CRP}, Cholecalciferol and కా Calcium, Magnesium.
+
+### TE-113 (Telugu) — engine rule B_CASE [B] applied to original
+ENGINE BEFORE:  లేవు sir. umhm X ⟦ray⟧ తీస్తాను, uh sir,
+ENGINE AFTER :  లేవు sir. umhm X ⟦Ray⟧ తీస్తాను, uh sir,
+RULE REF/REASON: Capitalise medical tests and procedures as per CASE rule. | SOP capitalises every main word of a test name.
+GT_FIXED (full): Urine పోసుకుంటే మంట రాడం? అలాంటివి ఏంలేదు sir. Sugarఉ, [B P]{BP}, Thyroid, Asthama. అలాంటివి ఏం లేవు sir. umhm X ray తీస్తాను <is> X ray Lumbar Spine, Dorsal Lumbar Spine, [A P]{AP} Lateral view. hmm then [C B P]{CBP}, [S R C R P]{Sr CRP}, Cholecalciferol and కా Calcium, Magnesium.
+
+### TE-114 (Telugu) — engine rule B_CASE [B] applied to original
+ENGINE BEFORE: } అంటే anesthesia ⟦doctor⟧ గారు కూడా ఇవన్నీ 
+ENGINE AFTER : } అంటే anesthesia ⟦Doctor⟧ గారు కూడా ఇవన్నీ 
+RULE REF/REASON: Capitalise specialist titles and medical specialties/departments. | SOP capitalises specialist titles.
+GT_FIXED (full): ఆ, Monday admit చేస్తాను, Tuesday చేస్తాను surgery. hmm. Okay? So ఎందుకనంటే Monday వచ్చి admit అయిన తర్వాత uh [two D Echo]{2D Echo} అంటే anesthesia doctor గారు కూడా ఇవన్నీ చూస్తారు files. hmm. So.
+
+### TE-114 (Telugu) — engine rule B_CASE [B] applied to original
+ENGINE BEFORE: ho]{2D Echo} అంటే ⟦anesthesia⟧ Doctor గారు కూడా 
+ENGINE AFTER : ho]{2D Echo} అంటే ⟦Anesthesia⟧ Doctor గారు కూడా 
+RULE REF/REASON: Capitalise specialist titles and medical specialties/departments. | SOP capitalises specialist titles.
+GT_FIXED (full): ఆ, Monday admit చేస్తాను, Tuesday చేస్తాను surgery. hmm. Okay? So ఎందుకనంటే Monday వచ్చి admit అయిన తర్వాత uh [two D Echo]{2D Echo} అంటే anesthesia doctor గారు కూడా ఇవన్నీ చూస్తారు files. hmm. So.
+
+### TE-128 (Telugu) — engine rule B_CASE [B] applied to original
+ENGINE BEFORE: ను, అప్పుడు blood ⟦test⟧ కావాలి. uhuh నేనొ
+ENGINE AFTER : ను, అప్పుడు blood ⟦Test⟧ కావాలి. uhuh నేనొ
+RULE REF/REASON: Capitalise medical tests such as Blood Test. | SOP requires capitalising every main word of a test name.
+GT_FIXED (full): Testsసుసు తర్వత రావాలి కదా? Yeah <is> Ten ten days actually [twenty sixth March]{26 March}, ఆ అవును, అప్పుడు blood test కావాలి. అహ నేనొక్క పని చేద్దాము సరే. నేనొక్క tablet extra ten days కోసం రాస్తా. రాయండి sir, అప్పుడు తీస్కరండి patientకి. ఆ, So ఇవి tablets అన్నీ నడుస్తాయి. As usualగా వేసకోవాలి. ఇదీ అంటే నరాల problem ఎకువైనై బట్టి దానికి వేరే tablet రాస్తున్నాను.
+
+### TE-128 (Telugu) — engine rule B_CASE [B] applied to original
+ENGINE BEFORE: ah అవును, అప్పుడు ⟦blood⟧ Test కావాలి. uhuh
+ENGINE AFTER : ah అవును, అప్పుడు ⟦Blood⟧ Test కావాలి. uhuh
+RULE REF/REASON: Capitalise medical tests such as Blood Test. | SOP requires capitalising every main word of a test name.
+GT_FIXED (full): Testsసుసు తర్వత రావాలి కదా? Yeah <is> Ten ten days actually [twenty sixth March]{26 March}, ఆ అవును, అప్పుడు blood test కావాలి. అహ నేనొక్క పని చేద్దాము సరే. నేనొక్క tablet extra ten days కోసం రాస్తా. రాయండి sir, అప్పుడు తీస్కరండి patientకి. ఆ, So ఇవి tablets అన్నీ నడుస్తాయి. As usualగా వేసకోవాలి. ఇదీ అంటే నరాల problem ఎకువైనై బట్టి దానికి వేరే tablet రాస్తున్నాను.
+
+### TE-128 (Telugu) — engine rule B_CASE [B] applied to ground_truth
+ENGINE BEFORE: ను, అప్పుడు blood ⟦test⟧ కావాలి. అహ నేనొక్
+ENGINE AFTER : ను, అప్పుడు blood ⟦Test⟧ కావాలి. అహ నేనొక్
+RULE REF/REASON: Capitalise medical tests like Blood Test as per CASE rules. | SOP requires every main word of a test name to be capitalised.
+GT_FIXED (full): Testsసుసు తర్వత రావాలి కదా? Yeah <is> Ten ten days actually [twenty sixth March]{26 March}, ఆ అవును, అప్పుడు blood test కావాలి. అహ నేనొక్క పని చేద్దాము సరే. నేనొక్క tablet extra ten days కోసం రాస్తా. రాయండి sir, అప్పుడు తీస్కరండి patientకి. ఆ, So ఇవి tablets అన్నీ నడుస్తాయి. As usualగా వేసకోవాలి. ఇదీ అంటే నరాల problem ఎకువైనై బట్టి దానికి వేరే tablet రాస్తున్నాను.
+
+### TE-128 (Telugu) — engine rule B_CASE [B] applied to ground_truth
+ENGINE BEFORE:  ఆ అవును, అప్పుడు ⟦blood⟧ Test కావాలి. అహ న
+ENGINE AFTER :  ఆ అవును, అప్పుడు ⟦Blood⟧ Test కావాలి. అహ న
+RULE REF/REASON: Capitalise medical tests like Blood Test as per CASE rules. | SOP requires every main word of a test name to be capitalised.
+GT_FIXED (full): Testsసుసు తర్వత రావాలి కదా? Yeah <is> Ten ten days actually [twenty sixth March]{26 March}, ఆ అవును, అప్పుడు blood test కావాలి. అహ నేనొక్క పని చేద్దాము సరే. నేనొక్క tablet extra ten days కోసం రాస్తా. రాయండి sir, అప్పుడు తీస్కరండి patientకి. ఆ, So ఇవి tablets అన్నీ నడుస్తాయి. As usualగా వేసకోవాలి. ఇదీ అంటే నరాల problem ఎకువైనై బట్టి దానికి వేరే tablet రాస్తున్నాను.
+
+### TE-138 (Telugu) — engine rule B_CASE [B] applied to ground_truth
+ENGINE BEFORE: రికి వాళ్లు Sugar ⟦test⟧ కూడా three months
+ENGINE AFTER : రికి వాళ్లు Sugar ⟦Test⟧ కూడా three months
+RULE REF/REASON: Capitalise every main word of multi-word medical tests like Sugar Test. | SOP: capitalise every main word of a medical test name.
+GT_FIXED (full): Sugarకి ఏం medicines వాడడం అలాంటిదేంలేదు. మరి ఎక్కడికి ఎల్లేదంటన్నావు? అంటే three monthsఉ three monthsఉ test చేయించుకుండేదాన్ని, నాకు Thyroid ఉంది కదా. umhm. ఆ. Thyroid దగ్గరకి ఎళ్ళేసరికి వాళ్లు Sugar test కూడా three months చేసేవాళ్ళు.
+
+### TE-143 (Telugu) — engine rule B_CASE [B] applied to ground_truth
+ENGINE BEFORE: ఆ, కానీ ⟦emotional⟧ regulations లేదు.
+ENGINE AFTER : ఆ, కానీ ⟦Emotional⟧ regulations లేదు.
+RULE REF/REASON: Capitalise multi-word medical/psychological terms under CASE rules. | SOP: capitalise the first Latin-script word of a sentence.
+GT_FIXED (full): ఆ, కానీ emotional regulations లేదు. So అది లేదు. Safety awareness? అంటే భయం ఉంటది, hmm <is> ఏమన్నా తగిలిద్దేమో అని. ఆ తెలుసు hmm little care. ఎప్పడైనా తగిల్నా. ఇప్పుడు బండి మీద వెనకమాల కూర్చోబెట్టుకున్నా పడిపోతామేమో. hmm. అని జాగ్రత్తగా పట్టు.
+
+### TE-148 (Telugu) — engine rule B_CASE [B] applied to original
+ENGINE BEFORE: had twice doctor, ⟦physio⟧ helped me. If it 
+ENGINE AFTER : had twice doctor, ⟦Physio⟧ helped me. If it 
+RULE REF/REASON: Physio is a therapy/treatment class and must be capitalized. | SOP capitalises therapy names.
+GT_FIXED (full): Frozen Shoulder. But why can't physio can help, no? I had twice doctor, physio helped me. If it is a very little amount of Frozen Shoulder, huh, you could do it by Physiotherapy. Okay. Okay? huh. But uh, uh, if the, oh freeze is so bad, hmm, Physiotherapy it will only, add more pain to it. So watch. So why this in calf rotation and you don't need to see this, you know what it is. Yeah, yeah, I'll do it. I mean I'll have a look at it. Okay. There would be other things associated.
+
+### TE-148 (Telugu) — engine rule B_CASE [B] applied to original
+ENGINE BEFORE: er. But why can't ⟦physio⟧ can help, no? I h
+ENGINE AFTER : er. But why can't ⟦Physio⟧ can help, no? I h
+RULE REF/REASON: Physio is a therapy/treatment class and must be capitalized. | SOP capitalises therapy names.
+GT_FIXED (full): Frozen Shoulder. But why can't physio can help, no? I had twice doctor, physio helped me. If it is a very little amount of Frozen Shoulder, huh, you could do it by Physiotherapy. Okay. Okay? huh. But uh, uh, if the, oh freeze is so bad, hmm, Physiotherapy it will only, add more pain to it. So watch. So why this in calf rotation and you don't need to see this, you know what it is. Yeah, yeah, I'll do it. I mean I'll have a look at it. Okay. There would be other things associated.
+
+### TE-149 (Telugu) — engine rule B_CASE [B] applied to ground_truth
+ENGINE BEFORE: had twice doctor, ⟦physio⟧ helped me. If it 
+ENGINE AFTER : had twice doctor, ⟦Physio⟧ helped me. If it 
+RULE REF/REASON: Capitalise specialist titles and therapies like Physio under CASE rules. | Capitalise therapy names under the SOP.
+GT_FIXED (full): Frozen Shoulder. But why can't physio can help, no? I had twice doctor, physio helped me. If it is a very little amount of Frozen Shoulder. huh. You could do it by Physiotherapy. Okay. Okay? huh. But uh, uh, if the, oh freeze is so bad. hmm, Physiotherapy it will only, add more pain to it. So watch. So why this in calf rotation and you don't need to see this, you know what it is. Yeah, yeah, I'll do it. I mean I'll have a look at it. Okay. There would be other things associated.
+
+### TE-149 (Telugu) — engine rule B_CASE [B] applied to ground_truth
+ENGINE BEFORE: er. But why can't ⟦physio⟧ can help, no? I h
+ENGINE AFTER : er. But why can't ⟦Physio⟧ can help, no? I h
+RULE REF/REASON: Capitalise specialist titles and therapies like Physio under CASE rules. | Capitalise therapy names under the SOP.
+GT_FIXED (full): Frozen Shoulder. But why can't physio can help, no? I had twice doctor, physio helped me. If it is a very little amount of Frozen Shoulder. huh. You could do it by Physiotherapy. Okay. Okay? huh. But uh, uh, if the, oh freeze is so bad. hmm, Physiotherapy it will only, add more pain to it. So watch. So why this in calf rotation and you don't need to see this, you know what it is. Yeah, yeah, I'll do it. I mean I'll have a look at it. Okay. There would be other things associated.
+
+### TE-150 (Telugu) — engine rule B_CASE [B] applied to original
+ENGINE BEFORE: మీరు ⟦first⟧ evaluation చేయించ
+ENGINE AFTER : మీరు ⟦First⟧ evaluation చేయించ
+RULE REF/REASON: Capitalise clinical evaluations and procedures as per SOP. | Capitalise the first Latin-script word of a sentence.
+GT_FIXED (full): మీరు first evaluation చేయించుకోండి ఎంత uh problem ఉంది surgery ఎప్పుడు చేయాలి చూసుకొని plan చేద్దాం. ఎంత అయితది sir డబ్బులు అట్లా? చెప్తాం మీకు billingలో చెప్తాం insuranceఉ అది ఎంత ఉంది చూసుకొని. hmm. Plan చేస్తాం. hmm. Okay.
+
+### TE-154 (Telugu) — engine rule B_CASE [B] applied to original
+ENGINE BEFORE: umm, ఇది ⟦gall⟧ bladderఉ stoneకి 
+ENGINE AFTER : umm, ఇది ⟦Gall⟧ bladderఉ stoneకి 
+RULE REF/REASON: Capitalise diagnoses and medical terms like Gall Bladder Stone. | SOP: capitalise the first non-filler Latin-script word of a sentence.
+GT_FIXED (full): umhm, ఇది gall bladderఉ stoneకి దీనికి సంబందం లేదు మీ symptomsకి. మీకున్నవని [G E R D]{GERD} అంటాం, Gastro Esophageal Reflux Disease. మీకు food pipeలో stomach మధ్య valve ఏదో weakగా ఉండుంటుంది.
+
+### TE-160 (Telugu) — engine rule B_CASE [B] applied to original
+ENGINE BEFORE:  అంతే. దీనికి ఏమీ ⟦operationలు⟧ అంత పెద్ద పెద్ద ఏ
+ENGINE AFTER :  అంతే. దీనికి ఏమీ ⟦Operationలు⟧ అంత పెద్ద పెద్ద ఏ
+RULE REF/REASON: Capitalise procedures and surgeries like Operation. | SOP: capitalise the first Latin-script word of a sentence.
+GT_FIXED (full): మనం పని జరుపుకుంటూ పోయేలాగా ఉండాలి. hmm. అంతే. దీనికి ఏమీ operationలు అంత పెద్ద పెద్ద ఏమీ అవసరం పడదు. Okay? Okay. అది పరిస్థితి. ఇది నడుముకి సంబంధించి. ఇది కూడా చూసేస్తే అయిపోతుంది. ఇందులో.
+
+### TE-181 (Telugu) — engine rule B_CASE [B] applied to ground_truth
+ENGINE BEFORE: icine కొంచెం రాసి ⟦scan⟧ రాస్తే మళ్ళా Vizi
+ENGINE AFTER : icine కొంచెం రాసి ⟦Scan⟧ రాస్తే మళ్ళా Vizi
+RULE REF/REASON: Capitalise medical tests (Scan) and drug-related terms (Medicine) as per CASE rules. | SOP capitalises test names.
+GT_FIXED (full): [twenty three April]{23 April}లో చేసాము. Okay sir. ఒకసారి scan చేసేద్దాం అమ్మ. Sir ఇప్పుడు ఏ scan medicine కొంచెం రాసి scan రాస్తే మళ్ళా Vizianagaram చేయించి మళ్ళా వస్తారు, అలాగే. అంటే amount, <is> amount. Amount పట్టుకోలేదు. ఆ వేరే చోట ఏదైనా ఒత్తిడి ఉండొచ్చు. So [L V P]{LVP} three template we will put it. Sir. And then also advised.
+
+### TE-181 (Telugu) — engine rule B_CASE [B] applied to ground_truth
+ENGINE BEFORE: ్మ. Sir ఇప్పుడు ఏ ⟦scan⟧ medicine కొంచెం ర
+ENGINE AFTER : ్మ. Sir ఇప్పుడు ఏ ⟦Scan⟧ medicine కొంచెం ర
+RULE REF/REASON: Capitalise medical tests (Scan) and drug-related terms (Medicine) as per CASE rules. | SOP capitalises test names; medicine remains lowercase.
+GT_FIXED (full): [twenty three April]{23 April}లో చేసాము. Okay sir. ఒకసారి scan చేసేద్దాం అమ్మ. Sir ఇప్పుడు ఏ scan medicine కొంచెం రాసి scan రాస్తే మళ్ళా Vizianagaram చేయించి మళ్ళా వస్తారు, అలాగే. అంటే amount, <is> amount. Amount పట్టుకోలేదు. ఆ వేరే చోట ఏదైనా ఒత్తిడి ఉండొచ్చు. So [L V P]{LVP} three template we will put it. Sir. And then also advised.
+
+### TE-181 (Telugu) — engine rule B_CASE [B] applied to ground_truth
+ENGINE BEFORE:  Okay sir. ఒకసారి ⟦scan⟧ చేసేద్దాం అమ్మ. S
+ENGINE AFTER :  Okay sir. ఒకసారి ⟦Scan⟧ చేసేద్దాం అమ్మ. S
+RULE REF/REASON: Capitalise medical tests like Scan as per CASE rules. | SOP capitalises test names.
+GT_FIXED (full): [twenty three April]{23 April}లో చేసాము. Okay sir. ఒకసారి scan చేసేద్దాం అమ్మ. Sir ఇప్పుడు ఏ scan medicine కొంచెం రాసి scan రాస్తే మళ్ళా Vizianagaram చేయించి మళ్ళా వస్తారు, అలాగే. అంటే amount, <is> amount. Amount పట్టుకోలేదు. ఆ వేరే చోట ఏదైనా ఒత్తిడి ఉండొచ్చు. So [L V P]{LVP} three template we will put it. Sir. And then also advised.
+
+### TE-186 (Telugu) — engine rule B_CASE [B] applied to ground_truth
+ENGINE BEFORE: చ్చింది, Senocoba ⟦hy,⟧ Rosubus Gold, Rab
+ENGINE AFTER : చ్చింది, Senocoba ⟦Hy,⟧ Rosubus Gold, Rab
+RULE REF/REASON: Capitalise drug and brand names, including all parts of the name like Hy. | Capitalise each main word of a drug or brand name under SOP.
+GT_FIXED (full): Chronic Ischemic Cerebrovascular Disease అంటున్నాము. Thigh pain, leg pain అని చెప్పింది మొన్నొచ్చి. మనం మందులు రాశాము. మళ్ళీ Augustలో కూడా వచ్చింది, Senocoba hy, Rosubus Gold, Rabidac. Deactive.
+
+### TE-190 (Telugu) — engine rule B_CASE [B] applied to ground_truth
+ENGINE BEFORE: ేశారు. ఈ Guar gum ⟦fiber,⟧ gut issues ఉన్నోళ
+ENGINE AFTER : ేశారు. ఈ Guar gum ⟦Fiber,⟧ gut issues ఉన్నోళ
+RULE REF/REASON: Capitalize every main word of multi-word medical terms, supplements, or therapies like Guar Gum Fiber. | Capitalise every main word of the named therapeutic supplement.
+GT_FIXED (full): hmm. Guar gum fiber ఉంటది. మీరు వేరే Fiber use చేశారు. ఈ Guar gum fiber, gut issues ఉన్నోళ్ళుగూడ, they tolerate it well. So, మనం try చేసి చూద్దాం ఏమన్నా help అవుతదేమో అని. hmm.
+
+### TE-190 (Telugu) — engine rule B_CASE [B] applied to ground_truth
+ENGINE BEFORE: se చేశారు. ఈ Guar ⟦gum⟧ Fiber, gut issues
+ENGINE AFTER : se చేశారు. ఈ Guar ⟦Gum⟧ Fiber, gut issues
+RULE REF/REASON: Capitalize every main word of multi-word medical terms, supplements, or therapies like Guar Gum Fiber. | Capitalise every main word of the named therapeutic supplement.
+GT_FIXED (full): hmm. Guar gum fiber ఉంటది. మీరు వేరే Fiber use చేశారు. ఈ Guar gum fiber, gut issues ఉన్నోళ్ళుగూడ, they tolerate it well. So, మనం try చేసి చూద్దాం ఏమన్నా help అవుతదేమో అని. hmm.
+
+### TE-190 (Telugu) — engine rule B_CASE [B] applied to ground_truth
+ENGINE BEFORE:  ఉంటది. మీరు వేరే ⟦Fiber⟧ use చేశారు. ఈ Gua
+ENGINE AFTER :  ఉంటది. మీరు వేరే ⟦fiber⟧ use చేశారు. ఈ Gua
+RULE REF/REASON: Keep general everyday medical terms like fiber in lowercase unless part of a specific multi-word term. | Generic fiber is not a named medical term and remains lowercase.
+GT_FIXED (full): hmm. Guar gum fiber ఉంటది. మీరు వేరే Fiber use చేశారు. ఈ Guar gum fiber, gut issues ఉన్నోళ్ళుగూడ, they tolerate it well. So, మనం try చేసి చూద్దాం ఏమన్నా help అవుతదేమో అని. hmm.
+
+### TE-190 (Telugu) — engine rule B_CASE [B] applied to ground_truth
+ENGINE BEFORE: hmm. Guar gum ⟦fiber⟧ ఉంటది. మీరు వేరే 
+ENGINE AFTER : hmm. Guar gum ⟦Fiber⟧ ఉంటది. మీరు వేరే 
+RULE REF/REASON: Capitalize every main word of multi-word medical terms, supplements, or therapies like Guar Gum Fiber. | Capitalise every main word of the named therapeutic supplement.
+GT_FIXED (full): hmm. Guar gum fiber ఉంటది. మీరు వేరే Fiber use చేశారు. ఈ Guar gum fiber, gut issues ఉన్నోళ్ళుగూడ, they tolerate it well. So, మనం try చేసి చూద్దాం ఏమన్నా help అవుతదేమో అని. hmm.
+
+### TE-190 (Telugu) — engine rule B_CASE [B] applied to ground_truth
+ENGINE BEFORE: hmm. Guar ⟦gum⟧ Fiber ఉంటది. మీరు
+ENGINE AFTER : hmm. Guar ⟦Gum⟧ Fiber ఉంటది. మీరు
+RULE REF/REASON: Capitalize every main word of multi-word medical terms, supplements, or therapies like Guar Gum Fiber. | Capitalise every main word of the named therapeutic supplement.
+GT_FIXED (full): hmm. Guar gum fiber ఉంటది. మీరు వేరే Fiber use చేశారు. ఈ Guar gum fiber, gut issues ఉన్నోళ్ళుగూడ, they tolerate it well. So, మనం try చేసి చూద్దాం ఏమన్నా help అవుతదేమో అని. hmm.
+
+### TE-202 (Telugu) — engine rule B_CASE [B] applied to original
+ENGINE BEFORE: ase అయింది. Sperm ⟦count⟧ చూస్తే [వంద]{100}
+ENGINE AFTER : ase అయింది. Sperm ⟦Count⟧ చూస్తే [వంద]{100}
+RULE REF/REASON: Capitalise all main words of tests and vitals like Sperm Count. | SOP capitalises every main word of a medical test or measurement name.
+GT_FIXED (full): Egg పెరిగిందా? Release అయిందా అంటే release అయింది. Sperm count చూస్తే [వంద]{100}. లోపలికి పొయినంక ఏమైతుందనేది again మనకి తెలవవు. hmm. Microscopically, అంటే sperm పోయి eggని కలుస్తుందా? Fertilization అవుతుందా? పోనీ baby form అయినక, అది మళ్ళా tube లొంచి uterusలోకి పోతుందా లేదా? ఎందుకంటే ఇవన్నీ tubeలో అవుతాయి tube వరకు పోవాలె tube నుంచి మళ్ళా baby uterus.
+
+### TE-204 (Telugu) — engine rule B_CASE [B] applied to ground_truth
+ENGINE BEFORE: meలో. Ma'am panic ⟦attacks⟧ ఇంకా అప్పుడు కాదు
+ENGINE AFTER : meలో. Ma'am panic ⟦Attacks⟧ ఇంకా అప్పుడు కాదు
+RULE REF/REASON: Capitalise diagnoses and medical conditions like Panic Attacks. | Capitalise every main word of the medical term.
+GT_FIXED (full): Constipation కూడా on and off అప్పుడు start అయింది. hmm. దాంతో పాటు sleep disturbancesఉ, దాంతో పాటు మనకు panic attacks కూడా ఆ timeలో. Ma'am panic attacks ఇంకా అప్పుడు కాదు <is> ఏ అప్పుడు నుండి start అయింది. uh అదే okay. So around that time only study related <is> stress start అయ్యాక start అయింది.
+
+### TE-204 (Telugu) — engine rule B_CASE [B] applied to ground_truth
+ENGINE BEFORE: ా ఆ timeలో. Ma'am ⟦panic⟧ Attacks ఇంకా అప్ప
+ENGINE AFTER : ా ఆ timeలో. Ma'am ⟦Panic⟧ Attacks ఇంకా అప్ప
+RULE REF/REASON: Capitalise diagnoses and medical conditions like Panic Attacks. | Capitalise every main word of the medical term.
+GT_FIXED (full): Constipation కూడా on and off అప్పుడు start అయింది. hmm. దాంతో పాటు sleep disturbancesఉ, దాంతో పాటు మనకు panic attacks కూడా ఆ timeలో. Ma'am panic attacks ఇంకా అప్పుడు కాదు <is> ఏ అప్పుడు నుండి start అయింది. uh అదే okay. So around that time only study related <is> stress start అయ్యాక start అయింది.
+
+### TE-204 (Telugu) — engine rule B_CASE [B] applied to ground_truth
+ENGINE BEFORE: ో పాటు మనకు panic ⟦attacks⟧ కూడా ఆ timeలో. Ma
+ENGINE AFTER : ో పాటు మనకు panic ⟦Attacks⟧ కూడా ఆ timeలో. Ma
+RULE REF/REASON: Capitalise diagnoses and medical conditions like Panic Attacks. | Capitalise every main word of the medical term.
+GT_FIXED (full): Constipation కూడా on and off అప్పుడు start అయింది. hmm. దాంతో పాటు sleep disturbancesఉ, దాంతో పాటు మనకు panic attacks కూడా ఆ timeలో. Ma'am panic attacks ఇంకా అప్పుడు కాదు <is> ఏ అప్పుడు నుండి start అయింది. uh అదే okay. So around that time only study related <is> stress start అయ్యాక start అయింది.
+
+### TE-204 (Telugu) — engine rule B_CASE [B] applied to ground_truth
+ENGINE BEFORE: , దాంతో పాటు మనకు ⟦panic⟧ Attacks కూడా ఆ ti
+ENGINE AFTER : , దాంతో పాటు మనకు ⟦Panic⟧ Attacks కూడా ఆ ti
+RULE REF/REASON: Capitalise diagnoses and medical conditions like Panic Attacks. | Capitalise every main word of the medical term.
+GT_FIXED (full): Constipation కూడా on and off అప్పుడు start అయింది. hmm. దాంతో పాటు sleep disturbancesఉ, దాంతో పాటు మనకు panic attacks కూడా ఆ timeలో. Ma'am panic attacks ఇంకా అప్పుడు కాదు <is> ఏ అప్పుడు నుండి start అయింది. uh అదే okay. So around that time only study related <is> stress start అయ్యాక start అయింది.

@@ -1,0 +1,22 @@
+ground_truth: WER vs GT_fixed 0.0285 -> 0.0098
+A01_WS_COLLAPSE              good   0 bad   0 neutral  21
+A02_SPACE_BEFORE_PUNCT       good   4 bad   0 neutral   1
+A03_SPACE_AFTER_PUNCT        good   3 bad   0 neutral   0
+A04_BRACKET_INNER_SPACE      good   1 bad   0 neutral   0
+A06_PAIR_SEPARATION          good   1 bad   0 neutral   0
+A07_BROKEN_BRACKET           good   1 bad   0 neutral   0
+A11_NAME_HONORIFIC           good   3 bad   0 neutral   0
+A12_FILLER_LOWER             good   1 bad   0 neutral   0
+A13_EH_TO_UH                 good   2 bad   0 neutral   0
+A15_JOIN_LATIN_SUFFIX        good  32 bad   0 neutral   0
+A16_JOIN_PAIR_SUFFIX         good   8 bad   0 neutral   0
+A17_JOIN_GU_NATIVE           good   7 bad   0 neutral   0
+A18_SENTENCE_CAP             good   3 bad   0 neutral   0
+A19_RT_CAPS                  good   4 bad   0 neutral   0
+A20_DATE_SPOKEN_CASE         good   1 bad   0 neutral   0
+A26_DATE_WRITTEN             good   1 bad   0 neutral   0
+A27_FINAL_STOP               good  20 bad   0 neutral   0
+
+BAD:
+
+BLOCKED:

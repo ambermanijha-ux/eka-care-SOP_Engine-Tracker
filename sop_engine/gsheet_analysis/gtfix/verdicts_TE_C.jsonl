@@ -1,0 +1,36 @@
+{"id": "TE-150", "k": 0, "verdict": "accept", "comment": "GT ends 'Okay' without terminal punctuation; ORIGINAL had 'Okay.' and RT keeps the clip-end full stop."}
+{"id": "TE-151", "k": 0, "verdict": "accept", "comment": "Double space left after the reviewer deleted 'ఇంకా,'; RT double-space rule."}
+{"id": "TE-151", "k": 1, "verdict": "accept", "comment": "Final full stop dropped by reviewer; RT 'keep the full stop' at clip end."}
+{"id": "TE-153", "k": 0, "verdict": "accept", "comment": "Double space after 'ఆ.'; RT double-space rule."}
+{"id": "TE-157", "k": 0, "verdict": "accept", "comment": "Final full stop dropped (ORIGINAL had it); RT keep the full stop."}
+{"id": "TE-158", "k": 0, "verdict": "accept", "comment": "Final full stop dropped (ORIGINAL had it); RT keep the full stop."}
+{"id": "TE-168", "k": 0, "verdict": "accept", "comment": "Double space left where the extra 'ah' was removed; comma kept as it is the reviewer's/original list comma."}
+{"id": "TE-168", "k": 1, "verdict": "accept", "comment": "Exact reviewer comment 'dinnerఉ, hmm five--->dinnerఉ. hmm. Five' for this clip, consistent with RT p1 stand-alone filler."}
+{"id": "TE-168", "k": 2, "verdict": "accept", "comment": "Double space after 'చేయాలంటే.'; RT double-space rule."}
+{"id": "TE-168", "k": 3, "verdict": "accept", "comment": "Comment 'incorrect word: ah--->ఆ' can only refer to the remaining 'ah' (the other was removed as extra word); matches RT Telugu 'yes' ఆ."}
+{"id": "TE-168", "k": 4, "verdict": "accept", "comment": "Exact reviewer comment '…రావాలి. Reverseఉ reverseఉ…' (sentence break + capital) not applied in GT."}
+{"id": "TE-173", "k": 0, "verdict": "accept", "comment": "RT p4 lists 'Sleep Study' as correct and 'Sleep study' as the common mistake; reviewer's lowercasing contradicts RT."}
+{"id": "TE-173", "k": 1, "verdict": "accept", "comment": "Same RT p4 'Sleep Study' rule; suffix stays joined."}
+{"id": "TE-174", "k": 0, "verdict": "accept", "comment": "Exact reviewer comment for this clip ('చెప్పటం umm … ----> చెప్పటం. hmm. …' and 'umm--->hmm')."}
+{"id": "TE-174", "k": 1, "verdict": "accept", "comment": "Exact reviewer comment for this clip ('అవుతున్నాడు umm ఒక ----> అవుతున్నాడు. hmm. ఒక')."}
+{"id": "TE-174", "k": 2, "verdict": "accept", "comment": "Exact reviewer comment target 'ఒక one year నుండి. hmm.'; GT lacks the full stop."}
+{"id": "TE-175", "k": 0, "verdict": "accept", "comment": "Drug name + letter code split across the pair; RT p2 'Calvoli [X T]{XT}' -> '[Calvoli X T]{Calvoli XT}'."}
+{"id": "TE-176", "k": 0, "verdict": "accept", "comment": "RT p4 exact example 'Pure Tone Audiometry'; reviewer's lowercasing contradicts RT."}
+{"id": "TE-180", "k": 0, "verdict": "accept", "comment": "'last' is the first Latin word after '?' and not a filler; guide/RT sentence-start capital."}
+{"id": "TE-180", "k": 1, "verdict": "accept", "comment": "'so' is the first Latin word after 'ఆ.' and not an SOP filler; sentence-start capital."}
+{"id": "TE-181", "k": 0, "verdict": "accept", "comment": "RT p10 Batch-1 case 'పటుకోలేదు. ఆ వేరే చోట' has no comma; the comma (copied from the comment separator) splits 'వేరే చోట'."}
+{"id": "TE-183", "k": 0, "verdict": "accept", "comment": "Double space after ఆ; RT double-space rule."}
+{"id": "TE-183", "k": 1, "verdict": "accept", "comment": "Space before comma; RT space-before-punctuation rule."}
+{"id": "TE-185", "k": 0, "verdict": "accept", "comment": "'అంతే కదా sir' ends in the question tag కదా and is answered 'అంతే', so it is a question from its words."}
+{"id": "TE-185", "k": 1, "verdict": "accept", "comment": "Final full stop dropped (occ 2 = last 'అంతే'); RT keep the full stop."}
+{"id": "TE-186", "k": 0, "verdict": "accept", "comment": "RT p4 exact example 'Chronic Ischemic Cerebrovascular Disease' (common mistake 'Cerebrovascular disease')."}
+{"id": "TE-187", "k": 0, "verdict": "accept", "comment": "Line break inside the transcript; RT p6 one single line."}
+{"id": "TE-187", "k": 1, "verdict": "accept", "comment": "RT p3 exact example '{32 X 12}[m m]{mm}' -> '{32 X 12} [m m]{mm}'."}
+{"id": "TE-189", "k": 0, "verdict": "accept", "comment": "'Calcium ఎంత్ ఉన్నది' contains the question word ఎంత (how much) and is answered '[Ten]{10}'."}
+{"id": "TE-191", "k": 0, "verdict": "accept", "comment": "'తింటారు కదా' ends in the question tag కదా and is answered 'ఊ'; question from its words."}
+{"id": "TE-191", "k": 1, "verdict": "accept", "comment": "Double space before <is>; RT double-space rule."}
+{"id": "TE-195", "k": 0, "verdict": "accept", "comment": "Double space after ఆ; RT double-space rule."}
+{"id": "TE-202", "k": 0, "verdict": "accept", "comment": "Telugu suffix ని after English 'egg' must be joined (guide JOIN Telugu list)."}
+{"id": "TE-202", "k": 1, "verdict": "accept", "comment": "లోకి (లో+కి) after English 'uterus' must be joined (guide JOIN Telugu list)."}
+{"id": "TE-202", "k": 2, "verdict": "accept", "comment": "Suffix లో after English 'tube' must be joined (guide JOIN Telugu list)."}
+{"id": "TE-203", "k": 0, "verdict": "accept", "comment": "Suffix గా after English 'safe' must be joined (guide JOIN Telugu list, cf. 'weakగా', 'happyగా')."}

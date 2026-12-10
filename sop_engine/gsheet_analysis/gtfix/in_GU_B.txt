@@ -1,0 +1,340 @@
+### GU-101 | reviewer=R1 | verdict=major | dup_group=None
+REVIEWER_COMMENT: Double Representation - [M R I brain]{MRI Brain}
+ORIGINAL: અહીંયા દુખાવો એવું અહિયા જ રે છે. hmm. તો પછી એક કામ કરીએ ને બહુ sir, જો [M R I]{MRI} કરવાનો હોય ને. હા. આપણે આનું કરીએ, તો જો ગરદનનું બી કરાઈ લઈએ. હા, જે કરાવાનું. હા, તો પછી હું આમાં લખી દઉં છું. હા, લખી દો. હા, તો [M R I]{MRI} brain with contrast and cervical screening. પેલા સાહેબને કીધું હતું Malhar સાહેબને.
+GT: અહીંયા દુખાવો એવું અહિયા જ રે છે. hmm. તો પછી એક કામ કરીએ ને બહુ sir, જો [M R I]{MRI} કરવાનો હોય ને. હા. આપણે આનું કરીએ, તો જો ગરદનનું બી કરાઈ લઈએ. હા, જે કરાવાનું. હા, તો પછી હું આમાં લખી દઉં છું. હા, લખી દો. હા, તો [M R I brain]{MRI Brain} with contrast and cervical screening. પેલા સાહેબને કીધું હતું Malhar સાહેબને.
+
+### GU-103 | reviewer=R1 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: Combined word - Macular Holeની
+ORIGINAL: એટલે આમ ટપકા વધુ દેખાય છે તમને? ના, હવે હાલ તો નથ દેખાતા. હમણાં જ. Okay, okay. હવે એક વખત પડદાના doctorને બતાઈ જ દો તમે. Okay, આની surgery આવે, Macular Hole ની surgery આવે.
+GT: એટલે આમ ટપકા વધુ દેખાય છે તમને? ના, હવે હાલ તો નથ દેખાતા. હમણાંજ. Okay, okay. હવે એક વખત પડદાના doctorને બતાઈજ દો તમે. Okay, આની surgery આવે, Macular Holeની surgery આવે.
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «હમણાં જ.» → «હમણાંજ.» | emphatic particle જ joined to preceding Gujarati word (હમણાં જ → હમણાંજ) | gt_ok=no | Not a GT-consistent rule: ' જ' stays separate in GT of 13 other rows (e.g. GU-101 'અહિયા જ', GU-182 'એક જ'), so 'X જ→Xજ' would contradict most GT. Standard Gujarati writes particle જ separately; GT keeps ' જ' in 13 other rows; not requested by reviewer, not in SOP/RT -> GT introduced an inconsistency.
+  - hunk «બતાઈ જ» → «બતાઈજ» | emphatic particle જ joined to preceding Gujarati word (બતાઈ જ → બતાઈજ) | gt_ok=no | Same as h0; reviewer comment only mentions Macular Holeની, so this join looks like reviewer style, not SOP. Same as h0: unrequested, non-standard join of જ, contradicts GT convention elsewhere.
+
+### GU-104 | reviewer=R2 | verdict=minor | dup_group=CH-FEF8BBE74C1AEC23130C13B24ECB4C44
+REVIEWER_COMMENT: Filler wrong :- ah -> uh
+ORIGINAL: કેટલા દિવસથી પેટમાં દુખે છે તમને? પાંચ દિવસથી. ઉલટી કે એવું કંઈ? હા. હા. ah, તાવ કે એવું કંઈ આવે છે?
+GT: કેટલા દિવસથી પેટમાં દુખે છે તમને? પાંચ દિવસથી. ઉલટી કે એવું કંઈ? હા. હા. uh, તાવ કે એવું કંઈ આવે છે?
+
+### GU-105 | reviewer=R1 | verdict=minor | dup_group=CH-FEF8BBE74C1AEC23130C13B24ECB4C44
+REVIEWER_COMMENT: Incorrect filler - uh
+ORIGINAL: કેટલા દિવસથી પેટમાં દુખે છે તમને? પાંચ દિવસથી. ઉલટી કે એવું કંઈ? હા. હા. ah, તાવ કે એવું કંઈ આવે છે?
+GT: કેટલા દિવસથી પેટમાં દુખે છે તમને? પાંચ દિવસથી. ઉલટી કે એવું કંઈ? હા. હા. uh, તાવ કે એવું કંઈ આવે છે?
+
+### GU-109 | reviewer=R1 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: incorrect word - hmm Spacing issue - [B P]{BP}, Diabetes
+ORIGINAL: પછી પાછી યાંથી મેં તો ready થઈ ગયું તુ.umhm. પછી નથી થઈ? નઈ પછી નથ થઈ.hmm, સમજાય ગયું.[B P]{BP},Diabetes એવું કંઈ છે? નહીં. એવું કાઈ નથી.
+GT: પછી પાછી યાંથી મેં તો ready થઈ ગયુંતુ. hmm. પછી નથી થઈ? નઈ પછી નથ થઈ. hmm, સમજાય ગયું. [B P]{BP}, Diabetes એવું કંઈ છે? નહીં. એવું કાઈ નથી.
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «ગયું તુ.umhm.» → «ગયુંતુ. hmm.» | merged hunk: no space after full stop + auxiliary તુ joined (ગયું તુ → ગયુંતુ) + filler umhm → hmm | gt_ok=debatable | auto SCRIPT class wrong; space insertion part is text_rule, umhm→hmm needs audio (RT's own example keeps umhm), ગયુંતુ join not in RT and GU-219 GT keeps 'વાગ્યું તું' separate. umhm->hmm changes which filler (audio); RT's own example from this row keeps 'umhm', so debatable.
+
+### GU-110 | reviewer=R2 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: Missed word:- ઓછું છે -> ઓછું છે. hmm
+ORIGINAL: કેમ કે એ શું થાય, life saving surgery થઈ જાય. એટલે surgery એટલા માટે નથી કરવાની હોતી કે surgeryનું જોખમ ઓછું છે. Surgery એટલા માટે કરવાની હોય છે કેમ કે જરૂરી છે.
+GT: કેમ કે એ શું થાય, life saving surgery થઈ જાય. એટલે surgery એટલા માટે નથી કરવાની હોતી કે surgeryનું જોખમ ઓછું છે. hmm. Surgery એટલા માટે કરવાની હોય છે કેમ કે જરૂરી છે.
+
+### GU-112 | reviewer=R2 | verdict=major | dup_group=None
+REVIEWER_COMMENT: Incorrect word:- જરૂરત પડી શકે -> જરૂરત પડશે
+ORIGINAL: તો કદાચ એની લીધે પણ દુખાવો હોઈ શકે, તો આની કદાચ surgery કરવાની જરૂરત પડી શકે. આટલા report કરીને બતાવો. Blood ના report, X ray, [E C G]{ECG}, ને sonography જોઈને પછી આગળ નક્કી કરીએ.
+GT: તો કદાચ એની લીધે પણ દુખાવો હોઈ શકે, તો આની કદાચ surgery કરવાની જરૂરત પડશે. આટલા report કરીને બતાવો. Blood ના report, X ray, [E C G]{ECG}, ને Sonography જોઈને પછી આગળ નક્કી કરીએ.
+EARLIER NOTES (verify them, do not trust blindly):
+  - left in GT: 'Blood ના report' – English word + genitive ના not joined (RT: English + Gujarati suffix)
+
+### GU-115 | reviewer=R1 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: Combined word - [P C O D]{PCOD}ના
+ORIGINAL: પહોંચ્યા. hmm. [P C O D]{PCOD} ના. તો તમને તકલીફ શું થાય છે? umm, irregular period હતો. કેટલા કેટલા દિવસે આવે?
+GT: પહોંચ્યા. hmm. [P C O D]{PCOD}ના. તો તમને તકલીફ શું થાય છે? umm, irregular period હતો. કેટલા કેટલા દિવસે આવે?
+
+### GU-119 | reviewer=R1 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: Incorrect word - સાંભળો Caps missing - Oh
+ORIGINAL: <is> બાકી છે <is> unfit એટલે ખાલી બતાડવાનું છે. એમ નહીં, હાંભળો, બેહી જાઓ, આમાં unfitમાં કેવું છે કે જૂનું unfit certificate હોય ને. oh. તો એને extensionમાં લખી શકાય.
+GT: <is> બાકી છે <is> unfit એટલે ખાલી બતાડવાનું છે. એમ નહીં, હાંભળો, બેહી જાઓ, આમાં unfitમાં કેવું છે કે જૂનું unfit certificate હોય ને. Oh. તો એને extensionમાં લખી શકાય.
+
+### GU-121 | reviewer=R2 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: incorrect word:- વારા -> વારો
+ORIGINAL: અને operation કરાવું પડે વારાફરથી વારા. પહેલા ડાબી આંખ, પછી જમણી આંખ. Cataract બંને આંખમાં છે. અને પડદો check કરી લીધો, normal છે બધું જ. Okay? એટલે ચિંતાનો કોઈ સવાલ નથી.
+GT: અને operation કરાવું પડે વારાફરથી વારો. પહેલા ડાબી આંખ, પછી જમણી આંખ. Cataract બંને આંખમાં છે. અને પડદો check કરી લીધો, normal છે બધું જ. Okay? એટલે ચિંતાનો કોઈ સવાલ નથી.
+
+### GU-123 | reviewer=R2 | verdict=correct | dup_group=None
+REVIEWER_COMMENT: Incorrect word:- પાન સો -> પાંચસો Spacing error :- બે time
+ORIGINAL: ah, tablet છે ને Ceftum છે ને [પાન સો]{500} વાળી [B D]{BD} બે time જમ્યા પછી. tablet [Pantodac D S R]{Pantodac DSR} acidity ના થાય ને એટલે બેtime જમ્યા પહેલા. અને ખાંસી માટે Corex syrup છે ને બે બે ચમચી ત્રણ time લેજો અને [C T scan]{CT scan} કરાવીને પછી મને બતાવી જજો.
+GT: ah, tablet છે ને Ceftum છે ને [પાનસો]{500} વાળી [B D]{BD} બે time જમ્યા પછી. tablet [Pantodac D S R]{Pantodac DSR} acidity ના થાય ને એટલે બે time જમ્યા પહેલા. અને ખાંસી માટે Corex syrup છે ને બે બે ચમચી ત્રણ time લેજો અને [C T scan]{CT scan} કરાવીને પછી મને બતાવી જજો.
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «[પાન સો]{500}» → «[પાનસો]{500}» | Gujarati dose number misheard in bracket ([પાન સો]{500}) | gt_ok=no | GT only removed the space ('[પાનસો]{500}'), still the RT-listed wrong form; reviewer comment itself says પાંચસો; a spoken-vs-written numeral consistency check could flag it from text; verdict 'correct' despite edits.
+  - left in GT: 'ah, tablet' – ah not changed to uh (RT: ah is not an SOP sound)
+  - left in GT: '[પાનસો]{500}' still wrong per RT ([પાંચસો]{500})
+  - left in GT: '[પાનસો]{500} વાળી' – bracket + વાળી not joined (RT: [L five]{L5}વાળો)
+  - left in GT: 'tablet' lowercase x2 left in GT while GU-150 GT capitalised 'Tablet' (SOP 'Tab Montair LC') – inconsistent dosage-form capitalisation; not listed as unfixed.
+
+### GU-125 | reviewer=R2 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: Punctuation Error:- એના સિવાય -> એના સિવાય?
+ORIGINAL: નહીં, જ્યારે ગલતીથી ખાઈ લો ત્યારે. hmm. દવા લો? ના, કોઈ medication તો નથી લેતો. Okay. પછી અહીંયા આવાનું કારણ તમારું Diabetes છે. Diabetes છે. અને એના સિવાય.
+GT: નહીં, જ્યારે ગલતીથી ખાઈ લો ત્યારે. hmm. દવા લો? ના, કોઈ medication તો નથી લેતો. Okay. પછી અહીંયા આવાનું કારણ તમારું Diabetes છે. Diabetes છે. અને એના સિવાય?
+
+### GU-132 | reviewer=R2 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: Capital error:- Valve -> valve (v small)
+ORIGINAL: ડાબી બાજુ પર એક અને બે એમ total ચાર Valve આવતા હોય હૃદયની અંદર. umhm. આપણું જે finding હતું કે આ જે Valve છે એમાંથી લોહી જાય તો છે પણ, ઘણું ખરું લોહી પાછું આવે છે.
+GT: ડાબી બાજુ પર એક અને બે એમ total ચાર valve આવતા હોય હૃદયની અંદર. umhm. આપણું જે finding હતું કે આ જે valve છે એમાંથી લોહી જાય તો છે પણ, ઘણું ખરું લોહી પાછું આવે છે.
+
+### GU-135 | reviewer=R2 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: Capital error:- okay -> Okay
+ORIGINAL: હા, હા, હા. અત્યારે bodyમાં કોઈ પણ તકલીફ છે? ના, કોઈ તકલીફ નથી. પગમાં જે થોડું દુખે છે એ જ, બાકી કોઈ તકલીફ નઈ. okay. અને આ બધું કર્યા પછી શું ફેર લાગે છે? કશું ફેર છે કે નઈ?
+GT: હા, હા, હા. અત્યારે bodyમાં કોઈ પણ તકલીફ છે? ના, કોઈ તકલીફ નથી. પગમાં જે થોડું દુખે છે એ જ, બાકી કોઈ તકલીફ નઈ. Okay. અને આ બધું કર્યા પછી શું ફેર લાગે છે? કશું ફેર છે કે નઈ?
+
+### GU-141 | reviewer=R2 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: <is> replaced:- તે જો હમણાં જ marriage છે. -> <is>
+ORIGINAL: તે જો હમણાં જ marriage છે. પણ મારો excuse અત્યાર સુધી એવુ છે ને કે ભાગ્યે જ કોઈ મૂકવો પડ્યો હોય. હા. Okay. સૌથી પહેલા એક tube છે. હા. uh એની tip છે, nozzleની નાકમાં મૂકી દબાવી દો, અંદર જે <is> નીકળની, ઘસવાની નઈ. Okay. દિવસમાં ત્રણેક વખત લગાવાની અઠવાડિયા માટે. Okay. આ જે ગોળી છે, દિવસમાં ત્રણ વખત એવી પાંચ દિવસ લેવાની છે. આ સોજાની ગોળી સવાર સાંજ બે time લેવી.
+GT: <is>. પણ મારો excuse અત્યાર સુધી એવુ છે ને કે ભાગ્યે જ કોઈ મૂકવો પડ્યો હોય. હા. Okay. સૌથી પહેલા એક tube છે. હા. uh એની tip છે, nozzleને નાકમાં મૂકી દબાવી દો, અંદર જે <is> નીકળની, ઘસવાની નઈ. Okay. દિવસમાં ત્રણેક વખત લગાવાની અઠવાડિયા માટે. Okay. આ જે ગોળી છે, દિવસમાં ત્રણ વખત એવી પાંચ દિવસ લેવાની છે. આ સોજાની ગોળી સવાર સાંજ બે time લેવી.
+EARLIER NOTES (verify them, do not trust blindly):
+  - left in GT: 'uh એની tip' – in-sentence filler not followed by comma (RT: Filler inside a sentence → follow it with a comma)
+
+### GU-142 | reviewer=R2 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: Filler wrong :- ah -> uh missed word : કરાઈ દેજો -> કરાઈ દેજો સાહેબે
+ORIGINAL: પેશાબમાં બળતરા? ah, રાત્રે પેશાબ મારે કરવા ઉઠવું પડે છે. મતલબ કે બે થી ત્રણ વાર વધારે ઉઠવું પડે એવું લાગે છે મને. Sonography કે કોઈ report કરાવ્યા હતા પહેલા? ના sir, Sonography નો report નોતો કરાયો. સાહેબે કીધું તમારી પાહે જાય ને તયે કરાઈ દેજો .
+GT: પેશાબમાં બળતરા? uh, રાત્રે પેશાબ મારે કરવા ઉઠવું પડે છે. મતલબ કે બે થી ત્રણ વાર વધારે ઉઠવું પડે એવું લાગે છે મને. Sonography કે કોઈ report કરાવ્યા હતા પહેલા? ના sir, Sonography નો report નોતો કરાયો. સાહેબે કીધું તમારી પાહે જાય ને તયે કરાઈ દેજો સાહેબે.
+EARLIER NOTES (verify them, do not trust blindly):
+  - left in GT: 'Sonography નો report' – English word + postposition not joined
+
+### GU-144 | reviewer=R1 | verdict=major | dup_group=None
+REVIEWER_COMMENT: Incorrect word- એમ તો દાદર Incorrect word- સરખું cardiac Question mark - દિવસ થી એવું થાય છે?
+ORIGINAL: એમ થાય દાદર ચડવામાં તકલીફ પડે. આ બે ત્રણ દિવસ થી એવું થાય છે. હા. Mehul ભાઈ, મારું કેહવું એવું થાય છે. હરખું cardiac ને બતાઈ દયો.
+GT: એમ તો દાદર ચડવામાં તકલીફ પડે. આ બે ત્રણ દિવસ થી એવું થાય છે? હા. Mehul ભાઈ, મારું કેહવું એવું થાય છે. હરખું Cardiac ને બતાઈ દયો.
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «cardiac» → «Cardiac» | specialist/department term capitalised (cardiac → Cardiac) | gt_ok=debatable | 'cardiac' used elliptically for the cardiologist; GT still leaves 'Cardiac ને' unjoined.
+  - left in GT: 'દિવસ થી' not joined (RT: દવસ થી → દવસથી – RT's own example sentence)
+  - left in GT: 'Cardiac ને' not joined (RT: doctor ને → doctorને)
+
+### GU-145 | reviewer=R1 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: Comma missed - જો તમને ફરક ના પડે, તો પાછા આવજો. combined word - દિવસમાં
+ORIGINAL: Injection આપવાથી આ ફાયદો જલદી થાય. બરાબર? એટલે અત્યારે હું તમને દવા ચાલુ કરું છું. એ દવા ચાલુ કરી બે ત્રણ દિવસ માં જો તમને ફરક ના પડે તો પાછા આવજો. કોઈને લઈને આવજો. હા. કે જેથી આપણે injection આપવું હોય તો કોઈકની હાજરી જોઈશે.
+GT: Injection આપવાથી આ ફાયદો જલદી થાય. બરાબર? એટલે અત્યારે હું તમને દવા ચાલુ કરું છું. એ દવા ચાલુ કરી બે ત્રણ દિવસમાં જો તમને ફરક ના પડે, તો પાછા આવજો. કોઈને લઈને આવજો. હા. કે જેથી આપણે injection આપવું હોય તો કોઈકની હાજરી જોઈશે.
+
+### GU-150 | reviewer=R1 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: combined word - ગયુંને no capital U - umhm, uh capital - Tablet [Dolo six fifty]{Dolo 650}
+ORIGINAL: ને, તો અહીંયા જ્યારે recording ચાલુ થઈ જશે ને, એક minute, recording ચાલુ થઈ ગયું ને, એ patientનું નથી સાંભળ. ખાલી તમને જ બોલવાનું હોય કે તમને શું શું છે, અહીં તમે બોલી નાખો prescription છે. Umhm. The patient is suffering from fever and headache. Uh, advise [C B C]{CBC}, [E S R]{ESR} અને treatment, tablet [Dolo six fifty]{Dolo 650} અને [S O S]{SOS}. Follow up tomorrow.
+GT: ને, તો અહીંયા જ્યારે recording ચાલુ થઈ જશે ને, એક minute, recording ચાલુ થઈ ગયુંને, એ patientનું નથી સાંભળ. ખાલી તમને જ બોલવાનું હોય કે તમને શું શું છે, અહીં તમે બોલી નાખો prescription છે. umhm. The patient is suffering from fever and headache. Uh, advise [C B C]{CBC}, [E S R]{ESR} અને treatment, Tablet Dolo [six fifty]{650} અને [S O S]{SOS}. Follow up tomorrow.
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «ગયું ને,» → «ગયુંને,» | tag particle ને joined to verb (ગયું ને → ગયુંને) | gt_ok=debatable | Literal RT bigram, but same row keeps 'થઈ જશે ને,' separate and GT keeps 'હોય ને'/'છે ને' separate everywhere; ને is ambiguous (tag, conjunction, case suffix). RT literally lists 'ગયું ને -> ગયુંને' as Wrong->Right; GT follows RT. Not a rule (ને tag/conjunction ambiguity, 'જશે ને' kept) so text_lm stands.
+  - left in GT: 'Uh, advise' – capitalised filler (RT: fillers always lowercase; reviewer flagged it)
+
+### GU-153 | reviewer=R1 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: Question mark - બરોબર?
+ORIGINAL: ત્યારે બંધ થાય. બરોબર. એટલે એના માટે આ નીકળશે ને, તો તમને ખાવાનું હજી વધારે સુધરી જશે. આપણે શું છે કે fix થઈ ગયું આટલા વખતથી અંદર નાખીને. હા. એ હલતું થશે ને, આ કાઢી નાખીશું એટલે અહીંથી હલતું થશે. એટલે.
+GT: ત્યારે બંધ થાય. બરોબર? એટલે એના માટે આ નીકળશે ને, તો તમને ખાવાનું હજી વધારે સુધરી જશે. આપણે શું છે કે fix થઈ ગયું આટલા વખતથી અંદર નાખીને. હા. એ હલતું થશે ને, આ કાઢી નાખીશું એટલે અહીંથી હલતું થશે. એટલે.
+
+### GU-155 | reviewer=R2 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: Capital error:- antibiotic -> Antibiotic
+ORIGINAL: સવાર સાંજ બે વાર brush કરાવો બાકી દાંતમાં અગર કોઈ સડો હોય ને એની treatment કરાવતા હોય તો antibiotic લઈને જજો એની treatment કરાવાની આ એક જ આપણે ચિંતા હોય કે દાંતનો સડો અંદર હૃદયમાં નહીં પહોંચે.
+GT: સવાર સાંજ બે વાર brush કરાવો બાકી દાંતમાં અગર કોઈ સડો હોય ને એની treatment કરાવતા હોય તો Antibiotic લઈને જજો એની treatment કરાવાની આ એક જ આપણે ચિંતા હોય કે દાંતનો સડો અંદર હૃદયમાં નહીં પહોંચે.
+
+### GU-157 | reviewer=R2 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: Filler wrong :- ah -> uh
+ORIGINAL: પછી વળી પેટ ah પેટ માટે પાછા આ એની દવા કરી. એની દવા કરી એટલે ખંજવાળ ચાલું થઈ. પેટમાં પેટમાં શું થયું? પેટમાં એટલે શું મને.
+GT: પછી વળી પેટ uh પેટ માટે પાછા આ એની દવા કરી. એની દવા કરી એટલે ખંજવાળ ચાલું થઈ. પેટમાં પેટમાં શું થયું? પેટમાં એટલે શું મને.
+EARLIER NOTES (verify them, do not trust blindly):
+  - left in GT: 'પેટ uh પેટ' – in-sentence filler without comma
+
+### GU-158 | reviewer=R2 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: Extra word :- છીએ
+ORIGINAL: હંમેશા આપણે જ્યારે કોઈ ભી બીમારી હોય, doctor પાસે જઈએ તો એ કહે કે હા, હારું થઈ જશે, હારું થઈ જશે. જો સારું થયું નથી તો કહે, ચલો આપણે injection લઈએ. આપણે હંમેશા પેલા shortcut શોધતા  હોઈયે છીએ. હા.
+GT: હંમેશા આપણે જ્યારે કોઈ ભી બીમારી હોય, doctor પાસે જઈએ તો એ કહે કે હા, હારું થઈ જશે, હારું થઈ જશે. જો સારું થયું નથી તો કહે, ચલો આપણે injection લઈએ. આપણે હંમેશા પેલા shortcut શોધતા  હોઈયે. હા.
+EARLIER NOTES (verify them, do not trust blindly):
+  - left in GT: double space 'શોધતા  હોઈયે' (RT: Double space)
+
+### GU-163 | reviewer=R2 | verdict=major | dup_group=None
+REVIEWER_COMMENT: Incorrect word :- બીજું કંઈ તને થાય છે? -> બીજું કઈ તકલીફ થાય છે? , hmm -> હ, એમ
+ORIGINAL: બધી વાતોને કંપાય છે. બીજું કંઈ તને થાય છે? સારું, ખાલી તાવ એકલો જ આવ્યો. ગળામાં દુખે છે તને? બોલવાનું. અને અવાજ બેસી ગયો છે? હા કે ના બોલ? હા. hmm, એમ. ઠંડી લાગે છે?
+GT: બધી વાતોને કંપાય છે. બીજું કંઈ તકલીફ થાય છે? સારું, ખાલી તાવ એકલો જ આવ્યો. ગળામાં દુખે છે તને? બોલવાનું. અને અવાજ બેસી ગયો છે? હા કે ના બોલ? હા. hmm, એમ. ઠંડી લાગે છે?
+
+### GU-167 | reviewer=R2 | verdict=major | dup_group=None
+REVIEWER_COMMENT: Incorrect word:- પર આવું જ પડશે, huh. <is>. -> તો આવું જ પડશે. આવું જ પડશે <is>
+ORIGINAL: અવાશે અહીંયા exercise માટે? પર આવું જ પડશે, huh. <is>. હા basically શું છે કે તમારા case માં minimum thirty, હું આમ તો શું હોય, કોઈને પાંચ દિવસ ની જરૂર હોય, કોઈ દસ દિવસ ની. હવે તમારો thirty years થી છે, તો treatment અમારી જેવા minimum thirty sessions તો compulsory થશે. ત્રીસ દિવસ ની. ત્રીસ દિવસ તો compulsory થશે. એક બે દિવસ તમને હું.
+GT: અવાશે અહીંયા exercise માટે? તો આવું જ પડશે. તો આવું જ પડશે<is>. હા basically શું છે કે તમારા case માં minimum thirty, હું આમ તો શું હોય, કોઈને પાંચ દિવસની જરૂર હોય, કોઈ દસ દિવસની. હવે તમારો thirty years થી છે, તો treatment અમારી જેવા minimum thirty sessions તો compulsory થશે. ત્રીસ દિવસની. ત્રીસ દિવસ તો compulsory થશે. એક બે દિવસ તમને હું.
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «પડશે, huh. <is>.» → «પડશે. તો આવું જ પડશે<is>.» | missed repeated phrase + spurious huh (પડશે, huh. <is>. → પડશે. તો આવું જ પડશે<is>.) | gt_ok=no | Content fix needs audio; GT glues '<is>' to 'પડશે' without a space (reviewer comment had the space).
+  - left in GT: 'case માં' not joined
+  - left in GT: 'years થી' not joined
+  - left in GT: 'પડશે<is>' – missing space before <is>
+
+### GU-169 | reviewer=R2 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: Missed word:- હા -> હા, બસ
+ORIGINAL: Posture માટે, <is>, posture correction exercise આવે, પણ અત્યારે તમે pain છે ને, તો I will not suggest exercise કરો. Right? કારણ કે અત્યારે એની exercise હોય, એ posture correction હોય, જે looks good લાગે કે હા, હા, મારું posture perfect રહે, એના માટે છે.
+GT: Posture માટે, <is>, posture correction exercise આવે, પણ અત્યારે તમે pain છે ને, તો I will not suggest exercise કરો. Right? કારણ કે અત્યારે એની exercise હોય, એ posture correction હોય, જે looks good લાગે કે હા, હા, મારું posture perfect રહે. હા બસ. એના માટે છે.
+
+### GU-170 | reviewer=R2 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: Capital error:- Injection, Steroid, Physiotherapy, Machine
+ORIGINAL: દવા, injection, steroid, physiotherapy, machine કે જાદુ, જાદુ શબ્દ વાપરું છું.
+GT: દવા, Injection, Steroid, Physiotherapy, Machine કે જાદુ, જાદુ શબ્દ વાપરું છું.
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «injection, steroid, physiotherapy, machine» → «Injection, Steroid, Physiotherapy, Machine» | drug-class/therapy capitalisation (steroid, physiotherapy) + over-capitalisation (Injection, Machine) | gt_ok=no | Steroid/Physiotherapy correct via RT lexicon; 'Machine' contradicts RT's explicit keep-lowercase example; 'Injection' is in no capitalise list. SOP-correct target (Steroid, Physiotherapy only) is lexicon-decidable; GT's Machine contradicts RT, Injection unsupported.
+  - left in GT: 'Machine' capitalised by reviewer (RT: Keep lowercase – machine)
+
+### GU-175 | reviewer=R2 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: Incorrect word:- વરસથી -> વર્ષથી
+ORIGINAL: એ કહો કે Depression કેટલા timeથી દવા ચાલુ છે? Depressionની દવા દસ વરસથી. દસ વરસથી ચાલુ Depression ની દવા. હવે દાંત કાઢ્યો તો ક્યારે કાઢ્યોતો તમારો? [બે હજાર ઓગણીશ]{2019}માં. [બે હજાર ઓગણીસ]{2019}માં દાંત કાઢ્યા પછી તમને દુખાવો માથામાં થયો.
+GT: એ કહો કે Depression કેટલા timeથી દવા ચાલુ છે? Depressionની દવા દસ વર્ષથી. દસ વર્ષથી ચાલુ Depression ની દવા. હવે દાંત કાઢ્યો તો ક્યારે કાઢ્યોતો તમારો? [બે હજાર ઓગણીસ]{2019}માં. [બે હજાર ઓગણીસ]{2019}માં દાંત કાઢ્યા પછી તમને દુખાવો માથામાં થયો.
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «વરસથી.» → «વર્ષથી.» | dialect form normalised by reviewer (વરસથી → વર્ષથી) | gt_ok=no | GT contradicts RT dialect rule; an engine must NOT learn this.
+  - hunk «વરસથી» → «વર્ષથી» | dialect form normalised by reviewer (વરસથી → વર્ષથી) | gt_ok=no | Second instance; same contradiction.
+  - hunk «ઓગણીશ]{2019}માં.» → «ઓગણીસ]{2019}માં.» | spelling of Gujarati numeral inside bracket (ઓગણીશ → ઓગણીસ) | gt_ok=debatable | Makes it consistent with the second instance in the row; શ/સ may be dialect pronunciation which RT says to keep. Same year typed ઓગણીશ then ઓગણીસ in consecutive sentences -> typo, not dialect; GT normalises to standard spelling consistently.
+  - left in GT: 'Depression ની દવા' not joined while 'Depressionની' is joined in the same row
+  - left in GT: 'વર્ષથી' introduced by reviewer (RT dialect: keep વરસ)
+
+### GU-177 | reviewer=R2 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: Incorrect word:- huh -> હા , huh -> હા
+ORIGINAL: તુ phone number આયી ગયો અંદર? huh, વાત કરીશ, તો તુ અત્યારે જ કર લે વાત. huh. કે Vachhani Hospitalમાંથી મને આ તમારો number આપ્યો છે. hmm. કે તમારું addressને એવું આ છે. હું આવીશ આજે આ timeએ.
+GT: તુ phone number આયી ગયો અંદર? હા, વાત કરીશ, તો તુ અત્યારે જ કર લે વાત. હા. કે Vachhani Hospitalમાંથી મને આ તમારો number આપ્યો છે. hmm. કે તમારું addressને એવું આ છે. હું આવીશ આજે આ timeએ.
+
+### GU-178 | reviewer=R2 | verdict=major | dup_group=None
+REVIEWER_COMMENT: Incorrect word:- ખોલોન -> ખોલો, નય -> નઈ
+ORIGINAL: આંખ ખોલોન. Okay. કંઈ વાંધો નય. એ Atropine ના લીધે દેખાય છે. ટીપાં લાયા છો તમે? ના, એ ટીપા તો ઘરે છે. આ Atropine ના બદલે છે. બે ટીપાં છેન તમારી જોડે?  હા.Diclocause અને Atropine તો એના લીધે દેખાય છે. પણ હજી નાખો ટીપાં.
+GT: આંખ ખોલો. Okay. કંઈ વાંધો નઈ. એ Atropine ના લીધે દેખાય છે. ટીપાં લાયા છો તમે? ના, એ ટીપા તો ઘરે છે. આ Atropine ના બદલે છે. બે ટીપાં છેન તમારી જોડે? હા. Diclocause અને Atropine તો એના લીધે દેખાય છે. પણ હજી નાખો ટીપાં.
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «ખોલોન.» → «ખોલો.» | colloquial tag ન dropped (ખોલોન → ખોલો) | gt_ok=debatable | Same row GT keeps 'છેન' – inconsistent; could also be ખોલો ને.
+  - hunk «નય.» → «નઈ.» | colloquial negation spelling (નય → નઈ) | gt_ok=debatable | Trigger: whole token નય → નઈ (GT uses નઈ elsewhere, e.g. GU-135); orthographic preference, not in SOP. Colloquial spelling change (નય->નઈ) alters the written spoken form -> not a safe text rule per definition; but both are the same colloquial word and GT uses નઈ everywhere else, reviewer requested it -> GT fine.
+  - left in GT: 'Atropine ના લીધે' and 'Atropine ના બદલે' – drug name + postposition not joined
+
+### GU-182 | reviewer=R2 | verdict=major | dup_group=None
+REVIEWER_COMMENT: Incorrect word :- એ તમ કીધું ચાર પાંચ -> તમે કીધું તરત પછી Missed word :- hmm (જેટલી વાર લાગે એટલી વાર. hmm), ખાલી face પર -> ખાલી face પર. hmm hmm.
+ORIGINAL: રોજ સવારે એક જ જમ્યા પછી રોજ, lotion તો આ જ લગાવો. આ ત્રીસ ગોળી રાખો. આ ચહેરા ઉપર ચાલુ રાખજો Aadiબા. જેટલી વાર લગાઈ શકો એટલી વાર. ચાર પાંચ વખત લગાવો. હોવ. કાલથી ચાલુ કર્યુ છે એ તમ કીધું ચાર પાંચ. જેટલી વાર લાગે એટલી વાર ખાલી face પર.
+GT: રોજ સવારે એક જ જમ્યા પછી રોજ, lotion તો આ જ લગાવો. આ ત્રીસ ગોળી રાખો. આ ચહેરા ઉપર ચાલુ રાખજો Aadiબા. જેટલી વાર લગાઈ શકો એટલી વાર. ચાર પાંચ વખત લગાવો. હોવ. કાલથી ચાલુ કર્યુ છે. તમે કીધું તરત પછી. hmm. જેટલી વાર લાગે એટલી વાર. hmm. ખાલી face પર.
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «વાર» → «વાર. hmm.» | missed filler hmm + sentence break (વાર → વાર. hmm.) | gt_ok=debatable | Reviewer also asked for 'ખાલી face પર. hmm hmm.' at clip end, not applied in GT. This hunk exactly matches the reviewer's first request; the unapplied clip-end 'hmm hmm' is a separate omission (logged as missed), not a defect of this hunk.
+  - left in GT: 'Aadiબા' – name + honorific joined (RT: Sufiyanભાઈ → Sufiyan ભાઈ)
+  - left in GT: Reviewer also asked for clip-end 'ખાલી face પર. hmm hmm.'; GT ends 'ખાલી face પર.' – not applied and not logged as unfixed by pass 1 (only in h1 note).
+
+### GU-187 | reviewer=R2 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: Incorrect word :- જે -> એ
+ORIGINAL: કે જે આપણા bodyના મોટા ભાગના chemicals or chemicalનો control ત્યાંથી આવતો હોય. ઘણીવાર એવું હોય કે જે chemical એ produce કરતો હોય. ઘણીવાર એવું હોય chemical બીજેથી produce થતો હોય, પણ control અહીંયાથી થતો હોય.
+GT: કે એ આપણા bodyના મોટા ભાગના chemicals or chemicalનો control ત્યાંથી આવતો હોય. ઘણીવાર એવું હોય કે જે chemical એ produce કરતો હોય. ઘણીવાર એવું હોય chemical બીજેથી produce થતો હોય, પણ control અહીંયાથી થતો હોય.
+
+### GU-188 | reviewer=R2 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: Missed word :- [L four]{L4}
+ORIGINAL: અને આમાં [L five]{L5} sacralization આવ્યું છે. તો [L four L five]{L4 L5} માં problem થોડો. [L five]{L5} જુઓ. Okay. આમાં [L five]{L5} means? [પાંચ]{5}માં મણકામાં. આ એક [વીસ]{20} છે, આ [વીસ]{20} છે, [અઢાર]{18}, આ [પંદર]{15} અને આ [દસ]{10}. hmm hmm hmm. એટલે આમાં સૌથી [L five]{L5} [S one]{S1} માં [દસ]{10} [m m]{mm} થઈ ગયેલી છે જગ્યા. ગાદી પરની જે હોય ને. Okay.
+GT: અને આમાં [L five]{L5} sacralization આવ્યું છે. તો [L four L five]{L4 L5} માં problem થોડો. [L five]{L5} જુઓ. Okay. આમાં [L five]{L5} means? [પાંચ]{5}માં મણકામાં. આ એક [વીસ]{20} છે, આ [વીસ]{20} છે, [અઢાર]{18}, આ [પંદર]{15} અને આ [દસ]{10}. hmm hmm hmm. એટલે આમાં સૌથી [L five]{L5} [S one]{S1} માં [દસ]{10} [m m]{mm} થઈ ગયેલી છે જગ્યા. ગાદી પરની જે હોય ને. Okay.
+EARLIER NOTES (verify them, do not trust blindly):
+  - left in GT: '[L four L five]{L4 L5} માં' and '[S one]{S1} માં' – bracket pair + postposition not joined (RT)
+  - left in GT: reviewer comment 'Missed word [L four]{L4}' not applied (GT identical to ORIGINAL)
+  - left in GT: '[પાંચ]{5}માં મણકામાં' (5th vertebra) is an anatomical level, not a reading -> RT 'segment [three]{3} -> segment three' says verbatim words; unfixed in GT, not flagged by pass 1.
+
+### GU-190 | reviewer=R2 | verdict=major | dup_group=None
+REVIEWER_COMMENT: Incorrect word:- આટલે:- આંખ એ
+ORIGINAL: સૌથી પહેલા, એ uh bouncer ball હતો તો કાચ ઉપર આમ કાચ સીધો આયા આયાં જ વાગ્યો. પણ આ દઈ કાચ દેખાતો નથી અંદર વાગેલો. આટલે કાચથી વાગેલું છે. hmm.
+GT: સૌથી પહેલા, એ uh bouncer ball હતો તો કાચ ઉપર આમ કાચ સીધો આયા આયાં જ વાગ્યો. પણ આ દઈ કાચ દેખાતો નથી અંદર વાગેલો. આંખ જે, કાચથી વાગેલું છે. hmm.
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «આટલે» → «આંખ જે,» | misheard word (આટલે → આંખ જે,) | gt_ok=debatable | Reviewer wrote 'આંખ એ'; GT 'આંખ જે,'. GT 'આંખ જે,' contradicts reviewer's own comment 'આંખ એ' (different word) – one of them is wrong; cannot confirm without audio.
+  - left in GT: 'એ uh bouncer' – in-sentence filler without comma
+
+### GU-191 | reviewer=R2 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: Capital error:- lubricating -> Lubricating
+ORIGINAL: Okay. તેના માટે તમે normal એવા lubricating drops prescribe કરું છું, એ regular basis પર use કરી શકો. hmm. સાથે કે જ્યારે બી screen time તમારો રહેતો હોય તો continuous screen પર નહીં જોવાનું.
+GT: Okay. તેના માટે તમે normal એવા Lubricating drops prescribe કરું છું, એ regular basis પર use કરી શકો. hmm. સાથે કે જ્યારે બી screen time તમારો રહેતો હોય તો continuous screen પર નહીં જોવાનું.
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «lubricating» → «Lubricating» | drug class capitalisation (lubricating drops → Lubricating drops) | gt_ok=debatable | Generic product class; RT multi-word rule would give 'Lubricating Drops' but GT leaves 'drops' lowercase.
+
+### GU-193 | reviewer=R2 | verdict=major | dup_group=None
+REVIEWER_COMMENT: Incorrect word:- sir તો સાહેબ પાસા આપશે તો -> જતો આવું સાહેબ પાસે એમ Capital Error:- Sensitive Pro Relief
+ORIGINAL: પછી મેં sensitive pro relief જે છે ને Colgate ખરીદી એટલે મને sensitivity જતી રહી. દુખાવાની દવા લેવી પડે છે? ના sir, મેં દવા નહોતી લીધી. મેં કીધું sir તો સાહેબ  પાસા આપશે તો. આપણે check up કરી લઈએ. જી sir.
+GT: પછી મેં Sensitive Pro Relief જે છે ને Colgate ખરીદી એટલે મને sensitivity જતી રહી. દુખાવાની દવા લેવી પડે છે? ના sir, મેં દવા નહોતી લીધી. મેં કીધું જતો આવું સાહેબ પાસે. આપણે check up કરી લઈએ. જી sir.
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «પાસા આપશે તો.» → «પાસે.» | whole phrase guessed (પાસા આપશે તો. → પાસે.) | gt_ok=no | RT and reviewer give 'પાસે એમ' but GT drops 'એમ'; hunk also collapses a double space (text_rule part). Both RT (built from this clip) and the reviewer comment give 'સાહેબ પાસે એમ'; GT drops 'એમ' -> GT incomplete.
+
+### GU-196 | reviewer=R2 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: Incorrect :- ah -> uh
+ORIGINAL: ને ગળફા કેવા colourના નીકળે સે? અત્યારે. પીળા colour. પીળા colourના. તાવ આવે છે કે નથી આવતો? નહી તાવ. ખાલી ઉધરસ. ah મોડી રાત્રે વહેલી સવારે ઉધરસ વધારે આવે?
+GT: ને ગળફા કેવા colourના નીકળે સે? અત્યારે. પીળા colour. પીળા colourના. તાવ આવે છે કે નથી આવતો? નહી તાવ. ખાલી ઉધરસ. uh મોડી રાત્રે વહેલી સવારે ઉધરસ વધારે આવે?
+EARLIER NOTES (verify them, do not trust blindly):
+  - left in GT: 'uh મોડી રાત્રે' – in-sentence filler without comma
+
+### GU-197 | reviewer=R2 | verdict=major | dup_group=None
+REVIEWER_COMMENT: Incorrect word:- કય કય -> કઈ કઈ, Atodin 20, Homochek
+ORIGINAL: દવા કય કય ચાલુ છે તમારી? Atodin [twenty]{20}. Atodin [twenty]{20}. HomoChek. રાત્રે લો છો? હા, એ બંને રાત્રે લવ. HomoChek ક્યારે લો છો? એ બી રાત્રે. રાત્રે? એક time.
+GT: દવા કઈ કઈ ચાલુ છે તમારી? Atodin [twenty]{20}. Atodin [twenty]{20}. HomoChek. રાત્રે લો છો? હા, એ બંને રાત્રે લવ. HomoChek ક્યારે લો છો? એ બી રાત્રે. રાત્રે? એક time.
+
+### GU-198 | reviewer=R2 | verdict=correct | dup_group=None
+REVIEWER_COMMENT: Extra word:- પડી
+ORIGINAL: Anshu ભાઈ, તમારી ઉંમર કેટલી છે? પચ્ચીસ વર્ષ છે, સાહેબ. શું થાય છે તકલીફ તમને? સાહેબ, પેટમાં જમણી બાજુ દુખે છે.
+GT: Anshuભાઈ, તમારી ઉંમર કેટલી છે? પચ્ચીસ વર્ષ છે, સાહેબ. શું થાય છે તકલીફ તમને? સાહેબ, પેટમાં જમણી બાજુ દુખે છે.
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «Anshu ભાઈ,» → «Anshuભાઈ,» | name + honorific joined by reviewer (Anshu ભાઈ → Anshuભાઈ) | gt_ok=no | GT contradicts RT (original was right); reviewer comment 'Extra word પડી' belongs to GU-199 and verdict says 'correct'; GU-144 GT keeps 'Mehul ભાઈ'. RT name+honorific rule would keep 'Anshu ભાઈ' and split 'Aadiબા' (GU-182) – both disagree with GT, so rule is SOP-correct but GT-unreliable (0/2).
+  - left in GT: 'Anshuભાઈ' – name + honorific joined by reviewer (RT: Sufiyan ભાઈ)
+
+### GU-199 | reviewer=R2 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: Extra word:- પડી
+ORIGINAL: આપણે ખાતા, hmm, ખા ખા નથી કરતા, બરાબર? એટલે જ્યારે પણ તકલીફ પડી, આપણને જ્યારે પણ ખાવાનું જાય અંદર પેટમાં અને જ્યારે પિત્ત જોઈએ ત્યારે મોકલે. બાકી આખો દિવસ continuous.
+GT: આપણે ખાતા, hmm, ખા ખા નથી કરતા, બરાબર? એટલે જ્યારે પણ તકલીફ, આપણને જ્યારે પણ ખાવાનું જાય અંદર પેટમાં અને જ્યારે પિત્ત જોઈએ ત્યારે મોકલે. બાકી આખો દિવસ continuous.
+
+### GU-200 | reviewer=R2 | verdict=major | dup_group=None
+REVIEWER_COMMENT: Incorrect word:- અત્યાંનો -> અતિયારના, bone-> બઉં Missed word:- અચ્છા
+ORIGINAL: અત્યાંનો તો શું, baby bone નાનું છે તો off balance chances ઓછા છે. But as pregnancy advances, off balance ના chances વધી જાય. તો you have to be careful about that. તો usually you have to keep a bed, bedding below, and then do the cat and cow poses. પણ you have to. hmm. તુ back ને exercise નહીં કરાવે, ઈ stiff થઈને pain થશે.
+GT: અત્યારનો તો શું, baby બઉ નાનું છે તો off balance chances ઓછા છે. But as pregnancy advances, off balance ના chances વધી જાય. તો you have to be careful about that. તો usually you have to keep a bed, bedding below, and then do the cat and cow poses. પણ you have to. hmm. તુ back ને exercise નહીં કરાવે, ઈ stiff થઈને pain થશે. અચ્છા.
+EARLIER NOTES (verify them, do not trust blindly):
+  - left in GT: 'off balance ના chances' not joined
+  - left in GT: 'back ને exercise' not joined
+
+### GU-202 | reviewer=R2 | verdict=major | dup_group=None
+REVIEWER_COMMENT: Incorrect word:- નઈ -> નતો Double representation :- [thirty]{30} [percent]{%} -> [thirty percent]{30%}
+ORIGINAL: હે? શ્વાસની તકલીફ થઈ એના પછી. શ્વાસની તકલીફ થઈ. શું તકલીફ થઈ શ્વાસની?.શ્વાસ નઈ લેવાતો.[L V]{LV} ejection fraction [thirty]{30} [percent]{%}.
+GT: [thirty]{30} [percent]{%}.
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «હે? શ્વાસની તકલીફ થઈ એના પછી. શ્વાસની તકલીફ થઈ. શું તકલીફ થઈ શ્વાસની?.શ્વાસ નઈ લેવાતો.[L V]{LV} ejection fraction» → «» | GT truncated – 18 words deleted, only '[thirty]{30} [percent]{%}.' kept | gt_ok=no | Reviewer comment asks only for નઈ→નતો and a bracket change, neither applied – almost certainly a paste error; reviewer's [thirty percent]{30%} would contradict RT '[thirty]{30} [percent]{%} – keep it'.
+
+### GU-206 | reviewer=R2 | verdict=major | dup_group=None
+REVIEWER_COMMENT: Incorrect word :- નો રયો -> નો જયોને
+ORIGINAL: એ [બે હજાર બાવીસ]{2022}નો જયોને હમણા બતાવ્યો એ, એ તો [C T scan]{CT scan} છે. [M R I]{MRI} નથી. [M R I]{MRI} નથી. [M R I]{MRI} કરાવેલો નથી. [C T scan]{CT scan} માં ગાંઠ ના દેખાય. [C T scan]{CT scan} માં ખાલી દેખાય કે operation થયેલું છે. ગાંઠ ના દેખાય.
+GT: એ [બે હજાર બાવીસ]{2022}નો રયો ને હમણા બતાવ્યો એ, એ તો [C T scan]{CT scan} છે. [M R I]{MRI} નથી. [M R I]{MRI} નથી. [M R I]{MRI} કરાવેલો નથી. [C T scan]{CT scan} માં ગાંઠ ના દેખાય. [C T scan]{CT scan} માં ખાલી દેખાય કે operation થયેલું છે. ગાંઠ ના દેખાય.
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «જયોને» → «રયો ને» | misheard word (જયોને → રયો ને) | gt_ok=no | Reviewer comment says 'નો રયો -> નો જયોને', i.e. ORIGINAL already had the corrected form; GT applies the change in reverse.
+  - left in GT: '[C T scan]{CT scan} માં' x2 – bracket + postposition not joined
+
+### GU-207 | reviewer=R2 | verdict=major | dup_group=None
+REVIEWER_COMMENT: Incorrect word:- એમને કરવાનું શું મન કેને હવે? -> એમ નઈ કરવાનું શું મને કે ને એટલે
+ORIGINAL: એમને કરવાનું શું મન કેને હવે? એ injection તો જે charge કરતા હશે એજ કરશે. એમાં.
+GT: એમ નઈ કરવાનું શું મને કે ને એટલે? એ injection તો જે charge કરતા હશે એજ કરશે. એમાં.
+
+### GU-208 | reviewer=R2 | verdict=major | dup_group=None
+REVIEWER_COMMENT: Double represent error:- [M R]{MR}angio -> [M R I Angio]{MRI Angio}, [twenty three millimeter cross twenty millimeter cross twenty millimeter]{23mm X 20mm X 20mm}. -> [twenty three]{23} [millimeter]{ml} cross [twenty]{20} [millimeter]{ml} cross [twenty]{20} [millimeter]{ml}
+ORIGINAL: hmm. આ જેવી રીતે [M R]{MR}angio છે, લખ્યું છે કે [twenty three millimeter cross twenty millimeter cross twenty millimeter]{23mm X 20mm X 20mm}.
+GT: hmm. આ જેવી રીતે [M R I Angio]{MRI Angio} છે, લખ્યું છે કે [twenty three millimeter cross twenty millimeter cross twenty millimeter]{23mm X 20mm X 20mm}.
+EARLIER NOTES (verify them, do not trust blindly):
+  - left in GT: '{23mm X 20mm X 20mm}' – no space between number and unit (RT literal: {23 mm X 20 mm X 20 mm})
+
+### GU-210 | reviewer=R2 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: Capital Error:- Uh -> uh Missed word:- patient. Same -> patient. hmm. Same
+ORIGINAL: Uh second is risk of the patient. Same surgery વીસ વર્ષની ઉંમરે કરીએ, સાઈઠ વર્ષની ઉંમરે કરીએ, એંશી વર્ષે કરીએ, the risks are different.
+GT: uh second is risk of the patient. hmm. Same surgery વીસ વર્ષની ઉંમરે કરીએ, સાઈઠ વર્ષની ઉંમરે કરીએ, એંશી વર્ષે કરીએ, the risks are different. Patient <is>.
+EARLIER NOTES (verify them, do not trust blindly):
+  - left in GT: 'uh second is' – in-sentence filler without comma
+
+### GU-212 | reviewer=R2 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: Capital error:- homeopathy -> Homeopathy
+ORIGINAL: સારી ખરાબ કેમ કે એ subjectનું મને knowledge zero છે. Ayurvedic બી સારું હશે, homeopathy એ સારું હશે, પણ કોઈ વસ્તુની નિદાન નથી.
+GT: સારી ખરાબ કેમ કે એ subjectનું મને knowledge zero છે. Ayurvedic બી સારું હશે, Homeopathy એ સારું હશે, પણ કોઈ વસ્તુની નિદાન નથી.
+
+### GU-214 | reviewer=R2 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: Extra word:- hmm incorrect word:- બરાબર, [E E G]{EEG} -> hmm, [E E G]{EEG}
+ORIGINAL: તો આપડે બધે બધા પ્રયત્નો કરવા જોઈએ કે, hmm, કેવી રીતે? તો એના માટે આપડે [video E E G]{video EEG} નામનો test કરીએ. બરાબર, [video E E G]{video EEG}. સામે કેમેરો હોય, બરાબર, hmm [E E G]{EEG} સતત ચાલુ હોય, hmm, અને એ વસ્તુ આવે, પકડાઈ જાય. hmm, hmm.
+GT: તો આપડે બધે બધા પ્રયત્નો કરવા જોઈએ કે, hmm, કેવી રીતે? તો એના માટે આપડે [video E E G]{video EEG} નામનો test કરીએ. બરાબર. [video E E G]{video EEG}. સામે કેમેરો હોય, hmm [E E G]{EEG} સતત ચાલુ હોય, hmm, અને એ વસ્તુ આવે, પકડાઈ જાય. hmm, hmm.
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «બરાબર,» → «બરાબર.» | standalone tag બરાબર: comma → full stop | gt_ok=debatable | Same standalone tag became '?' in GU-153; no precise trigger.
+  - left in GT: 'hmm [E E G]{EEG}' – in-sentence filler without comma
+  - left in GT: 'કેમેરો' = English 'camera' in Gujarati script (RT: English word typed in native script -> Latin); possibly nativised, low confidence; unfixed in GT.
+
+### GU-217 | reviewer=R2 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: incorrect word:- જે -> જેમ
+ORIGINAL: ના, બસ મેં તમને જે કીધું ને, એક જ બાજુ એ તે દુખે. આમ દુખાય. hmm. આગળની બાજુ ક્યારે ચહેરા પર આવ્યું છે? આંખો ના, uh, તમારી જમણી આંખ જીણી થઈ જાય, નાની થઈ જાય, લાલ થઈ જાય, પાણી પડે એવું કશું કંઈ?
+GT: ના, બસ મેં તમને જેમ કીધું ને, એક જ બાજુ એ તે દુખે. આમ દુખાય. hmm. આગળની બાજુ ક્યારે ચહેરા પર આવ્યું છે? આંખો ના, uh, તમારી જમણી આંખ ઝીણી થઈ જાય, નાની થઈ જાય, લાલ થઈ જાય, પાણી પડે એવું કશું કંઈ?
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «જીણી» → «ઝીણી» | spelling normalisation (જીણી → ઝીણી) | gt_ok=debatable | Not in reviewer comment; may be a pronunciation variant. જ->ઝ changes the consonant of a spoken word (could be pronunciation variant) -> needs audio, not text_lm.
+
+### GU-218 | reviewer=R2 | verdict=major | dup_group=None
+REVIEWER_COMMENT: Incorrect word:- huh huh huh -> હા હા હા Missed word:- તો હવે કઈ દવા લઉં? -> તો હવે કઈ દવા લઉં તમને પૂછો કેવુ છે ? Incorrect word:- આ Augmentin -> હા already.
+ORIGINAL: એવું છેને. huh huh huh. તો હવે કઈ દવા લઉં? બરાબરને બધું એવું જ હોય. તમને પૂછી ને કેવું છે. આ Augmentin.
+GT: એવું છેને. હા, હા, હા. તો હવે કઈ દવા લઉં તમને પૂછો કેવુ છે? બરાબરને બધું એવું જ હોય. તમને પૂછી ને કેવું છે. હા already.
+EARLIER NOTES (verify them, do not trust blindly):
+  - left in GT: 'પૂછી ને' – conjunctive suffix ને not joined
+
+### GU-219 | reviewer=R2 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: Spelling error ગયી -> ગઈ
+ORIGINAL: કઈ વાગ્યું તું ખરું માથામાં? ના. ક્યારે બેભાન થઈ ગયી કે એવું કશું? ના ના.
+GT: કઈ વાગ્યું તું ખરું માથામાં? ના. ક્યારે બેભાન થઈ ગઈ કે એવું કશું? ના ના.

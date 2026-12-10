@@ -19,7 +19,7 @@ from engine.linter import lint
 ROOT = Path(__file__).resolve().parents[1]
 LANG_NAME = {"gu": "Gujarati", "te": "Telugu", "hi": "Hindi", "en": "English"}
 PROMPT_FILE = {"gemini": "gemini_lang_script", "gpt": "gpt_format_heuristics", "judge": "sarvam_judge",
-               "scan": "sarvam_scan"}
+               "scan": "sarvam_scan", "ah_judge": "gemini_ah_judge"}
 INDIC_ANY = re.compile(r"[\u0900-\u0D7F]")
 STAGE_NAME = {"gemini": "LANGUAGE & SCRIPT", "gpt": "FORMAT & HEURISTICS"}
 MIN_CONF = {"gemini": 0.6, "gpt": 0.6}
@@ -181,6 +181,23 @@ def ask_judge(llm, text: str, e: dict, lang: str, version: str, tag: str = "", q
     ans = str(js.get("answer", "")).strip().lower()
     return {"yes": ans == "yes", "answer": ans, "reason": js.get("reason", "judge gave no answer"), "ok": bool(js),
             "question": q, "cost": res.get("cost_nominal", res.get("cost", 0.0)), "latency_s": res.get("latency_s", 0.0) or 0.0}
+
+
+def ask_ah(llm, text: str, char_start: int, word: str, lang: str, version: str = "v001", tag: str = "",
+           role: str | None = None) -> dict:
+    """Telugu reply-position `ah` (rules AFFIRMATION_NOT_FILLER / FILLER_AH_EH): the one occurrence at char_start is
+    marked ⟦ah⟧ so the judge knows which one is meant. label = yes | hesitation | unsure (fails to unsure)."""
+    assert text[char_start:char_start + len(word)] == word
+    marked = text[:char_start] + "⟦" + word + "⟧" + text[char_start + len(word):]
+    t = _fill(_prompt("ah_judge", version), {"{{LANG_NAME}}": LANG_NAME.get(lang, lang), "{{TEXT}}": marked})
+    res = llm.chat_json(role or judge_role(llm), [{"role": "user", "content": t}], prompt_version=f"ah_judge_{version}",
+                        tag=tag, max_tokens=400 if (role or judge_role(llm)) != "gpt" else 2000)
+    js = res.get("json") if isinstance(res.get("json"), dict) else {}
+    lab = str(js.get("label", "")).strip().lower()
+    conf = str(js.get("confidence", "low")).strip().lower()
+    return {"label": lab if lab in ("yes", "hesitation", "unsure") else "unsure", "reason": js.get("reason", "no answer"),
+            "confidence": conf if conf in ("high", "low") else "low",
+            "ok": bool(js), "cost": res.get("cost_nominal", res.get("cost", 0.0)), "latency_s": res.get("latency_s", 0.0) or 0.0}
 
 
 def run_judge(llm, before_text: str, edits: list[dict], final_text: str, lang: str, version: str, tag="",

@@ -1,0 +1,322 @@
+### TE-150 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: incorrect word: umm--->hmm, huh--->hmm missed word: insuranceఉ ఎంత---> insuranceఉ అది ఎంత
+ORIGINAL: మీరు first evaluation చేయించుకోండి ఎంత uh problem ఉంది surgery ఎప్పుడు చేయాలి చూసుకొని plan చేద్దాం. ఎంత అయితది sir డబ్బులు అట్లా? చెప్తాం మీకు billingలో చెప్తాం insuranceఉ ఎంత ఉంది చూసుకొని. umm. Plan చేస్తాం. huh. Okay.
+GT: మీరు first evaluation చేయించుకోండి ఎంత uh problem ఉంది surgery ఎప్పుడు చేయాలి చూసుకొని plan చేద్దాం. ఎంత అయితది sir డబ్బులు అట్లా? చెప్తాం మీకు billingలో చెప్తాం insuranceఉ అది ఎంత ఉంది చూసుకొని. hmm. Plan చేస్తాం. hmm. Okay
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «huh. Okay.» → «hmm. Okay» | filler huh→hmm (wrong filler heard) + GT dropped final full stop | gt_ok=debatable | huh→hmm is audio-only and fine; GT also removed the terminal '.' after Okay, which violates SOP.
+  - left in GT: 'ఎంత uh problem' – filler inside sentence not followed by comma (RT)
+  - left in GT: GT ends 'Okay' without terminal full stop (GT-introduced)
+
+### TE-151 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: extra word: ఇంకా
+ORIGINAL: చేసుకుంటే better. ఇప్పుడు అది, అట్లనే ఉండి కిందకి రావడం అనేది సాధ్యం గాదు ఇంకా, [hundred]{100} [percent]{%} రాదు.
+GT: చేసుకుంటే better. ఇప్పుడు అది, అట్లనే ఉండి కిందకి రావడం అనేది సాధ్యం గాదు  [hundred]{100} [percent]{%} రాదు
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «రాదు.» → «రాదు» | GT-noise: terminal full stop removed | gt_ok=no | Original was correct; reviewer stripped final '.'; never implement. GT-noise (terminal '.' stripped) - trigger 'final .' present in all 43 ORIGINALs, GT stripped it in only 5 (150,151,157,158,185): not a reliable rule, never implement; agree on labels.
+  - left in GT: double space 'గాదు  [hundred]' (GT-introduced)
+  - left in GT: missing terminal full stop (GT-introduced)
+
+### TE-152 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: missed word: తిను. ఉండండి ----> తిను. Yeah. ఉండండి, చేసుకోండి <is>--->చేసుకోండి మంచిది.
+ORIGINAL: Very nice. ఆకలేస్తుంది నాకు it's feeling like, I mean it's starts getting in in side. అదే hmm. Yogurtతో తిను. ఉండండి First అయితే ఈ report వచ్చేనీయండి అమ్మా. <is> తింటున్నా two times అది కూడా. పర్లేదు two times తింటే అదేం ఉండదు కాకపోతే ఒక్కసారి test చేసుకోండి <is>.
+GT: Very nice. ఆకలేస్తుంది నాకు it's feeling like, I mean it's starts getting in in side. అదే hmm. Yogurtతో తిను. Yeah. ఉండండి First అయితే ఈ report వచ్చేనీయండి అమ్మా. <is> తింటున్నా two times అది కూడా. పర్లేదు two times తింటే అదేం ఉండదు కాకపోతే ఒక్కసారి test చేసుకోండి మంచిది.
+EARLIER NOTES (verify them, do not trust blindly):
+  - left in GT: 'ఉండండి First అయితే' – capitalised 'First' mid-sentence without preceding full stop (run-on)
+
+### TE-153 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: incorrect word: ah--->ఆ.
+ORIGINAL: సరేనా, ah బానే చూడండి. I think ఏం కంగారేంలేదు, doing well, no reflex symptoms, currently.
+GT: సరేనా, ఆ.  బానే చూడండి. I think ఏం కంగారేంలేదు, doing well, no reflex symptoms, currently.
+EARLIER NOTES (verify them, do not trust blindly):
+  - left in GT: double space 'ఆ.  బానే' (GT-introduced)
+
+### TE-154 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: incorrect word: umm--->umhm
+ORIGINAL: umm, ఇది gall bladderఉ stoneకి దీనికి సంబందం లేదు మీ symptomsకి. మీకున్నవని [G E R D]{GERD} అంటాం, Gastro Esophageal Reflux Disease. మీకు food pipeలో stomach మధ్య valve ఏదో weakగా ఉండుంటుంది.
+GT: umhm, ఇది gall bladderఉ stoneకి దీనికి సంబందం లేదు మీ symptomsకి. మీకున్నవని [G E R D]{GERD} అంటాం, Gastro Esophageal Reflux Disease. మీకు food pipeలో stomach మధ్య valve ఏదో weakగా ఉండుంటుంది.
+
+### TE-157 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: incorrect word: ah--->ఆ
+ORIGINAL: <is>. ఇంకేం వాడారు? Fiber వాడారు ah Thyroid వాడారు, Homocysteine Defence వాడారు.
+GT: <is>. ఇంకేం వాడారు? Fiber వాడారు ఆ Thyroid వాడారు, Homocysteine Defence వాడారు
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «వాడారు.» → «వాడారు» | GT-noise: terminal full stop removed | gt_ok=no | Original correct; reviewer stripped final '.'. GT-noise (terminal '.' stripped) - trigger 'final .' present in all 43 ORIGINALs, GT stripped it in only 5 (150,151,157,158,185): not a reliable rule, never implement; agree on labels.
+  - left in GT: missing terminal full stop (GT-introduced)
+
+### TE-158 | reviewer=R4 | verdict=major | dup_group=None
+REVIEWER_COMMENT: double representation: [Metosartan L N]{Metosartan LN}
+ORIGINAL: Five. Telmisartan [forty]{40}. Metosartan [L N]{LN} [twenty five]{25}లో మనకు Metoprololఉ, Telmisartanఉ and Cilnidipine ఉంటది.
+GT: Five. Telmisartan [forty]{40}. [Metosartan L N]{Metosartan LN} [twenty five]{25}లో మనకు Metoprololఉ, Telmisartanఉ and Cilnidipine ఉంటది
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «ఉంటది.» → «ఉంటది» | GT-noise: terminal full stop removed | gt_ok=no | Original correct; reviewer stripped final '.'. GT-noise (terminal '.' stripped) - trigger 'final .' present in all 43 ORIGINALs, GT stripped it in only 5 (150,151,157,158,185): not a reliable rule, never implement; agree on labels.
+  - left in GT: missing terminal full stop (GT-introduced)
+
+### TE-159 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: incorrect word: umm, okay.---> hmm okay.
+ORIGINAL: చెప్పమ్మా headache గురించి చెప్పు. Particular timing. umm, okay. Afternoon ఎక్కువనొస్తాది. hmm. Twelve తర్వాత.
+GT: చెప్పమ్మా headache గురించి చెప్పు. Particular timing. hmm okay. Afternoon ఎక్కువనొస్తాది. hmm. Twelve తర్వాత.
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «umm,» → «hmm» | filler umm→hmm (+ GT dropped comma after filler) | gt_ok=debatable | Variant is audio; GT 'hmm okay.' leaves the filler with no comma/full stop, violating RT.
+  - left in GT: 'hmm okay.' – filler not followed by comma/full stop (GT-introduced)
+  - left in GT: Unfixed in GT: 'Twelve తర్వాత' is a clock time (headache after 12) -> SOP Time format '[Twelve]{12:00} తర్వాత'.
+
+### TE-160 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: punctuation: ఉండాలి, hmm, అంతే.---->ఉండాలి. hmm. అంతే.
+ORIGINAL: మనం పని జరుపుకుంటూ పోయేలాగా ఉండాలి, hmm, అంతే. దీనికి ఏమీ operationలు అంత పెద్ద పెద్ద ఏమీ అవసరం పడదు. Okay? Okay. అది పరిస్థితి. ఇది నడుముకి సంబంధించి. ఇది కూడా చూసేస్తే అయిపోతుంది. ఇందులో.
+GT: మనం పని జరుపుకుంటూ పోయేలాగా ఉండాలి. hmm. అంతే. దీనికి ఏమీ operationలు అంత పెద్ద పెద్ద ఏమీ అవసరం పడదు. Okay? Okay. అది పరిస్థితి. ఇది నడుముకి సంబంధించి. ఇది కూడా చూసేస్తే అయిపోతుంది. ఇందులో.
+
+### TE-162 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: punctuation: Aspirin, hmm మనకు,--->Aspirin. hmm. మనకు, Disease, అని ---> Disease. hmm. అని
+ORIGINAL: అవసరం లేదమ్మ, Aspirin, hmm మనకు, especi, అంటే మీకు ముందు నుంచి చూసిన doctor తోటి ఒకసారి discuss చేయండి ఎప్పుడన్నా heart, uh Strokeఉ, ఉన్న Peripheral Artery Disease, అని ఏమన్నా ఉన్నాయా? ఏమీ లేకపోతే మనకు అవసరం లేదు. Above eighty, primary prevention మేము అసలు ఇవ్వము. hmm. So, అది stop చేయొచ్చు.
+GT: అవసరం లేదమ్మ, Aspirin. hmm. మనకు, especi, అంటే మీకు ముందు నుంచి చూసిన doctor తోటి ఒకసారి discuss చేయండి ఎప్పుడన్నా heart, uh Strokeఉ, ఉన్న Peripheral Artery Disease. hmm. అని ఏమన్నా ఉన్నాయా? ఏమీ లేకపోతే మనకు అవసరం లేదు. Above eighty, primary prevention మేము అసలు ఇవ్వము. hmm. So, అది stop చేయొచ్చు.
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «Disease,» → «Disease. hmm.» | missed filler hmm (inserted mid-question) | gt_ok=debatable | Insertion needs audio; GT 'Disease. hmm. అని ఏమన్నా ఉన్నాయా?' splits one question with a full stop where RT would use a comma (filler inside sentence).
+  - left in GT: 'heart, uh Strokeఉ' – filler inside sentence not followed by comma (RT)
+
+### TE-163 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: punctuation: Chhattisgarh, అబ్బా ---> Chhattisgarh. అబ్బా missed word: అబ్బా బా---> అబ్బా బా, అహ
+ORIGINAL: Chhattisgarh, అబ్బా అబ్బా అబ్బా బా, [nineteen ninety six]{1996}లో marriage అయింది sir నాకు. అవునా. [nineteen ninety six]{1996} marriage అయింది. ఇక్కడి నుంచి, అక్కడి నుంచి వచ్చి పెళ్లి చేసుకున్నారు.
+GT: Chhattisgarh. అబ్బా అబ్బా అబ్బా బా, అహ [nineteen ninety six]{1996}లో marriage అయింది sir నాకు. అవునా. [nineteen ninety six]{1996} marriage అయింది. ఇక్కడి నుంచి, అక్కడి నుంచి వచ్చి పెళ్లి చేసుకున్నారు.
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «» → «అహ» | missed interjection (అహ) | gt_ok=debatable | Needs audio; 'అహ' is an ah-like sound not among the 7 SOP sounds and has no following comma.
+  - left in GT: 'అవునా.' (=really?) question not marked with '?'
+
+### TE-164 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: incorrect word: చేయండి, hmm, అలాగే. Rightఆ?---->చేయండి. hmm. అలాగే.
+ORIGINAL: Okay, కానీ Homeoతోటీ చాలా మందికి కీళ్ళవాతం పెరుగుతుంది, ఆ విషయం ఒక్కసారి notice చేయండి, hmm, అలాగే. Rightఆ?
+GT: Okay, కానీ Homeoతోటీ చాలా మందికి కీళ్ళవాతం పెరుగుతుంది, ఆ విషయం ఒక్కసారి notice చేయండి. hmm. అలాగే.
+
+### TE-165 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: incorrect word: uh --->ఆ, huh--->ఆ, ah--->ఆ.
+ORIGINAL: ఇది నేను తర్వాత start చేస్తాను ah. అదమ్మ, ఇవి చేయించుకొని నాకు uh evening అయిపోతుంది evening అయిపోయిన తర్వాత నాకు <is> clinicలో ఒకసారి కన్పించండి. ఇ report రాక్కర్లేదు. అ films చూస్తే చాలు. hmm. అక్కడి నుంచి నేను చెప్తాను మీకు huh. Okay sir. అది.
+GT: ఇది నేను తర్వాత start చేస్తాను ఆ. అదమ్మ, ఇవి చేయించుకొని నాకు ఆ evening అయిపోతుంది evening అయిపోయిన తర్వాత నాకు <is> clinicలో ఒకసారి కన్పించండి. ఇ report రాక్కర్లేదు. అ films చూస్తే చాలు. hmm. అక్కడి నుంచి నేను చెప్తాను మీకు ఆ. Okay sir. అది.
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «uh» → «ఆ» | valid filler uh→ఆ | gt_ok=debatable | 'uh' is a valid SOP sound; reviewer reinterpreted as ఆ mid-sentence ('నాకు ఆ evening') — audio only, risky.
+
+### TE-167 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: ప్రతిదీ, తినాలి--->ప్రతిదీ తినాలి.
+ORIGINAL: అంటే బాబ్బోయ్ తినే పల్లీ పచ్చడి ఏంటి? అట్నోయీ అట్లనే అనుకోవద్దు అదే చెప్తున్నాను ఏదైనా limitedగా, ఏం కాదు. కానీ, limited చేసే దానికి ముందు ఇది చెయ్, ఆపు. అంటే, దాని వల్ల problem వచ్చే దాన్ని first దాన్ని తగ్గిస్తున్నాను. తగ్గించి దాన్ని ఒక stabilize చేసి తీసుకొచ్చిన, మళ్ళీ నువ్వు తిను, tch, ఇవన్నీ తినేటివే, దేవుడు ఇచ్చిన ప్రతిదీ, తినాలి.
+GT: అంటే బాబ్బోయ్ తినే పల్లీ పచ్చడి ఏంటి? అట్నోయీ అట్లనే అనుకోవద్దు అదే చెప్తున్నాను ఏదైనా limitedగా, ఏం కాదు. కానీ, limited చేసే దానికి ముందు ఇది చెయ్, ఆపు. అంటే, దాని వల్ల problem వచ్చే దాన్ని first దాన్ని తగ్గిస్తున్నాను. తగ్గించి దాన్ని ఒక stabilize చేసి తీసుకొచ్చిన, మళ్ళీ నువ్వు తిను, tch, ఇవన్నీ తినేటివే, దేవుడు ఇచ్చిన ప్రతిదీ తినాలి.
+
+### TE-168 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: incorrect word: ah--->ఆ, extra word: tiffinఉ, ah మధ్యాహ్నం--->tiffinఉ మధ్యాహ్నం punctuation: dinnerఉ, hmm five--->dinnerఉ. hmm. Five, రావాలి reverseఉ reverseఉ. తిరగకుండ reverse. తిరగకుండా ఎలా --->రావాలి. Reverseఉ reverseఉ. తిరగకుండా ఎలా"
+ORIGINAL: After tiffinఉ, ah మధ్యాహ్నం after lunchఉ, night after dinnerఉ, hmm five minutes walking చేయాలి రాత్రి. చేస్తున్నా అదీ ఎలా చేయాలంటే.  ah. ముందుకెళ్ళాలి, మళ్ళా reverse రావాలి reverseఉ reverseఉ. తిరగకుండ reverse. తిరగకుండా ఎలా ఎళ్ళామో అలాగే reverse రావాలి.
+GT: After tiffinఉ,  మధ్యాహ్నం after lunchఉ, night after dinnerఉ, hmm five minutes walking చేయాలి రాత్రి. చేస్తున్నా అదీ ఎలా చేయాలంటే.  ah. ముందుకెళ్ళాలి, మళ్ళా reverse రావాలి reverseఉ reverseఉ. తిరగకుండ reverse. తిరగకుండా ఎలా ఎళ్ళామో అలాగే reverse రావాలి.
+EARLIER NOTES (verify them, do not trust blindly):
+  - left in GT: 'ah.' still present after 'చేయాలంటే.' (ah not an SOP sound; comment said ah→ఆ)
+  - left in GT: 'dinnerఉ, hmm five' – filler not followed by comma/full stop (comment asked 'dinnerఉ. hmm. Five')
+  - left in GT: double spaces 'tiffinఉ,  మధ్యాహ్నం' and 'చేయాలంటే.  ah.'
+
+### TE-170 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: incorrect word: Itching uh--->Itchingఊ, itching ah---> itchingఆ punctuation: Yeah urine, ఎళ్ళేదగ్గర--->Yeah urine. ఎళ్ళేదగ్గర
+ORIGINAL: Itching uh, itching ఎక్కడ? Genital itching ah, ఇంకేం whole bodyలో itching ఒస్తుందా? <is> Urine ఎళ్ళేదగ్గర itching ఒస్తుందా? Yeah urine, ఎళ్ళేదగ్గర కూడా itching ఒస్తుంది. ఎప్పుడ్నుంచి అమ్మ Hamsini? క.
+GT: Itchingఊ, itching ఎక్కడ? Genital itchingఆ, ఇంకేం whole bodyలో itching ఒస్తుందా? <is> Urine ఎళ్ళేదగ్గర itching ఒస్తుందా? Yeah urine. ఎళ్ళేదగ్గర కూడా itching ఒస్తుంది. ఎప్పుడ్నుంచి అమ్మ Hamsini? క.
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «urine,» → «urine.» | comma → full stop at end of answer | gt_ok=debatable | Answer 'Yeah urine.' ends before a new clause; needs syntax. 'urine ఎళ్ళేదగ్గర' (=while passing urine) is one phrase echoing the doctor's question; GT full stop splits it - only an audible pause/turn could justify it; an LM would not produce this.
+
+### TE-171 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: punctuation: Non-diabetic--->Non-Diabetic, ah, [B P]{BP} ఎసుకుంటున్నారా? --->ఆ [B P]{BP}. ఎసుకుంటున్నారా? incorrect word: ah--->ఆ
+ORIGINAL: సరే. Stool once per day normal <is>. Weight బరువేం తగ్గలేదు కదా? బరువు [one]{1} [kilo]{kg} తగ్గాను. అంతేనా? ah, అంతే. Non-diabetic? Diabetic controlలో ఉంది. [B P]{BP}కి ఏం వేసుకుంటలేదా? ah, [B P]{BP} ఎసుకుంటున్నారా? ఎసుకుంటున్నాను.
+GT: సరే. Stool once per day normal <is>. Weight బరువేం తగ్గలేదు కదా? బరువు [one]{1} [kilo]{kg} తగ్గాను. అంతేనా? ఆ అంతే. Non-Diabetic? Diabetic controlలో ఉంది. [B P]{BP}కి ఏం వేసుకుంటలేదా? ఆ [B P]{BP}. ఎసుకుంటున్నారా? ఎసుకుంటున్నాను.
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «ah,» → «ఆ» | ah→ఆ affirmation answering a question | gt_ok=debatable | Trigger: token 'ah' immediately after '?' → 'ఆ' (3/3 in these rows: TE-171 x2, TE-183); GT dropped the comma that RT example 'ఆ, నెలసరి' keeps; risk: hesitation after a question. Reject '? ah'->ఆ as text_rule: 3/3 here (TE-171 x2, TE-183) but n=3, single reviewer; ah may be hesitation (RT) and whether ah is the answerer's turn needs audio (TE-171 h3 shows turn split is itself audio-only); GT also drops the comma so rule would not reproduce GT exactly.
+  - hunk «Non-diabetic?» → «Non-Diabetic?» | capitalisation of diagnosis inside hyphenated word (Non-diabetic→Non-Diabetic) | gt_ok=debatable | Not a diagnosis name per se; RT 'Tree-in-bud Appearance' keeps lowercase after hyphen.
+  - hunk «ah,» → «ఆ» | ah→ఆ affirmation answering a question | gt_ok=debatable | Same '? ah' trigger; GT drops comma after ఆ. Reject '? ah'->ఆ as text_rule: 3/3 here (TE-171 x2, TE-183) but n=3, single reviewer; ah may be hesitation (RT) and whether ah is the answerer's turn needs audio (TE-171 h3 shows turn split is itself audio-only); GT also drops the comma so rule would not reproduce GT exactly. Here original also reads as doctor's self-continuation 'ah, BP ఎసుకుంటున్నారా?'.
+  - left in GT: Pattern: GT drops the comma after ఆ in TE-157/171x2/178/183/200 but adds it in TE-175/182 - comma handling after ఆ is inconsistent, so no text rule can reproduce GT punctuation around ఆ.
+
+### TE-172 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: punctuation: and--->And, మీకు umm.--->మీకు. hmm, {hsCRP}, umm.--->{hsCRP}. hmm. incorrect word: umm--->hmm
+ORIGINAL: and [H S C R P]{hsCRP}, umm. And [C B P]{CBP} repeat చేస్తారు. Okay. Iron rich food handout Tejaswiని పంపియమని చెప్తాను మీకు umm.
+GT: And [H S C R P]{hsCRP}. hmm. And [C B P]{CBP} repeat చేస్తారు. Okay. Iron rich food handout Tejaswiని పంపియమని చెప్తాను మీకు. hmm.
+
+### TE-173 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: punctuation: ఇంకా Sleep Study --->ఇంకా sleep study, Sleep Studyతో--->Sleep studyతో, incorrect word: ఉంది. umm---> ఉంది. hmm.
+ORIGINAL: ఇంకా Sleep Study ఒకటి చేద్దాం. Sleep Studyతో, noseలో గాలి బానే పోతున్నది. మీకు mainగా నాలుక కూడా కొంచెం మందం ఎక్కువ ఉంది. umm.
+GT: ఇంకా sleep study ఒకటి చేద్దాం. Sleep studyతో, noseలో గాలి బానే పోతున్నది. మీకు mainగా నాలుక కూడా కొంచెం మందం ఎక్కువ ఉంది. hmm.
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «Sleep Study» → «sleep study» | GT-noise: test name de-capitalised (Sleep Study→sleep study) | gt_ok=no | Original followed RT exactly; GT contradicts RT.
+  - hunk «Studyతో,» → «studyతో,» | GT-noise: test name de-capitalised (Studyతో→studyతో) | gt_ok=no | GT now inconsistent ('Sleep studyతో').
+  - left in GT: 'sleep study' / 'Sleep studyతో' lowercased against RT (GT-introduced)
+
+### TE-174 | reviewer=R4 | verdict=major | dup_group=None
+REVIEWER_COMMENT: incorrect word: umm--->hmm, న్యూమర్ ---> numerఊ punctuation: చెప్పటం umm తనకి respond అవుతున్నాడు umm ఒక one year నుండి umm----> చెప్పటం. hmm. తనకి respond అవుతున్నాడు. hmm. ఒక one year నుండి. hmm.
+ORIGINAL: Basic like న్యూమర్ uh డి one, two, three numbers [A B C]{ABC} తను A రాసినాక next next అని అడుగుతా ఉంటది తిను చెప్పటం umm తనకి respond అవుతున్నాడు umm ఒక one year నుండి umm.
+GT: Basic like numerఉ uh డి one, two, three numbers [A B C]{ABC} తను A రాసినాక next next అని అడుగుతా ఉంటది తిను చెప్పటం umm తనకి respond అవుతున్నాడు umm ఒక one year నుండి hmm.
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «న్యూమర్» → «numerఉ» | English word typed in native script (న్యూమర్) + -ఉ suffix | gt_ok=debatable | Transliteration recognisable from text, -ఉ needs audio; GT spells 'numerఉ' instead of RT 'numberఉ'. Transliteration is text-visible but the added -ఉ suffix is a spoken sound (original has none) -> hunk as a whole needs audio; GT misspells 'numerఉ' (RT: numberఉ).
+  - left in GT: 'uh డి', 'umm తనకి', 'umm ఒక' – fillers not followed by comma/full stop (comment asked for '. hmm.')
+  - left in GT: 'నుండి hmm.' – no full stop before standalone clip-final filler
+  - left in GT: 'numerఉ' misspelt (RT: 'numberఉ')
+
+### TE-175 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: incorrect word: ah--->ఆ, uh okay.---> ఆ okay. hmm.
+ORIGINAL: And Disperzyme [C D]{CD} morning, evening five daysఉ. ah శనగపిండి గాని, పెసరపప్పు, మినపప్పు వస్తువులు బంద్ చెసేయండి కన్ ఖచ్చితంగా rinse చెయ్యాలి, uh  okay.
+GT: And Disperzyme [C D]{CD} morning, evening five daysఉ. ఆ, శనగపిండి గాని, పెసరపప్పు, మినపప్పు వస్తువులు బంద్ చెసేయండి కన్ ఖచ్చితంగా rinse చెయ్యాలి, ఆ okay. hmm.
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «uh» → «ఆ» | valid filler uh→ఆ before okay | gt_ok=debatable | uh is a valid SOP sound; reinterpretation needs audio; also collapses original double space.
+  - left in GT: 'Disperzyme [C D]{CD}' should be '[Disperzyme C D]{Disperzyme CD}' (RT drug with letters)
+
+### TE-176 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: punctuation> Pure Tone Audiometry--->Pure tone audiometry
+ORIGINAL: Pure Tone Audiometry, dated uh, [twenty March twenty twenty five]{20/03/2025}.
+GT: Pure tone audiometry, dated uh, [twenty March twenty twenty five]{20/03/2025}.
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «Tone Audiometry,» → «tone audiometry,» | GT-noise: test name de-capitalised (Pure Tone Audiometry→Pure tone audiometry) | gt_ok=no | Original matched RT verbatim example; GT contradicts it.
+  - left in GT: 'Pure tone audiometry' lowercased against RT (GT-introduced)
+
+### TE-178 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: incorrect word: ah--->ఆ, huh---> hmm, umm--->hmm. punctuation: ఉంది, okay.---> ఉంది. Okay, అరిగిపోలా, okay.---> అరిగిపోలా. Okay.
+ORIGINAL: అది. ఇప్పుడు దీనికీ, మిరూ, ah పూర్తిగా కాలు అరిగిపోయిందా అంటే అలా అరిగిపోలా, okay. మధ్యలో నేను చెప్పినట్లు ఆది ఒకటి రెండు వైపులా గుజ్జు అయిపోతా ఉందది, గుజ్జు గుజ్జుగా అయిపోతా ఉంది, okay. కొంచమూ, దాన్ని ఆపటం కుడా కోసార్లు కొంచం కష్టంగానె ఉంటుంది, huh, అది ఒకటి. తర్వాత cushionలు ఒకటి పాడవుతున్నయి, huh, ఇక joint లోపలేదైతే smoothగా ఉండాలో దీని మీద coveringఉ, umm.
+GT: అది. ఇప్పుడు దీనికీ, మిరూ, ఆ పూర్తిగా కాలు అరిగిపోయిందా అంటే అలా అరిగిపోలా. Okay. మధ్యలో నేను చెప్పినట్లు ఆది ఒకటి రెండు వైపులా గుజ్జు అయిపోతా ఉందది, గుజ్జు గుజ్జుగా అయిపోతా ఉంది. Okay. కొంచమూ, దాన్ని ఆపటం కుడా కోసార్లు కొంచం కష్టంగానె ఉంటుంది, hmm, అది ఒకటి. తర్వాత cushionలు ఒకటి పాడవుతున్నయి, hmm, ఇక joint లోపలేదైతే smoothగా ఉండాలో దీని మీద coveringఉ, hmm.
+EARLIER NOTES (verify them, do not trust blindly):
+  - left in GT: 'ఉంటుంది, hmm, అది' and 'పాడవుతున్నయి, hmm, ఇక' – standalone fillers between sentences kept with commas (reviewer fixed same pattern in TE-160/164)
+
+### TE-180 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: incorrect word: ah---> ఆ.
+ORIGINAL: ah, Melatonin ఏదన్నా ఇచ్చానా మీకు? last time. లేదండి. umm. ah, so what we will do is Nexito Plusని తీసేసి Nexito Forte చేద్దాం night.
+GT: ఆ. Melatonin ఏదన్నా ఇచ్చానా మీకు? last time. లేదండి. umm. ఆ. so what we will do is Nexito Plusని తీసేసి Nexito Forte చేద్దాం night.
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «ah,» → «ఆ.» | ah→ఆ before English clause ('so what we will do') | gt_ok=debatable | Context ('ah, so what we will do') reads like hesitation → uh; GT also leaves lowercase 'so' after a full stop.
+  - left in GT: 'ఆ. so what…' – lowercase sentence start after full stop (GT-introduced)
+  - left in GT: Unfixed in GT: '…మీకు? last time.' - lowercase sentence start after '?', and 'last time' belongs to the question (should end '?').
+
+### TE-181 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: missed word: పట్టుకోలేదు. వేరే----> పట్టుకోలేదు. ఆ వేరే, incorrect word: uh--->ఏ, advise---> advised punctuation> amount amount--->amount. Amount
+ORIGINAL: [twenty three April]{23 April}లో చేసాము. Okay sir. ఒకసారి scan చేసేద్దాం అమ్మ. Sir ఇప్పుడు uh scan medicine కొంచెం రాసి scan రాస్తే మళ్ళా Vizianagaram చేయించి మళ్ళా వస్తారు, అలాగే. అంటే amount, <is> amount amount పట్టుకోలేదు. వేరే చోట ఏదైనా ఒత్తిడి ఉండొచ్చు. So [L V P]{LVP} three template we will put it. Sir. And then also advise.
+GT: [twenty three April]{23 April}లో చేసాము. Okay sir. ఒకసారి scan చేసేద్దాం అమ్మ. Sir ఇప్పుడు ఏ scan medicine కొంచెం రాసి scan రాస్తే మళ్ళా Vizianagaram చేయించి మళ్ళా వస్తారు, అలాగే. అంటే amount, <is> amount. Amount పట్టుకోలేదు. ఆ వేరే, చోట ఏదైనా ఒత్తిడి ఉండొచ్చు. So [L V P]{LVP} three template we will put it. Sir. And then also advised.
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «amount amount» → «amount. Amount» | sentence break inserted between repeated word | gt_ok=debatable | Break between repeats only justified if a pause/turn is heard.
+  - hunk «వేరే» → «ఆ వేరే,» | missed affirmation ఆ | gt_ok=debatable | Exact RT example, but GT puts comma inside noun phrase ('ఆ వేరే, చోట') instead of 'ఆ, వేరే చోట'.
+  - left in GT: 'ఆ వేరే, చోట' – misplaced comma splitting noun phrase, none after ఆ (GT-introduced)
+
+### TE-182 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: incorrect word: ah--->ఆ, umm--->hmm missed word: ఉంది. అవును---> ఉంది. hmm.
+ORIGINAL: జ్వరమేమో ఇప్పుడు కొంచెం మేలు. ah. [తొంబై ఎనిమిది degreeలు]{98°} ఉంది. అవును, నొప్పులు జేస్తున్నాయ్ sir. Saturation [ninety eight]{98}. umm.
+GT: జ్వరమేమో ఇప్పుడు కొంచెం మేలు. ఆ, [తొంబై ఎనిమిది degreeలు]{98°} ఉంది. hmm. అవును, నొప్పులు జేస్తున్నాయ్ sir. Saturation [ninety eight]{98}. hmm.
+
+### TE-183 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: incorrect words: umm---> hmm, ah---> ఆ, safety, umm, umm, height---> safety. hmm. hmm. ఆ height punctuation> ah, బాగుంటది ah,--->ఆ బాగుంటది. ఆ
+ORIGINAL: One to two step instructions. umm, umm అది పెట్టు మధ్యలో. నిద్ర బానే ఉంటదా? ah, బాగుంటది ah, నిద్ర. Danger అంటాం  కదా ah, danger awareness నేర్పియ్యాలి. umm, umm road safety, fire safety, umm, umm, height safety, umm, ది uh sharp objects. Okay. ah.
+GT: One to two step instructions. umm, umm అది పెట్టు మధ్యలో. నిద్ర బానే ఉంటదా? ఆ  బాగుంటది. ఆ నిద్ర. Danger అంటాం కదా ఆ , danger awareness నేర్పియ్యాలి. hmm, hmm road safety, fire safety. hmm. hmm. ఆ height safety, umm, ది uh sharp objects. Okay. ఆ.
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «ah, బాగుంటది ah,» → «ఆ బాగుంటది. ఆ» | ah→ఆ after question + second ah→ఆ + sentence break | gt_ok=debatable | First ah fits the '? ah'→ఆ text trigger; second needs audio; GT has double space 'ఆ  బాగుంటది' and no comma after ఆ.
+  - hunk «ah,» → «ఆ ,» | ah→ఆ mid-sentence | gt_ok=debatable | GT introduces space before comma 'ఆ ,' (RT violation).
+  - hunk «safety, umm, umm,» → «safety. hmm. hmm. ఆ» | comma-fillers → standalone 'hmm. hmm.' + missed ఆ | gt_ok=debatable | Variant and ఆ insertion need audio. GT 'fire safety. hmm. hmm. ఆ height safety' breaks a list with full stops; RT: filler inside a sentence -> comma (same reason p1 used for TE-185 h0 / TE-162 h1).
+  - left in GT: double space 'ఆ  బాగుంటది' and space before comma 'ఆ ,' (GT-introduced)
+  - left in GT: 'ది uh sharp' and 'hmm, hmm road' – filler not followed by comma (RT)
+
+### TE-185 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: incorrect word: umm--->hmm.
+ORIGINAL: Senocoba, Movamixఉ, lumbar beltఉ, umm, Gabacheckఉ, umm, అంతే కదా sir. అంతే.
+GT: Senocoba, Movamixఉ, lumbar beltఉ, hmm. Gabacheckఉ, hmm, అంతే కదా sir. అంతే
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «umm,» → «hmm.» | filler umm→hmm + comma→full stop mid-list | gt_ok=debatable | Variant needs audio; GT 'hmm. Gabacheckఉ, hmm, అంతే' punctuates the two identical list fillers inconsistently.
+  - hunk «అంతే.» → «అంతే» | GT-noise: terminal full stop removed | gt_ok=no | Original correct. GT-noise (terminal '.' stripped) - trigger 'final .' present in all 43 ORIGINALs, GT stripped it in only 5 (150,151,157,158,185): not a reliable rule, never implement; agree on labels.
+  - left in GT: missing terminal full stop (GT-introduced)
+  - left in GT: inconsistent filler punctuation 'hmm.' vs 'hmm,' in same list
+
+### TE-186 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: punctuation> Disease --->disease extra word: its
+ORIGINAL: Chronic Ischemic Cerebrovascular Disease అంటున్నాము. Thigh pain, leg pain అని చెప్పింది మొన్నొచ్చి. మనం మందులు రాశాము. మళ్ళీ Augustలో కూడా వచ్చింది, its Senocoba hy, Rosubus Gold, Rabidac. Deactive.
+GT: Chronic Ischemic Cerebrovascular disease అంటున్నాము. Thigh pain, leg pain అని చెప్పింది మొన్నొచ్చి. మనం మందులు రాశాము. మళ్ళీ Augustలో కూడా వచ్చింది, Senocoba hy, Rosubus Gold, Rabidac. Deactive.
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «Disease» → «disease» | GT-noise: diagnosis de-capitalised (Disease→disease) | gt_ok=no | GT directly contradicts RT example.
+  - left in GT: 'Chronic Ischemic Cerebrovascular disease' lowercased against RT (GT-introduced)
+
+### TE-187 | reviewer=R5 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: Capitalisation error : Ultrasound Abdomen done on [twentieth May]{20 May} Abdomen , May -> capital
+ORIGINAL: Ultrasound abdomen done on [twentieth may]{20 May} showed small fluid pockets in subcutaneous tissue at operated site in the anterior abdominal wall largest
+[thirty two into twelve]{32 X 12}[m m]{mm} in umbilical region post operative changes.
+GT: Ultrasound Abdomen done on [twentieth May]{20 May} showed small fluid pockets in subcutaneous tissue at operated site in the anterior abdominal wall largest
+[thirty two into twelve]{32 X 12}[m m]{mm} in umbilical region post operative changes.
+EARLIER NOTES (verify them, do not trust blindly):
+  - left in GT: '{32 X 12}[m m]{mm}' – no space between bracket pairs (exact RT example)
+  - left in GT: line break inside transcript (RT: one single line)
+
+### TE-189 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: incorrect word: చిల్లర ఉంది--->చిల్లర mam.
+ORIGINAL: [Six nine]{69} normal ఉన్నది. Calcium కూడా, Calcium ఎంత్ ఉన్నది. [Ten]{10} ఎంతో చిల్లర ఉంది. Calcium two times చేద్దాం ఇంకేంది?
+GT: [Six nine]{69} normal ఉన్నది. Calcium కూడా, Calcium ఎంత్ ఉన్నది. [Ten]{10} ఎంతో చిల్లర mam. Calcium two times చేద్దాం ఇంకేంది?
+EARLIER NOTES (verify them, do not trust blindly):
+  - left in GT: Unfixed in GT (soft): 'Calcium ఎంత్ ఉన్నది.' reads as a question (how much is calcium?) answered by '[Ten]{10}' -> '?' per SOP.
+
+### TE-190 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: extra words: well. hmm. So, ---> well. So, ఉంటది. hmm.----> ఉంటది. missed filler: Guar Gum Fiber ఉంటది----> hmm. Guar gum fiber ఉంటది. punctuation: Guar Gum Fiber --->Guar gum fiber
+ORIGINAL: Guar Gum Fiber ఉంటది. hmm. మీరు వేరే Fiber use చేశారు. ఈ Guar Gum Fiber, gut issues ఉన్నోళ్ళుగూడ, they tolerate it well. hmm. So, మనం try చేసి చూద్దాం ఏమన్నా help అవుతదేమో అని. hmm.
+GT: hmm. Guar gum fiber ఉంటది. మీరు వేరే Fiber use చేశారు. ఈ Guar gum fiber, gut issues ఉన్నోళ్ళుగూడ, they tolerate it well. So, మనం try చేసి చూద్దాం ఏమన్నా help అవుతదేమో అని. hmm.
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «Gum Fiber» → «gum fiber» | GT-noise: product/supplement name de-capitalised (Guar Gum Fiber→Guar gum fiber) | gt_ok=no | Drug/product names capitalised, every main word; 'Fiber' kept capital elsewhere in same row.
+  - hunk «Gum Fiber,» → «gum fiber,» | GT-noise: product name de-capitalised (Gum Fiber,→gum fiber,) | gt_ok=no | Same as h1.
+  - left in GT: 'Guar gum fiber' lowercased (x2) while 'Fiber' capitalised in same row (GT-introduced)
+
+### TE-191 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: fillers missed: చూస్తాను--->చూస్తాను. hmm. incorrect word: ah-->ఆ, umm--->hmm, huh ---> ఊ
+ORIGINAL: నూనెలో గోలిచ్చినవి కూడా ఏం ఇయ్యొద్దండి. umm. Time సరిగ్గా తింటారు కదా. huh <is>. ఇప్పుడు ah దగ్గు తప్ప వేరే సమస్య లేదు కదమ్మా? అదే sir ఇప్పుడు తేలలోడకు అంటే, హ అక్క ఒక రెండు నిమిషాలు అంతే sir. [B P]{BP} చూస్తాను.
+GT: నూనెలో గోలిచ్చినవి కూడా ఏం ఇయ్యొద్దండి. hmm. Time సరిగ్గా తింటారు కదా. ఊ  <is>. ఇప్పుడు ఆ దగ్గు తప్ప వేరే సమస్య లేదు కదమ్మా? అదే sir ఇప్పుడు తేలలోడకు అంటే, హ అక్క ఒక రెండు నిమిషాలు అంతే sir. [B P]{BP} చూస్తాను. hmm.
+EARLIER NOTES (verify them, do not trust blindly):
+  - left in GT: 'తింటారు కదా.' – question tag not marked '?'
+  - left in GT: double space 'ఊ  <is>' (GT-introduced)
+
+### TE-192 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: <is> missed: ah మీది అయిపోయింది. ---> <is> అయిపోయింది. incorrect word: Sir hmm పంపిస్తాం sir---> hmm. Sir పంపిస్తాం అండి.
+ORIGINAL: Bhavani. Bhavani K. ah మీది అయిపోయింది. [B P]{BP} [one ten by sixty]{110/60}. Sir hmm పంపిస్తాం sir.
+GT: Bhavani. Bhavani K. <is> అయిపోయింది. [B P]{BP} [one ten by sixty]{110/60}. hmm. Sir పంపిస్తాం అండి.
+
+### TE-193 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: Incorrect word: ah-->uh, extra word: అవి, hmm, start----> అవి start
+ORIGINAL: మళ్ళీ three, four months తర్వాత చేద్దామంటే, just start replacing your Zinc and Seleniumకి Brazil nutsఉ అవి, hmm, start చేసేసేయండి. So, that is something that you can do, and then we will, ah.
+GT: మళ్ళీ three, four months తర్వాత చేద్దామంటే, just start replacing your Zinc and Seleniumకి Brazil nutsఉ అవి start చేసేసేయండి. So, that is something that you can do, and then we will, uh.
+
+### TE-194 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: incorrect word> umm--->hmm. తను, వాల్లెక్కడుంటారమ్మా---> ఎక్కడుంటారండి?
+ORIGINAL: Doctor Lahari ఉంటారండి. umm, తను uh బాజూస్తారు నేను మాట్లాడతాను Lahari తోటి ఒకసారి. <is> uh. వాల్లెక్కడుంటారమ్మా?  ఇక్కడే Hyderabadలో ఉంటారిక్కాడా.
+GT: Doctor Lahari ఉంటారండి. hmm. తను uh బాజూస్తారు నేను మాట్లాడతాను Lahari తోటి ఒకసారి. <is> uh. ఎక్కడుంటారండి? ఇక్కడే Hyderabadలో ఉంటారిక్కాడా.
+EARLIER NOTES (verify them, do not trust blindly):
+  - left in GT: 'తను uh బాజూస్తారు' – filler inside sentence not followed by comma (RT)
+
+### TE-195 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: incorrect word: ah ---> ఆ
+ORIGINAL: ఇంట్లో ఎవరికైనా ఇలాంటి సంబంధ problems ఏమైనా ఉన్నాయా అమ్మా? దేవుడి దయవల్ల లేవండి. అలా ఎవరికీ లేవా అమ్మ? లేవండి. ah అండి. Okay.
+GT: ఇంట్లో ఎవరికైనా ఇలాంటి సంబంధ problems ఏమైనా ఉన్నాయా అమ్మా? దేవుడి దయవల్ల లేవండి. అలా ఎవరికీ లేవా అమ్మ? లేవండి. ఆ  అండి. Okay.
+EARLIER NOTES (verify them, do not trust blindly):
+  - left in GT: double space 'ఆ  అండి' (GT-introduced)
+
+### TE-196 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: Incorrect word: అమైతుందంటే ---> ఎమైతుందంటే filler missed: అయితాయి. కాబట్టి ----> అయితాయి. hmm. కాబట్టి
+ORIGINAL: అంతా, అంతా. Sugar నుంచే. Sugar. Sugar ఎక్కువైనప్పుడు అమైతుందంటే నరాలు weak అయి. hmm. అలా మంటలు start అయితాయి. కాబట్టి ఇప్పటినుంచే Sugar controlగా పెట్టుకుంటే, మీరు happyగా ఉండొచ్చు.
+GT: అంతా, అంతా. Sugar నుంచే. Sugar. Sugar ఎక్కువైనప్పుడు ఎమైతుందంటే నరాలు weak అయి. hmm. అలా మంటలు start అయితాయి. hmm. కాబట్టి ఇప్పటినుంచే Sugar controlగా పెట్టుకుంటే, మీరు happyగా ఉండొచ్చు.
+
+### TE-200 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: incorrect word: ah --->ఆ <is>missed: సరేనండి ---> <is>సరేనండి
+ORIGINAL: సరేనండి నేను afternoon వేసుకుంటాను mam మధ్యాహ్నం. ah ఎప్పుడైనా వేసుకోవచ్చు అది ఏమి ఇబ్బంది లేదు కాకపోతే, ఒకే ఒకే timeకి ఏ ఏసుకోవాలి అంటే ఈరోజు మధ్యాహ్నం వేసుకుంటే ఇంక continueగా మధ్యాహ్నం వేసుకోవాలి, లేదు ఈరోజు morning వేసుకుంటే continueగా morningఏ వేసుకోవాలి అంతే. <is>.
+GT: <is>సరేనండి నేను afternoon వేసుకుంటాను mam మధ్యాహ్నం. ఆ ఎప్పుడైనా వేసుకోవచ్చు అది ఏమి ఇబ్బంది లేదు కాకపోతే, ఒకే ఒకే timeకి ఏ ఏసుకోవాలి అంటే ఈరోజు మధ్యాహ్నం వేసుకుంటే ఇంక continueగా మధ్యాహ్నం వేసుకోవాలి, లేదు ఈరోజు morning వేసుకుంటే continueగా morningఏ వేసుకోవాలి అంతే. <is>.
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «సరేనండి» → «<is>సరేనండి» | clipped first words not tagged <is> | gt_ok=debatable | Needs audio; GT glues tag to word ('<is>సరేనండి') instead of '<is> సరేనండి'.
+  - left in GT: '<is>సరేనండి' – no space after <is> (GT-introduced)
+
+### TE-201 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: <is> missed: Madhavi, Ramadevi. Tablets uh? Ramadevi. Stent-----> Madhavi, <is>. Tablets uh? <is> Stent
+ORIGINAL: K. Madhavi, Ramadevi. Tablets uh? Ramadevi. Stent ఏసింది Jayadevaలో గదా? Jayadeva. Jayadevaలో.
+GT: K. Madhavi, <is>. Tablets uh? <is> Stent ఏసింది Jayadevaలో గదా? Jayadeva. Jayadevaలో.
+
+### TE-202 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: filler missed: తెలవవు. Microscopically----> తెలవవు. hmm. Microscopically, Incorrect word: అయినంక --->అయినక, <is> replaced: మళ్ళా <is> uterus---> మళ్ళా tube లొంచి uterus
+ORIGINAL: Egg పెరిగిందా? Release అయిందా అంటే release అయింది. Sperm count చూస్తే [వంద]{100}. లోపలికి పొయినంక ఏమైతుందనేది again మనకి తెలవవు. Microscopically అంటే sperm పోయి egg ని కలుస్తుందా? Fertilization అవుతుందా? పోనీ baby form అయినంక అది మళ్ళా <is> uterus లోకి పోతుందా లేదా? ఎందుకంటే ఇవన్నీ tube లో అవుతాయి tube వరకు పోవాలె tube నుంచి మళ్ళా baby uterus.
+GT: Egg పెరిగిందా? Release అయిందా అంటే release అయింది. Sperm count చూస్తే [వంద]{100}. లోపలికి పొయినంక ఏమైతుందనేది again మనకి తెలవవు. hmm. Microscopically, అంటే sperm పోయి egg ని కలుస్తుందా? Fertilization అవుతుందా? పోనీ baby form అయినక, అది మళ్ళా tube లొంచి uterus లోకి పోతుందా లేదా? ఎందుకంటే ఇవన్నీ tube లో అవుతాయి tube వరకు పోవాలె tube నుంచి మళ్ళా baby uterus.
+EARLIER NOTES (verify them, do not trust blindly):
+  - hunk «అయినంక» → «అయినక,» | dialect form changed (అయినంక→అయినక) + comma | gt_ok=debatable | Same dialect form 'పొయినంక' left unchanged earlier in row; only audio can justify.
+  - left in GT: English word + Telugu suffix spaced: 'egg ని', 'tube లో', 'uterus లోకి', 'tube లొంచి' (RT: join suffix)
+
+### TE-203 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: filler missed: ఉంది.---> ఉంది. hmm. incorrect word: లోపుగుంటే---> లోపులుంటే, umhm--->hmm.
+ORIGINAL: Sir [B P]{BP} [one fifty two by eighty]{152/80} ఉంది. [One thirty]{130} లోపుగుంటే, umhm, safe గా ఉంటాం sir.
+GT: Sir [B P]{BP} [one fifty two by eighty]{152/80} ఉంది. hmm. [One thirty]{130} లోపులుంటే, hmm, safe గా ఉంటాం sir.
+EARLIER NOTES (verify them, do not trust blindly):
+  - left in GT: 'safe గా' – English word + suffix spaced (RT: join)
+
+### TE-204 | reviewer=R4 | verdict=minor | dup_group=None
+REVIEWER_COMMENT: filler sounds: umm-->hmm, ah ---->uh <is> missed: related nights ah stress---> related <is> stress
+ORIGINAL: Constipation కూడా on and off అప్పుడు start అయింది. umm. దాంతో పాటు sleep disturbancesఉ, దాంతో పాటు మనకు panic attacks కూడా ఆ timeలో. Ma'am panic attacks ఇంకా అప్పుడు కాదు <is> ఏ అప్పుడు నుండి start అయింది. ah అదే okay. So around that time only study related nights ah stress start అయ్యాక start అయింది.
+GT: Constipation కూడా on and off అప్పుడు start అయింది. hmm. దాంతో పాటు sleep disturbancesఉ, దాంతో పాటు మనకు panic attacks కూడా ఆ timeలో. Ma'am panic attacks ఇంకా అప్పుడు కాదు <is> ఏ అప్పుడు నుండి start అయింది. uh అదే okay. So around that time only study related <is> stress start అయ్యాక start అయింది.
+EARLIER NOTES (verify them, do not trust blindly):
+  - left in GT: 'uh అదే okay.' – filler inside sentence not followed by comma (RT)

@@ -1,0 +1,460 @@
+### GU-002 | reviewer=R1 | dup_group=None
+REVIEWER_COMMENT: Comma missed - દિવસમાં બે વાર જયમાં પહેલા, પાંચ દિવસ માટે. - પાણીનો શેક. આ જમણા ગોઠણે કરવાનો.
+ORIGINAL : એક Pantoprazole લેવાની દિવસમાં બે વાર જયમાં પહેલા પાંચ દિવસ માટે. અને ખાસ ધ્યાન ઈ રાખવાનું કે તમારે સવારે નાહતા હો ને ત્યારે ગરમ પાણીનો શેક આ જમણા ગોઠણે કરવાનો.
+GT       : એક Pantoprazole લેવાની દિવસમાં બે વાર જઈમાં પહેલા, પાંચ દિવસ માટે. અને ખાસ ધ્યાન ઈ રાખવાનું કે તમારે સવારે નાહતા હો ને ત્યારે ગરમ પાણીનો શેક. આ જમણા ગોઠણે કરવાનો.
+GT_FIXED : એક Pantoprazole લેવાની દિવસમાં બે વાર જમ્યા પહેલા, પાંચ દિવસ માટે. અને ખાસ ધ્યાન ઈ રાખવાનું કે તમારે સવારે નાહતા હો ને ત્યારે ગરમ પાણીનો શેક. આ જમણા ગોઠણે કરવાનો.
+  E0: [RT_DOCUMENTED_WORD] «જઈમાં» → «જમ્યા»  (CHANGES SPOKEN WORDS)
+       context: એક Pantoprazole લેવાની દિવસમાં બે વાર ⟦જઈમાં⟧ પહેલા, પાંચ દિવસ માટે. અને ખાસ ધ્યાન ઈ 
+       ref: RT p7 Incorrect words GU: 'દવસમાં બે વાર જયમાં પહેલા' -> what was said 'દવસમાં બે વાર જમ્યા પહેલા' | why: this row has the same Pantoprazole timing phrase 'દિવસમાં બે વાર … પહેલા'; GT wrote જઈમાં, QC documents જમ્યા
+  FLAG [SENTENCE_BREAK] «શેક. આ જમણા»: reviewer-added full stop splits one clause (object … verb); kept because the reviewer wrote it in the comment, but only right if there is an audible break
+
+### GU-004 | reviewer=R1 | dup_group=None
+REVIEWER_COMMENT: Extra space between થાય and hmm and comma wont come - થાય. hmm. કે જ્યારે પણ Extra space - hmm. અને કોઈક combined word - partમાં Caps - Paralysis
+ORIGINAL : પણ કોઈક વાર અમુક દર્દીઓ માં એવું થાય,  hmm કે જ્યારે પણ operation કરતા હોય, તો brain hyper react કરે. hmm.  અને કોઈક ભાગ માં blood vessel માંથી લોહી પહોંચવાનું ઓછું થઈ જાય. એ part માં paralysis થવાનો risk રહેતું હોય છે.
+GT       : પણ કોઈક વાર અમુક દર્દીઓ માં એવું થાય. hmm કે જ્યારે પણ operation કરતા હોય, તો brain hyper react કરે. hmm. અને કોઈક ભાગ માં blood vessel માંથી લોહી પહોંચવાનું ઓછું થઈ જાય. એ partમાં Paralysis થવાનો risk રહેતું હોય છે.
+GT_FIXED : પણ કોઈક વાર અમુક દર્દીઓમાં એવું થાય. hmm. કે જ્યારે પણ operation કરતા હોય, તો brain hyper react કરે. hmm. અને કોઈક ભાગમાં blood vesselમાંથી લોહી પહોંચવાનું ઓછું થઈ જાય. એ partમાં Paralysis થવાનો risk રહેતું હોય છે.
+  E0: [JOIN] «દર્દીઓ માં» → «દર્દીઓમાં»
+       context: પણ કોઈક વાર અમુક ⟦દર્દીઓ માં⟧ એવું થાય. hmm કે જ્યારે પણ operation કર
+       ref: RT p6 Gujarati word + postposition: દવસ માં -> દવસમાં | why: postposition માં after Gujarati noun દર્દીઓ
+  E1: [COMMENT_FIX] «hmm કે» → «hmm. કે»
+       context: પણ કોઈક વાર અમુક દર્દીઓ માં એવું થાય. ⟦hmm કે⟧ જ્યારે પણ operation કરતા હોય, તો brain 
+       ref: REVIEWER_COMMENT 'થાય. hmm. કે જ્યારે પણ'; RT p1 stand-alone filler gets its own full stop | why: reviewer explicitly wrote 'hmm.' but GT kept 'hmm કે' without the full stop
+  E2: [JOIN] «ભાગ માં» → «ભાગમાં»
+       context: તો brain hyper react કરે. hmm. અને કોઈક ⟦ભાગ માં⟧ blood vessel માંથી લોહી પહોંચવાનું ઓછું
+       ref: RT p6 Gujarati word + postposition: દવસ માં -> દવસમાં | why: postposition માં after Gujarati noun ભાગ
+  E3: [JOIN] «vessel માંથી» → «vesselમાંથી»
+       context:  react કરે. hmm. અને કોઈક ભાગ માં blood ⟦vessel માંથી⟧ લોહી પહોંચવાનું ઓછું થઈ જાય. એ partમાં 
+       ref: RT p6 English + Gujarati suffix: part માં -> partમાં | why: suffix માંથી after English word 'blood vessel'
+
+### GU-005 | reviewer=R1 | dup_group=None
+REVIEWER_COMMENT: Combined word - ચાર દિવસથી તાવ - બે દિવસથી માથું
+ORIGINAL : ચાર દિવસ થી તાવ આવે છે, બે દિવસ થી માથું દુખે છે. Dolo [છસો પચાસ]{650} લેવાની છે દિવસ માં બે વાર.
+GT       : ચાર દિવસથી તાવ આવે છે, બે દિવસથી માથું દુખે છે. Dolo [છસો પચાસ]{650} લેવાની છે દિવસમાં બે વાર.
+GT_FIXED : ચાર દિવસથી તાવ આવે છે, બે દિવસથી માથું દુખે છે. Dolo [છસો પચાસ]{650} લેવાની છે દિવસમાં બે વાર.
+
+### GU-007 | reviewer=R1 | dup_group=None
+REVIEWER_COMMENT: Incorrect word - થોડું હજુ મૂક્યું નથી ને. hmm wont come (hmm extra) - એ નથી, hmm, એટલે આપડે missed word હા - option નથી. હા. પહેલા
+ORIGINAL : જે જાડા પેશાબમાં, પણ આને તમે થોડું હજુ રોડું નથી તો. Control ના કરી <is>. પછી એ જ operationમાં એ, અત્યારે તો આપણા caseમાં operation એ નથી, hmm, એટલે આપડે હવે થોડું treatment કરી અને clear કરીશું તો ધીમે ધીમે progression થતું જશે. પણ આમાં તમારું mindset રાખવાનું કે થાકી જવું, નથી ફાવતું, નથી કરવું એ છોડી દેજો, કઈ કે હવે option નથી. પહેલા તો શું હોય કે આપણે.
+GT       : જે જાડા પેશાબમાં, પણ આને તમે થોડું હજુ મુક્યું નથી ને. Control ના કરી <is>. પછી એ જ operationમાં એ, અત્યારે તો આપણા caseમાં operation એ નથી. એટલે આપડે હવે થોડું treatment કરી અને clear કરીશું તો ધીમે ધીમે progression થતું જશે. પણ આમાં તમારું mindset રાખવાનું કે થાકી જવું, નથી ફાવતું, નથી કરવું એ છોડી દેજો, કઈ કે હવે option નથી. હા. પહેલા તો શું હોય કે આપણે.
+GT_FIXED : જે જાડા પેશાબમાં, પણ આને તમે થોડું હજુ મૂક્યું નથી ને. Control ના કરી <is>. પછી એ જ operationમાં એ, અત્યારે તો આપણા caseમાં operation એ નથી. એટલે આપડે હવે થોડું treatment કરી અને clear કરીશું તો ધીમે ધીમે progression થતું જશે. પણ આમાં તમારું mindset રાખવાનું કે થાકી જવું, નથી ફાવતું, નથી કરવું એ છોડી દેજો, કઈ કે હવે option નથી. હા. પહેલા તો શું હોય કે આપણે.
+  E0: [COMMENT_FIX] «મુક્યું» → «મૂક્યું»  (CHANGES SPOKEN WORDS)
+       context: જે જાડા પેશાબમાં, પણ આને તમે થોડું હજુ ⟦મુક્યું⟧ નથી ને. Control ના કરી <is>. પછી એ જ op
+       ref: REVIEWER_COMMENT 'Incorrect word - થોડું હજુ મૂક્યું નથી ને.' | why: reviewer explicitly wrote મૂક્યું (long ū); GT typed મુક્યું
+  FLAG [QUESTION_INTONATION] «હજુ મુક્યું નથી ને.»: tag ને at sentence end may make this a question ('…, right?'); reviewer comment ends with '.', depends on intonation
+  FLAG [SENTENCE_BREAK] «operation એ નથી. એટલે»: after removing the extra hmm the reviewer used a full stop; comment does not specify comma vs full stop (audio)
+
+### GU-011 | reviewer=R1 | dup_group=None
+REVIEWER_COMMENT: missed word - થોડું. Posture. થોડું. incorrect word - લીધે એમ લાગે
+ORIGINAL : તો મારું pelvic turn થઈ ગયું છે ખરું? થોડું. થોડું. Weak છે. Pelvic તમારું એ છે, પણ because જે glutes muscles છે ને એ weak થઈ ગયા છે. એના લીધે એવી લાગે છે. Okay.
+GT       : તો મારું pelvic turn થઈ ગયું છે ખરું? થોડું. Posture થોડું. Weak છે. Pelvic તમારું એ છે, પણ because જે glutes muscles છે ને એ weak થઈ ગયા છે. એના લીધે એમ લાગે છે. Okay.
+GT_FIXED : તો મારું pelvic turn થઈ ગયું છે ખરું? થોડું. Posture. થોડું. Weak છે. Pelvic તમારું એ છે, પણ because જે glutes muscles છે ને એ weak થઈ ગયા છે. એના લીધે એમ લાગે છે. Okay.
+  E0: [COMMENT_FIX] «Posture થોડું» → «Posture. થોડું»
+       context: રું pelvic turn થઈ ગયું છે ખરું? થોડું. ⟦Posture થોડું⟧. Weak છે. Pelvic તમારું એ છે, પણ becaus
+       ref: REVIEWER_COMMENT 'missed word - થોડું. Posture. થોડું.'; RT p9 Missed words GU 'થોડું. Posture. થોડું.' | why: reviewer and RT both have a full stop after Posture; GT omitted it
+
+### GU-013 | reviewer=R1 | dup_group=None
+REVIEWER_COMMENT: caps missing - Over the last
+ORIGINAL : Correct. પણ બે ત્રણ વર્ષ થી આવું situation ચાલુ છે? હા, ચાલુ જ છે. Overall તમને એમ લાગે છે થોડું, થોડું worse જેવું, like stiffness જેવું વધારે જેવું લાગે છે? hmm. over the last થોડા months? અને મને શું [T V]{TV} કરતા આમાં બધી બે એક બે serial ને બધું પછી મને એમ થાય મેં આ mobile પકડ્યો હશે, એનાથી પછી stand લઈ આવી ને એના પર મૂકીને કરું.
+GT       : Correct. પણ બે ત્રણ વર્ષ થી આવું situation ચાલુ છે? હા, ચાલુ જ છે. Overall તમને એમ લાગે છે થોડું, થોડું worse જેવું, like stiffness જેવું વધારે જેવું લાગે છે? hmm. Over the last થોડા months? અને મને શું [T V]{TV} કરતા આમાં બધી બે એક બે serial ને બધું પછી મને એમ થાય મેં આ mobile પકડ્યો હશે, એનાથી પછી stand લઈ આવી ને એના પર મૂકીને કરું.
+GT_FIXED : Correct. પણ બે ત્રણ વર્ષથી આવું situation ચાલુ છે? હા, ચાલુ જ છે. Overall તમને એમ લાગે છે થોડું, થોડું worse જેવું, like stiffness જેવું વધારે જેવું લાગે છે? hmm. Over the last થોડા months? અને મને શું [T V]{TV} કરતા આમાં બધી બે એક બે serial ને બધું પછી મને એમ થાય મેં આ mobile પકડ્યો હશે, એનાથી પછી stand લઈ આવી ને એના પર મૂકીને કરું.
+  E0: [JOIN] «વર્ષ થી» → «વર્ષથી»
+       context: Correct. પણ બે ત્રણ ⟦વર્ષ થી⟧ આવું situation ચાલુ છે? હા, ચાલુ જ છે. 
+       ref: RT p6 Gujarati word + postposition: દવસ થી -> દવસથી (RT p7 'આ બે ત્રણ દવસ થી') | why: 'બે ત્રણ વર્ષ થી' = since two-three years; થી is the postposition, not a number range
+  FLAG [OTHER] «serial ને બધું»: ને here means 'and' ('serials and all'), not a postposition; guide's English-word join list has no explicit exception for conjunction ને - left separate
+  FLAG [OTHER] «લઈ આવી ને»: conjunctive participle (-ને 'having'); no RT/guide join rule, while GU-057 GT writes 'નાખીને' - inconsistent across GT
+
+### GU-017 | reviewer=R1 | dup_group=None
+REVIEWER_COMMENT: <is> missed - <is> તો clinically Caps missed - Seasonal Viral
+ORIGINAL : તો clinically તો મને seasonal viral જેવું જ લાગે છે. ના, એમને છે એવું જ લાગ્યું. એટલે બે દિવસ દવા આપીશું. ગરમ પાણીના કોગળા, પાણી ગરમ કરી વરાળનો નાશ, વતા જે દવા આપું છું, બે દિવસ લો. કંઈ તકલીફ હશે તો આગળ વિચારીશું. હમણાં તો બીજું કંઈ ખાસ કરવા જેવું એવું લાગતું નથી.
+GT       : <is> તો clinically તો મને Seasonal Viral જેવું જ લાગે છે. ના, એમને છે એવું જ લાગ્યું. એટલે બે દિવસ દવા આપીશું. ગરમ પાણીના કોગળા, પાણી ગરમ કરી વરાળનો નાસ, વતા જે દવા આપું છું, બે દિવસ લો. કંઈ તકલીફ હશે તો આગળ વિચારીશું. હમણાં તો બીજું કંઈ ખાસ કરવા જેવું એવું લાગતું નથી.
+GT_FIXED : <is> તો clinically તો મને Seasonal Viral જેવું જ લાગે છે. ના, એમને છે એવું જ લાગ્યું. એટલે બે દિવસ દવા આપીશું. ગરમ પાણીના કોગળા, પાણી ગરમ કરી વરાળનો નાસ, વતા જે દવા આપું છું, બે દિવસ લો. કંઈ તકલીફ હશે તો આગળ વિચારીશું. હમણાં તો બીજું કંઈ ખાસ કરવા જેવું એવું લાગતું નથી.
+  FLAG [POSSIBLE_MISHEARD] «વતા જે દવા»: probably વત્તા ('plus'); spelling of a spoken word, audio-dependent
+
+### GU-018 | reviewer=R1 | dup_group=None
+REVIEWER_COMMENT: code switch - numberની Incorrect word - જામી જાય.
+ORIGINAL : એ સાત નંબરની નસનો problem હોય. હવે Radiation આપે ને, Radiation primarily શું હોય કે Radiationના કારણે ત્યાં બધું ચામી જાય. Radiation આપ્યા પછી.
+GT       : એ સાત numberની નસનો problem હોય. હવે Radiation આપે ને, Radiation primarily શું હોય કે Radiationના કારણે ત્યાં બધું જામી જાય. Radiation આપ્યા પછી.
+GT_FIXED : એ સાત numberની નસનો problem હોય. હવે Radiation આપે ને, Radiation primarily શું હોય કે Radiationના કારણે ત્યાં બધું જામી જાય. Radiation આપ્યા પછી.
+
+### GU-021 | reviewer=R1 | dup_group=None
+REVIEWER_COMMENT: Combined word - [T B]{TB}ના
+ORIGINAL : એટલે એમાં [T B]{TB} ના જંતુ પહેલા કરતા કેટલા છે કે ઓછા થયા એ ખબર પડે. બરાબર? એ પાણી ખેંચ્યા પછી જો તમારે આ દુખાવો અને સોજો બેસી જાય માથાની પાછળનો.
+GT       : એટલે એમાં [T B]{TB}ના જંતુ પહેલા કરતા કેટલા છે કે ઓછા થયા એ ખબર પડે. બરાબર? એ પાણી ખેંચ્યા પછી જો તમારે આ દુખાવો અને સોજો બેસી જાય માથાની પાછળનો.
+GT_FIXED : એટલે એમાં [T B]{TB}ના જંતુ પહેલા કરતા કેટલા છે કે ઓછા થયા એ ખબર પડે. બરાબર? એ પાણી ખેંચ્યા પછી જો તમારે આ દુખાવો અને સોજો બેસી જાય માથાની પાછળનો.
+
+### GU-022 | reviewer=R1 | dup_group=None
+REVIEWER_COMMENT: Incorrect word હશે- Brilinta. હા sir. Brilinta. caps - Cardiologist
+ORIGINAL : Brilinta. હા. Brilinta હશે. એ ખાલી Brilinta એક જ ચાલુ છે કે બીજી કોઈ છે? એ લોહી પાતળું થવાની ગોળી. એ Aspirin. Brilinta બી લોહી પાતળું કરવાની છે, Aspirin બી લોહી પાતળું કરવાની છે. hmm. એટલે Aspirin લોહી પાતળું કરવાની conventional દવા છે. Brilinta powerful દવા છે. એટલે ઘણી વાર stent મૂક્યા હોય ને, hmm. તો છ મહિના માટે આપતા હોય. હવે તમારા અહીંયા regular cardiologist કોણ છે?
+GT       : Brilinta. હા sir. Brilinta હશે. એ ખાલી Brilinta એક જ ચાલુ છે કે બીજી કોઈ છે? એ લોહી પાતળું થવાની ગોળી. એ Aspirin. Brilinta બી લોહી પાતળું કરવાની છે, Aspirin બી લોહી પાતળું કરવાની છે. hmm. એટલે Aspirin લોહી પાતળું કરવાની conventional દવા છે. Brilinta powerful દવા છે. એટલે ઘણી વાર stent મૂક્યા હોય ને, hmm. તો છ મહિના માટે આપતા હોય. હવે તમારા અહીંયા regular Cardiologist કોણ છે?
+GT_FIXED : Brilinta. હા sir. Brilinta. એ ખાલી Brilinta એક જ ચાલુ છે કે બીજી કોઈ છે? એ લોહી પાતળું થવાની ગોળી. એ Aspirin. Brilinta બી લોહી પાતળું કરવાની છે, Aspirin બી લોહી પાતળું કરવાની છે. hmm. એટલે Aspirin લોહી પાતળું કરવાની conventional દવા છે. Brilinta powerful દવા છે. એટલે ઘણી વાર stent મૂક્યા હોય ને, hmm. તો છ મહિના માટે આપતા હોય. હવે તમારા અહીંયા regular Cardiologist કોણ છે?
+  E0: [RT_DOCUMENTED_WORD] «Brilinta હશે.» → «Brilinta.»  (CHANGES SPOKEN WORDS)
+       context: Brilinta. હા sir. ⟦Brilinta હશે.⟧ એ ખાલી Brilinta એક જ ચાલુ છે કે બીજી કો
+       ref: RT p8 Incorrect words GU: 'Brilinta. હા. Brilinta હશે.' -> what was said 'Brilinta. હા sir. Brilinta.'; REVIEWER_COMMENT 'Incorrect word હશે- Brilinta. હા sir. Brilinta.' | why: GT added sir but kept the extra હશે that QC and the reviewer both say was not spoken
+  FLAG [FILLER_PUNCT] «હોય ને, hmm. તો»: comma before and full stop after a mid-sentence hmm; whether it is stand-alone depends on audio
+
+### GU-024 | reviewer=R1 | dup_group=None
+REVIEWER_COMMENT: Caps missing - Orthopedic Surgeon Caps missing - Spine Surgeon Caps missing - Neurosurgeon Caps missing - Anaesthetist
+ORIGINAL : બરાબર? એ શબ્દ બધા અલગ અલગ છે. હા. Suppose તમે orthopedic surgeon પાસે જાઓ તો અલગ શબ્દ વાપરે. Spine surgeon. Spine surgeon એટલે Orthopedic surgery માં જે spine ની training લીધી હોય, એ અલગ શબ્દ વાપરે. એમા neurosurgeon અલગ શબ્દ વાપરે. hmm. આ Hitesh છે, એ anaesthetist છે એટલે anaesthesiaના doctor છે. umhm.
+GT       : બરાબર? એ શબ્દ બધા અલગ અલગ છે. હા. Suppose તમે Orthopedic Surgeon પાસે જાઓ તો અલગ શબ્દ વાપરે. Spine Surgeon. Spine Surgeon એટલે Orthopedic surgery માં જે spine ની training લીધી હોય, એ અલગ શબ્દ વાપરે. એમા Neurosurgeon અલગ શબ્દ વાપરે. hmm. આ Hitesh છે, એ Anaesthetist છે એટલે anaesthesiaના doctor છે. umhm.
+GT_FIXED : બરાબર? એ શબ્દ બધા અલગ અલગ છે. હા. Suppose તમે Orthopedic Surgeon પાસે જાઓ તો અલગ શબ્દ વાપરે. Spine Surgeon. Spine Surgeon એટલે Orthopedic surgeryમાં જે spineની training લીધી હોય, એ અલગ શબ્દ વાપરે. એમા Neurosurgeon અલગ શબ્દ વાપરે. hmm. આ Hitesh છે, એ Anaesthetist છે એટલે anaesthesiaના doctor છે. umhm.
+  E0: [JOIN] «surgery માં» → «surgeryમાં»
+       context:  Surgeon. Spine Surgeon એટલે Orthopedic ⟦surgery માં⟧ જે spine ની training લીધી હોય, એ અલગ શબ
+       ref: RT p6 English + Gujarati suffix: part માં -> partમાં | why: suffix માં after English word surgery
+  E1: [JOIN] «spine ની» → «spineની»
+       context:  Surgeon એટલે Orthopedic surgery માં જે ⟦spine ની⟧ training લીધી હોય, એ અલગ શબ્દ વાપરે. એમ
+       ref: RT p6 English + Gujarati suffix: part માં -> partમાં | why: suffix ની after English word spine
+  FLAG [CASE_UNSURE] «Orthopedic surgery»: specialty name ('within Orthopedic Surgery') vs generic surgery; not clearly a listed term group
+  FLAG [CASE_UNSURE] «anaesthesiaના»: specialty/therapy name vs everyday word; unclear term group
+
+### GU-026 | reviewer=R1 | dup_group=None
+REVIEWER_COMMENT: incorrect word - જેવું કઈ છે? Remove extra spacing - englishમાં Stye કહેવાય.
+ORIGINAL : Okay. જય સ્વામિનારાયણ. હા જય સ્વામિનારાયણ. આ ક્યારનું થયું છે આ? આ ઝાઝો time થયો છે. Okay uh Diabetes એવું કઈ છે? Diabetes છે. એક તો જો આને છેને સાદી ભાષામાં આંજણી કહેવાય, english માં  Stye  કહેવાય. એક Diabetes હોય તો થાય, [Vitamin B twelve]{Vitamin B12},[Vitamin D]{Vitamin D} ઓછું હોય તો થાય, માથાનો dandruff આંખમાં જતો હોય તો થાય. Okay.
+GT       : Okay. જય સ્વામિનારાયણ. હા જય સ્વામિનારાયણ. આ ક્યારનું થયું છે આ? આ ઝાઝો time થયો છે. Okay uh Diabetes જેવું કઈ છે? Diabetes છે. એક તો જો આને છેને સાદી ભાષામાં આંજણી કહેવાય, englishમાં  Stye  કહેવાય. એક Diabetes હોય તો થાય, [Vitamin B twelve]{Vitamin B12},Vitamin D ઓછું હોય તો થાય, માથાનો dandruff આંખમાં જતો હોય તો થાય. Okay.
+GT_FIXED : Okay. જય સ્વામિનારાયણ. હા જય સ્વામિનારાયણ. આ ક્યારનું થયું છે આ? આ ઝાઝો time થયો છે. Okay uh Diabetes જેવું કઈ છે? Diabetes છે. એક તો જો આને છેને સાદી ભાષામાં આંજણી કહેવાય, englishમાં Stye કહેવાય. એક Diabetes હોય તો થાય, [Vitamin B twelve]{Vitamin B12}, Vitamin D ઓછું હોય તો થાય, માથાનો dandruff આંખમાં જતો હોય તો થાય. Okay.
+  E0: [SPACING] «englishમાં  Stye  કહેવાય» → «englishમાં Stye કહેવાય»
+       context:  જો આને છેને સાદી ભાષામાં આંજણી કહેવાય, ⟦englishમાં  Stye  કહેવાય⟧. એક Diabetes હોય તો થાય, [Vitamin B twe
+       ref: RT p6 Double space 'Twin?  <is>.' -> 'Twin? <is>.'; REVIEWER_COMMENT 'Remove extra spacing - englishમાં Stye કહેવાય.' | why: double spaces on both sides of Stye
+  E1: [SPACING] «},Vitamin D» → «}, Vitamin D»
+       context: ય તો થાય, [Vitamin B twelve]{Vitamin B12⟦},Vitamin D⟧ ઓછું હોય તો થાય, માથાનો dandruff આંખમાં
+       ref: RT p6 No space after punctuation ',Diabetes' -> ', Diabetes' | why: missing space after comma
+  FLAG [FILLER_PUNCT] «Okay uh Diabetes»: filler inside a sentence may need a comma (RT p1), depends on audio
+  FLAG [CASE_UNSURE] «englishમાં»: language name is a proper noun but not one of the guide's CASE groups
+  FLAG [CASE_UNSURE] «dandruff»: condition vs symptom - unclear whether it is a diagnosis
+
+### GU-027 | reviewer=R1 | dup_group=None
+REVIEWER_COMMENT: Incorrect sentence - બેહી જાવ કંઈ ઊભા રેવાની જરૂર નથી
+ORIGINAL : બેહીજા, બેહીજા. કેવું ખરાબ છે મને કે. હવે [આઠ August]{8 August} મળ્યા હતા, ત્યારે overall સારું હતું અને આપણે.
+GT       : બેહી જાવ, કઈં ઊભા રેવાની જરૂર નથી. હવે [આઠ August]{8 August} મળ્યા હતા, ત્યારે overall સારું હતું અને આપણે.
+GT_FIXED : બેહી જાવ, કંઈ ઊભા રેવાની જરૂર નથી. હવે [આઠ August]{08 August} મળ્યા હતા, ત્યારે overall સારું હતું અને આપણે.
+  E0: [COMMENT_FIX] «કઈં» → «કંઈ»  (CHANGES SPOKEN WORDS)
+       context: બેહી જાવ, ⟦કઈં⟧ ઊભા રેવાની જરૂર નથી. હવે [આઠ August]{8 
+       ref: REVIEWER_COMMENT 'Incorrect sentence - બેહી જાવ કંઈ ઊભા રેવાની જરૂર નથી' | why: reviewer wrote કંઈ; GT typed the misspelling કઈં
+  E1: [NOTATION] «{8 August}» → «{08 August}»
+       context: કઈં ઊભા રેવાની જરૂર નથી. હવે [આઠ August]⟦{8 August}⟧ મળ્યા હતા, ત્યારે overall સારું હતું અન
+       ref: SOP Date Format: day as DD, e.g. [seventh of November]{07 November} | why: partial date (day + month) in braces needs a two-digit day
+
+### GU-028 | reviewer=R1 | dup_group=None
+REVIEWER_COMMENT: Caps missing - Tumor Combined word - Radiationથી
+ORIGINAL : In case જો doctor એવું કહે કે ભાઈ, આમાં Radiation આપવાનું થોડું જોખમી થઈ જશે. કેમ કે Radiation થી tumor ગાયબ નહીં થઈ જાય.
+GT       : In case જો doctor એવું કહે કે ભાઈ, આમાં Radiation આપવાનું થોડું જોખમી થઈ જશે. કેમ કે Radiationથી Tumor ગાયબ નહીં થઈ જાય.
+GT_FIXED : In case જો doctor એવું કહે કે ભાઈ, આમાં Radiation આપવાનું થોડું જોખમી થઈ જશે. કેમ કે Radiationથી Tumor ગાયબ નહીં થઈ જાય.
+
+### GU-029 | reviewer=R1 | dup_group=None
+REVIEWER_COMMENT: Double Representation - [Gablion N T]{Gablion NT}
+ORIGINAL : ત્રણ ગોળી લખી આપી. એક Gablion [N T]{NT} હા. [ચારસો]{400} [milligrams]{mg}, [દસ]{10} [milligrams]{mg} વાળી રાત્રે એક, Ambitron Plus after lunch અને Juviana Plus after breakfast અને after dinner. હાં. એટલે કે મેં ત્રણ ગોળી લખી તી, વીસ દિવસ માટે. હા.
+GT       : ત્રણ ગોળી લખી આપી. એક [Gablion N T]{Gablion NT} હા. [ચારસો]{400} [milligrams]{mg}, [દસ]{10} [milligrams]{mg} વાળી રાત્રે એક, Ambitron Plus after lunch અને Juviana Plus after breakfast અને after dinner. હાં. એટલે કે મેં ત્રણ ગોળી લખી તી, વીસ દિવસ માટે. હા.
+GT_FIXED : ત્રણ ગોળી લખી આપી. એક [Gablion N T]{Gablion NT} હા. [ચારસો]{400} [milligrams]{mg}, [દસ]{10} [milligrams]{mg}વાળી રાત્રે એક, Ambitron Plus after lunch અને Juviana Plus after breakfast અને after dinner. હાં. એટલે કે મેં ત્રણ ગોળી લખી તી, વીસ દિવસ માટે. હા.
+  E0: [JOIN] «{mg} વાળી» → «{mg}વાળી»
+       context:  [milligrams]{mg}, [દસ]{10} [milligrams]⟦{mg} વાળી⟧ રાત્રે એક, Ambitron Plus after lunch અન
+       ref: RT p6 Bracket pair + suffix: [L five]{L5} વાળો -> [L five]{L5}વાળો | why: વાળી after the [milligrams]{mg} pair
+  FLAG [DRUG_SPELLING] «[Gablion N T]{Gablion NT}»: RT p10: no such brand; Gabapin NT / Gabator NT exist - re-listen
+
+### GU-031 | reviewer=R1 | dup_group=None
+REVIEWER_COMMENT: <is> replaced - દેખાઈ
+ORIGINAL : એ timeમાં ભલે પછી એ [T V]{TV} ભી જોતી, કંઈ story book વાંચે, phone જુએ, જે ભી કરે. પણ દિવસમાં ચાર થી છ કલાક એ compulsory કરવાનું છે, એ નહીં કરે, કારણ કે એને જમણી આંખથી નથી દેખાતું, પણ એ તમારે જબરજસ્તી કરાવું પડશે, કારણ કે જે તમે કરશો ને, એ કેવુ અત્યારે ભી એ જેમ કે એક આંખ બંધ કરવાનું કહે તો એ નહીં કરે, કારણ કે એને એનાથી જ દેખાય છે, <is>.
+GT       : એ timeમાં ભલે પછી એ [T V]{TV} ભી જોતી, કંઈ story book વાંચે, phone જુએ, જે ભી કરે. પણ દિવસમાં ચાર થી છ કલાક એ compulsory કરવાનું છે, એ નહીં કરે, કારણ કે એને જમણી આંખથી નથી દેખાતું, પણ એ તમારે જબરજસ્તી કરાવું પડશે, કારણ કે જે તમે કરશો ને, એ કેવુ અત્યારે ભી એ જેમ કે એક આંખ બંધ કરવાનું કહે તો એ નહીં કરે, કારણ કે એને એનાથી જ દેખાય છે. દેખાઈ.
+GT_FIXED : એ timeમાં ભલે પછી એ [T V]{TV} ભી જોતી, કંઈ story book વાંચે, phone જુએ, જે ભી કરે. પણ દિવસમાં ચાર થી છ કલાક એ compulsory કરવાનું છે, એ નહીં કરે, કારણ કે એને જમણી આંખથી નથી દેખાતું, પણ એ તમારે જબરજસ્તી કરાવું પડશે, કારણ કે જે તમે કરશો ને, એ કેવુ અત્યારે ભી એ જેમ કે એક આંખ બંધ કરવાનું કહે તો એ નહીં કરે, કારણ કે એને એનાથી જ દેખાય છે. દેખાઈ.
+
+### GU-032 | reviewer=R1 | dup_group=None
+REVIEWER_COMMENT: Punctation error - કરો. હા. ને એના માટે.
+ORIGINAL : આટલું ત્રણ વસ્તુ કરશો એ like તમારો જે pain છે એ ફરીથી પાછો ના આવે. તમારે આ આખા ત્રણે phase પૂરા કરવા compulsory છે તમે કોઈ પણ ગોળી લો, તેનો dose ખતમ કરો, હા, ને એના માટે. I know થોડું અમુક ઘણી વાર બધા patients ને exercise નો phase આવે ને એટલે એવું થાય કે હવે કંટાળો આવે છે pain જતું રહ્યું છે પણ માય હું બધાને .
+GT       : આટલું ત્રણ વસ્તુ કરશો, એ like તમારો જે pain છે એ ફરીથી પાછો ના આવે. તમારે આ આખા ત્રણે phase પૂરા કરવા compulsory છે તમે કોઈ પણ ગોળી લો, તેનો dose ખતમ કરો. હા. ને એના માટે. I know થોડું અમુક ઘણી વાર બધા patients ને exercise નો phase આવે ને એટલે એવું થાય કે હવે કંટાળો આવે છે pain જતું રહ્યું છે પણ માય હું બધાને .
+GT_FIXED : આટલું ત્રણ વસ્તુ કરશો, એ like તમારો જે pain છે એ ફરીથી પાછો ના આવે. તમારે આ આખા ત્રણે phase પૂરા કરવા compulsory છે તમે કોઈ પણ ગોળી લો, તેનો dose ખતમ કરો. હા. ને એના માટે. I know થોડું અમુક ઘણી વાર બધા patientsને exerciseનો phase આવે ને એટલે એવું થાય કે હવે કંટાળો આવે છે pain જતું રહ્યું છે પણ માય હું બધાને.
+  E0: [JOIN] «patients ને» → «patientsને»
+       context: એના માટે. I know થોડું અમુક ઘણી વાર બધા ⟦patients ને⟧ exercise નો phase આવે ને એટલે એવું થાય 
+       ref: RT p6 English + Gujarati suffix: doctor ને -> doctorને | why: dative ને after English word patients ('to all patients')
+  E1: [JOIN] «exercise નો» → «exerciseનો»
+       context: know થોડું અમુક ઘણી વાર બધા patients ને ⟦exercise નો⟧ phase આવે ને એટલે એવું થાય કે હવે કંટાળ
+       ref: RT p6 English + Gujarati suffix: part માં -> partમાં | why: genitive નો after English word exercise
+  E2: [SPACING] «બધાને .» → «બધાને.»
+       context: ો આવે છે pain જતું રહ્યું છે પણ માય હું ⟦બધાને .⟧
+       ref: RT p6 Space before punctuation 'કરાઈ દેજાે .' -> 'કરાઈ દેજાે.' | why: space before the final full stop
+  FLAG [SENTENCE_BREAK] «compulsory છે તમે કોઈ પણ»: possible run-on; sentence break depends on audio
+  FLAG [SENTENCE_BREAK] «pain જતું રહ્યું છે પણ»: possible run-on / clause comma; depends on audio
+
+### GU-033 | reviewer=R1 | dup_group=None
+REVIEWER_COMMENT: Caps missing - Sugar Missed word - normal check up.
+ORIGINAL : કઈશું. કે જે અમારે કેવું ખાલી અમારું minor operation કહેવાય, તો એના [C B C]{CBC} pre op minor કરીને જ થશે report. તો [C B C]{CBC}, [H I V]{HIV}, [H B S A G]{HBsAg} અને sugar. Sugar પણ random time વાળું ચાલશે કે તમે જેમ કે Diabetesએ નથી. <is> normal check. હા, તો એ normal timeમાં મારા ચાર report જોઈશે. એ કોઈ બી laboratoryમાં કરાય.
+GT       : કઈશું. કે જે અમારે કેવું ખાલી અમારું minor operation કહેવાય, તો એના [C B C]{CBC} pre op minor કરીને જ થશે report. તો [C B C]{CBC}, [H I V]{HIV}, [H B S A G]{HBsAg} અને Sugar. Sugar પણ random time વાળું ચાલશે કે તમે જેમ કે Diabetesએ નથી. <is> normal check up. હા, તો એ normal timeમાં મારા ચાર report જોઈશે. એ કોઈ બી laboratoryમાં કરાય.
+GT_FIXED : કઈશું. કે જે અમારે કેવું ખાલી અમારું minor operation કહેવાય, તો એના [C B C]{CBC} pre op minor કરીને જ થશે report. તો [C B C]{CBC}, [H I V]{HIV}, [H B S A G]{HBsAg} અને Sugar. Sugar પણ random timeવાળું ચાલશે કે તમે જેમ કે Diabetesએ નથી. <is> normal check up. હા, તો એ normal timeમાં મારા ચાર report જોઈશે. એ કોઈ બી laboratoryમાં કરાય.
+  E0: [JOIN] «time વાળું» → «timeવાળું»
+       context:  A G]{HBsAg} અને Sugar. Sugar પણ random ⟦time વાળું⟧ ચાલશે કે તમે જેમ કે Diabetesએ નથી. <is>
+       ref: RT p6 Bracket pair/English + suffix: [L five]{L5} વાળો -> [L five]{L5}વાળો | why: વાળું after English word time
+  FLAG [IS_TAG] «<is> normal check up.»: RT p9 'what was said' shows 'normal check up.' without <is>; whether the <is> covers audible speech depends on audio
+
+### GU-034 | reviewer=R5 | dup_group=None
+REVIEWER_COMMENT: Incorrect word : since fifteen days -> instead of date english audio
+ORIGINAL : <is>. Patient presented with complaint of headache holocranial since fifteen date, associated with vertigo since five days.
+GT       : <is>. Patient presented with complaint of headache holocranial since fifteen days, associated with vertigo since five days.
+GT_FIXED : <is>. Patient presented with complaint of headache holocranial since fifteen days, associated with vertigo since five days.
+
+### GU-036 | reviewer=R1 | dup_group=None
+REVIEWER_COMMENT: Extra hmm is there and full stop will come - ચાલતું હોય. hmm. અને માથું દુખતું હોય [બે વાગ્યા]{02:00}
+ORIGINAL : ઘણાને એવું હોય કે ઉજાગરાની આદત પડી હોય, રોજ binge watching ચાલતું હોય hmm hmm અને માથું દુખતું હોય [બે વાગ્યા]{02:00} સુધી ઊંઘ ના આવતી હોય, તો પછી એ બંધ કરવાનું હોય rather than treating headache.
+GT       : ઘણાને એવું હોય કે ઉજાગરાની આદત પડી હોય, રોજ binge watching ચાલતું હોય. hmm. અને માથું દુખતું હોય [બે વાગ્યા]{02:00} સુધી ઊંઘ ના આવતી હોય, તો પછી એ બંધ કરવાનું હોય rather than treating headache.
+GT_FIXED : ઘણાને એવું હોય કે ઉજાગરાની આદત પડી હોય, રોજ binge watching ચાલતું હોય. hmm. અને માથું દુખતું હોય [બે વાગ્યા]{02:00} સુધી ઊંઘ ના આવતી હોય, તો પછી એ બંધ કરવાનું હોય rather than treating headache.
+
+### GU-038 | reviewer=R1 | dup_group=None
+REVIEWER_COMMENT: Incorrect punctation - Indiaમાં ચાલે છે. ચાલે છે. Caps missing - Advanced Therapy
+ORIGINAL : એમાં પણ circulation વધે. So, I’ll suggest, અહીંયા બારની countryમાં એ banned છે. આપણે Indiaમાં ચાલે છે, ચાલે છે. પણ મારું advanced therapy છે, એટલે હું નથી આપતી. Okay. હું તમને clear કરીને કહું તો, તમને જે છે.
+GT       : એમાં પણ circulation વધે. So, I’ll suggest, અહીંયા બારની countryમાં એ banned છે. આપણે Indiaમાં ચાલે છે. ચાલે છે. પણ મારું Advanced Therapy છે, એટલે હું નથી આપતી. Okay. હું તમને clear કરીને કહું તો, તમને જે છે.
+GT_FIXED : એમાં પણ circulation વધે. So, I’ll suggest, અહીંયા બારની countryમાં એ banned છે. આપણે Indiaમાં ચાલે છે. ચાલે છે. પણ મારું Advanced Therapy છે, એટલે હું નથી આપતી. Okay. હું તમને clear કરીને કહું તો, તમને જે છે.
+
+### GU-039 | reviewer=R1 | dup_group=None
+REVIEWER_COMMENT: Extra spacing between સ્થિતિને and Varicose Veins - સ્થિતિને Varicose Veins
+ORIGINAL : જવાને બદલે પાછળ leak થવા લાગે છે. જેમ ટપકતો નળ ધીમે ધીમે પાણીનો બગાડ કરે છે, તેમ આ પાછળનો પ્રવાહ જેમ જેમ દબાણ વધે છે, તેમ હું ફૂલવા લાગું છું, વાંકી ચૂંકી થઈ જાઉં છું અને ચામડીની નીચે સ્પષ્ટ દેખાવા લાગું છું. આ જ સ્થિતિને  Varicose Veins કહેવાય છે. તમે પગમાં ભારેપણું, ઘૂંટીથી નીચે દુખાવો swelling.
+GT       : જવાને બદલે પાછળ leak થવા લાગે છે. જેમ ટપકતો નળ ધીમે ધીમે પાણીનો બગાડ કરે છે, તેમ આ પાછળનો પ્રવાહ જેમ જેમ દબાણ વધે છે, તેમ હું ફૂલવા લાગું છું, વાંકી ચૂંકી થઈ જાઉં છું અને ચામડીની નીચે સ્પષ્ટ દેખાવા લાગું છું. આ જ સ્થિતિને Varicose Veins કહેવાય છે. તમે પગમાં ભારેપણું, ઘૂંટીથી નીચે દુખાવો swelling.
+GT_FIXED : જવાને બદલે પાછળ leak થવા લાગે છે. જેમ ટપકતો નળ ધીમે ધીમે પાણીનો બગાડ કરે છે, તેમ આ પાછળનો પ્રવાહ જેમ જેમ દબાણ વધે છે, તેમ હું ફૂલવા લાગું છું, વાંકી ચૂંકી થઈ જાઉં છું અને ચામડીની નીચે સ્પષ્ટ દેખાવા લાગું છું. આ જ સ્થિતિને Varicose Veins કહેવાય છે. તમે પગમાં ભારેપણું, ઘૂંટીથી નીચે દુખાવો, swelling.
+  E0: [PUNCT_LIST] «દુખાવો swelling» → «દુખાવો, swelling»
+       context: ાય છે. તમે પગમાં ભારેપણું, ઘૂંટીથી નીચે ⟦દુખાવો swelling⟧.
+       ref: RT p7 List without commas: 'ઊંઘ depression, anxiety' -> 'ઊંઘ, Depression, Anxiety' | why: list of symptoms 'ભારેપણું, … દુખાવો, swelling' missing the comma before the last item
+
+### GU-040 | reviewer=R1 | dup_group=None
+REVIEWER_COMMENT: Caps missing - Cardiologist
+ORIGINAL : તો uh આ doctor uh Sanjeev Bhatia, cardiologist સાહેબ છે, એમણે જોયેલું જ છે. એમને બતાડજો. તો પછી એ Bhatia સાહેબ તમને [B P]{BP} ની દવા લખી આપે અત્યારે. અને પછી આગળની દવા તમારે જો [B P]{BP} normal રહેતું હોય તો ચાલુ રાખજો નઇતર પછી તમારે મહિના પછી ત્યાં સાહેબને મળીને [B P]{BP} ની દવા જે આઘી પાછી કરવી હોય એ કરાઈ દેજો.
+GT       : તો uh આ doctor uh Sanjeev Bhatia, Cardiologist સાહેબ છે, એમણે જોયેલું જ છે. એમને બતાડજો. તો પછી એ Bhatia સાહેબ તમને [B P]{BP} ની દવા લખી આપે અત્યારે. અને પછી આગળની દવા તમારે જો [B P]{BP} normal રહેતું હોય તો ચાલુ રાખજો નઇતર પછી તમારે મહિના પછી ત્યાં સાહેબને મળીને [B P]{BP} ની દવા જે આઘી પાછી કરવી હોય એ કરાઈ દેજો.
+GT_FIXED : તો uh આ doctor uh Sanjeev Bhatia, Cardiologist સાહેબ છે, એમણે જોયેલું જ છે. એમને બતાડજો. તો પછી એ Bhatia સાહેબ તમને [B P]{BP}ની દવા લખી આપે અત્યારે. અને પછી આગળની દવા તમારે જો [B P]{BP} normal રહેતું હોય તો ચાલુ રાખજો નઇતર પછી તમારે મહિના પછી ત્યાં સાહેબને મળીને [B P]{BP}ની દવા જે આઘી પાછી કરવી હોય એ કરાઈ દેજો.
+  E0: [JOIN] «{BP} ની» → «{BP}ની»
+       context: બતાડજો. તો પછી એ Bhatia સાહેબ તમને [B P]⟦{BP} ની⟧ દવા લખી આપે અત્યારે. અને પછી આગળની દવા 
+       ref: RT p6 Bracket pair + suffix: [T B]{TB} ના -> [T B]{TB}ના | why: genitive ની after the [B P]{BP} pair
+  E1: [JOIN] «{BP} ની» → «{BP}ની»
+       context: મારે મહિના પછી ત્યાં સાહેબને મળીને [B P]⟦{BP} ની⟧ દવા જે આઘી પાછી કરવી હોય એ કરાઈ દેજો.
+       ref: RT p6 Bracket pair + suffix: [T B]{TB} ના -> [T B]{TB}ના | why: genitive ની after the [B P]{BP} pair
+  FLAG [FILLER_PUNCT] «તો uh આ doctor uh Sanjeev»: fillers inside a sentence may need commas (RT p1), depends on audio
+  FLAG [CASE_UNSURE] «doctor uh Sanjeev Bhatia»: title before a name - SOP shows 'Doctor Sharma', but titles are not a guide CASE group
+
+### GU-041 | reviewer=R1 | dup_group=None
+REVIEWER_COMMENT: Full stop missing - hmm. આ ડાબી
+ORIGINAL : તૈયારી કરવી પડે. hmm. કેમ? કેમ? તમે જુઓ છો, ડાબી sideનું મગજ જમણી બાજુનું મગજ છે. hmm આ ડાબી sideનું છે. hmm.
+GT       : તૈયારી કરવી પડે. hmm. કેમ? કેમ? તમે જુઓ છો, ડાબી sideનું મગજ જમણી બાજુનું મગજ છે. hmm. આ ડાબી sideનું છે. hmm.
+GT_FIXED : તૈયારી કરવી પડે. hmm. કેમ? કેમ? તમે જુઓ છો, ડાબી sideનું મગજ જમણી બાજુનું મગજ છે. hmm. આ ડાબી sideનું છે. hmm.
+
+### GU-043 | reviewer=R1 | dup_group=None
+REVIEWER_COMMENT: Combined word - Joshnaબેન
+ORIGINAL : Joshna બેન Patel. Okay, okay sir. Done છે, done છે, sir.
+GT       : Joshnaબેન Patel. Okay, okay sir. Done છે, done છે, sir.
+GT_FIXED : Joshna બેન Patel. Okay, okay sir. Done છે, done છે, sir.
+  E0: [REVERT_TO_RT] «Joshnaબેન» → «Joshna બેન»
+       context: ⟦Joshnaબેન⟧ Patel. Okay, okay sir. Done છે, done છે
+       ref: RT p6 Name + honorific: Sufiyanભાઈ -> Sufiyan ભાઈ | why: reviewer joined name and honorific (comment 'Combined word - Joshnaબેન'), which RT marks wrong; ORIGINAL had 'Joshna બેન'
+
+### GU-045 | reviewer=R5 | dup_group=None
+REVIEWER_COMMENT: filler error -> So, uh, અત્યારે હું , Urine [R M]{R/M} અને uh. (filler -> uh not ah) દિવસમાં -> combined word. Double representation error -> [Urine R M]{Urine R/M}
+ORIGINAL : You are a pregnant. So, ah, અત્યારે હું એક દવા ચાલુ કરું છુ Dolo [six fifty]{650} દિવસ માં બે વાર લેવાની. હું test કરી રહ્યો છું અત્યારે [C B C]{CBC}, [S G P T]{SGPT}, Urine [R M]{R/M} અને ah.
+GT       : You are a pregnant. So, uh, અત્યારે હું એક દવા ચાલુ કરું છુ Dolo [six fifty]{650} દિવસમાં બે વાર લેવાની. હું test કરી રહ્યો છું અત્યારે [C B C ]{CBC}, [S G P T]{SGPT}, [Urine R M]{Urine R/M} અને uh.
+GT_FIXED : You are a pregnant. So, uh, અત્યારે હું એક દવા ચાલુ કરું છુ Dolo [six fifty]{650} દિવસમાં બે વાર લેવાની. હું test કરી રહ્યો છું અત્યારે [C B C]{CBC}, [S G P T]{SGPT}, [Urine R M]{Urine R/M} અને uh.
+  E0: [SPACING] «[C B C ]» → «[C B C]»
+       context:  લેવાની. હું test કરી રહ્યો છું અત્યારે ⟦[C B C ]⟧{CBC}, [S G P T]{SGPT}, [Urine R M]{Urin
+       ref: RT p2 Space inside braces '{ Ultralign G2}' -> '{Ultralign G2}'; SOP 3 bracket notation with NO SPACES | why: reviewer introduced a space before ']'
+
+### GU-046 | reviewer=R1 | dup_group=None
+REVIEWER_COMMENT: Combined word - નસને
+ORIGINAL : અને એટલા માટે જ આપણે second surgery avoid કરીયે છીએ, કેમ કે બધું ચોંટેલું હોય અંદર. hmm. પછી ખોટું મોઢા નું Paralysis પડી જાય કે હાથ પગ નું Paralysis પડી જાય, એ that is also not acceptable for any patient. તો જે નસ ને જે damage, damage ના કહેવાય, પણ જે heat મળી છે, એ ધીરે ધીરે recovery થય જાય? Yes, એ recover થાય ધીરે ધીરે. That's what I am telling you. hmm.
+GT       : અને એટલા માટે જ આપણે second surgery avoid કરીયે છીએ, કેમ કે બધું ચોંટેલું હોય અંદર. hmm. પછી ખોટું મોઢાનું Paralysis પડી જાય કે હાથ પગ નું Paralysis પડી જાય, એ that is also not acceptable for any patient. તો જે નસને જે damage, damage ના કહેવાય, પણ જે heat મળી છે, એ ધીરે ધીરે recovery થય જાય? Yes, એ recover થાય ધીરે ધીરે. That's what I am telling you. hmm.
+GT_FIXED : અને એટલા માટે જ આપણે second surgery avoid કરીયે છીએ, કેમ કે બધું ચોંટેલું હોય અંદર. hmm. પછી ખોટું મોઢાનું Paralysis પડી જાય કે હાથ પગનું Paralysis પડી જાય, એ that is also not acceptable for any patient. તો જે નસને જે damage, damage ના કહેવાય, પણ જે heat મળી છે, એ ધીરે ધીરે recovery થય જાય? Yes, એ recover થાય ધીરે ધીરે. That's what I am telling you. hmm.
+  E0: [JOIN] «પગ નું» → «પગનું»
+       context:  ખોટું મોઢાનું Paralysis પડી જાય કે હાથ ⟦પગ નું⟧ Paralysis પડી જાય, એ that is also not a
+       ref: RT p6 Gujarati word + postposition: નસ ને -> નસને | why: genitive નું after Gujarati noun પગ (same row already joins મોઢાનું)
+
+### GU-047 | reviewer=R5 | dup_group=None
+REVIEWER_COMMENT: Filler missed in beginning : umhm. Incorrect word: Per abdomen -> not upper abdomen. auscultationમાં-> not capital
+ORIGINAL : Respiration, Auscultationમાં clear છે. Upper abdomen soft,  non tender છે. Okay, જુઓ, હવે ખાવામાં તમારે ધ્યાન રાખવાનું. ઘી, તેલ, દૂધ, મરચા વાળું બંધ.
+GT       : umhm. Respiration, auscultationમાં clear છે. Per abdomen soft,  non tender છે. Okay, જુઓ, હવે ખાવામાં તમારે ધ્યાન રાખવાનું. ઘી, તેલ, દૂધ, મરચા વાળું બંધ.
+GT_FIXED : umhm. Respiration, auscultationમાં clear છે. Per abdomen soft, non tender છે. Okay, જુઓ, હવે ખાવામાં તમારે ધ્યાન રાખવાનું. ઘી, તેલ, દૂધ, મરચા વાળું બંધ.
+  E0: [SPACING] «soft,  non» → «soft, non»
+       context: , auscultationમાં clear છે. Per abdomen ⟦soft,  non⟧ tender છે. Okay, જુઓ, હવે ખાવામાં તમારે
+       ref: RT p6 Double space 'Twin?  <is>.' -> 'Twin? <is>.' | why: double space after comma
+  FLAG [OTHER] «મરચા વાળું»: વાળું after a Gujarati word is not in the guide's Gujarati-word join list; left separate
+
+### GU-050 | reviewer=R1 | dup_group=None
+REVIEWER_COMMENT: Combined word - દિવસથી
+ORIGINAL : કેટલાક દિવસ થી માસિક નથી આવતા? અચ્છા, બે દિવસ થી માસિક નથી આવતા અને uh, બહુ time થી બહુ વધારે માસિક આવતા હતા. બે દિવસ થી બંધ થયા છે. uh, લોહી ઘટી ગયું છે, નબળાઈ આવે છે, બહુ જ પેઢુંમાં બહુ જ દુખાવો થઈ સફેદ પાણી પડે છે.
+GT       : કેટલાક દિવસથી માસિક નથી આવતા? અચ્છા, બે દિવસથી માસિક નથી આવતા અને uh, બહુ time થી બહુ વધારે માસિક આવતા હતા. બે દિવસથી બંધ થયા છે. uh, લોહી ઘટી ગયું છે, નબળાઈ આવે છે, બહુ જ પેઢુંમાં બહુ જ દુખાવો થઈ સફેદ પાણી પડે છે.
+GT_FIXED : કેટલાક દિવસથી માસિક નથી આવતા? અચ્છા, બે દિવસથી માસિક નથી આવતા અને uh, બહુ timeથી બહુ વધારે માસિક આવતા હતા. બે દિવસથી બંધ થયા છે. uh, લોહી ઘટી ગયું છે, નબળાઈ આવે છે, બહુ જ પેઢુંમાં બહુ જ દુખાવો થઈ સફેદ પાણી પડે છે.
+  E0: [JOIN] «time થી» → «timeથી»
+       context: ા, બે દિવસથી માસિક નથી આવતા અને uh, બહુ ⟦time થી⟧ બહુ વધારે માસિક આવતા હતા. બે દિવસથી બંધ
+       ref: RT p6 English + Gujarati suffix: Radiation થી -> Radiationથી | why: થી after English word time
+
+### GU-052 | reviewer=R1 | dup_group=None
+REVIEWER_COMMENT: Remove extra spacing - ગયું. hmm. તો એ.
+ORIGINAL : Hello sir, હા, બોલો. એક તો આપડે Vinod kumar Patel patient હતું. hmm. Anatomy વાળું. તો એ patient ઘરે expire થઈ ગયું.  hmm. તો એ.
+GT       : Hello sir, હા, બોલો. એક તો આપડે Vinod kumar Patel patient હતું. hmm. Anatomy વાળું. તો એ patient ઘરે expire થઈ ગયું. hmm. તો એ.
+GT_FIXED : Hello sir, હા, બોલો. એક તો આપડે Vinod kumar Patel patient હતું. hmm. Anatomyવાળું. તો એ patient ઘરે expire થઈ ગયું. hmm. તો એ.
+  E0: [JOIN] «Anatomy વાળું» → «Anatomyવાળું»
+       context: ડે Vinod kumar Patel patient હતું. hmm. ⟦Anatomy વાળું⟧. તો એ patient ઘરે expire થઈ ગયું. hmm. 
+       ref: RT p6 English/Bracket pair + suffix: [L five]{L5} વાળો -> [L five]{L5}વાળો | why: વાળું after English word Anatomy
+  FLAG [CASE_UNSURE] «Vinod kumar Patel»: person-name part 'kumar' lowercase; proper-noun case is not a guide CASE group
+
+### GU-053 | reviewer=R5 | dup_group=None
+REVIEWER_COMMENT: Punctuation comma missed- ઊંઘ, Depression , Anxiety, Psychiatrist -> capital (diagnosis) incorrect word- દવા તારે Punctuation (comma) missed-> તારે [B P]{BP}ના doctor, [B P]{BP} મપાવે છે ઘરે?
+ORIGINAL : એ તારું ઊંઘ depression, anxiety એ બધું psychiatrist can handle. Blood pressure ની દેવા તારે [B P]{BP} ના doctor [B P]{BP} મપાવે છે ઘરે?
+GT       : એ તારું ઊંઘ, Depression, Anxiety એ બધું Psychiatrist can handle. Blood pressure ની દવા તારે [B P]{BP}ના doctor, [B P]{BP} મપાવે છે ઘરે?
+GT_FIXED : એ તારું ઊંઘ, Depression, Anxiety એ બધું Psychiatrist can handle. Blood pressureની દવા તારે [B P]{BP}ના doctor, [B P]{BP} મપાવે છે ઘરે?
+  E0: [JOIN] «pressure ની» → «pressureની»
+       context: y એ બધું Psychiatrist can handle. Blood ⟦pressure ની⟧ દવા તારે [B P]{BP}ના doctor, [B P]{BP} 
+       ref: RT p6 English + Gujarati suffix: doctor ને -> doctorને; Macular Hole ની -> Macular Holeની | why: genitive ની after English term 'Blood pressure'
+  FLAG [CASE_UNSURE] «Blood pressure»: vital/diagnosis (RT vitals: Heart Rate, Pulse Rate) vs RT p8 quoting 'Blood pressure ની દવા'; unclear
+
+### GU-057 | reviewer=R1 | dup_group=None
+REVIEWER_COMMENT: Incorrect sentence - ના, ના sir જોડે જ હોય છે. missed word હા - હા. Okay. અડધો કલાક જેવું થાય.
+ORIGINAL : ડાબી આંખમાં? ના, એમ તો દેખાય છે, વાંચી શકું છું હું. ના બેન, આમાં [six thirty six]{6/36} જ vision છે. મોતિયો ક્યાં ઉતારયો તો? આપણે અહીંયા ઉતારયો તો? Nagari. Nagariમાં ઉતારયો તો. હું એક ટીપા નાખી ને તપાસ કરી લઉં? ના, ના sir એમ તો દેખાય છે. Okay. અડધો કલાક જેવું થાય.
+GT       : ડાબી આંખમાં? ના, એમ તો દેખાય છે, વાંચી શકું છું હું. ના બેન, આમાં [six thirty six]{6/36} જ vision છે. મોતિયો ક્યાં ઉતારયો તો? આપણે અહીંયા ઉતારયો તો? Nagari. Nagariમાં ઉતારયો તો. હું એક ટીપા નાખીને તપાસ કરી લઉં? ના, ના sir જોડે જ હોય છે. હા. Okay. અડધો કલાક જેવું થાય.
+GT_FIXED : ડાબી આંખમાં? ના, એમ તો દેખાય છે, વાંચી શકું છું હું. ના બેન, આમાં [six thirty six]{6/36} જ vision છે. મોતિયો ક્યાં ઉતારયો તો? આપણે અહીંયા ઉતારયો તો? Nagari. Nagariમાં ઉતારયો તો. હું એક ટીપા નાખીને તપાસ કરી લઉં? ના, ના sir જોડે જ હોય છે. હા. Okay. અડધો કલાક જેવું થાય.
+  FLAG [COMMENT_MISMATCH] «ના, ના sir જોડે જ હોય છે.»: reviewer replaced 'એમ તો દેખાય છે' with 'જોડે જ હોય છે', but RT p9 (same clip) shows '… દેખાય છે. હા. Okay.'; spoken words conflict, needs audio
+
+### GU-058 | reviewer=R1 | dup_group=None
+REVIEWER_COMMENT: પણ તેમને બોવ જ ખાઈ Incorrect - એમને બોવ છે.
+ORIGINAL : ને <is>. આ politics ખાલી જરા ખરાબ છે આના માટે પણ તેમને બોવ જ ખાઈ.
+GT       : ને <is>. આ politics ખાલી જરા ખરાબ છે આના માટે પણ એમને બોવ છે.
+GT_FIXED : ને <is>. આ politics ખાલી જરા ખરાબ છે આના માટે પણ એમને બોવ છે.
+
+### GU-059 | reviewer=R1 | dup_group=None
+REVIEWER_COMMENT: Incorrect word heavyને - heaviness
+ORIGINAL : Okay, okay. બરાબર. જે discomfort અને pain જે તમે કહો છો, જે right sideના legમાં જાય and sometimes leftમાં જાય. જી. So, એ કેટલો score કહી શકાય? જેમ કે zero means no pain and ten means unbearable. ના, unbearable નથી હોતું. જે હમણાં પણ મને થઈ રહ્યું છે. hmm. જે મને જેટલો કહેવાય ને heavyને લાગી રહ્યું છે પગમાં. So, આપણે કેટલો score આપી શકીએ? આ.
+GT       : Okay, okay. બરાબર. જે discomfort અને pain જે તમે કહો છો, જે right sideના legમાં જાય and sometimes leftમાં જાય. જી. So, એ કેટલો score કહી શકાય? જેમ કે zero means no pain and ten means unbearable. ના, unbearable નથી હોતું. જે હમણાં પણ મને થઈ રહ્યું છે. hmm. જે મને જેટલો કહેવાય ને heaviness લાગી રહ્યું છે પગમાં. So, આપણે કેટલો score આપી શકીએ? આ.
+GT_FIXED : Okay, okay. બરાબર. જે discomfort અને pain જે તમે કહો છો, જે right sideના legમાં જાય and sometimes leftમાં જાય. જી. So, એ કેટલો score કહી શકાય? જેમ કે zero means no pain and ten means unbearable. ના, unbearable નથી હોતું. જે હમણાં પણ મને થઈ રહ્યું છે. hmm. જે મને જેટલો કહેવાય ને heaviness લાગી રહ્યું છે પગમાં. So, આપણે કેટલો score આપી શકીએ? આ.
+
+### GU-062 | reviewer=R1 | dup_group=None
+REVIEWER_COMMENT: હૈ missed - હૈ? ના, તાવની ના, Remove Extra spacing - વડી નથી લેતા.
+ORIGINAL : બોલો, અત્યારે કેમ છે તમને? અત્યારે? Diabetesમાં કેમ છે? તાવ આઈ જાય છે. તાવની ક્યાં દવા લઈ ગયા તમે? ના, તાવની ના, પણ હમણાં તાવ આવી ગયો તો એમ કહું છુ બે દાડા પહેલા. બે દિવસ થી. હા. કેવો આવે? ઠંડી લાગે? ઠંડી લઈને આવે તાવ. પછી જતો રે તાવ. અચ્છા. આજ વડી  નથી લેતા.
+GT       : બોલો, અત્યારે કેમ છે તમને? અત્યારે? Diabetesમાં કેમ છે? તાવ આઈ જાય છે. તાવની ક્યાં દવા લઈ ગયા તમે? હૈ? ના, તાવની ના, પણ હમણાં તાવ આવી ગયો તો એમ કહું છુ બે દાડા પહેલા. બે દિવસ થી. હા. કેવો આવે? ઠંડી લાગે? ઠંડી લઈને આવે તાવ. પછી જતો રે તાવ. અચ્છા. આજ વડી નથી લેતા.
+GT_FIXED : બોલો, અત્યારે કેમ છે તમને? અત્યારે? Diabetesમાં કેમ છે? તાવ આઈ જાય છે. તાવની ક્યાં દવા લઈ ગયા તમે? હૈ? ના, તાવની ના, પણ હમણાં તાવ આવી ગયો તો એમ કહું છુ બે દાડા પહેલા. બે દિવસથી. હા. કેવો આવે? ઠંડી લાગે? ઠંડી લઈને આવે તાવ. પછી જતો રે તાવ. અચ્છા. આજ વડી નથી લેતા.
+  E0: [JOIN] «દિવસ થી» → «દિવસથી»
+       context: આવી ગયો તો એમ કહું છુ બે દાડા પહેલા. બે ⟦દિવસ થી⟧. હા. કેવો આવે? ઠંડી લાગે? ઠંડી લઈને આવે
+       ref: RT p6 Gujarati word + postposition: દવસ થી -> દવસથી | why: 'બે દિવસ થી' = since two days; same RT pattern
+
+### GU-063 | reviewer=R1 | dup_group=None
+REVIEWER_COMMENT: incorrect word - પેશાબમાં
+ORIGINAL : Okay. Okay. પછી પેશાપમાં કોઈ તકલીફ છે? ના ના. ઊંઘ કેવી છે હવે? દવા લો છો એ જ? ઊંઘ તો બહુ આવે છે. ઊંઘ તો આવે જ છે.
+GT       : Okay. Okay. પછી પેશાબમાં કોઈ તકલીફ છે? ના, ના. ઊંઘ કેવી છે હવે? દવા લો છો એજ? ઊંઘ તો બહુ આવે છે. ઊંઘ તો આવેજ છે.
+GT_FIXED : Okay. Okay. પછી પેશાબમાં કોઈ તકલીફ છે? ના, ના. ઊંઘ કેવી છે હવે? દવા લો છો એજ? ઊંઘ તો બહુ આવે છે. ઊંઘ તો આવેજ છે.
+  FLAG [OTHER] «એજ?»: reviewer joined emphatic જ (એ જ -> એજ); no RT/SOP rule either way, so not reverted
+  FLAG [OTHER] «આવેજ»: reviewer joined emphatic જ (આવે જ -> આવેજ); no RT/SOP rule either way, so not reverted
+
+### GU-064 | reviewer=R1 | dup_group=None
+REVIEWER_COMMENT: <is> - redness missed word - Stress, binge eating trigger her Acne
+ORIGINAL : Periods trigger <is>. Stress, binge eating trigger. એટલે એ trigger ને તું identify કર try to cut it short. Okay. જે food sure short કરાવે છે for example અથાણું.
+GT       : Periods trigger your Acne. Stress, binge eating trigger your Acne. એટલે એ trigger ને તું identify કર try to cut it short. Okay. જે food sure short કરાવે છે for example અથાણું.
+GT_FIXED : Periods trigger your Acne. Stress, binge eating trigger her Acne. એટલે એ triggerને તું identify કર try to cut it short. Okay. જે food sure short કરાવે છે for example અથાણું.
+  E0: [RT_DOCUMENTED_WORD] «your Acne» → «her Acne»  (CHANGES SPOKEN WORDS)
+       context: your Acne. Stress, binge eating trigger ⟦your Acne⟧. એટલે એ trigger ને તું identify કર try 
+       ref: RT p9 Missed words GU: 'Stress, binge eating trigger.' -> 'Stress, binge eating trigger her Acne.'; REVIEWER_COMMENT '… trigger her Acne' | why: GT added the missed words as 'your Acne'; QC and reviewer both have 'her Acne'
+  E1: [JOIN] «trigger ને» → «triggerને»
+       context:  binge eating trigger your Acne. એટલે એ ⟦trigger ને⟧ તું identify કર try to cut it short. Ok
+       ref: RT p6 English + Gujarati suffix: doctor ને -> doctorને | why: object marker ને after English word trigger ('identify that trigger')
+  FLAG [COMMENT_MISMATCH] «Periods trigger your Acne.»: comment says '<is> - redness'; GT replaced <is> with 'your Acne' (maybe 'her Acne' / redness) - audio
+  FLAG [SENTENCE_BREAK] «identify કર try to cut it short»: possible run-on after કર; depends on audio
+
+### GU-065 | reviewer=R1 | dup_group=None
+REVIEWER_COMMENT: Incorrect word - જાય છે.
+ORIGINAL : નાક રાત્રે સોયને જ બધા connection બંધ થઈ ગયા છે. બરાબર છે. એ બધું આખો દીમાં બે ત્રણ વાર થાય છે. પાણી જ આવે. પિકકો નાખવો પડે. પછી ઊંઘી જાઓ છો બરાબર કે ઊંઘતા નથી?
+GT       : નાક રાત્રે સોયને જ બધા connection બંધ થઈ જાય છે. બરાબર છે. એ બધું આખો દીમાં બે ત્રણ વાર થાય છે. પાણીજ આવે. પિકકો નાખવો પડે. પછી ઊંઘી જાઓ છો બરાબર કે ઊંઘતા નથી?
+GT_FIXED : નાક રાત્રે સોયને જ બધા connection બંધ થઈ જાય છે. બરાબર છે. એ બધું આખો દીમાં બે ત્રણ વાર થાય છે. પાણીજ આવે. પિકકો નાખવો પડે. પછી ઊંઘી જાઓ છો બરાબર કે ઊંઘતા નથી?
+  FLAG [OTHER] «પાણીજ»: reviewer joined emphatic જ; same row keeps 'સોયને જ' separate; no RT rule, not reverted
+
+### GU-068 | reviewer=R1 | dup_group=None
+REVIEWER_COMMENT: Combined word - doctorને incorrect and combined word - અત્યારે હું ટીપાને
+ORIGINAL : Okay, અત્યારે હું ટીપા ન બધું આપી દઉં છું. કાલે આપણે એક પડદાના doctor ને બતાવી દઈએ. Okay? હું અત્યારે ટીપા ન બધું ચાલુ કરી દઉં છું એમનું. ઈ જે doctorને બત તાવવાનું હતું ન્યાં? ના, એ હું તમને address આપું છું, ત્યાં એક વખત બતાઈજો. તમારે રહેવાનું ક્યાં છે? સામે <is>. તમારી સામે. સામે જ રહો છો. Okay, તો Naroda કાલે બપોરે બતાવવા જતા આવજો. હું address આપી દઉં.
+GT       : Okay, અત્યારે હું ટીપાને બધું આપી દઉં છું. કાલે આપણે એક પડદાના doctorને બતાવી દઈએ. Okay? હું અત્યારે ટીપાને બધું ચાલુ કરી દઉં છું એમનું. ઈ જે doctorને બત તાવવાનું હતું ન્યાં? ના, એ હું તમને address આપું છું, ત્યાં એક વખત બતાઈજો. તમારે રહેવાનું ક્યાં છે? સામે <is>. તમારી સામે. સામેજ રહો છો. Okay, તો Naroda કાલે બપોરે બતાવવા જતા આવજો. હું address આપી દઉં.
+GT_FIXED : Okay, અત્યારે હું ટીપાને બધું આપી દઉં છું. કાલે આપણે એક પડદાના doctorને બતાવી દઈએ. Okay? હું અત્યારે ટીપાને બધું ચાલુ કરી દઉં છું એમનું. ઈ જે doctorને બત તાવવાનું હતું ન્યાં? ના, એ હું તમને address આપું છું, ત્યાં એક વખત બતાઈજો. તમારે રહેવાનું ક્યાં છે? સામે <is>. તમારી સામે. સામેજ રહો છો. Okay, તો Naroda કાલે બપોરે બતાવવા જતા આવજો. હું address આપી દઉં.
+  FLAG [OTHER] «સામેજ»: reviewer joined emphatic જ; no RT rule, not reverted
+  FLAG [POSSIBLE_MISHEARD] «બત તાવવાનું»: probably બતાવવાનું or an unmarked half-word repeat; audio
+
+### GU-072 | reviewer=R1 | dup_group=None
+REVIEWER_COMMENT: Combined word - spicyમાં Incorrect punctation - અત્યારે. Okay. Combined word - seasonમાં
+ORIGINAL : પછી spicy માં અત્યારે જે પણ તજ, લવંગ એ બધું use કરી શકો અત્યારે, okay, ખાવામાં. એનું તડકા નાખી શકો. Okay. તે cough ને તો અત્યારે આનું વધારે use કરવાનું અને આનું ઓછું. મતલબ આ season માં અત્યાર? આ season માં. Okay. અત્યારથી લઈને.
+GT       : પછી spicyમાં અત્યારે જે પણ તજ, લવંગ એ બધું use કરી શકો અત્યારે. Okay. ખાવામાં. એનું તડકા નાખી શકો. Okay. તે cough ને તો અત્યારે આનું વધારે use કરવાનું અને આનું ઓછું. મતલબ આ seasonમાં અત્યાર? આ seasonમાં. Okay. અત્યારથી લઈને.
+GT_FIXED : પછી spicyમાં અત્યારે જે પણ તજ, લવંગ એ બધું use કરી શકો અત્યારે. Okay. ખાવામાં. એનું તડકા નાખી શકો. Okay. તે coughને તો અત્યારે આનું વધારે use કરવાનું અને આનું ઓછું. મતલબ આ seasonમાં અત્યાર? આ seasonમાં. Okay. અત્યારથી લઈને.
+  E0: [JOIN] «cough ને» → «coughને»
+       context: . ખાવામાં. એનું તડકા નાખી શકો. Okay. તે ⟦cough ને⟧ તો અત્યારે આનું વધારે use કરવાનું અને આ
+       ref: RT p6 English + Gujarati suffix: doctor ને -> doctorને | why: dative ને after English word cough ('for that cough')
+
+### GU-073 | reviewer=R1 | dup_group=None
+REVIEWER_COMMENT: incorrect word - uh, they
+ORIGINAL : ah, they will give you, uh uh, grounding techniquesને એ બધું તમને આપશે, which can help you recovery process.
+GT       : uh, they will give you, uh uh, grounding techniquesને એ બધું તમને આપશે, which can help you recovery process.
+GT_FIXED : uh, they will give you, uh uh, grounding techniquesને એ બધું તમને આપશે, which can help you recovery process.
+  FLAG [FILLER_PUNCT] «uh uh,»: RT p1 'But uh, uh, if the' separates repeated fillers with a comma; depends on audio
+  FLAG [CASE_UNSURE] «grounding techniquesને»: therapy name vs generic phrase
+
+### GU-075 | reviewer=R1 | dup_group=None
+REVIEWER_COMMENT: Combined word missing in 2 places - [L five]{L5}વાળો
+ORIGINAL : હવે [L five]{L5} નો જે supply હોય ને, આ રીત ના અહીંયા પાછો જતો હોય. Okay. જે [L five]{L5} છે ને color બતાવે. hmm. કે આ color છે એ [L five]{L5} વાળો area છે. આ calf માં હોય. hmm. ઠીક છે? So specific એનું connection calf માં તમે કહો છો ને પગ માં દુખાવો થોડો થાય છે. Okay. પગ પકડાય જાય છે. [L five]{L5} વાળો area હોય. જી, જી, જી. જે પકડાય જાય. [L five]{L5}.
+GT       : હવે [L five]{L5}નો જે supply હોય ને, આ રીત ના અહીંયા પાછો જતો હોય. Okay. જે [L five]{L5} છે ને color બતાવે. hmm. કે આ color છે એ [L five]{L5}વાળો area છે. આ calf માં હોય. hmm. ઠીક છે? So specific એનું connection calf માં તમે કહો છો ને પગ માં દુખાવો થોડો થાય છે. Okay. પગ પકડાય જાય છે. [L five]{L5}વાળો area હોય. જી, જી, જી. જે પકડાય જાય. [L five]{L5}.
+GT_FIXED : હવે [L five]{L5}નો જે supply હોય ને, આ રીત ના અહીંયા પાછો જતો હોય. Okay. જે [L five]{L5} છે ને color બતાવે. hmm. કે આ color છે એ [L five]{L5}વાળો area છે. આ calfમાં હોય. hmm. ઠીક છે? So specific એનું connection calfમાં તમે કહો છો ને પગમાં દુખાવો થોડો થાય છે. Okay. પગ પકડાય જાય છે. [L five]{L5}વાળો area હોય. જી, જી, જી. જે પકડાય જાય. [L five]{L5}.
+  E0: [JOIN] «calf માં» → «calfમાં»
+       context:  color છે એ [L five]{L5}વાળો area છે. આ ⟦calf માં⟧ હોય. hmm. ઠીક છે? So specific એનું conn
+       ref: RT p6 English + Gujarati suffix: part માં -> partમાં | why: માં after English word calf
+  E1: [JOIN] «calf માં» → «calfમાં»
+       context: mm. ઠીક છે? So specific એનું connection ⟦calf માં⟧ તમે કહો છો ને પગ માં દુખાવો થોડો થાય છે
+       ref: RT p6 English + Gujarati suffix: part માં -> partમાં | why: માં after English word calf
+  E2: [JOIN] «પગ માં» → «પગમાં»
+       context:  એનું connection calf માં તમે કહો છો ને ⟦પગ માં⟧ દુખાવો થોડો થાય છે. Okay. પગ પકડાય જાય 
+       ref: RT p6 Gujarati word + postposition: દવસ માં -> દવસમાં | why: postposition માં after Gujarati noun પગ
+  FLAG [OTHER] «આ રીત ના»: ના after a Gujarati word - could be the genitive (રીતના) but guide says do not join ના unless clearly the postposition
+
+### GU-076 | reviewer=R2 | dup_group=CH-916AF388442797AE8509D16DC2BE868E
+REVIEWER_COMMENT: missed word:- અમે કરાવીયે -> hmm
+ORIGINAL : Okay. હાં. તમારા પૈસા એના ઉપર bet કરવા, તમારી reputation એના ઉપર bet કરવી. Yes. એ અલગ વસ્તુ છે આખી. બરાબર છે. Okay. હાં sir. તો અમારે બહુ જ precise [M R I]{MRI} કરાવતા હોય, એ harness protocol અમે કરાવીયે.
+GT       : Okay. હાં. તમારા પૈસા એના ઉપર bet કરવા, તમારી reputation એના ઉપર bet કરવી. Yes. એ અલગ વસ્તુ છે આખી. બરાબર છે. Okay. હાં sir. તો અમારે બહુ જ precise [M R I]{MRI} કરાવતા હોય, એ Harness Protocol અમે કરાવીયે. hmm.
+GT_FIXED : Okay. હાં. તમારા પૈસા એના ઉપર bet કરવા, તમારી reputation એના ઉપર bet કરવી. Yes. એ અલગ વસ્તુ છે આખી. બરાબર છે. Okay. હાં sir. તો અમારે બહુ જ precise [M R I]{MRI} કરાવતા હોય, એ Harness Protocol અમે કરાવીયે. hmm.
+  FLAG [DUP_DIFF] «કરાવીયે. hmm.»: same clip as GU-077, which has no final 'hmm.' (spoken-word difference)
+  FLAG [CASE_UNSURE] «Harness Protocol»: probably the HARNESS(-MRI) acronym protocol; capitalisation form unclear
+
+### GU-077 | reviewer=R1 | dup_group=CH-916AF388442797AE8509D16DC2BE868E
+REVIEWER_COMMENT: caps - Harness Protocol
+ORIGINAL : Okay. હાં. તમારા પૈસા એના ઉપર bet કરવા, તમારી reputation એના ઉપર bet કરવી. Yes. એ અલગ વસ્તુ છે આખી. બરાબર છે. Okay. હાં sir. તો અમારે બહુ જ precise [M R I]{MRI} કરાવતા હોય, એ harness protocol અમે કરાવીયે.
+GT       : Okay. હાં. તમારા પૈસા એના ઉપર bet કરવા, તમારી reputation એના ઉપર bet કરવી. Yes. એ અલગ વસ્તુ છે આખી. બરાબર છે. Okay. હાં sir. તો અમારે બહુ જ precise [M R I]{MRI} કરાવતા હોય, એ Harness Protocol અમે કરાવીયે.
+GT_FIXED : Okay. હાં. તમારા પૈસા એના ઉપર bet કરવા, તમારી reputation એના ઉપર bet કરવી. Yes. એ અલગ વસ્તુ છે આખી. બરાબર છે. Okay. હાં sir. તો અમારે બહુ જ precise [M R I]{MRI} કરાવતા હોય, એ Harness Protocol અમે કરાવીયે.
+  FLAG [DUP_DIFF] «કરાવીયે.»: same clip as GU-076, which ends with an added 'hmm.' (reviewer comment there: missed hmm)
+  FLAG [CASE_UNSURE] «Harness Protocol»: probably the HARNESS(-MRI) acronym protocol; capitalisation form unclear
+
+### GU-079 | reviewer=R1 | dup_group=None
+REVIEWER_COMMENT: Combined word - Sufiyanભાઈ
+ORIGINAL : વાલેકુમ સલામ. Sufiyan ભાઈ, hmm, શું થયું? જોયુ?
+GT       : વાલેકુમ સલામ. Sufiyanભાઈ, hmm, શું થયું? જોયુ?
+GT_FIXED : વાલેકુમ સલામ. Sufiyan ભાઈ, hmm, શું થયું? જોયુ?
+  E0: [REVERT_TO_RT] «Sufiyanભાઈ» → «Sufiyan ભાઈ»
+       context: વાલેકુમ સલામ. ⟦Sufiyanભાઈ⟧, hmm, શું થયું? જોયુ?
+       ref: RT p6 Name + honorific: Sufiyanભાઈ -> Sufiyan ભાઈ | why: reviewer joined name and honorific, exactly RT's 'Wrong' form; ORIGINAL had 'Sufiyan ભાઈ'
+
+### GU-080 | reviewer=R1 | dup_group=None
+REVIEWER_COMMENT: Caps wont come - [three june twenty five]
+ORIGINAL : બરાબર છે? હવે તો Radiationને બી ખાસો time થઈ ગયો. Radiationને આપડે six month થઈ ગયા. છ મહિના થઈ જશે. Novemberમાં six month થશે. [ત્રણ છ]{03/06}એ, Radiation completed on [Three June Twenty Five]{03/06/2025} બરાબર? હાં. એટલે now we can go for dilatation. કોઈ વાંધો નથી. Endoscopy અને guided dilatation. Doctor Bhavesh Thakkar ને બતાઈ દેશુ. હા. એ પ્રમાણે dilatation કરશે. બરાબર?
+GT       : બરાબર છે? હવે તો Radiationને બી ખાસો time થઈ ગયો. Radiationને આપડે six month થઈ ગયા. છ મહિના થઈ જશે. Novemberમાં six month થશે. [ત્રણ છ]{03/06}એ, Radiation completed on [three june twenty five]{03/06/2025} બરાબર? હાં. એટલે now we can go for dilatation. કોઈ વાંધો નથી. Endoscopy અને guided dilatation. Doctor Bhavesh Thakkar ને બતાઈ દેશુ. હા. એ પ્રમાણે dilatation કરશે. બરાબર?
+GT_FIXED : બરાબર છે? હવે તો Radiationને બી ખાસો time થઈ ગયો. Radiationને આપડે six month થઈ ગયા. છ મહિના થઈ જશે. Novemberમાં six month થશે. [ત્રણ છ]{03/06}એ, Radiation completed on [three June twenty five]{03/06/2025} બરાબર? હાં. એટલે now we can go for dilatation. કોઈ વાંધો નથી. Endoscopy અને guided dilatation. Doctor Bhavesh Thakkarને બતાઈ દેશુ. હા. એ પ્રમાણે dilatation કરશે. બરાબર?
+  E0: [REVERT_TO_RT] «[three june» → «[three June»
+       context: ત્રણ છ]{03/06}એ, Radiation completed on ⟦[three june⟧ twenty five]{03/06/2025} બરાબર? હાં. એટ
+       ref: RT p4 Date - month: [twentieth may]{20 May} -> [twentieth May]{20 May}; Date - spoken part: only the month is capital | why: reviewer lowercased the whole date including the month name
+  E1: [JOIN] «Thakkar ને» → «Thakkarને»
+       context: y અને guided dilatation. Doctor Bhavesh ⟦Thakkar ને⟧ બતાઈ દેશુ. હા. એ પ્રમાણે dilatation કરશ
+       ref: RT p6 English + Gujarati suffix: doctor ને -> doctorને | why: dative ને after the name Thakkar ('show to Doctor Thakkar')
+  FLAG [OTHER] «[ત્રણ છ]{03/06}»: partial date; SOP example [उन्नीस पांच]{19 May} suggests {03 June}, but SOP also says do not infer missing parts - unclear
+  FLAG [CASE_UNSURE] «guided dilatation»: procedure name (cf. Endoscopy capitalised) vs generic word; extent of the term unclear
+
+### GU-083 | reviewer=R1 | dup_group=None
+REVIEWER_COMMENT: Double representation error - [centimetre]{cm} Double representation error - three and four of liver. [verbatim will come]
+ORIGINAL : [P E T C T]{PET CT} shows [one point two]{1.2} [c m]{cm} and [one]{1} [c m]{cm} lesions in segment [three]{3} and [four]{4} of liver.
+GT       : [P E T C T]{PET CT} shows [one point two]{1.2} [centimetre]{cm} and [one]{1} [centimetre]{cm} lesions in segment three and four of liver.
+GT_FIXED : [P E T C T]{PET CT} shows [one point two]{1.2} [centimetre]{cm} and [one]{1} [centimetre]{cm} lesions in segment three and four of liver.
+
+### GU-088 | reviewer=R2 | dup_group=None
+REVIEWER_COMMENT: missed word:- size આવે છે -> size આવે છે. hmm
+ORIGINAL : આના કારણે કાણાની size તો નાની થઈ ગઈ, કારણ કે આટલું કાણું હતું એ માટે આ રીતે valve અંદર જતું રહ્યું. એટલે કાણાની original size જે હતી એના કરતાં size નાની થઈ ગઈ. અત્યારે લગભગ [ત્રણ]{3} [millimeter]{mm} જેવી size આવે છે.
+GT       : આના કારણે કાણાની size તો નાની થઈ ગઈ, કારણ કે આટલું કાણું હતું એ માટે આ રીતે valve અંદર જતું રહ્યું. એટલે કાણાની original size જે હતી એના કરતાં size નાની થઈ ગઈ. અત્યારે લગભગ [ત્રણ]{3} [millimetre]{mm} જેવી size આવે છે. hmm.
+GT_FIXED : આના કારણે કાણાની size તો નાની થઈ ગઈ, કારણ કે આટલું કાણું હતું એ માટે આ રીતે valve અંદર જતું રહ્યું. એટલે કાણાની original size જે હતી એના કરતાં size નાની થઈ ગઈ. અત્યારે લગભગ [ત્રણ]{3} [millimetre]{mm} જેવી size આવે છે. hmm.
+  FLAG [OTHER] «[millimetre]{mm}»: reviewer changed spoken-side spelling millimeter -> millimetre; no RT/SOP rule, not reverted
+
+### GU-091 | reviewer=R1 | dup_group=None
+REVIEWER_COMMENT: Caps missing - Corneal Opacity
+ORIGINAL : લઇ લો દાદા, આટલું જ દેખાશે. દાદા લઈ લો. બંને આંખની કીકી ખરાબ થઈ ગયેલી છે. એટલે આમાં આનથી વધુ નહીં દેખાય, આટલું જ દેખાશે. Numberના ચશ્માં. Numberના ચશ્માં નજીકના કરાવા હોય તો કરાવો, બાકી દૂર માટે તો કંઈ જરૂર જ નથી. હવે નજીક દેખાય તો બહુ થઈ ગયું. હા, દૂરનું તો જેટલું દેખાય એટલું દેખાશે. Numberના લખી આપ્યા છે, કારણ કે કીકી ખરાબ થઈ ગઈ છે. Cornea હોય ને, એને Corneal opacity થઈ ગઈ છે. hmm.
+GT       : લઇ લો દાદા, આટલું જ દેખાશે. દાદા લઈ લો. બંને આંખની કીકી ખરાબ થઈ ગયેલી છે. એટલે આમાં આનથી વધુ નહીં દેખાય, આટલું જ દેખાશે. Numberના ચશ્માં. Numberના ચશ્માં નજીકના કરાવા હોય તો કરાવો, બાકી દૂર માટે તો કંઈ જરૂર જ નથી. હવે નજીક દેખાય તો બહુ થઈ ગયું. હા, દૂરનું તો જેટલું દેખાય એટલું દેખાશે. Numberના લખી આપ્યા છે, કારણ કે કીકી ખરાબ થઈ ગઈ છે. Cornea હોય ને, એને Corneal Opacity થઈ ગઈ છે. hmm.
+GT_FIXED : લઇ લો દાદા, આટલું જ દેખાશે. દાદા લઈ લો. બંને આંખની કીકી ખરાબ થઈ ગયેલી છે. એટલે આમાં આનથી વધુ નહીં દેખાય, આટલું જ દેખાશે. Numberના ચશ્માં. Numberના ચશ્માં નજીકના કરાવા હોય તો કરાવો, બાકી દૂર માટે તો કંઈ જરૂર જ નથી. હવે નજીક દેખાય તો બહુ થઈ ગયું. હા, દૂરનું તો જેટલું દેખાય એટલું દેખાશે. Numberના લખી આપ્યા છે, કારણ કે કીકી ખરાબ થઈ ગઈ છે. Cornea હોય ને, એને Corneal Opacity થઈ ગઈ છે. hmm.
+
+### GU-097 | reviewer=R5 | dup_group=None
+REVIEWER_COMMENT: Missed word हां at 3 places: stress ज्यादा होते हो. हां. तुम्हारे सोने का schedule सही नहीं होगा. हां. Course करोगे, अच्छा हो जाएगा. हां.
+ORIGINAL : अच्छा, Right. अब जब तुम anxious, stress ज्यादा होते हो, तुम्हारे सोने का schedule सही नहीं होगा, खाने का schedule सही नहीं होगा, तो ये activate हो जाता है. अच्छा. इसका यही हाल है. Course करोगे, अच्छा हो जाएगा. लेकिन अगर ये control नहीं हुआ ना.
+GT       : अच्छा, Right. अब जब तुम anxious, stress ज्यादा होते हो. हां. तुम्हारे सोने का schedule सही नहीं होगा। हां. खाने का schedule सही नहीं होगा. हां. तो ये activate हो जाता है. अच्छा. इसका यही हाल है. Course करोगे, अच्छा हो जाएगा. हां. लेकिन अगर ये control नहीं हुआ ना.
+GT_FIXED : अच्छा, Right. अब जब तुम anxious, stress ज्यादा होते हो. हां. तुम्हारे सोने का schedule सही नहीं होगा। हां. खाने का schedule सही नहीं होगा. हां. तो ये activate हो जाता है. अच्छा. इसका यही हाल है. Course करोगे, अच्छा हो जाएगा. हां. लेकिन अगर ये control नहीं हुआ ना.
+  FLAG [OTHER] «होगा। हां.»: Devanagari danda instead of Latin full stop (SOP 4: full stops in Latin); not an allowed edit category in the guide
+  FLAG [EXTRA_WORD] «खाने का schedule सही नहीं होगा. हां.»: GT has 4 inserted हां; reviewer comment and RT p9 list 3 places - one may be extra (audio)

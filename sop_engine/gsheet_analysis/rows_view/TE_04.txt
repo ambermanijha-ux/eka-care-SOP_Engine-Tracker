@@ -1,0 +1,228 @@
+### TE-113  reviewer=R4 verdict=minor dup_group=None
+REVIEWER_COMMENT: incorrect word : umm--->hmm, 
+<is> missed: తీస్తాను, uh sir, X ray---->తీస్తాను <is> X ray
+ORIGINAL: Urine పోసుకుంటే మంట రాడం? అలాంటివి ఏంలేదు sir. Sugarఉ, [B P]{BP}, Thyroid, Asthama. అలాంటివి ఏం లేవు sir. umhm X ray తీస్తాను, uh sir, X ray Lumbar spine, Dorsal Lumbar spine, [A P]{AP} Lateral view. umm then [C B P]{CBP}, [S R C R P]{Sr CRP}, Cholecalciferol and కా Calcium, Magnesium.
+GT      : Urine పోసుకుంటే మంట రాడం? అలాంటివి ఏంలేదు sir. Sugarఉ, [B P]{BP}, Thyroid, Asthama. అలాంటివి ఏం లేవు sir. umhm X ray తీస్తాను <is> X ray Lumbar spine, Dorsal Lumbar spine, [A P]{AP} Lateral view. hmm then [C B P]{CBP}, [S R C R P]{Sr CRP}, Cholecalciferol and కా Calcium, Magnesium.
+word_errors=4 ref_words=48
+  h0 [IS_TAG/<is> added/removed] «తీస్తాను, uh sir,» -> «తీస్తాను <is>»   ctx: ray … X
+  h1 [FILLER/filler variant/count changed] «umm» -> «hmm»   ctx: view. … then
+
+### TE-114  reviewer=R4 verdict=minor dup_group=None
+REVIEWER_COMMENT: incorrect words: ah---> ఆ, umm--->hmm, surgery. Okay.--->surgery. hmm, తర్వాత uh---> తర్వాత
+ORIGINAL: ah, Monday admit చేస్తాను, Tuesday చేస్తాను surgery. Okay. Okay? So ఎందుకనంటే Monday వచ్చి admit అయిన తర్వాత [two D Echo]{2D Echo} అంటే anesthesia doctor గారు కూడా ఇవన్నీ చూస్తారు files. umm. So.
+GT      : ఆ, Monday admit చేస్తాను, Tuesday చేస్తాను surgery. hmm. Okay? So ఎందుకనంటే Monday వచ్చి admit అయిన తర్వాత uh [two D Echo]{2D Echo} అంటే anesthesia doctor గారు కూడా ఇవన్నీ చూస్తారు files. hmm. So.
+word_errors=4 ref_words=31
+  h0 [AFFIRM/affirmation/filler swap or insert] «ah,» -> «ఆ,»   ctx: ^ … Monday
+  h1 [AFFIRM/affirmation/filler swap or insert] «Okay.» -> «hmm.»   ctx: surgery. … Okay?
+  h2 [FILLER/filler inserted] «» -> «uh»   ctx: తర్వాత … [two
+  h3 [FILLER/filler variant/count changed] «umm.» -> «hmm.»   ctx: files. … So.
+
+### TE-115  reviewer=R4 verdict=minor dup_group=None
+REVIEWER_COMMENT: ah okay.-->  ఆ, ah--->ఆ
+ORIGINAL: Leftకి కానీ rightకి గాని తిప్పండి. ah okay. నొప్పోస్తే చెప్పండి. ah, pain ఉంది madam. ఎటుపక్కా? Left ah, right ah? Left గంటే left.
+GT      : Leftకి కానీ rightకి గాని తిప్పండి. ఆ, నొప్పోస్తే చెప్పండి. ఆ,  pain ఉంది madam. ఎటుపక్కా? Left ah, right ah? Left గంటే left.
+word_errors=3 ref_words=20
+  h0 [AFFIRM/affirmation/filler swap or insert] «ah okay.» -> «ఆ,»   ctx: తిప్పండి. … నొప్పోస్తే
+  h1 [AFFIRM/affirmation/filler swap or insert] «ah,» -> «ఆ,»   ctx: చెప్పండి. … pain
+
+### TE-118  reviewer=R4 verdict=minor dup_group=None
+REVIEWER_COMMENT: ah---> ఆ
+ORIGINAL: You are either right or wrong, good or bad. No difference in differences షెగ్. Grey అన్నది ah vacabulalyలో ah vocabularyలో లేదు.
+GT      : You are either right or wrong, good or bad. No difference in differences షెగ్. Grey అన్నది ఆ vacabulalyలో ఆ vocabularyలో లేదు.
+word_errors=2 ref_words=21
+  h0 [AFFIRM/affirmation/filler swap or insert] «ah» -> «ఆ»   ctx: అన్నది … vacabulalyలో
+  h1 [AFFIRM/affirmation/filler swap or insert] «ah» -> «ఆ»   ctx: vacabulalyలో … vocabularyలో
+
+### TE-119  reviewer=R4 verdict=minor dup_group=None
+REVIEWER_COMMENT: punctuation: చేసినామో  hmm uh---> చేసినామో. hmm. ఆ, Okay  అదైతే---> Okay. అదైతే, అనిపియట్లేదు.  ah---->అనిపియట్లేదు. ఆ, remove extra spaces 
+incorrect word: uh---> ఆ
+ORIGINAL: uh నాకైతే ఇప్పుడు దేనికోసం అయితే, surgery చేసినామో  hmm uh Mucus Retention Cyst అంటారు దాన్ని. Okay  అదైతే ఉన్నట్లు ఏమీ అనిపియట్లేదు.  ah అది ఏమీలేదు sir అలా. అది generalగా transparentగా,  translucentగా ఉంటది.
+GT      : ఆ నాకైతే ఇప్పుడు దేనికోసం అయితే, surgery చేసినామో. hmm. ఆ, Mucus Retention Cyst అంటారు దాన్ని. Okay. అదైతే, అనిపియట్లేదు.  అనిపియట్లేదు. అది ఏమీలేదు sir అలా. అది generalగా transparentగా,  translucentగా ఉంటది.
+word_errors=9 ref_words=27
+  h0 [AFFIRM/affirmation/filler swap or insert] «uh» -> «ఆ»   ctx: ^ … నాకైతే
+  h1 [AFFIRM/affirmation/filler swap or insert] «చేసినామో hmm uh» -> «చేసినామో. hmm. ఆ,»   ctx: surgery … Mucus
+  h2 [LEX_SUB/different words (sim 0.57)] «Okay అదైతే ఉన్నట్లు ఏమీ» -> «Okay. అదైతే, అనిపియట్లేదు.»   ctx: దాన్ని. … అనిపియట్లేదు.
+  h3 [FILLER/filler deleted] «ah» -> «»   ctx: అనిపియట్లేదు. … అది
+
+### TE-120  reviewer=R4 verdict=minor dup_group=None
+REVIEWER_COMMENT: ఒచ్చి ---> ఒకటొచ్చి
+ORIGINAL: నా preferable ఒచ్చి no surgery is the best surgery for you. If it is, if it is on అంటే నీకు దేవుడు అన్నీ కల్పిస్తే? అది అతుక్కుపోయేటట్టు చేస్తే, అంతే.
+GT      : నా preferable ఒకటొచ్చి no surgery is the best surgery for you. If it is, if it is on అంటే నీకు దేవుడు అన్నీ కల్పిస్తే? అది అతుక్కుపోయేటట్టు చేస్తే, అంతే.
+word_errors=1 ref_words=27
+  h0 [LEX_SPELL/near spelling (sim 0.62)] «ఒచ్చి» -> «ఒకటొచ్చి»   ctx: preferable … no
+
+### TE-121  reviewer=R5 verdict=minor dup_group=None
+REVIEWER_COMMENT: No hifen : {Thioblis A 8}
+ORIGINAL: Before breakfast for thirty tablets. Tablet [Thioblis A eight]{Thioblis A-8} one per day after lunch.
+GT      : Before breakfast for thirty tablets. Tablet [Thioblis A eight]{Thioblis A 8} one per day after lunch.
+word_errors=2 ref_words=16
+  h0 [PUNCT/punctuation + spacing] «A-8}» -> «A 8}»   ctx: eight]{Thioblis … one
+
+### TE-124  reviewer=R4 verdict=minor dup_group=None
+REVIEWER_COMMENT: incorrect words: ah -->ఆ, umm--->hmm
+punctuation: ఇక్కడ umm ఇది---> ఇక్కడ. hmm. ఇది, అనుకో umm అరే---> అనుకో. hmm. అరే
+<is> missed: ఇప్పుడు umm బావుంది అనిపిస్తుంది. ఇటు---> ఇప్పుడు <is> బావుంది అనిపిస్తుంది. hmm
+ORIGINAL: ah అంటే ఈ bone విరిగింది కదా ఇక్కడ umm ఇది ఇట్లా అతుక్కుని ఉంది అనుకో umm. ఇప్పుడు నువ్వు ఇట్లా తిప్పితే ఆ ఇప్పుడు umm బావుంది అనిపిస్తుంది. ఇటు తిప్పితే బావుంది అనిపిస్తుంది అంటే ఇటు చేస్తే బావుంది అనిపిస్తుంది. అదే మళ్ళీ నువ్వు ఇటు తిప్పావు అనుకో umm అరే tightగా ఉంది మళ్ళీ ఇటు తిప్పాలి. tch మళ్ళీ నాకు ఈ muscle కూడా ఇది ఇటు వచ్చి ఇక్కడ నన్ను తట్టుకుంటుంది.
+GT      : ఆ అంటే ఈ bone విరిగింది కదా ఇక్కడ. hmm. ఇది ఇట్లా అతుక్కుని ఉంది అనుకో hmm. ఇప్పుడు నువ్వు ఇట్లా తిప్పితే ఆ ఇప్పుడు <is> బావుంది అనిపిస్తుంది. hmm తిప్పితే బావుంది అనిపిస్తుంది అంటే ఇటు చేస్తే బావుంది అనిపిస్తుంది. అదే మళ్ళీ నువ్వు ఇటు తిప్పావు అనుకో. hmm. అరే tightగా ఉంది మళ్ళీ ఇటు తిప్పాలి. tch మళ్ళీ నాకు ఈ muscle కూడా ఇది ఇటు వచ్చి ఇక్కడ నన్ను తట్టుకుంటుంది.
+word_errors=8 ref_words=57
+  h0 [AFFIRM/affirmation/filler swap or insert] «ah» -> «ఆ»   ctx: ^ … అంటే
+  h1 [FILLER/filler variant/count changed] «ఇక్కడ umm» -> «ఇక్కడ. hmm.»   ctx: కదా … ఇది
+  h2 [FILLER/filler variant/count changed] «umm.» -> «hmm.»   ctx: అనుకో … ఇప్పుడు
+  h3 [IS_TAG/<is> added/removed] «umm» -> «<is>»   ctx: ఇప్పుడు … బావుంది
+  h4 [SCRIPT/Latin vs native script] «ఇటు» -> «hmm»   ctx: అనిపిస్తుంది. … తిప్పితే
+  h5 [FILLER/filler variant/count changed] «అనుకో umm» -> «అనుకో. hmm.»   ctx: తిప్పావు … అరే
+
+### TE-125  reviewer=R4 verdict=minor dup_group=None
+REVIEWER_COMMENT: ah--->hmm
+ORIGINAL: Altonil [ten]{10} [m g]{mg} night time వాడొచ్చు నిద్రకి. ah. Melocure గాని Altonil [ten]{10} [m g]{mg}.
+GT      : Altonil [ten]{10} [m g]{mg} night time వాడొచ్చు నిద్రకి. hmm. Melocure గాని Altonil [ten]{10} [m g]{mg}.
+word_errors=1 ref_words=15
+  h0 [FILLER/filler variant/count changed] «ah.» -> «hmm.»   ctx: నిద్రకి. … Melocure
+
+### TE-126  reviewer=R4 verdict=minor dup_group=None
+REVIEWER_COMMENT: punctuation: ఉంటుంది, hmm ఇలా ---->ఉంటుంది. hmm. ఇలా, చేయాలంటే, hmm, okay--->చేయాలంటే. hmm. Okay 
+incorrect word: uh--> ఆ
+ORIGINAL: <is>. కూర్చోడానికి ఇబ్బందిగానే ఉంటుంది, hmm ఇలా కూర్చొని పని చేయాలంటే, hmm, okay. అదే అదే <is> మొన్న neurologist రాశారు sir. uhuh. <is> తగ్గింది sir ఇపుడు. uh.
+GT      : <is>. కూర్చోడానికి ఇబ్బందిగానే ఉంటుంది. hmm. ఇలా కూర్చొని పని చేయాలంటే. hmm. Okay. అదే అదే <is> మొన్న neurologist రాశారు sir. uhuh. <is> తగ్గింది sir ఇపుడు.ఆ .
+word_errors=7 ref_words=24
+  h0 [PUNCT/punctuation only] «ఉంటుంది, hmm» -> «ఉంటుంది. hmm.»   ctx: ఇబ్బందిగానే … ఇలా
+  h1 [CASE/case (+punct/spacing)] «చేయాలంటే, hmm, okay.» -> «చేయాలంటే. hmm. Okay.»   ctx: పని … అదే
+  h2 [SCRIPT/Latin vs native script] «ఇపుడు. uh.» -> «ఇపుడు.ఆ .»   ctx: sir … $
+
+### TE-127  reviewer=R4 verdict=minor dup_group=None
+REVIEWER_COMMENT: punctuation: కూర్చొని, hmm వాళ్ళకి ---> కూర్చొని. hmm. వాళ్ళకి
+ORIGINAL: ఇది కష్టం అవుతుంది అని చెప్తది. hmm ఇప్పుడు గూడా వీళ్ళు మాట్లాడతా వున్నారు నా కూతురు పక్కన కూర్చొని, hmm వాళ్ళకి explain చేయాలంటే కష్టంగా, ఎందుకు మాట్లాడాల అనిపిస్తది.
+GT      : ఇది కష్టం అవుతుంది అని చెప్తది. hmm ఇప్పుడు గూడా వీళ్ళు మాట్లాడతా వున్నారు నా కూతురు పక్కన కూర్చొని. hmm. వాళ్ళకి explain చేయాలంటే కష్టంగా, ఎందుకు మాట్లాడాల అనిపిస్తది.
+word_errors=2 ref_words=23
+  h0 [PUNCT/punctuation only] «కూర్చొని, hmm» -> «కూర్చొని. hmm.»   ctx: పక్కన … వాళ్ళకి
+
+### TE-128  reviewer=R4 verdict=minor dup_group=None
+REVIEWER_COMMENT: incorrect word: ah---> ఆ, uhuh--->అహ, సరె--->సరే,  uh--->ఆ, Actually ఐతే ఎక్కువ---> As usualగా వేసకోవాలి. 
+punctuation:  patientకి uh---> patientకి. ఆ, 
+<is> missed: Yeah something. Ten----> Yeah <is> Ten
+ORIGINAL: Testsసుసు తర్వత రావాలి కదా? Yeah something. Ten ten days actually [twenty sixth March]{26 March}, ah అవును, అప్పుడు blood test కావాలి. uhuh నేనొక్క పని చేద్దాము సరె. నేనొక్క tablet extra ten days కోసం రాస్తా. రాయండి sir, అప్పుడు తీస్కరండి patientకి uh. So ఇవి tablets అన్నీ నడుస్తాయి. Actually ఐతే ఎక్కువ, ఇదీ అంటే నరాల problem ఎకువైనై బట్టి దానికి వేరే tablet రాస్తున్నాను.
+GT      : Testsసుసు తర్వత రావాలి కదా? Yeah <is> Ten ten days actually [twenty sixth March]{26 March}, ఆ అవును, అప్పుడు blood test కావాలి.  అహ నేనొక్క పని చేద్దాము సరే. నేనొక్క tablet extra ten days కోసం రాస్తా. రాయండి sir, అప్పుడు తీస్కరండి patientకి. ఆ, So ఇవి tablets అన్నీ నడుస్తాయి. As usualగా వేసకోవాలి. ఇదీ అంటే నరాల problem ఎకువైనై బట్టి దానికి వేరే tablet రాస్తున్నాను.
+word_errors=9 ref_words=56
+  h0 [IS_TAG/<is> added/removed] «something.» -> «<is>»   ctx: Yeah … Ten
+  h1 [AFFIRM/affirmation/filler swap or insert] «ah» -> «ఆ»   ctx: March}, … అవును,
+  h2 [SCRIPT/Latin vs native script] «uhuh» -> «అహ»   ctx: కావాలి. … నేనొక్క
+  h3 [LEX_SPELL/near spelling (sim 0.67)] «సరె.» -> «సరే.»   ctx: చేద్దాము … నేనొక్క
+  h4 [AFFIRM/affirmation/filler swap or insert] «patientకి uh.» -> «patientకి. ఆ,»   ctx: తీస్కరండి … So
+  h5 [SCRIPT/Latin vs native script] «Actually ఐతే ఎక్కువ,» -> «As usualగా వేసకోవాలి.»   ctx: నడుస్తాయి. … ఇదీ
+
+### TE-129  reviewer=R4 verdict=minor dup_group=None
+REVIEWER_COMMENT: ah-->ఆ
+extra word: ఈ Lipase---> Lipase
+ORIGINAL: నేనే చెప్పిన కదా మీకు Elastase సంగతి.  ఈ  Lipase ఇచ్చిండ్రు, మీకు Elastase చేయించిండ్రా అంటే చేయించలేదన్నారు. చేయించలేదు. Correct, correct. నాకు గుర్తు వచ్చి నేను enquiry చేస్తుండే ఇవ్విగొండి different labsఉ. ah.
+GT      : నేనే చెప్పిన కదా మీకు Elastase సంగతి. Lipase ఇచ్చిండ్రు, మీకు Elastase చేయించిండ్రా అంటే చేయించలేదన్నారు. చేయించలేదు. Correct, correct. నాకు గుర్తు వచ్చి నేను enquiry చేస్తుండే ఇవ్విగొండి different labsఉ. ఆ.
+word_errors=2 ref_words=26
+  h0 [LEX_DELETE/extra words in original] «ఈ» -> «»   ctx: సంగతి. … Lipase
+  h1 [AFFIRM/affirmation/filler swap or insert] «ah.» -> «ఆ.»   ctx: labsఉ. … $
+
+### TE-133  reviewer=R4 verdict=minor dup_group=None
+REVIEWER_COMMENT: incorrect words: ah--->ఆ, చెప్పండి మనకి---> చప్పరియా మనీ, huh--->hmm
+punctuation: రాసిస్తాను, ఇది ---> రాసిస్తాను. ఇది,   ఏసుకోవచ్చు, huh--->ఏసుకోవచ్చు. hmm,  ఇచ్చిండ్రు, ah---> ఇచ్చిండ్రు. ఆ
+ORIGINAL: వి మరి నెల రోజుల్ రాసిండ్రు వద్దు మనకు నేను వేరే గోలీ రాసిస్తాను, ఇది ఏందో చెప్పండి మనకి <is>, ఇది Vitamin D కొనుక్కున్నారు గాబట్టి ఏసుకోవచ్చు, huh, దీంతోటి ఏం problem ఏమి ఉండది ఇదేంటి ఇది, Nyle [sixty K]{60k} ఎన్ని ఇచ్చిండ్రు అమ్మ ఇవి? అవి నాలుగు ఇచ్చిండ్రు, ah ఏసుకోండి ఏం కాదు వారానికొ.
+GT      : వి మరి నెల రోజుల్ రాసిండ్రు వద్దు మనకు నేను వేరే గోలీ రాసిస్తాను. ఇది, ఏందో చప్పరియా మనీ <is>, ఇది Vitamin D కొనుక్కున్నారు గాబట్టి ఏసుకోవచ్చు. hmm, దీంతోటి ఏం problem ఏమి ఉండది ఇదేంటి ఇది, Nyle [sixty K]{60k} ఎన్ని ఇచ్చిండ్రు అమ్మ ఇవి? అవి నాలుగు ఇచ్చిండ్రు. ఆ ఏసుకోండి ఏం కాదు వారానికొ.
+word_errors=8 ref_words=45
+  h0 [PUNCT/punctuation only] «రాసిస్తాను, ఇది» -> «రాసిస్తాను. ఇది,»   ctx: గోలీ … ఏందో
+  h1 [LEX_SUB/different words (sim 0.42)] «చెప్పండి మనకి» -> «చప్పరియా మనీ»   ctx: ఏందో … <is>,
+  h2 [FILLER/filler variant/count changed] «ఏసుకోవచ్చు, huh,» -> «ఏసుకోవచ్చు. hmm,»   ctx: గాబట్టి … దీంతోటి
+  h3 [AFFIRM/affirmation/filler swap or insert] «ఇచ్చిండ్రు, ah» -> «ఇచ్చిండ్రు. ఆ»   ctx: నాలుగు … ఏసుకోండి
+
+### TE-134  reviewer=R4 verdict=minor dup_group=None
+REVIEWER_COMMENT: ah--->ఆ
+ORIGINAL: So ఈలోపు ఏదైనా ఇబ్బంది ఉంటే మాకు message చేయండి మేము మీకు, ah, get back అవుతాం. Okay అండి. Okay, ah, ఏదైనా ఒకవేళు నిద్ర గనక ఒస్తే అది వాడిన తర్వాతా, night timeకి మార్చండి.
+GT      : So ఈలోపు ఏదైనా ఇబ్బంది ఉంటే మాకు message చేయండి మేము మీకు, ఆ, get back అవుతాం. Okay అండి. Okay, ఆ, ఏదైనా ఒకవేళు నిద్ర గనక ఒస్తే అది వాడిన తర్వాతా, night timeకి మార్చండి
+word_errors=3 ref_words=29
+  h0 [AFFIRM/affirmation/filler swap or insert] «ah,» -> «ఆ,»   ctx: మీకు, … get
+  h1 [AFFIRM/affirmation/filler swap or insert] «ah,» -> «ఆ,»   ctx: Okay, … ఏదైనా
+  h2 [PUNCT/punctuation only] «మార్చండి.» -> «మార్చండి»   ctx: timeకి … $
+
+### TE-136  reviewer=R4 verdict=correct dup_group=None
+REVIEWER_COMMENT: 
+ORIGINAL: Olanzapine [five]{5} [m g]{mg} once daily at night. Tablet.
+GT      : అది చేయదానికి vitamin D is very important. So, we will replace your vitamin D. ah, ఎవరు మీ function Akshay ah, okay he gives very high doses అమ్మ. అంత high doses మనం ఇవ్వరాదు. I don't believe in that and there is no validation in that. So, మనం మీకు ఎంత అవసరం మీకు ఏమి ఇచ్చాడు?
+word_errors=52 ref_words=52
+  h0 [NOTATION_CONTENT/bracket pair with spoken+written change] «Olanzapine [five]{5} [m g]{mg} once daily at night. Tablet.» -> «అది చేయదానికి vitamin D is very important. So, we will replace your vitamin D. ah, ఎవరు మీ function Akshay ah, okay he gives very high doses అమ్మ. అంత high doses మనం ఇవ్వరాదు. I don't believe in that and there is no validation in that. So, మనం మీకు ఎంత అవసరం మీకు ఏమి ఇచ్చాడు?»   ctx: ^ … $
+
+### TE-137  reviewer=R4 verdict=minor dup_group=None
+REVIEWER_COMMENT: ah--->ఆ, మీకు ఏమి ఇచ్చాడు---> మీకేమిచ్చాడు
+ORIGINAL: అది చేయదానికి vitamin D is very important. So, we will replace your vitamin D. ah, ఎవరు మీ function Akshay ah, okay he gives very high doses అమ్మ. అంత high doses మనం ఇవ్వరాదు. I don't believe in that and there is no validation in that. So, మనం మీకు ఎంత అవసరం మీకు ఏమి ఇచ్చాడు?
+GT      : అది చేయదానికి vitamin D is very important. So, we will replace your vitamin D. ఆ, ఎవరు మీ function Akshay ah, okay he gives very high doses అమ్మ. అంత high doses మనం ఇవ్వరాదు. I don't believe in that and there is no validation in that. So, మనం మీకు ఎంత అవసరం మీకేమిచ్చాడు?
+word_errors=4 ref_words=50
+  h0 [AFFIRM/affirmation/filler swap or insert] «ah,» -> «ఆ,»   ctx: D. … ఎవరు
+  h1 [LEX_SPELL/near spelling (sim 0.79)] «మీకు ఏమి ఇచ్చాడు?» -> «మీకేమిచ్చాడు?»   ctx: అవసరం … $
+
+### TE-138  reviewer=R4 verdict=minor dup_group=None
+REVIEWER_COMMENT: Punctuation: కదా, umhm. ah----> కదా. umhm. ఆ.
+ORIGINAL: Sugarకి ఏం medicines వాడడం అలాంటిదేంలేదు. మరి ఎక్కడికి ఎల్లేదంటన్నావు? అంటే three monthsఉ three monthsఉ test చేయించుకుండేదాన్ని, నాకు Thyroid ఉంది కదా, umhm. ah Thyroid దగ్గరకి ఎళ్ళేసరికి వాళ్లు Sugar test కూడా three months చేసేవాళ్ళు.
+GT      : Sugarకి ఏం medicines వాడడం అలాంటిదేంలేదు. మరి ఎక్కడికి ఎల్లేదంటన్నావు? అంటే three monthsఉ three monthsఉ test చేయించుకుండేదాన్ని, నాకు Thyroid ఉంది కదా. umhm. ఆ. Thyroid దగ్గరకి ఎళ్ళేసరికి వాళ్లు Sugar test కూడా three months చేసేవాళ్ళు.
+word_errors=2 ref_words=31
+  h0 [PUNCT/punctuation only] «కదా,» -> «కదా.»   ctx: ఉంది … umhm.
+  h1 [AFFIRM/affirmation/filler swap or insert] «ah» -> «ఆ.»   ctx: umhm. … Thyroid
+
+### TE-141  reviewer=R4 verdict=minor dup_group=None
+REVIEWER_COMMENT: uhuh--->hmm
+ORIGINAL: ఉమ్ము బయటకొచ్చేసిన తర్వాత ఈ వాపు కూడా తగ్గిపోతది. uhuh. Okayనా? Diagnosis Acute, Right Parotitis.
+GT      : ఉమ్ము బయటకొచ్చేసిన తర్వాత ఈ వాపు కూడా తగ్గిపోతది. hmm. Okayనా? Diagnosis Acute, Right Parotitis
+word_errors=2 ref_words=13
+  h0 [FILLER/filler variant/count changed] «uhuh.» -> «hmm.»   ctx: తగ్గిపోతది. … Okayనా?
+  h1 [PUNCT/punctuation only] «Parotitis.» -> «Parotitis»   ctx: Right … $
+
+### TE-143  reviewer=R4 verdict=minor dup_group=None
+REVIEWER_COMMENT: Incorrect words: ah--->ఆ, umm --->hmm
+punctuation:  ఏమన్నా తగిలిద్దేమో అని, ah తెలుసు ---> ఏమన్నా తగిలిద్దేమో అని. ఆ తెలుసు, పడిపోతామేమో, umm అని ---->పడిపోతామేమో. hmm. అని , ఎప్పడైనా తగిల్నా, ఇప్పుడు---->ఎప్పడైనా తగిల్నా. ఇప్పుడు 
+<is> missed:  umm వాడికి వాడే ఉంటాడు, ఏమన్నా ----> hmm <is> ఏమన్నా
+ORIGINAL: ah, కానీ emotional regulations లేదు. So అది లేదు. Safety awareness? అంటే భయం ఉంటది, umm వాడికి వాడే ఉంటాడు, ఏమన్నా తగిలిద్దేమో అని, ah తెలుసు umm little care. ఎప్పడైనా తగిల్నా, ఇప్పుడు బండి మీద వెనకమాల కూర్చోబెట్టుకున్నా పడిపోతామేమో, umm అని జాగ్రత్తగా పట్టు.
+GT      : ఆ, కానీ emotional regulations లేదు. So అది లేదు. Safety awareness? అంటే భయం ఉంటది, hmm <is> ఏమన్నా తగిలిద్దేమో అని. ఆ తెలుసు hmm little care. ఎప్పడైనా తగిల్నా. ఇప్పుడు బండి మీద వెనకమాల కూర్చోబెట్టుకున్నా పడిపోతామేమో. hmm. అని జాగ్రత్తగా పట్టు.
+word_errors=11 ref_words=35
+  h0 [AFFIRM/affirmation/filler swap or insert] «ah,» -> «ఆ,»   ctx: ^ … కానీ
+  h1 [IS_TAG/<is> added/removed] «umm వాడికి వాడే ఉంటాడు,» -> «hmm <is>»   ctx: ఉంటది, … ఏమన్నా
+  h2 [AFFIRM/affirmation/filler swap or insert] «అని, ah» -> «అని. ఆ»   ctx: తగిలిద్దేమో … తెలుసు
+  h3 [FILLER/filler variant/count changed] «umm» -> «hmm»   ctx: తెలుసు … little
+  h4 [PUNCT/punctuation only] «తగిల్నా,» -> «తగిల్నా.»   ctx: ఎప్పడైనా … ఇప్పుడు
+  h5 [FILLER/filler variant/count changed] «పడిపోతామేమో, umm» -> «పడిపోతామేమో. hmm.»   ctx: కూర్చోబెట్టుకున్నా … అని
+
+### TE-144  reviewer=R4 verdict=minor dup_group=None
+REVIEWER_COMMENT: incorrect word: umm--->hmm, uh--->hmm. 
+punctuation: Hormonal ----> hormonal
+ORIGINAL: Generalగా ఏమవుతుందంటే when you change your schedules and all that, కొంచెము timings will be altered. uh. You sleep pattern is డిస్చా I mean change. umm. Then your stress levels are increase. So దాంతోటి కొంచెం Hormonal imbalance రావచ్చు. Okay.
+GT      : Generalగా ఏమవుతుందంటే when you change your schedules and all that, కొంచెము timings will be altered. hmm. You sleep pattern is డిస్చా I mean change. hmm. Then your stress levels are increase. So దాంతోటి కొంచెం hormonal imbalance రావచ్చు. Okay.
+word_errors=3 ref_words=38
+  h0 [FILLER/filler variant/count changed] «uh.» -> «hmm.»   ctx: altered. … You
+  h1 [FILLER/filler variant/count changed] «umm.» -> «hmm.»   ctx: change. … Then
+  h2 [CASE/case (+punct/spacing)] «Hormonal» -> «hormonal»   ctx: కొంచెం … imbalance
+
+### TE-145  reviewer=R4 verdict=minor dup_group=None
+REVIEWER_COMMENT: incorrect word: umm--->hmm
+ORIGINAL: Healthy food తినాలి, oily food తినద్దు red meet తినద్దు, umm. Fishఉ eggsఉ అయి తినోచ్చా mam?
+GT      : Healthy food తినాలి, oily food తినద్దు red meet తినద్దు, hmm. Fishఉ eggsఉ అయి తినోచ్చా mam?
+word_errors=1 ref_words=15
+  h0 [FILLER/filler variant/count changed] «umm.» -> «hmm.»   ctx: తినద్దు, … Fishఉ
+
+### TE-147  reviewer=R4 verdict=minor dup_group=None
+REVIEWER_COMMENT: incorrect word: umm--->hmm, ah--->ఆ.
+ORIGINAL: ఇప్పుడేమైందది ball బయట సగం ఉంది. umm. Joint లోపలికి లేదు. నేనేం చెప్తున్నాను, దాన్ని లోపలికి తోసిపెట్టురా అని చెప్తున్నాను. Okay. అర్థమైందా? ఉంచితే నీకు ఎంతవరకు అవుతుందో. ఒకవేళ పంతొమ్, పజ్జేనిమిదేళ్ళు పంతొమ్మిదేళ్ళకి, ప్రతి ఒక మూడు నెలలకో ఆరు నెలలకో ఒకసారి కనపడాలి. ఎలా ఉందో చూస్తా నేను. Okay. So, ah ఇది, బయటికి వచ్చి ఉండేది, ఇలా లోపలికి వెళ్తూ ఉందనుకో, very good, operations అవసరం లేదు. లేదంటే ప్రతిసారి.
+GT      : ఇప్పుడేమైందది ball బయట సగం ఉంది. hmm. Joint లోపలికి లేదు. నేనేం చెప్తున్నాను, దాన్ని లోపలికి తోసిపెట్టురా అని చెప్తున్నాను. Okay. అర్థమైందా? ఉంచితే నీకు ఎంతవరకు అవుతుందో. ఒకవేళ పంతొమ్, పజ్జేనిమిదేళ్ళు పంతొమ్మిదేళ్ళకి, ప్రతి ఒక మూడు నెలలకో ఆరు నెలలకో ఒకసారి కనపడాలి. ఎలా ఉందో చూస్తా నేను. Okay. So, ఆ. ఇది, బయటికి వచ్చి ఉండేది, ఇలా లోపలికి వెళ్తూ ఉందనుకో, very good, operations అవసరం లేదు. లేదంటే ప్రతిసారి
+word_errors=3 ref_words=56
+  h0 [FILLER/filler variant/count changed] «umm.» -> «hmm.»   ctx: ఉంది. … Joint
+  h1 [AFFIRM/affirmation/filler swap or insert] «ah» -> «ఆ.»   ctx: So, … ఇది,
+  h2 [PUNCT/punctuation only] «ప్రతిసారి.» -> «ప్రతిసారి»   ctx: లేదంటే … $
+
+### TE-148  reviewer=R5 verdict=minor dup_group=CH-1476E77E10B6F43466D21F9E71CA71FB
+REVIEWER_COMMENT: Capitalisation error: Physiotherapy (procedure name)
+Filler word : uh not eh -> But uh, uh,
+ORIGINAL: Frozen Shoulder. But why can't physio can help, no? I had twice doctor, physio helped me. If it is a very little amount of Frozen Shoulder, huh, you could do it by physiotherapy. Okay. Okay? huh. But eh, eh, if the, oh freeze is so bad, hmm, physiotherapy it will only, add more pain to it. So watch. So why this in calf rotation and you don't need to see this, you know what it is. Yeah, yeah, I'll do it. I mean I'll have a look at it. Okay. There would be other things associated.
+GT      : Frozen Shoulder. But why can't physio can help, no? I had twice doctor, physio helped me. If it is a very little amount of Frozen Shoulder, huh, you could do it by Physiotherapy. Okay. Okay? huh. But uh, uh, if the, oh freeze is so bad, hmm, physiotherapy it will only, add more pain to it. So watch. So why this in calf rotation and you don't need to see this, you know what it is. Yeah, yeah, I'll do it. I mean I'll have a look at it. Okay. There would be other things associated.
+word_errors=3 ref_words=96
+  h0 [CASE/case (+punct/spacing)] «physiotherapy.» -> «Physiotherapy.»   ctx: by … Okay.
+  h1 [FILLER/filler variant/count changed] «eh, eh,» -> «uh, uh,»   ctx: But … if
+
+### TE-149  reviewer=R4 verdict=minor dup_group=CH-1476E77E10B6F43466D21F9E71CA71FB
+REVIEWER_COMMENT: punctuation: bad, hmm--->bad. hmm,  of Frozen Shoulder, huh, you---->of frozen shoulder. huh. You
+ORIGINAL: Frozen Shoulder. But why can't physio can help, no? I had twice doctor, physio helped me. If it is a very little amount of Frozen Shoulder, huh, you could do it by physiotherapy. Okay. Okay? huh. But eh, eh, if the, oh freeze is so bad, hmm, physiotherapy it will only, add more pain to it. So watch. So why this in calf rotation and you don't need to see this, you know what it is. Yeah, yeah, I'll do it. I mean I'll have a look at it. Okay. There would be other things associated.
+GT      : Frozen Shoulder. But why can't physio can help, no? I had twice doctor, physio helped me. If it is a very little amount of Frozen Shoulder. huh. You could do it by physiotherapy. Okay. Okay? huh. But eh, eh, if the, oh freeze is so bad. hmm, physiotherapy it will only, add more pain to it. So watch. So why this in calf rotation and you don't need to see this, you know what it is. Yeah, yeah, I'll do it. I mean I'll have a look at it. Okay. There would be other things associated.
+word_errors=4 ref_words=96
+  h0 [CASE/case (+punct/spacing)] «Shoulder, huh, you» -> «Shoulder. huh. You»   ctx: Frozen … could
+  h1 [PUNCT/punctuation only] «bad,» -> «bad.»   ctx: so … hmm,

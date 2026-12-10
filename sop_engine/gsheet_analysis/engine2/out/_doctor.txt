@@ -1,0 +1,11 @@
+== GU-040/original
+INPUT: તો uh આ doctor uh Sanjeev Bhatia, cardiologist સાહેબ છે, એમણે જોયેલું જ છે. એમને બતાડજો. તો પછી એ Bhatia સાહેબ તમને [B P]{BP} ની દવા લખી આપે અત્યારે. અને પછી આગળની દવા તમારે જો [B P]{BP} normal રહેતું હોય તો ચાલુ રાખજો નઇતર પછી તમારે મહિના પછી ત્યાં સાહેબને મળીને [B P]{BP} ની દવા જે આઘી પાછી કરવી હોય એ કરાઈ દેજો.
+  b_suggestions gemini B_CASE 'doctor'->'Doctor' WHY: Capitalise titles like Doctor before a name.
+== GU-040/ground_truth
+INPUT: તો uh આ doctor uh Sanjeev Bhatia, Cardiologist સાહેબ છે, એમણે જોયેલું જ છે. એમને બતાડજો. તો પછી એ Bhatia સાહેબ તમને [B P]{BP} ની દવા લખી આપે અત્યારે. અને પછી આગળની દવા તમારે જો [B P]{BP} normal રહેતું હોય તો ચાલુ રાખજો નઇતર પછી તમારે મહિના પછી ત્યાં સાહેબને મળીને [B P]{BP} ની દવા જે આઘી પાછી કરવી હોય એ કરાઈ દેજો.
+  b_edits gemini+gpt B_CASE 'doctor'->'Doctor' WHY: Capitalise specialist and professional titles like Doctor. | Capitalise the first non-filler Latin-script word of the sentence; fillers remain lowercase.
+== GU-158/original
+INPUT: હંમેશા આપણે જ્યારે કોઈ ભી બીમારી હોય, doctor પાસે જઈએ તો એ કહે કે હા, હારું થઈ જશે, હારું થઈ જશે. જો સારું થયું નથી તો કહે, ચલો આપણે injection લઈએ. આપણે હંમેશા પેલા shortcut શોધતા  હોઈયે છીએ. હા.
+  b_edits gemini+gpt B_CASE 'doctor'->'Doctor' WHY: Capitalise specialist titles and medical professionals like Doctor as per CASE rules. | SOP: capitalise the first Latin-script word of a sentence.
+== GU-158/ground_truth
+INPUT: હંમેશા આપણે જ્યારે કોઈ ભી બીમારી હોય, doctor પાસે જઈએ તો એ કહે કે હા, હારું થઈ જશે, હારું થઈ જશે. જો સારું થયું નથી તો કહે, ચલો આપણે injection લઈએ. આપણે હંમેશા પેલા shortcut શોધતા  હોઈયે. હા.

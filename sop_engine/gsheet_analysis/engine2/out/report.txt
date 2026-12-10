@@ -1,0 +1,188 @@
+Original vs sheet GT                       Gujarati raw       8.48%  (337/3974)
+Original vs sheet GT                       Gujarati lenient   6.21%  (247/3978)
+Original vs sheet GT                       Telugu   raw      11.08%  (455/4108)
+Original vs sheet GT                       Telugu   lenient   7.47%  (309/4135)
+Original vs sheet GT                       All      raw       9.80%  (792/8082)
+Original vs sheet GT                       All      lenient   6.85%  (556/8113)
+Engine A(original) vs sheet GT             Gujarati raw       8.73%  (347/3974)
+Engine A(original) vs sheet GT             Gujarati lenient   6.64%  (264/3978)
+Engine A(original) vs sheet GT             Telugu   raw      11.34%  (466/4108)
+Engine A(original) vs sheet GT             Telugu   lenient   7.79%  (322/4135)
+Engine A(original) vs sheet GT             All      raw      10.06%  (813/8082)
+Engine A(original) vs sheet GT             All      lenient   7.22%  (586/8113)
+Engine A+B(original) vs sheet GT           Gujarati raw       7.98%  (317/3974)
+Engine A+B(original) vs sheet GT           Gujarati lenient   6.33%  (252/3978)
+Engine A+B(original) vs sheet GT           Telugu   raw      11.73%  (482/4108)
+Engine A+B(original) vs sheet GT           Telugu   lenient   7.74%  (320/4135)
+Engine A+B(original) vs sheet GT           All      raw       9.89%  (799/8082)
+Engine A+B(original) vs sheet GT           All      lenient   7.05%  (572/8113)
+Original vs GT_fixed                       Gujarati raw      10.73%  (423/3942)
+Original vs GT_fixed                       Gujarati lenient   8.26%  (326/3946)
+Original vs GT_fixed                       Telugu   raw      11.56%  (474/4100)
+Original vs GT_fixed                       Telugu   lenient   8.02%  (331/4129)
+Original vs GT_fixed                       All      raw      11.15%  (897/8042)
+Original vs GT_fixed                       All      lenient   8.14%  (657/8075)
+Engine A(original) vs GT_fixed             Gujarati raw       6.90%  (272/3942)
+Engine A(original) vs GT_fixed             Gujarati lenient   4.76%  (188/3946)
+Engine A(original) vs GT_fixed             Telugu   raw      10.68%  (438/4100)
+Engine A(original) vs GT_fixed             Telugu   lenient   7.34%  (303/4129)
+Engine A(original) vs GT_fixed             All      raw       8.83%  (710/8042)
+Engine A(original) vs GT_fixed             All      lenient   6.08%  (491/8075)
+Engine A+B(original) vs GT_fixed           Gujarati raw       6.11%  (241/3942)
+Engine A+B(original) vs GT_fixed           Gujarati lenient   4.46%  (176/3946)
+Engine A+B(original) vs GT_fixed           Telugu   raw      10.15%  (416/4100)
+Engine A+B(original) vs GT_fixed           Telugu   lenient   7.10%  (293/4129)
+Engine A+B(original) vs GT_fixed           All      raw       8.17%  (657/8042)
+Engine A+B(original) vs GT_fixed           All      lenient   5.81%  (469/8075)
+Original vs sheet GT (no engine)           Gujarati raw       8.48%  (337/3974)
+Original vs sheet GT (no engine)           Gujarati lenient   6.21%  (247/3978)
+Original vs sheet GT (no engine)           Telugu   raw      11.08%  (455/4108)
+Original vs sheet GT (no engine)           Telugu   lenient   7.47%  (309/4135)
+Original vs sheet GT (no engine)           All      raw       9.80%  (792/8082)
+Original vs sheet GT (no engine)           All      lenient   6.85%  (556/8113)
+A(original) vs A(GT)                       Gujarati raw       6.53%  (257/3937)
+A(original) vs A(GT)                       Gujarati lenient   4.54%  (179/3941)
+A(original) vs A(GT)                       Telugu   raw      10.34%  (424/4099)
+A(original) vs A(GT)                       Telugu   lenient   7.29%  (301/4128)
+A(original) vs A(GT)                       All      raw       8.47%  (681/8036)
+A(original) vs A(GT)                       All      lenient   5.95%  (480/8069)
+A+B(original) vs A+B(GT)                   Gujarati raw       5.61%  (221/3937)
+A+B(original) vs A+B(GT)                   Gujarati lenient   4.24%  (167/3941)
+A+B(original) vs A+B(GT)                   Telugu   raw       9.78%  (401/4100)
+A+B(original) vs A+B(GT)                   Telugu   lenient   7.14%  (295/4129)
+A+B(original) vs A+B(GT)                   All      raw       7.74%  (622/8037)
+A+B(original) vs A+B(GT)                   All      lenient   5.73%  (462/8070)
+Sheet GT vs GT_fixed                       Gujarati raw       3.20%  (126/3942)
+Sheet GT vs GT_fixed                       Gujarati lenient   2.74%  (108/3946)
+Sheet GT vs GT_fixed                       Telugu   raw       2.46%  (101/4100)
+Sheet GT vs GT_fixed                       Telugu   lenient   0.80%  (33/4129)
+Sheet GT vs GT_fixed                       All      raw       2.82%  (227/8042)
+Sheet GT vs GT_fixed                       All      lenient   1.75%  (141/8075)
+A(GT) vs GT_fixed                          Gujarati raw       0.86%  (34/3942)
+A(GT) vs GT_fixed                          Gujarati lenient   0.56%  (22/3946)
+A(GT) vs GT_fixed                          Telugu   raw       1.20%  (49/4100)
+A(GT) vs GT_fixed                          Telugu   lenient   0.29%  (12/4129)
+A(GT) vs GT_fixed                          All      raw       1.03%  (83/8042)
+A(GT) vs GT_fixed                          All      lenient   0.42%  (34/8075)
+A+B(GT) vs GT_fixed                        Gujarati raw       1.24%  (49/3942)
+A+B(GT) vs GT_fixed                        Gujarati lenient   0.56%  (22/3946)
+A+B(GT) vs GT_fixed                        Telugu   raw       0.88%  (36/4100)
+A+B(GT) vs GT_fixed                        Telugu   lenient   0.19%  (8/4129)
+A+B(GT) vs GT_fixed                        All      raw       1.06%  (85/8042)
+A+B(GT) vs GT_fixed                        All      lenient   0.37%  (30/8075)
+
+ref=sheet GT: original -> A+B(original)                 better  43 worse  44 same 153 worse: GU-004,GU-013,GU-027,GU-032,GU-033,GU-039,GU-040,GU-052,GU-062,GU-064,GU-080,GU-097,GU-112,GU-142,GU-144,GU-175,GU-178,GU-188,GU-200,GU-206,TE-003,TE-010,TE-011,TE-031,TE-040,TE-045,TE-053,TE-056,TE-071,TE-100
+ref=GT_fixed: original -> A(original)                   better  58 worse   1 same 181 worse: TE-011
+ref=GT_fixed: original -> A+B(original)                 better  82 worse   9 same 149 worse: GU-097,TE-011,TE-031,TE-071,TE-107,TE-128,TE-138,TE-170,TE-190
+ref=GT_fixed: A(original) -> A+B(original)              better  37 worse  11 same 192 worse: GU-080,GU-097,GU-157,GU-188,TE-031,TE-071,TE-107,TE-128,TE-138,TE-170,TE-190
+both sides: (original,GT) -> (A+B(original),A+B(GT))    better  79 worse  11 same 150 worse: GU-032,GU-101,GU-142,GU-191,TE-011,TE-032,TE-040,TE-107,TE-149,TE-201,TE-202
+
+ground_truth A01_WS_COLLAPSE            edits  21 better   0 worse   0 neutral  21 Δerr +0
+ground_truth A02_SPACE_BEFORE_PUNCT     edits   5 better   4 worse   0 neutral   1 Δerr -8
+ground_truth A03_SPACE_AFTER_PUNCT      edits   3 better   3 worse   0 neutral   0 Δerr -6
+ground_truth A04_BRACKET_INNER_SPACE    edits   1 better   1 worse   0 neutral   0 Δerr -2
+ground_truth A06_PAIR_SEPARATION        edits   1 better   1 worse   0 neutral   0 Δerr -2
+ground_truth A07_BROKEN_BRACKET         edits   1 better   1 worse   0 neutral   0 Δerr -1
+ground_truth A11_NAME_HONORIFIC         edits   3 better   3 worse   0 neutral   0 Δerr -6
+ground_truth A12_FILLER_LOWER           edits   1 better   1 worse   0 neutral   0 Δerr -1
+ground_truth A13_EH_TO_UH               edits   2 better   2 worse   0 neutral   0 Δerr -2
+ground_truth A15_JOIN_LATIN_SUFFIX      edits  32 better  32 worse   0 neutral   0 Δerr -64
+ground_truth A16_JOIN_PAIR_SUFFIX       edits   8 better   8 worse   0 neutral   0 Δerr -15
+ground_truth A17_JOIN_GU_NATIVE         edits   7 better   7 worse   0 neutral   0 Δerr -14
+ground_truth A18_DOCTOR_LOWER           edits   1 better   1 worse   0 neutral   0 Δerr -1
+ground_truth A20_DATE_SPOKEN_CASE       edits   1 better   1 worse   0 neutral   0 Δerr -1
+ground_truth A26_DATE_WRITTEN           edits   1 better   1 worse   0 neutral   0 Δerr -1
+ground_truth A27_FINAL_STOP             edits  20 better  20 worse   0 neutral   0 Δerr -20
+ground_truth B_BRACKET_FORMAT           edits   1 better   1 worse   0 neutral   0 Δerr -4
+ground_truth B_CASE                     edits  57 better  25 worse  32 neutral   0 Δerr +7
+ground_truth B_LIST_COMMA               edits   1 better   1 worse   0 neutral   0 Δerr -1
+ground_truth B_QUESTION_MARK            edits   3 better   2 worse   1 neutral   0 Δerr -1
+ground_truth B_SENTENCE_BREAK           edits   1 better   0 worse   1 neutral   0 Δerr +1
+original     A01_WS_COLLAPSE            edits  30 better   0 worse   0 neutral  30 Δerr +0
+original     A02_SPACE_BEFORE_PUNCT     edits   2 better   1 worse   1 neutral   0 Δerr -1
+original     A03_SPACE_AFTER_PUNCT      edits   7 better   5 worse   1 neutral   1 Δerr -9
+original     A06_PAIR_SEPARATION        edits   2 better   2 worse   0 neutral   0 Δerr -3
+original     A07_BROKEN_BRACKET         edits   1 better   1 worse   0 neutral   0 Δerr -1
+original     A08_IDENTICAL_SIDES        edits   1 better   1 worse   0 neutral   0 Δerr -3
+original     A09_SEGMENT_WORDS          edits   2 better   2 worse   0 neutral   0 Δerr -2
+original     A10_NATIVE_LATIN_SPLIT     edits   2 better   1 worse   1 neutral   0 Δerr -1
+original     A12_FILLER_LOWER           edits   8 better   8 worse   0 neutral   0 Δerr -8
+original     A13_EH_TO_UH               edits   4 better   4 worse   0 neutral   0 Δerr -4
+original     A14_GU_AH_MID              edits   3 better   3 worse   0 neutral   0 Δerr -3
+original     A15_JOIN_LATIN_SUFFIX      edits  40 better  40 worse   0 neutral   0 Δerr -78
+original     A16_JOIN_PAIR_SUFFIX       edits  13 better  13 worse   0 neutral   0 Δerr -25
+original     A17_JOIN_GU_NATIVE         edits  19 better  19 worse   0 neutral   0 Δerr -38
+original     A18_DOCTOR_LOWER           edits   1 better   1 worse   0 neutral   0 Δerr -1
+original     A20_DATE_SPOKEN_CASE       edits   4 better   4 worse   0 neutral   0 Δerr -4
+original     A21_NOUGHT                 edits   2 better   2 worse   0 neutral   0 Δerr -2
+original     A22_SPELLING               edits   1 better   1 worse   0 neutral   0 Δerr -1
+original     A23_SMALL_COUNT_WORDS      edits   2 better   2 worse   0 neutral   0 Δerr -2
+original     A26_DATE_WRITTEN           edits   1 better   1 worse   0 neutral   0 Δerr -1
+original     B_BRACKET_FORMAT           edits   5 better   5 worse   0 neutral   0 Δerr -20
+original     B_CASE                     edits  77 better  52 worse  23 neutral   2 Δerr -29
+original     B_JOIN_SUFFIX              edits   1 better   1 worse   0 neutral   0 Δerr -2
+original     B_LIST_COMMA               edits   2 better   2 worse   0 neutral   0 Δerr -2
+original     B_QUESTION_MARK            edits   2 better   1 worse   1 neutral   0 Δerr +0
+
+WORSE EDITS:
+ground_truth B_CASE                   GU-024 esthetist છે એટલે ⟦anaesthesiaના⟧ doctor છે. umhm.  →  esthetist છે એટલે ⟦Anaesthesiaના⟧ doctor છે. umhm.
+ground_truth B_CASE                   GU-024 n એટલે Orthopedic ⟦surgeryમાં⟧ જે spineની traini  →  n એટલે Orthopedic ⟦Surgeryમાં⟧ જે spineની traini
+ground_truth B_SENTENCE_BREAK         GU-032 ા કરવા compulsory ⟦છે⟧ તમે કોઈ પણ ગોળી લ  →  ા કરવા compulsory ⟦છે.⟧ તમે કોઈ પણ ગોળી લ
+original     B_CASE                   GU-053 can handle. Blood ⟦pressureની⟧ દેવા તારે [B P]{B  →  can handle. Blood ⟦Pressureની⟧ દેવા તારે [B P]{B
+ground_truth B_CASE                   GU-053 can handle. Blood ⟦pressureની⟧ દવા તારે [B P]{BP  →  can handle. Blood ⟦Pressureની⟧ દવા તારે [B P]{BP
+original     B_CASE                   GU-080 શુ. હા. એ પ્રમાણે ⟦dilatation⟧ કરશે. બરાબર?  →  શુ. હા. એ પ્રમાણે ⟦Dilatation⟧ કરશે. બરાબર?
+original     B_CASE                   GU-080 oscopy અને guided ⟦dilatation.⟧ Doctor Bhavesh Th  →  oscopy અને guided ⟦Dilatation.⟧ Doctor Bhavesh Th
+original     B_CASE                   GU-080 થી. Endoscopy અને ⟦guided⟧ Dilatation. Docto  →  થી. Endoscopy અને ⟦Guided⟧ Dilatation. Docto
+original     B_CASE                   GU-080 now we can go for ⟦dilatation.⟧ કોઈ વાંધો નથી. En  →  now we can go for ⟦Dilatation.⟧ કોઈ વાંધો નથી. En
+ground_truth B_CASE                   GU-080 શુ. હા. એ પ્રમાણે ⟦dilatation⟧ કરશે. બરાબર?  →  શુ. હા. એ પ્રમાણે ⟦Dilatation⟧ કરશે. બરાબર?
+ground_truth B_CASE                   GU-080 oscopy અને guided ⟦dilatation.⟧ Doctor Bhavesh Th  →  oscopy અને guided ⟦Dilatation.⟧ Doctor Bhavesh Th
+ground_truth B_CASE                   GU-080 થી. Endoscopy અને ⟦guided⟧ Dilatation. Docto  →  થી. Endoscopy અને ⟦Guided⟧ Dilatation. Docto
+ground_truth B_CASE                   GU-080 now we can go for ⟦dilatation.⟧ કોઈ વાંધો નથી. En  →  now we can go for ⟦Dilatation.⟧ કોઈ વાંધો નથી. En
+original     B_CASE                   GU-097 अच्छा, ⟦Right.⟧ अब जब तुम anxious  →  अच्छा, ⟦right.⟧ अब जब तुम anxious
+ground_truth B_CASE                   GU-097 अच्छा, ⟦Right.⟧ अब जब तुम anxious  →  अच्छा, ⟦right.⟧ अब जब तुम anxious
+ground_truth B_CASE                   GU-101 rast and cervical ⟦screening.⟧ પેલા સાહેબને કીધુ  →  rast and cervical ⟦Screening.⟧ પેલા સાહેબને કીધુ
+ground_truth B_CASE                   GU-101 with contrast and ⟦cervical⟧ Screening. પેલા સ  →  with contrast and ⟦Cervical⟧ Screening. પેલા સ
+original     A03_SPACE_AFTER_PUNCT    GU-109  ready થઈ ગયું તુ.⟦⟧umhm. પછી નથી થઈ?   →   ready થઈ ગયું તુ.⟦ ⟧umhm. પછી નથી થઈ? 
+original     B_CASE                   GU-112 Bloodના report, X ⟦ray,⟧ [E C G]{ECG}, ને   →  Bloodના report, X ⟦Ray,⟧ [E C G]{ECG}, ને 
+ground_truth B_CASE                   GU-112 Bloodના report, X ⟦ray,⟧ [E C G]{ECG}, ને   →  Bloodના report, X ⟦Ray,⟧ [E C G]{ECG}, ને 
+original     A02_SPACE_BEFORE_PUNCT   GU-142 ય ને તયે કરાઈ દેજો⟦ ⟧.  →  ય ને તયે કરાઈ દેજો⟦⟧.
+ground_truth B_CASE                   GU-150 R} અને treatment, ⟦Tablet⟧ Dolo [six fifty]{  →  R} અને treatment, ⟦tablet⟧ Dolo [six fifty]{
+original     B_QUESTION_MARK          GU-157 ? પેટમાં એટલે શું ⟦મને.⟧  →  ? પેટમાં એટલે શું ⟦મને?⟧
+ground_truth B_QUESTION_MARK          GU-157 ? પેટમાં એટલે શું ⟦મને.⟧  →  ? પેટમાં એટલે શું ⟦મને?⟧
+ground_truth B_CASE                   GU-170 દવા, ⟦Injection,⟧ Steroid, Physioth  →  દવા, ⟦injection,⟧ Steroid, Physioth
+original     B_CASE                   GU-188 આમાં [L five]{L5} ⟦sacralization⟧ આવ્યું છે. તો [L   →  આમાં [L five]{L5} ⟦Sacralization⟧ આવ્યું છે. તો [L 
+ground_truth B_CASE                   GU-188 આમાં [L five]{L5} ⟦sacralization⟧ આવ્યું છે. તો [L   →  આમાં [L five]{L5} ⟦Sacralization⟧ આવ્યું છે. તો [L 
+ground_truth B_CASE                   GU-191 l એવા Lubricating ⟦drops⟧ prescribe કરું છુ  →  l એવા Lubricating ⟦Drops⟧ prescribe કરું છુ
+original     A10_NATIVE_LATIN_SPLIT   TE-011 ట్లేదని చూస్తున్నా⟦⟧tch. umhm. అది చూస  →  ట్లేదని చూస్తున్నా⟦ ⟧tch. umhm. అది చూస
+original     B_CASE                   TE-031 fect ఏం కాలేదు. T ⟦score⟧ [one point three]  →  fect ఏం కాలేదు. T ⟦Score⟧ [one point three]
+ground_truth B_CASE                   TE-031 fect ఏం కాలేదు. T ⟦score⟧ [one point three]  →  fect ఏం కాలేదు. T ⟦Score⟧ [one point three]
+original     B_CASE                   TE-071 Ah అట్లా ఉంది. So ⟦weight⟧ side అసలు ఆయె ఇంక  →  Ah అట్లా ఉంది. So ⟦Weight⟧ side అసలు ఆయె ఇంక
+ground_truth B_CASE                   TE-071 uh అట్లా ఉంది. So ⟦weight⟧ side అసలు ఆయె ఇంక  →  uh అట్లా ఉంది. So ⟦Weight⟧ side అసలు ఆయె ఇంక
+ground_truth B_CASE                   TE-085 y]{250} [m g]{mg} ⟦Tablet⟧ ఉంటది అదిమాత్రం.   →  y]{250} [m g]{mg} ⟦tablet⟧ ఉంటది అదిమాత్రం. 
+original     B_CASE                   TE-107 . Under qualified ⟦dieticians⟧ guidance you can   →  . Under qualified ⟦Dieticians⟧ guidance you can 
+original     B_CASE                   TE-107  th qualified, ah ⟦dieticians⟧ ah guidance. Unde  →   th qualified, ah ⟦Dieticians⟧ ah guidance. Unde
+original     B_CASE                   TE-113 స్తాను, uh sir, X ⟦ray⟧ Lumbar Spine, Dor  →  స్తాను, uh sir, X ⟦Ray⟧ Lumbar Spine, Dor
+original     B_CASE                   TE-113  లేవు sir. umhm X ⟦ray⟧ తీస్తాను, uh sir,  →   లేవు sir. umhm X ⟦Ray⟧ తీస్తాను, uh sir,
+ground_truth B_CASE                   TE-113 y తీస్తాను <is> X ⟦ray⟧ Lumbar Spine, Dor  →  y తీస్తాను <is> X ⟦Ray⟧ Lumbar Spine, Dor
+ground_truth B_CASE                   TE-113  లేవు sir. umhm X ⟦ray⟧ తీస్తాను <is> X R  →   లేవు sir. umhm X ⟦Ray⟧ తీస్తాను <is> X R
+original     B_CASE                   TE-128 ను, అప్పుడు blood ⟦test⟧ కావాలి. uhuh నేనొ  →  ను, అప్పుడు blood ⟦Test⟧ కావాలి. uhuh నేనొ
+original     B_CASE                   TE-128 ah అవును, అప్పుడు ⟦blood⟧ Test కావాలి. uhuh  →  ah అవును, అప్పుడు ⟦Blood⟧ Test కావాలి. uhuh
+ground_truth B_CASE                   TE-128 ను, అప్పుడు blood ⟦test⟧ కావాలి. అహ నేనొక్  →  ను, అప్పుడు blood ⟦Test⟧ కావాలి. అహ నేనొక్
+ground_truth B_CASE                   TE-128  ఆ అవును, అప్పుడు ⟦blood⟧ Test కావాలి. అహ న  →   ఆ అవును, అప్పుడు ⟦Blood⟧ Test కావాలి. అహ న
+original     B_CASE                   TE-138 రికి వాళ్లు Sugar ⟦test⟧ కూడా three months  →  రికి వాళ్లు Sugar ⟦Test⟧ కూడా three months
+ground_truth B_CASE                   TE-138 రికి వాళ్లు Sugar ⟦test⟧ కూడా three months  →  రికి వాళ్లు Sugar ⟦Test⟧ కూడా three months
+original     B_CASE                   TE-148 had twice doctor, ⟦physio⟧ helped me. If it   →  had twice doctor, ⟦Physio⟧ helped me. If it 
+original     B_CASE                   TE-148 er. But why can't ⟦physio⟧ can help, no? I h  →  er. But why can't ⟦Physio⟧ can help, no? I h
+ground_truth B_CASE                   TE-148 had twice doctor, ⟦physio⟧ helped me. If it   →  had twice doctor, ⟦Physio⟧ helped me. If it 
+ground_truth B_CASE                   TE-148 er. But why can't ⟦physio⟧ can help, no? I h  →  er. But why can't ⟦Physio⟧ can help, no? I h
+original     B_CASE                   TE-149 had twice doctor, ⟦physio⟧ helped me. If it   →  had twice doctor, ⟦Physio⟧ helped me. If it 
+original     B_CASE                   TE-149 er. But why can't ⟦physio⟧ can help, no? I h  →  er. But why can't ⟦Physio⟧ can help, no? I h
+original     B_CASE                   TE-170 ng ఒస్తుందా? <is> ⟦Urine⟧ ఎళ్ళేదగ్గర itchin  →  ng ఒస్తుందా? <is> ⟦urine⟧ ఎళ్ళేదగ్గర itchin
+ground_truth B_CASE                   TE-170 ng ఒస్తుందా? <is> ⟦Urine⟧ ఎళ్ళేదగ్గర itchin  →  ng ఒస్తుందా? <is> ⟦urine⟧ ఎళ్ళేదగ్గర itchin
+ground_truth B_CASE                   TE-186 చ్చింది, Senocoba ⟦hy,⟧ Rosubus Gold, Rab  →  చ్చింది, Senocoba ⟦Hy,⟧ Rosubus Gold, Rab
+original     B_CASE                   TE-190 ి. hmm. మీరు వేరే ⟦Fiber⟧ use చేశారు. ఈ Gua  →  ి. hmm. మీరు వేరే ⟦fiber⟧ use చేశారు. ఈ Gua
+ground_truth B_CASE                   TE-190 se చేశారు. ఈ Guar ⟦gum⟧ fiber, gut issues  →  se చేశారు. ఈ Guar ⟦Gum⟧ fiber, gut issues
+ground_truth B_CASE                   TE-190  ఉంటది. మీరు వేరే ⟦Fiber⟧ use చేశారు. ఈ Gua  →   ఉంటది. మీరు వేరే ⟦fiber⟧ use చేశారు. ఈ Gua
+ground_truth B_CASE                   TE-190 hmm. Guar ⟦gum⟧ fiber ఉంటది. మీరు  →  hmm. Guar ⟦Gum⟧ fiber ఉంటది. మీరు
+ground_truth B_CASE                   TE-201  Tablets uh? <is> ⟦Stent⟧ ఏసింది Jayadevaలో  →   Tablets uh? <is> ⟦stent⟧ ఏసింది Jayadevaలో
+ground_truth B_CASE                   TE-202 ase అయింది. Sperm ⟦count⟧ చూస్తే [వంద]{100}  →  ase అయింది. Sperm ⟦Count⟧ చూస్తే [వంద]{100}

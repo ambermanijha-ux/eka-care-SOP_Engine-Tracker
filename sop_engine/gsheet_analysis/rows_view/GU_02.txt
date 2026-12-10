@@ -1,0 +1,223 @@
+### GU-045  reviewer=R5 verdict=major dup_group=None
+REVIEWER_COMMENT: filler error -> So, uh, અત્યારે હું   ,  Urine [R M]{R/M} અને uh.   (filler -> uh not ah)
+દિવસમાં -> combined word.
+Double representation error -> [Urine R M]{Urine R/M}
+ORIGINAL: You are a pregnant. So, ah, અત્યારે હું એક દવા ચાલુ કરું છુ Dolo [six fifty]{650} દિવસ માં બે વાર લેવાની. હું test કરી રહ્યો છું અત્યારે [C B C]{CBC}, [S G P T]{SGPT}, Urine [R M]{R/M} અને ah.
+GT      : You are a pregnant. So, uh, અત્યારે હું એક દવા ચાલુ કરું છુ Dolo [six fifty]{650} દિવસમાં બે વાર લેવાની. હું test કરી રહ્યો છું અત્યારે [C B C ]{CBC}, [S G P T]{SGPT}, [Urine R M]{Urine R/M} અને uh.
+word_errors=10 ref_words=40
+  h0 [FILLER/filler variant/count changed] «ah,» -> «uh,»   ctx: So, … અત્યારે
+  h1 [SPACING/join/split only] «દિવસ માં» -> «દિવસમાં»   ctx: fifty]{650} … બે
+  h2 [SPACING/join/split only] «C]{CBC},» -> «C ]{CBC},»   ctx: B … [S
+  h3 [NOTATION/bracket format only, spoken side same] «Urine [R M]{R/M}» -> «[Urine R M]{Urine R/M}»   ctx: T]{SGPT}, … અને
+  h4 [FILLER/filler variant/count changed] «ah.» -> «uh.»   ctx: અને … $
+
+### GU-046  reviewer=R1 verdict=minor dup_group=None
+REVIEWER_COMMENT: Combined word - નસને
+ORIGINAL: અને એટલા માટે જ આપણે second surgery avoid કરીયે છીએ, કેમ કે બધું ચોંટેલું હોય અંદર. hmm. પછી ખોટું મોઢા નું Paralysis પડી જાય કે હાથ પગ નું Paralysis પડી જાય, એ that is also not acceptable for any patient. તો જે નસ ને જે damage, damage ના કહેવાય, પણ જે heat મળી છે, એ ધીરે ધીરે recovery થય જાય? Yes, એ recover થાય ધીરે ધીરે. That's what I am telling you. hmm.
+GT      : અને એટલા માટે જ આપણે second surgery avoid કરીયે છીએ, કેમ કે બધું ચોંટેલું હોય અંદર. hmm. પછી ખોટું મોઢાનું Paralysis પડી જાય કે હાથ પગ નું Paralysis પડી જાય, એ that is also not acceptable for any patient. તો જે નસને જે damage, damage ના કહેવાય, પણ જે heat મળી છે, એ ધીરે ધીરે recovery થય જાય? Yes, એ recover થાય ધીરે ધીરે. That's what I am telling you. hmm.
+word_errors=4 ref_words=71
+  h0 [SPACING/join/split only] «મોઢા નું» -> «મોઢાનું»   ctx: ખોટું … Paralysis
+  h1 [SPACING/join/split only] «નસ ને» -> «નસને»   ctx: જે … જે
+
+### GU-047  reviewer=R5 verdict=major dup_group=None
+REVIEWER_COMMENT: Filler missed in beginning : umhm.
+Incorrect word: Per abdomen -> not upper abdomen.
+auscultationમાં-> not capital
+ORIGINAL: Respiration, Auscultationમાં clear છે. Upper abdomen soft,  non tender છે. Okay, જુઓ, હવે ખાવામાં તમારે ધ્યાન રાખવાનું. ઘી, તેલ, દૂધ, મરચા વાળું બંધ.
+GT      : umhm. Respiration, auscultationમાં clear છે. Per abdomen soft,  non tender છે. Okay, જુઓ, હવે ખાવામાં તમારે ધ્યાન રાખવાનું. ઘી, તેલ, દૂધ, મરચા વાળું બંધ.
+word_errors=3 ref_words=24
+  h0 [FILLER/filler inserted] «» -> «umhm.»   ctx: ^ … Respiration,
+  h1 [CASE/case (+punct/spacing)] «Auscultationમાં» -> «auscultationમાં»   ctx: Respiration, … clear
+  h2 [LEX_SPELL/near spelling (sim 0.60)] «Upper» -> «Per»   ctx: છે. … abdomen
+
+### GU-050  reviewer=R1 verdict=minor dup_group=None
+REVIEWER_COMMENT: Combined word - દિવસથી
+ORIGINAL: કેટલાક દિવસ થી માસિક નથી આવતા? અચ્છા, બે દિવસ થી માસિક નથી આવતા અને uh, બહુ time થી બહુ વધારે માસિક આવતા હતા. બે દિવસ થી બંધ થયા છે. uh, લોહી ઘટી ગયું છે, નબળાઈ આવે છે, બહુ જ પેઢુંમાં બહુ જ દુખાવો થઈ સફેદ પાણી પડે છે.
+GT      : કેટલાક દિવસથી માસિક નથી આવતા? અચ્છા, બે દિવસથી માસિક નથી આવતા અને uh, બહુ time થી બહુ વધારે માસિક આવતા હતા. બે દિવસથી બંધ થયા છે. uh, લોહી ઘટી ગયું છે, નબળાઈ આવે છે, બહુ જ પેઢુંમાં બહુ જ દુખાવો થઈ સફેદ પાણી પડે છે.
+word_errors=6 ref_words=45
+  h0 [SPACING/join/split only] «દિવસ થી» -> «દિવસથી»   ctx: કેટલાક … માસિક
+  h1 [SPACING/join/split only] «દિવસ થી» -> «દિવસથી»   ctx: બે … માસિક
+  h2 [SPACING/join/split only] «દિવસ થી» -> «દિવસથી»   ctx: બે … બંધ
+
+### GU-052  reviewer=R1 verdict=minor dup_group=None
+REVIEWER_COMMENT: Remove extra spacing - ગયું. hmm. તો એ.
+ORIGINAL: Hello sir, હા, બોલો. એક તો આપડે Vinod kumar Patel patient હતું. hmm. Anatomy વાળું. તો એ patient ઘરે expire થઈ ગયું.  hmm. તો એ.
+GT      : Hello sir, હા, બોલો. એક તો આપડે Vinod kumar Patel patient હતું. hmm. Anatomy વાળું. તો એ patient ઘરે expire થઈ ગયું. hmm. તો એ.
+word_errors=0 ref_words=25
+
+### GU-053  reviewer=R5 verdict=minor dup_group=None
+REVIEWER_COMMENT: Punctuation comma missed- ઊંઘ, Depression , Anxiety, Psychiatrist -> capital (diagnosis)
+incorrect word- દવા તારે
+Punctuation (comma) missed-> તારે [B P]{BP}ના doctor, [B P]{BP} મપાવે છે ઘરે?
+ORIGINAL: એ તારું ઊંઘ depression, anxiety એ બધું psychiatrist can handle. Blood pressure ની દેવા તારે [B P]{BP} ના doctor [B P]{BP} મપાવે છે ઘરે?
+GT      : એ તારું ઊંઘ, Depression, Anxiety એ બધું Psychiatrist can handle. Blood pressure ની દવા તારે [B P]{BP}ના doctor, [B P]{BP} મપાવે છે ઘરે?
+word_errors=8 ref_words=23
+  h0 [CASE/case (+punct/spacing)] «ઊંઘ depression, anxiety» -> «ઊંઘ, Depression, Anxiety»   ctx: તારું … એ
+  h1 [CASE/case (+punct/spacing)] «psychiatrist» -> «Psychiatrist»   ctx: બધું … can
+  h2 [LEX_SPELL/near spelling (sim 0.75)] «દેવા» -> «દવા»   ctx: ની … તારે
+  h3 [PUNCT/punctuation + spacing] «P]{BP} ના doctor» -> «P]{BP}ના doctor,»   ctx: [B … [B
+
+### GU-057  reviewer=R1 verdict=not rated dup_group=None
+REVIEWER_COMMENT: Incorrect sentence - ના, ના sir જોડે જ હોય છે.
+missed word હા - હા. Okay. અડધો કલાક જેવું થાય.
+ORIGINAL: ડાબી આંખમાં? ના, એમ તો દેખાય છે, વાંચી શકું છું હું. ના બેન, આમાં [six thirty six]{6/36} જ vision છે. મોતિયો ક્યાં ઉતારયો તો? આપણે અહીંયા ઉતારયો તો? Nagari. Nagariમાં ઉતારયો તો. હું એક ટીપા નાખી ને તપાસ કરી લઉં? ના, ના sir એમ તો દેખાય છે. Okay. અડધો કલાક જેવું થાય.
+GT      : ડાબી આંખમાં? ના, એમ તો દેખાય છે, વાંચી શકું છું હું. ના બેન, આમાં [six thirty six]{6/36} જ vision છે. મોતિયો ક્યાં ઉતારયો તો? આપણે અહીંયા ઉતારયો તો? Nagari. Nagariમાં ઉતારયો તો. હું એક ટીપા નાખીને તપાસ કરી લઉં? ના, ના sir જોડે જ હોય છે. હા. Okay. અડધો કલાક જેવું થાય.
+word_errors=6 ref_words=52
+  h0 [SPACING/join/split only] «નાખી ને» -> «નાખીને»   ctx: ટીપા … તપાસ
+  h1 [LEX_SUB/different words (sim 0.22)] «એમ તો દેખાય» -> «જોડે જ હોય»   ctx: sir … છે.
+  h2 [AFFIRM/affirmation/filler swap or insert] «» -> «હા.»   ctx: છે. … Okay.
+
+### GU-058  reviewer=R1 verdict=major dup_group=None
+REVIEWER_COMMENT: પણ તેમને બોવ જ ખાઈ Incorrect - એમને બોવ છે.
+ORIGINAL: ને <is>. આ politics ખાલી જરા ખરાબ છે આના માટે પણ તેમને બોવ જ ખાઈ.
+GT      : ને <is>. આ politics ખાલી જરા ખરાબ છે આના માટે પણ એમને બોવ છે.
+word_errors=3 ref_words=14
+  h0 [LEX_SPELL/near spelling (sim 0.60)] «તેમને» -> «એમને»   ctx: પણ … બોવ
+  h1 [LEX_SUB/different words (sim 0.00)] «જ ખાઈ.» -> «છે.»   ctx: બોવ … $
+
+### GU-059  reviewer=R1 verdict=minor dup_group=None
+REVIEWER_COMMENT: Incorrect word heavyને - heaviness
+ORIGINAL: Okay, okay. બરાબર. જે discomfort અને pain જે તમે કહો છો, જે right sideના legમાં જાય and sometimes leftમાં જાય. જી. So, એ કેટલો score કહી શકાય? જેમ કે zero means no pain and ten means unbearable. ના, unbearable નથી હોતું. જે હમણાં પણ મને થઈ રહ્યું છે. hmm. જે મને જેટલો કહેવાય ને heavyને લાગી રહ્યું છે પગમાં. So, આપણે કેટલો score આપી શકીએ? આ.
+GT      : Okay, okay. બરાબર. જે discomfort અને pain જે તમે કહો છો, જે right sideના legમાં જાય and sometimes leftમાં જાય. જી. So, એ કેટલો score કહી શકાય? જેમ કે zero means no pain and ten means unbearable. ના, unbearable નથી હોતું. જે હમણાં પણ મને થઈ રહ્યું છે. hmm. જે મને જેટલો કહેવાય ને heaviness લાગી રહ્યું છે પગમાં. So, આપણે કેટલો score આપી શકીએ? આ.
+word_errors=1 ref_words=66
+  h0 [SCRIPT/Latin vs native script] «heavyને» -> «heaviness»   ctx: ને … લાગી
+
+### GU-062  reviewer=R1 verdict=minor dup_group=None
+REVIEWER_COMMENT: હૈ missed - હૈ? ના, તાવની ના,
+Remove Extra spacing -  વડી  નથી લેતા.
+ORIGINAL: બોલો, અત્યારે કેમ છે તમને? અત્યારે? Diabetesમાં કેમ છે? તાવ આઈ જાય છે. તાવની ક્યાં દવા લઈ ગયા તમે? ના, તાવની ના, પણ હમણાં તાવ આવી ગયો તો એમ કહું છુ બે દાડા પહેલા. બે દિવસ થી. હા. કેવો આવે? ઠંડી લાગે? ઠંડી લઈને આવે તાવ. પછી જતો રે તાવ. અચ્છા. આજ વડી  નથી લેતા.
+GT      : બોલો, અત્યારે કેમ છે તમને? અત્યારે? Diabetesમાં કેમ છે? તાવ આઈ જાય છે. તાવની ક્યાં દવા લઈ ગયા તમે? હૈ? ના, તાવની ના, પણ હમણાં તાવ આવી ગયો તો એમ કહું છુ બે દાડા પહેલા. બે દિવસ થી. હા. કેવો આવે? ઠંડી લાગે? ઠંડી લઈને આવે તાવ. પછી જતો રે તાવ. અચ્છા. આજ વડી નથી લેતા.
+word_errors=1 ref_words=56
+  h0 [LEX_INSERT/words missing in original] «» -> «હૈ?»   ctx: તમે? … ના,
+
+### GU-063  reviewer=R1 verdict=minor dup_group=None
+REVIEWER_COMMENT: incorrect word - પેશાબમાં
+ORIGINAL: Okay. Okay. પછી પેશાપમાં કોઈ તકલીફ છે? ના ના. ઊંઘ કેવી છે હવે? દવા લો છો એ જ? ઊંઘ તો બહુ આવે છે. ઊંઘ તો આવે જ છે.
+GT      : Okay. Okay. પછી પેશાબમાં કોઈ તકલીફ છે? ના, ના. ઊંઘ કેવી છે હવે? દવા લો છો એજ? ઊંઘ તો બહુ આવે છે. ઊંઘ તો આવેજ છે.
+word_errors=6 ref_words=26
+  h0 [LEX_SPELL/near spelling (sim 0.88)] «પેશાપમાં» -> «પેશાબમાં»   ctx: પછી … કોઈ
+  h1 [PUNCT/punctuation only] «ના» -> «ના,»   ctx: છે? … ના.
+  h2 [SPACING/join/split only] «એ જ?» -> «એજ?»   ctx: છો … ઊંઘ
+  h3 [SPACING/join/split only] «આવે જ» -> «આવેજ»   ctx: તો … છે.
+
+### GU-064  reviewer=R1 verdict=major dup_group=None
+REVIEWER_COMMENT: <is> - redness
+missed word - Stress, binge eating trigger her Acne
+ORIGINAL: Periods trigger <is>. Stress, binge eating trigger. એટલે એ trigger ને તું identify કર try to cut it short. Okay. જે food sure short કરાવે છે for example અથાણું.
+GT      : Periods trigger your Acne. Stress, binge eating trigger your Acne. એટલે એ trigger ને તું identify કર try to cut it short. Okay. જે food sure short કરાવે છે for example અથાણું.
+word_errors=5 ref_words=32
+  h0 [IS_TAG/<is> added/removed] «<is>.» -> «your Acne.»   ctx: trigger … Stress,
+  h1 [LEX_SUB/different words (sim 0.47)] «trigger.» -> «trigger your Acne.»   ctx: eating … એટલે
+
+### GU-065  reviewer=R1 verdict=minor dup_group=None
+REVIEWER_COMMENT: Incorrect word - જાય છે.
+ORIGINAL: નાક રાત્રે સોયને જ બધા connection બંધ થઈ ગયા છે. બરાબર છે. એ બધું આખો દીમાં બે ત્રણ વાર થાય છે. પાણી જ આવે. પિકકો નાખવો પડે. પછી ઊંઘી જાઓ છો બરાબર કે ઊંઘતા નથી?
+GT      : નાક રાત્રે સોયને જ બધા connection બંધ થઈ જાય છે. બરાબર છે. એ બધું આખો દીમાં બે ત્રણ વાર થાય છે. પાણીજ આવે. પિકકો નાખવો પડે. પછી ઊંઘી જાઓ છો બરાબર કે ઊંઘતા નથી?
+word_errors=3 ref_words=34
+  h0 [LEX_SUB/different words (sim 0.00)] «ગયા» -> «જાય»   ctx: થઈ … છે.
+  h1 [SPACING/join/split only] «પાણી જ» -> «પાણીજ»   ctx: છે. … આવે.
+
+### GU-068  reviewer=R1 verdict=minor dup_group=None
+REVIEWER_COMMENT: Combined word - doctorને
+incorrect and combined word - અત્યારે હું ટીપાને
+ORIGINAL: Okay, અત્યારે હું ટીપા ન બધું આપી દઉં છું. કાલે આપણે એક પડદાના doctor ને બતાવી દઈએ. Okay? હું અત્યારે ટીપા ન બધું ચાલુ કરી દઉં છું એમનું. ઈ જે doctorને બત તાવવાનું હતું ન્યાં? ના, એ હું તમને address આપું છું, ત્યાં એક વખત બતાઈજો. તમારે રહેવાનું ક્યાં છે? સામે <is>. તમારી સામે. સામે જ રહો છો. Okay, તો Naroda કાલે બપોરે બતાવવા જતા આવજો. હું address આપી દઉં.
+GT      : Okay, અત્યારે હું ટીપાને બધું આપી દઉં છું. કાલે આપણે એક પડદાના doctorને બતાવી દઈએ. Okay? હું અત્યારે ટીપાને બધું ચાલુ કરી દઉં છું એમનું. ઈ જે doctorને બત તાવવાનું હતું ન્યાં? ના, એ હું તમને address આપું છું, ત્યાં એક વખત બતાઈજો. તમારે રહેવાનું ક્યાં છે? સામે <is>. તમારી સામે. સામેજ રહો છો. Okay, તો Naroda કાલે બપોરે બતાવવા જતા આવજો. હું address આપી દઉં.
+word_errors=8 ref_words=66
+  h0 [LEX_SPELL/near spelling (sim 0.83)] «ટીપા ન» -> «ટીપાને»   ctx: હું … બધું
+  h1 [SPACING/join/split only] «doctor ને» -> «doctorને»   ctx: પડદાના … બતાવી
+  h2 [LEX_SPELL/near spelling (sim 0.83)] «ટીપા ન» -> «ટીપાને»   ctx: અત્યારે … બધું
+  h3 [SPACING/join/split only] «સામે જ» -> «સામેજ»   ctx: સામે. … રહો
+
+### GU-072  reviewer=R1 verdict=minor dup_group=None
+REVIEWER_COMMENT: Combined word - spicyમાં
+Incorrect punctation - અત્યારે. Okay.
+Combined word - seasonમાં
+ORIGINAL: પછી spicy માં અત્યારે જે પણ તજ, લવંગ એ બધું use કરી શકો અત્યારે, okay, ખાવામાં. એનું તડકા નાખી શકો. Okay. તે cough ને તો અત્યારે આનું વધારે use કરવાનું અને આનું ઓછું. મતલબ આ season માં અત્યાર? આ season માં. Okay. અત્યારથી લઈને.
+GT      : પછી spicyમાં અત્યારે જે પણ તજ, લવંગ એ બધું use કરી શકો અત્યારે. Okay. ખાવામાં. એનું તડકા નાખી શકો. Okay. તે cough ને તો અત્યારે આનું વધારે use કરવાનું અને આનું ઓછું. મતલબ આ seasonમાં અત્યાર? આ seasonમાં. Okay. અત્યારથી લઈને.
+word_errors=8 ref_words=41
+  h0 [SPACING/join/split only] «spicy માં» -> «spicyમાં»   ctx: પછી … અત્યારે
+  h1 [CASE/case (+punct/spacing)] «અત્યારે, okay,» -> «અત્યારે. Okay.»   ctx: શકો … ખાવામાં.
+  h2 [SPACING/join/split only] «season માં» -> «seasonમાં»   ctx: આ … અત્યાર?
+  h3 [SPACING/join/split only] «season માં.» -> «seasonમાં.»   ctx: આ … Okay.
+
+### GU-073  reviewer=R1 verdict=minor dup_group=None
+REVIEWER_COMMENT: incorrect word - uh, they
+ORIGINAL: ah, they will give you, uh uh, grounding techniquesને એ બધું તમને આપશે, which can help you recovery process.
+GT      : uh, they will give you, uh uh, grounding techniquesને એ બધું તમને આપશે, which can help you recovery process.
+word_errors=1 ref_words=19
+  h0 [FILLER/filler variant/count changed] «ah,» -> «uh,»   ctx: ^ … they
+
+### GU-075  reviewer=R1 verdict=minor dup_group=None
+REVIEWER_COMMENT: Combined word missing in 2 places -  [L five]{L5}વાળો
+ORIGINAL: હવે [L five]{L5} નો જે supply હોય ને, આ રીત ના અહીંયા પાછો જતો હોય. Okay. જે [L five]{L5} છે ને color બતાવે. hmm. કે આ color છે એ [L five]{L5} વાળો area છે. આ calf માં હોય. hmm. ઠીક છે? So specific એનું connection calf માં તમે કહો છો ને પગ માં દુખાવો થોડો થાય છે. Okay. પગ પકડાય જાય છે. [L five]{L5} વાળો area હોય. જી, જી, જી. જે પકડાય જાય. [L five]{L5}.
+GT      : હવે [L five]{L5}નો જે supply હોય ને, આ રીત ના અહીંયા પાછો જતો હોય. Okay. જે [L five]{L5} છે ને color બતાવે. hmm. કે આ color છે એ [L five]{L5}વાળો area છે. આ calf માં હોય. hmm. ઠીક છે? So specific એનું connection calf માં તમે કહો છો ને પગ માં દુખાવો થોડો થાય છે. Okay. પગ પકડાય જાય છે. [L five]{L5}વાળો area હોય. જી, જી, જી. જે પકડાય જાય. [L five]{L5}.
+word_errors=6 ref_words=72
+  h0 [SPACING/join/split only] «five]{L5} નો» -> «five]{L5}નો»   ctx: [L … જે
+  h1 [SPACING/join/split only] «five]{L5} વાળો» -> «five]{L5}વાળો»   ctx: [L … area
+  h2 [SPACING/join/split only] «five]{L5} વાળો» -> «five]{L5}વાળો»   ctx: [L … area
+
+### GU-076  reviewer=R2 verdict=minor dup_group=CH-916AF388442797AE8509D16DC2BE868E
+REVIEWER_COMMENT: missed word:- અમે કરાવીયે -> hmm
+ORIGINAL: Okay. હાં. તમારા પૈસા એના ઉપર bet કરવા, તમારી reputation એના ઉપર bet કરવી. Yes. એ અલગ વસ્તુ છે આખી. બરાબર છે. Okay. હાં sir. તો અમારે બહુ જ precise [M R I]{MRI} કરાવતા હોય, એ harness protocol અમે કરાવીયે.
+GT      : Okay. હાં. તમારા પૈસા એના ઉપર bet કરવા, તમારી reputation એના ઉપર bet કરવી. Yes. એ અલગ વસ્તુ છે આખી. બરાબર છે. Okay. હાં sir. તો અમારે બહુ જ precise [M R I]{MRI} કરાવતા હોય, એ Harness Protocol અમે કરાવીયે. hmm.
+word_errors=3 ref_words=41
+  h0 [CASE/case (+punct/spacing)] «harness protocol» -> «Harness Protocol»   ctx: એ … અમે
+  h1 [FILLER/filler inserted] «» -> «hmm.»   ctx: કરાવીયે. … $
+
+### GU-077  reviewer=R1 verdict=minor dup_group=CH-916AF388442797AE8509D16DC2BE868E
+REVIEWER_COMMENT: caps - Harness Protocol
+ORIGINAL: Okay. હાં. તમારા પૈસા એના ઉપર bet કરવા, તમારી reputation એના ઉપર bet કરવી. Yes. એ અલગ વસ્તુ છે આખી. બરાબર છે. Okay. હાં sir. તો અમારે બહુ જ precise [M R I]{MRI} કરાવતા હોય, એ harness protocol અમે કરાવીયે.
+GT      : Okay. હાં. તમારા પૈસા એના ઉપર bet કરવા, તમારી reputation એના ઉપર bet કરવી. Yes. એ અલગ વસ્તુ છે આખી. બરાબર છે. Okay. હાં sir. તો અમારે બહુ જ precise [M R I]{MRI} કરાવતા હોય, એ Harness Protocol અમે કરાવીયે.
+word_errors=2 ref_words=40
+  h0 [CASE/case (+punct/spacing)] «harness protocol» -> «Harness Protocol»   ctx: એ … અમે
+
+### GU-079  reviewer=R1 verdict=minor dup_group=None
+REVIEWER_COMMENT: Combined word - Sufiyanભાઈ
+ORIGINAL: વાલેકુમ સલામ. Sufiyan ભાઈ, hmm, શું થયું? જોયુ?
+GT      : વાલેકુમ સલામ. Sufiyanભાઈ, hmm, શું થયું? જોયુ?
+word_errors=2 ref_words=7
+  h0 [SPACING/join/split only] «Sufiyan ભાઈ,» -> «Sufiyanભાઈ,»   ctx: સલામ. … hmm,
+
+### GU-080  reviewer=R1 verdict=minor dup_group=None
+REVIEWER_COMMENT: Caps wont come - [three june twenty five]
+ORIGINAL: બરાબર છે? હવે તો Radiationને બી ખાસો time થઈ ગયો. Radiationને આપડે six month થઈ ગયા. છ મહિના થઈ જશે. Novemberમાં six month થશે. [ત્રણ છ]{03/06}એ, Radiation completed on [Three June Twenty Five]{03/06/2025} બરાબર? હાં. એટલે now we can go for dilatation. કોઈ વાંધો નથી. Endoscopy અને guided dilatation. Doctor Bhavesh Thakkar ને બતાઈ દેશુ. હા. એ પ્રમાણે dilatation કરશે. બરાબર?
+GT      : બરાબર છે? હવે તો Radiationને બી ખાસો time થઈ ગયો. Radiationને આપડે six month થઈ ગયા. છ મહિના થઈ જશે. Novemberમાં six month થશે. [ત્રણ છ]{03/06}એ, Radiation completed on [three june twenty five]{03/06/2025} બરાબર? હાં. એટલે now we can go for dilatation. કોઈ વાંધો નથી. Endoscopy અને guided dilatation. Doctor Bhavesh Thakkar ને બતાઈ દેશુ. હા. એ પ્રમાણે dilatation કરશે. બરાબર?
+word_errors=4 ref_words=61
+  h0 [CASE/case (+punct/spacing)] «[Three June Twenty Five]{03/06/2025}» -> «[three june twenty five]{03/06/2025}»   ctx: on … બરાબર?
+
+### GU-083  reviewer=R1 verdict=major dup_group=None
+REVIEWER_COMMENT: Double representation error  - [centimetre]{cm}
+ Double representation error - three and four of liver. [verbatim will come]
+ORIGINAL: [P E T C T]{PET CT} shows [one point two]{1.2} [c m]{cm} and [one]{1} [c m]{cm} lesions in segment [three]{3} and [four]{4} of liver.
+GT      : [P E T C T]{PET CT} shows [one point two]{1.2} [centimetre]{cm} and [one]{1} [centimetre]{cm} lesions in segment three and four of liver.
+word_errors=6 ref_words=22
+  h0 [NOTATION/spoken side changed, written value same] «[c m]{cm}» -> «[centimetre]{cm}»   ctx: two]{1.2} … and
+  h1 [NOTATION/spoken side changed, written value same] «[c m]{cm}» -> «[centimetre]{cm}»   ctx: [one]{1} … lesions
+  h2 [NOTATION/bracket format only, spoken side same] «[three]{3}» -> «three»   ctx: segment … and
+  h3 [NOTATION/bracket format only, spoken side same] «[four]{4}» -> «four»   ctx: and … of
+
+### GU-088  reviewer=R2 verdict=minor dup_group=None
+REVIEWER_COMMENT: missed word:- size આવે છે -> size આવે છે. hmm
+ORIGINAL: આના કારણે કાણાની size તો નાની થઈ ગઈ, કારણ કે આટલું કાણું હતું એ માટે આ રીતે valve અંદર જતું રહ્યું. એટલે કાણાની original size જે હતી એના કરતાં size નાની થઈ ગઈ. અત્યારે લગભગ [ત્રણ]{3} [millimeter]{mm} જેવી size આવે છે.
+GT      : આના કારણે કાણાની size તો નાની થઈ ગઈ, કારણ કે આટલું કાણું હતું એ માટે આ રીતે valve અંદર જતું રહ્યું. એટલે કાણાની original size જે હતી એના કરતાં size નાની થઈ ગઈ. અત્યારે લગભગ [ત્રણ]{3} [millimetre]{mm} જેવી size આવે છે. hmm.
+word_errors=2 ref_words=42
+  h0 [NOTATION/spoken side changed, written value same] «[millimeter]{mm}» -> «[millimetre]{mm}»   ctx: [ત્રણ]{3} … જેવી
+  h1 [FILLER/filler inserted] «» -> «hmm.»   ctx: છે. … $
+
+### GU-091  reviewer=R1 verdict=minor dup_group=None
+REVIEWER_COMMENT: Caps missing - Corneal Opacity
+ORIGINAL: લઇ લો દાદા, આટલું જ દેખાશે. દાદા લઈ લો. બંને આંખની કીકી ખરાબ થઈ ગયેલી છે. એટલે આમાં આનથી વધુ નહીં દેખાય, આટલું જ દેખાશે. Numberના ચશ્માં. Numberના ચશ્માં નજીકના કરાવા હોય તો કરાવો, બાકી દૂર માટે તો કંઈ જરૂર જ નથી. હવે નજીક દેખાય તો બહુ થઈ ગયું. હા, દૂરનું તો જેટલું દેખાય એટલું દેખાશે. Numberના લખી આપ્યા છે, કારણ કે કીકી ખરાબ થઈ ગઈ છે. Cornea હોય ને, એને Corneal opacity થઈ ગઈ છે. hmm.
+GT      : લઇ લો દાદા, આટલું જ દેખાશે. દાદા લઈ લો. બંને આંખની કીકી ખરાબ થઈ ગયેલી છે. એટલે આમાં આનથી વધુ નહીં દેખાય, આટલું જ દેખાશે. Numberના ચશ્માં. Numberના ચશ્માં નજીકના કરાવા હોય તો કરાવો, બાકી દૂર માટે તો કંઈ જરૂર જ નથી. હવે નજીક દેખાય તો બહુ થઈ ગયું. હા, દૂરનું તો જેટલું દેખાય એટલું દેખાશે. Numberના લખી આપ્યા છે, કારણ કે કીકી ખરાબ થઈ ગઈ છે. Cornea હોય ને, એને Corneal Opacity થઈ ગઈ છે. hmm.
+word_errors=1 ref_words=77
+  h0 [CASE/case (+punct/spacing)] «opacity» -> «Opacity»   ctx: Corneal … થઈ
+
+### GU-097  reviewer=R5 verdict=minor dup_group=None
+REVIEWER_COMMENT: Missed word हां at 3 places: stress ज्यादा होते हो. हां.  तुम्हारे सोने का schedule सही नहीं होगा. हां. 
+Course करोगे, अच्छा हो जाएगा. हां.
+ORIGINAL: अच्छा, Right. अब जब तुम anxious, stress ज्यादा होते हो, तुम्हारे सोने का schedule सही नहीं होगा, खाने का schedule सही नहीं होगा, तो ये activate हो जाता है. अच्छा. इसका यही हाल है. Course करोगे, अच्छा हो जाएगा. लेकिन अगर ये control नहीं हुआ ना.
+GT      : अच्छा, Right. अब जब तुम anxious, stress ज्यादा होते हो. हां. तुम्हारे सोने का schedule सही नहीं होगा। हां. खाने का schedule सही नहीं होगा. हां. तो ये activate हो जाता है. अच्छा. इसका यही हाल है. Course करोगे, अच्छा हो जाएगा. हां. लेकिन अगर ये control नहीं हुआ ना.
+word_errors=7 ref_words=50
+  h0 [AFFIRM/affirmation/filler swap or insert] «हो,» -> «हो. हां.»   ctx: होते … तुम्हारे
+  h1 [AFFIRM/affirmation/filler swap or insert] «होगा,» -> «होगा। हां.»   ctx: नहीं … खाने
+  h2 [AFFIRM/affirmation/filler swap or insert] «होगा,» -> «होगा. हां.»   ctx: नहीं … तो
+  h3 [AFFIRM/affirmation/filler swap or insert] «» -> «हां.»   ctx: जाएगा. … लेकिन

@@ -7,7 +7,7 @@ paths:
   retraining_pdf: ../SOP/Pulse_Annotator_Retraining.pdf
   cache_db: cache/llm_cache.sqlite
 
-budget_usd: 50.0          # hard cap across all LLM calls (raised from 20 at checkpoint, user-approved)
+# no budget cap (removed by the owner on 30 Nov 2026); spend is still tracked in cache/llm_cache.sqlite
 seed: 1729
 max_concurrency: 8        # overridden by MAX_CONCURRENCY in .env if set
 request_timeout_s: 180
@@ -40,8 +40,9 @@ models:
 
 prompt_versions:
   gemini: v003
-  gpt: v004
+  gpt: v004          # v005 (clause-comma flags) tried in i12: +2 covered for +93 flags, reverted
   judge: v001
+  ah_judge: v001     # Telugu reply-position ah: three-way judge that sees the one marked ah
   labeler: v001
 
 splits: {train: 0.6, dev: 0.2, test: 0.2}
@@ -50,6 +51,8 @@ splits: {train: 0.6, dev: 0.2, test: 0.2}
 # Chosen from train calibration (scripts/calibrate_judge.py, see LOG): the judge is only given a
 # veto where its acceptance of correct train edits was reasonable or the call is semantic/risky.
 judge_model: gemini   # QC sign-off 29 Nov 2026: Gemini replaces Sarvam as the verification judge (via the LiteLLM endpoint)
+# Telugu reply-position ah: all listed models must agree on yes/hesitation, else the ah is kept and flagged
+ah_judge_vote: [gemini, gpt]
 judge_veto_rules: [AFFIRMATION_NOT_FILLER, SUFFIX_JOIN_NATIVE, FILLER_AH_EH, LOWER_NON_MEDICAL, NUM_UNDER3_WORDS,
                    SPOKEN_SIDE_VERBATIM, BRAND_FORMAT]
 

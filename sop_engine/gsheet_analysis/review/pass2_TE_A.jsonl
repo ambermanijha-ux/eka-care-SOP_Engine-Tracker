@@ -1,0 +1,149 @@
+{"row": "TE-002", "unfixed_check": [{"claim": "reviewer comment lists fixes ('<is> missed after బయట', 'ah > uh') but GT == ORIGINAL; same comment duplicated on TE-003", "valid": false, "note": "Listed fixes (<is> after బయట, 'Hotel industry sir. uh? ...') are already present in ORIGINAL and there is no 'ah' – nothing is unfixed."}, {"claim": "'uh?' used as questioning sound — RT prescribes 'huh?' (debatable)", "valid": true, "note": "Questioning sound before a repeat answer → RT 'huh?'; same as TE-026."}]}
+{"row": "TE-003", "unfixed_check": [{"claim": "broken bracket '{Calvoli X T]{Calvoli XT}' left (RT: \"Broken bracket\")", "valid": true}, {"claim": "no space after punctuation '<is>.Tablet' (RT: \"No space after punctuation\")", "valid": true}, {"claim": "verdict 'major' but GT == ORIGINAL; comment copied from TE-002 and does not match this clip", "valid": true, "note": "Metadata issue (not SOP), factually correct."}]}
+{"row": "TE-005", "h": 0, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "TE-005", "h": 1, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "TE-005", "h": 2, "p1_decidable": "text_rule", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": false, "comment": "Filler identity (ah→uh vs ఆ yes/that vs hmm) needs audio; ah→uh reproduces GT for only 24/29 ah tokens (fails TE-027 h2, TE-032 h0 x2, TE-043, TE-048 hmm insert)."}
+{"row": "TE-005", "unfixed_check": [{"claim": "fillers without comma: 'manualగా uh assistantలు', 'readings uh అన్నీ', 'ఇప్పు uh రాసుకోవచ్చు'", "valid": true}]}
+{"row": "TE-009", "h": 0, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "no", "p2_gt_ok": "no", "agree": true, "comment": "N/A – GT is TE-010 ORIGINAL (mis-paste); exclude row."}
+{"row": "TE-009", "h": 1, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "no", "p2_gt_ok": "no", "agree": true, "comment": "N/A – mis-paste."}
+{"row": "TE-009", "h": "extra", "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "no", "p2_gt_ok": "no", "agree": true, "comment": ""}
+{"row": "TE-009", "unfixed_check": [{"claim": "GT is wrong clip (== TE-010 ORIGINAL) incl. uncorrected 'Umm.' x2 and 'ah, ah,'", "valid": true}, {"claim": "intended comment fix (అనిపిస్తుంది. umhm, umm.) absent; 'uh అంటే' without comma", "valid": true}]}
+{"row": "TE-010", "h": 0, "p1_decidable": "text_rule", "p2_decidable": "text_rule", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": "Accept rule: all 6 capitalised fillers in ORIGINALs lowercased in GT."}
+{"row": "TE-010", "h": 1, "p1_decidable": "text_rule", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": false, "comment": "Filler identity (ah→uh vs ఆ yes/that vs hmm) needs audio; ah→uh reproduces GT for only 24/29 ah tokens (fails TE-027 h2, TE-032 h0 x2, TE-043, TE-048 hmm insert)."}
+{"row": "TE-010", "h": 2, "p1_decidable": "text_rule", "p2_decidable": "text_rule", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": "Accept rule (capitalised filler → lowercase)."}
+{"row": "TE-010", "unfixed_check": [{"claim": "space between English word and Telugu suffix: 'Ultrasound లో', 'Slow గా' (RT combined-words pattern; cf. dutyలో)", "valid": true}]}
+{"row": "TE-011", "h": 0, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "TE-012", "h": 0, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "TE-012", "h": 1, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "TE-012", "h": 2, "p1_decidable": "text_lm", "p2_decidable": "text_lm", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "TE-012", "unfixed_check": [{"claim": "fillers without comma: 'hmm వడ్లేదండి', 'and uh this', 'and uh no', 'fits uh and'", "valid": true}]}
+{"row": "TE-013", "h": 0, "p1_decidable": "text_rule", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": false, "comment": "Filler identity (ah→uh vs ఆ yes/that vs hmm) needs audio; ah→uh reproduces GT for only 24/29 ah tokens (fails TE-027 h2, TE-032 h0 x2, TE-043, TE-048 hmm insert)."}
+{"row": "TE-013", "h": 1, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "TE-013", "h": 2, "p1_decidable": "text_rule", "p2_decidable": "audio", "p1_gt_ok": "no", "p2_gt_ok": "no", "agree": false, "comment": "Final '.' stripped in 9 of ~47 rows ending in '.'; depends on audible clip cut-off, not text (TE-038/060/061 ends are not textually truncated). Also contradicts RT."}
+{"row": "TE-013", "unfixed_check": [{"claim": "'నడుము uh నొప్పోస్తందండి' filler without comma", "valid": true}, {"claim": "missing final full stop (removed by reviewer, against RT)", "valid": true}]}
+{"row": "TE-014", "h": 0, "p1_decidable": "text_rule", "p2_decidable": "text_lm", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": false, "comment": "Same trigger (bare filler+word) left unchanged 27x in GTs (8 fixed); comma vs stand-alone full stop (TE-035 h0, TE-005 h0) needs judgment → not a reliable text_rule. GT also adds comma BEFORE hmm; p1 trigger (comma after) would not yield GT."}
+{"row": "TE-014", "h": 1, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "TE-014", "h": 2, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "TE-016", "h": 0, "p1_decidable": "text_rule", "p2_decidable": "text_rule", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": "Accept rule (capitalised filler → lowercase)."}
+{"row": "TE-016", "unfixed_check": [{"claim": "'umm మరదే' filler followed by word without comma", "valid": true}]}
+{"row": "TE-017", "h": 0, "p1_decidable": "text_rule", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": false, "comment": "Filler identity (ah→uh vs ఆ yes/that vs hmm) needs audio; ah→uh reproduces GT for only 24/29 ah tokens (fails TE-027 h2, TE-032 h0 x2, TE-043, TE-048 hmm insert)."}
+{"row": "TE-017", "h": 1, "p1_decidable": "text_rule", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": false, "comment": "Filler identity (ah→uh vs ఆ yes/that vs hmm) needs audio; ah→uh reproduces GT for only 24/29 ah tokens (fails TE-027 h2, TE-032 h0 x2, TE-043, TE-048 hmm insert)."}
+{"row": "TE-017", "h": 2, "p1_decidable": "text_rule", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": false, "comment": "Filler identity (ah→uh vs ఆ yes/that vs hmm) needs audio; ah→uh reproduces GT for only 24/29 ah tokens (fails TE-027 h2, TE-032 h0 x2, TE-043, TE-048 hmm insert). Clip-final ah could be ఆ."}
+{"row": "TE-017", "unfixed_check": [{"claim": "fillers without comma: 'you uh నువ్వు', 'నువ్వు uh యాప్'", "valid": true}]}
+{"row": "TE-018", "h": 0, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "debatable", "p2_gt_ok": "debatable", "agree": true, "comment": ""}
+{"row": "TE-018", "h": 1, "p1_decidable": "text_lm", "p2_decidable": "text_lm", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "TE-018", "unfixed_check": [{"claim": "dup CH-3EA1…: TE-018 GT 'Vertebral body, lytic lesions' vs TE-019 GT 'Vertebral body, lesions' (R3 missed 'lytic')", "valid": true}]}
+{"row": "TE-019", "h": 0, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "TE-019", "h": 1, "p1_decidable": "text_lm", "p2_decidable": "text_lm", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "TE-019", "h": 2, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "debatable", "p2_gt_ok": "debatable", "agree": true, "comment": ""}
+{"row": "TE-019", "unfixed_check": [{"claim": "missed word 'lytic' (dup TE-018: 'Vertebral body lytic lesions')", "valid": true}, {"claim": "dup disagreement with TE-018 GT on 'lytic'", "valid": true}]}
+{"row": "TE-020", "h": 0, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "TE-020", "h": 1, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "TE-020", "h": 2, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "debatable", "p2_gt_ok": "debatable", "agree": true, "comment": ""}
+{"row": "TE-020", "unfixed_check": [{"claim": "'umm mosquitoes' filler without comma", "valid": true}]}
+{"row": "TE-022", "h": 0, "p1_decidable": "text_rule", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": false, "comment": "Filler identity (ah→uh vs ఆ yes/that vs hmm) needs audio; ah→uh reproduces GT for only 24/29 ah tokens (fails TE-027 h2, TE-032 h0 x2, TE-043, TE-048 hmm insert). Clip-initial 'Ah,' may be affirmation ఆ (RT clip edges)."}
+{"row": "TE-022", "h": 1, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "TE-022", "h": 2, "p1_decidable": "text_rule", "p2_decidable": "audio", "p1_gt_ok": "no", "p2_gt_ok": "no", "agree": false, "comment": "Final '.' stripped in 9 of ~47 rows ending in '.'; depends on audible clip cut-off, not text (TE-038/060/061 ends are not textually truncated). Also contradicts RT. Exact RT example 'మనా.' keeps the stop."}
+{"row": "TE-022", "h": "extra", "p1_decidable": "text_rule", "p2_decidable": "text_rule", "p1_gt_ok": "no", "p2_gt_ok": "no", "agree": true, "comment": ""}
+{"row": "TE-022", "unfixed_check": [{"claim": "double space 'Dతో  వచ్చీ' (GT-introduced)", "valid": true}, {"claim": "missing final full stop (exact RT example says keep it)", "valid": true}]}
+{"row": "TE-025", "h": 0, "p1_decidable": "text_rule", "p2_decidable": "text_lm", "p1_gt_ok": "no", "p2_gt_ok": "yes", "agree": false, "comment": "Same trigger (bare filler+word) left unchanged 27x in GTs (8 fixed); comma vs stand-alone full stop (TE-035 h0, TE-005 h0) needs judgment → not a reliable text_rule. Hunk change itself is RT-correct; inconsistency elsewhere does not make this hunk wrong."}
+{"row": "TE-025", "h": 1, "p1_decidable": "text_rule", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": false, "comment": "Filler identity (ah→uh vs ఆ yes/that vs hmm) needs audio; ah→uh reproduces GT for only 24/29 ah tokens (fails TE-027 h2, TE-032 h0 x2, TE-043, TE-048 hmm insert). 'ah Pus testని' could be ఆ 'that' (cf. TE-027 h2 'ఆ గొడవ')."}
+{"row": "TE-025", "h": 2, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "TE-025", "unfixed_check": [{"claim": "fillers without comma: 'uh Pus testని', 'testని uh వేరే'", "valid": true}]}
+{"row": "TE-026", "h": 0, "p1_decidable": "text_rule", "p2_decidable": "audio", "p1_gt_ok": "debatable", "p2_gt_ok": "debatable", "agree": false, "comment": "Filler identity (ah→uh vs ఆ yes/that vs hmm) needs audio; ah→uh reproduces GT for only 24/29 ah tokens (fails TE-027 h2, TE-032 h0 x2, TE-043, TE-048 hmm insert). Questioning sound → RT 'huh?'."}
+{"row": "TE-026", "unfixed_check": [{"claim": "'uh?' as questioning sound — RT prescribes 'huh?' (debatable)", "valid": true}]}
+{"row": "TE-027", "h": 0, "p1_decidable": "text_rule", "p2_decidable": "audio", "p1_gt_ok": "debatable", "p2_gt_ok": "debatable", "agree": false, "comment": "Filler identity (ah→uh vs ఆ yes/that vs hmm) needs audio; ah→uh reproduces GT for only 24/29 ah tokens (fails TE-027 h2, TE-032 h0 x2, TE-043, TE-048 hmm insert). Probably agreement 'uhuh' (RT)."}
+{"row": "TE-027", "h": 1, "p1_decidable": "text_rule", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": false, "comment": "Filler identity (ah→uh vs ఆ yes/that vs hmm) needs audio; ah→uh reproduces GT for only 24/29 ah tokens (fails TE-027 h2, TE-032 h0 x2, TE-043, TE-048 hmm insert)."}
+{"row": "TE-027", "h": 2, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "TE-027", "unfixed_check": [{"claim": "'uh huh' likely should be 'uhuh' (RT) and lacks comma", "valid": true, "note": "RT spelling for uh-huh is 'uhuh'; confirm with audio."}, {"claim": "'జరగ uh జరగాలి' filler without comma", "valid": true}]}
+{"row": "TE-029", "h": 0, "p1_decidable": "text_rule", "p2_decidable": "text_rule", "p1_gt_ok": "no", "p2_gt_ok": "no", "agree": true, "comment": "Text-only orthographic change, but anti-RT; never implement."}
+{"row": "TE-029", "unfixed_check": [{"claim": "'Tree in Bud' should be 'Tree-in-bud' per RT (GT-introduced); verdict 'correct' but GT differs from ORIGINAL", "valid": true}]}
+{"row": "TE-031", "h": 0, "p1_decidable": "text_rule", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": false, "comment": "Filler identity (ah→uh vs ఆ yes/that vs hmm) needs audio; ah→uh reproduces GT for only 24/29 ah tokens (fails TE-027 h2, TE-032 h0 x2, TE-043, TE-048 hmm insert)."}
+{"row": "TE-031", "unfixed_check": [{"claim": "fillers without comma: 'so uh basically', 'uh [V A T]{VAT}'", "valid": true}]}
+{"row": "TE-032", "h": 0, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "debatable", "p2_gt_ok": "debatable", "agree": true, "comment": ""}
+{"row": "TE-032", "h": 1, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "no", "p2_gt_ok": "no", "agree": true, "comment": ""}
+{"row": "TE-032", "unfixed_check": [{"claim": "'ఎంతమంది పిల్లలు నీ.' is a question → '?' (RT: question not marked)", "valid": true}, {"claim": "'ఆ నెలసరి' missing comma (RT example 'ఆ, నెలసరి')", "valid": true}, {"claim": "half-word 'పి.' wrongly removed (GT-introduced)", "valid": true}]}
+{"row": "TE-033", "h": 0, "p1_decidable": "text_rule", "p2_decidable": "text_lm", "p1_gt_ok": "no", "p2_gt_ok": "yes", "agree": false, "comment": "Same trigger (bare filler+word) left unchanged 27x in GTs (8 fixed); comma vs stand-alone full stop (TE-035 h0, TE-005 h0) needs judgment → not a reliable text_rule. Exact RT example 'umm, కానీ' – GT is correct here."}
+{"row": "TE-033", "h": 1, "p1_decidable": "text_rule", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": false, "comment": "Filler identity (ah→uh vs ఆ yes/that vs hmm) needs audio; ah→uh reproduces GT for only 24/29 ah tokens (fails TE-027 h2, TE-032 h0 x2, TE-043, TE-048 hmm insert)."}
+{"row": "TE-033", "h": 2, "p1_decidable": "text_rule", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": false, "comment": "Filler identity (ah→uh vs ఆ yes/that vs hmm) needs audio; ah→uh reproduces GT for only 24/29 ah tokens (fails TE-027 h2, TE-032 h0 x2, TE-043, TE-048 hmm insert)."}
+{"row": "TE-033", "unfixed_check": [{"claim": "fillers without comma: 'లేవు uh అంటే', 'averageగా uh నరాల'", "valid": true}]}
+{"row": "TE-034", "h": 0, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "no", "p2_gt_ok": "no", "agree": true, "comment": ""}
+{"row": "TE-034", "h": 1, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "debatable", "p2_gt_ok": "debatable", "agree": true, "comment": ""}
+{"row": "TE-034", "unfixed_check": [{"claim": "space before punctuation 'అయిపోతది .' (GT-introduced)", "valid": true}, {"claim": "missing final full stop", "valid": true}]}
+{"row": "TE-035", "h": 0, "p1_decidable": "text_lm", "p2_decidable": "text_lm", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "TE-035", "h": 1, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "TE-035", "unfixed_check": [{"claim": "missing final full stop after '<is>'", "valid": true}]}
+{"row": "TE-036", "h": 0, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "no", "p2_gt_ok": "no", "agree": true, "comment": ""}
+{"row": "TE-036", "h": 1, "p1_decidable": "text_lm", "p2_decidable": "text_lm", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "TE-036", "h": 2, "p1_decidable": "text_lm", "p2_decidable": "text_lm", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "TE-036", "h": 3, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "TE-036", "unfixed_check": [{"claim": "Telugu word in Latin script 'nunchi' (నుంచి elsewhere in row)", "valid": true}, {"claim": "'two' dropped from 'twelve monthsఉ, two years' (GT-introduced)", "valid": true}]}
+{"row": "TE-038", "h": 0, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "TE-038", "h": 1, "p1_decidable": "text_rule", "p2_decidable": "audio", "p1_gt_ok": "no", "p2_gt_ok": "no", "agree": false, "comment": "Final '.' stripped in 9 of ~47 rows ending in '.'; depends on audible clip cut-off, not text (TE-038/060/061 ends are not textually truncated). Also contradicts RT."}
+{"row": "TE-038", "unfixed_check": [{"claim": "missing final full stop", "valid": true}]}
+{"row": "TE-039", "h": 0, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "debatable", "p2_gt_ok": "debatable", "agree": true, "comment": ""}
+{"row": "TE-039", "h": 1, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "debatable", "p2_gt_ok": "debatable", "agree": true, "comment": ""}
+{"row": "TE-039", "h": 2, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "debatable", "p2_gt_ok": "debatable", "agree": true, "comment": ""}
+{"row": "TE-039", "unfixed_check": [{"claim": "fillers without comma: 'hmm ఎల్ ఏది', 'uh అదే' (only 'umm,' fixed)", "valid": true}]}
+{"row": "TE-040", "h": 0, "p1_decidable": "text_lm", "p2_decidable": "text_lm", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "TE-040", "h": 1, "p1_decidable": "text_lm", "p2_decidable": "text_lm", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "TE-040", "h": 2, "p1_decidable": "text_rule", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": false, "comment": "Filler identity (ah→uh vs ఆ yes/that vs hmm) needs audio; ah→uh reproduces GT for only 24/29 ah tokens (fails TE-027 h2, TE-032 h0 x2, TE-043, TE-048 hmm insert)."}
+{"row": "TE-040", "h": "extra", "p1_decidable": "text_rule", "p2_decidable": "text_rule", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": "Accept: all 5 ORIGINAL double spaces collapsed in GT."}
+{"row": "TE-040", "unfixed_check": [{"claim": "'heart rate' lowercase — RT Vitals 'Heart Rate' (TE-062 GT capitalises it)", "valid": true}]}
+{"row": "TE-041", "h": 0, "p1_decidable": "text_rule", "p2_decidable": "text_lm", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": false, "comment": "Same trigger (bare filler+word) left unchanged 27x in GTs (8 fixed); comma vs stand-alone full stop (TE-035 h0, TE-005 h0) needs judgment → not a reliable text_rule. Clip-initial 'Umm మరదే'(TE-016), 'Ah ఎప్పటికాప్పుడు'(TE-050) left bare."}
+{"row": "TE-041", "h": 1, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "TE-042", "h": 0, "p1_decidable": "text_rule", "p2_decidable": "text_rule", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": "Accept rule (capitalised filler → lowercase)."}
+{"row": "TE-042", "h": 1, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "TE-042", "h": 2, "p1_decidable": "text_rule", "p2_decidable": "audio", "p1_gt_ok": "no", "p2_gt_ok": "no", "agree": false, "comment": "Final '.' stripped in 9 of ~47 rows ending in '.'; depends on audible clip cut-off, not text (TE-038/060/061 ends are not textually truncated). Also contradicts RT."}
+{"row": "TE-042", "unfixed_check": [{"claim": "missing final full stop", "valid": true}]}
+{"row": "TE-043", "h": 0, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "TE-044", "h": 0, "p1_decidable": "text_rule", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": false, "comment": "Filler identity (ah→uh vs ఆ yes/that vs hmm) needs audio; ah→uh reproduces GT for only 24/29 ah tokens (fails TE-027 h2, TE-032 h0 x2, TE-043, TE-048 hmm insert)."}
+{"row": "TE-044", "h": 1, "p1_decidable": "text_rule", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": false, "comment": "Filler identity (ah→uh vs ఆ yes/that vs hmm) needs audio; ah→uh reproduces GT for only 24/29 ah tokens (fails TE-027 h2, TE-032 h0 x2, TE-043, TE-048 hmm insert)."}
+{"row": "TE-045", "h": 0, "p1_decidable": "text_lm", "p2_decidable": "text_lm", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "TE-045", "unfixed_check": [{"claim": "space between English word and Telugu suffix: 'ankle లోనే'", "valid": true}]}
+{"row": "TE-046", "h": 0, "p1_decidable": "text_rule", "p2_decidable": "text_rule", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": "Accept, but thin support: only trigger instances are this dup pair."}
+{"row": "TE-046", "unfixed_check": [{"claim": "dup CH-7FA9…: TE-047 GT (R3) capitalises 'Neurological' while TE-046 (R5) keeps 'neurological' (RT: keep lowercase)", "valid": true}]}
+{"row": "TE-047", "h": 0, "p1_decidable": "text_lm", "p2_decidable": "text_lm", "p1_gt_ok": "no", "p2_gt_ok": "no", "agree": true, "comment": ""}
+{"row": "TE-047", "h": 1, "p1_decidable": "text_rule", "p2_decidable": "text_rule", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": "Accept, thin support (dup of TE-046)."}
+{"row": "TE-047", "unfixed_check": [{"claim": "'Neurological recovery' should be lowercase per RT (GT-introduced); dup disagreement with TE-046", "valid": true}]}
+{"row": "TE-048", "h": 0, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "TE-048", "unfixed_check": [{"claim": "'గదా umm చెప్తాను' filler without comma", "valid": true}]}
+{"row": "TE-049", "h": 0, "p1_decidable": "text_rule", "p2_decidable": "text_lm", "p1_gt_ok": "no", "p2_gt_ok": "yes", "agree": false, "comment": "Same trigger (bare filler+word) left unchanged 27x in GTs (8 fixed); comma vs stand-alone full stop (TE-035 h0, TE-005 h0) needs judgment → not a reliable text_rule. Same row leaves 'umm పెట్టేస్తాను' bare; hunk change itself correct."}
+{"row": "TE-049", "h": 1, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "TE-049", "unfixed_check": [{"claim": "'umm పెట్టేస్తాను' filler without comma", "valid": true}]}
+{"row": "TE-050", "h": 0, "p1_decidable": "text_rule", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": false, "comment": "Filler identity (ah→uh vs ఆ yes/that vs hmm) needs audio; ah→uh reproduces GT for only 24/29 ah tokens (fails TE-027 h2, TE-032 h0 x2, TE-043, TE-048 hmm insert). Clip-initial Ah may be ఆ."}
+{"row": "TE-050", "h": 1, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "TE-050", "unfixed_check": [{"claim": "'uh ఎప్పటికాప్పుడు' filler without comma (reviewer's own comment says 'uh,')", "valid": true}]}
+{"row": "TE-051", "h": 0, "p1_decidable": "text_lm", "p2_decidable": "text_lm", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "TE-052", "h": 0, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "TE-053", "h": 0, "p1_decidable": "text_rule", "p2_decidable": "text_lm", "p1_gt_ok": "no", "p2_gt_ok": "yes", "agree": false, "comment": "Same trigger (bare filler+word) left unchanged 27x in GTs (8 fixed); comma vs stand-alone full stop (TE-035 h0, TE-005 h0) needs judgment → not a reliable text_rule. Hunk change itself correct (same row leaves 'umm antibodies')."}
+{"row": "TE-053", "unfixed_check": [{"claim": "'bodyలొ umm antibodies' filler without comma", "valid": true}, {"claim": "inconsistent suffix spacing 'body లొ' vs 'bodyలొ' in same row", "valid": true}]}
+{"row": "TE-054", "h": 0, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "TE-054", "h": 1, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "TE-054", "h": 2, "p1_decidable": "text_lm", "p2_decidable": "text_lm", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "TE-055", "h": 0, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "TE-055", "h": 1, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "no", "p2_gt_ok": "no", "agree": true, "comment": ""}
+{"row": "TE-055", "h": 2, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "debatable", "p2_gt_ok": "debatable", "agree": true, "comment": ""}
+{"row": "TE-055", "unfixed_check": [{"claim": "space before punctuation 'Profileఉ .' (GT-introduced)", "valid": true}, {"claim": "missing final full stop", "valid": true}]}
+{"row": "TE-056", "h": 0, "p1_decidable": "text_lm", "p2_decidable": "text_lm", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "TE-056", "h": 1, "p1_decidable": "text_lm", "p2_decidable": "audio", "p1_gt_ok": "debatable", "p2_gt_ok": "debatable", "agree": false, "comment": "Filler identity + moving the sentence boundary ('speak. ah' → 'speak uh,') is a pause/turn question → audio."}
+{"row": "TE-056", "h": 2, "p1_decidable": "text_lm", "p2_decidable": "text_lm", "p1_gt_ok": "no", "p2_gt_ok": "no", "agree": true, "comment": ""}
+{"row": "TE-056", "unfixed_check": [{"claim": "'Dysuria' capitalised against RT (GT-introduced)", "valid": true}]}
+{"row": "TE-059", "h": 0, "p1_decidable": "text_lm", "p2_decidable": "audio", "p1_gt_ok": "debatable", "p2_gt_ok": "debatable", "agree": false, "comment": "Comma after 'so' before a cut syllable is a pause marker, not grammatical → audio."}
+{"row": "TE-060", "h": 0, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "TE-060", "h": 1, "p1_decidable": "text_lm", "p2_decidable": "text_lm", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "TE-060", "h": 2, "p1_decidable": "text_rule", "p2_decidable": "audio", "p1_gt_ok": "no", "p2_gt_ok": "no", "agree": false, "comment": "Final '.' stripped in 9 of ~47 rows ending in '.'; depends on audible clip cut-off, not text (TE-038/060/061 ends are not textually truncated). Also contradicts RT."}
+{"row": "TE-060", "unfixed_check": [{"claim": "missing final full stop", "valid": true}]}
+{"row": "TE-061", "h": 0, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "TE-061", "h": 1, "p1_decidable": "text_rule", "p2_decidable": "audio", "p1_gt_ok": "no", "p2_gt_ok": "no", "agree": false, "comment": "Final '.' stripped in 9 of ~47 rows ending in '.'; depends on audible clip cut-off, not text (TE-038/060/061 ends are not textually truncated). Also contradicts RT."}
+{"row": "TE-061", "unfixed_check": [{"claim": "missing final full stop", "valid": true}]}
+{"row": "TE-062", "h": 0, "p1_decidable": "text_lm", "p2_decidable": "text_lm", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "TE-062", "h": 1, "p1_decidable": "text_rule", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": false, "comment": "Filler identity (ah→uh vs ఆ yes/that vs hmm) needs audio; ah→uh reproduces GT for only 24/29 ah tokens (fails TE-027 h2, TE-032 h0 x2, TE-043, TE-048 hmm insert)."}
+{"row": "TE-062", "unfixed_check": [{"claim": "'uh brazil nutsలో' filler without comma", "valid": true}]}
+{"row": "TE-064", "h": 0, "p1_decidable": "text_rule", "p2_decidable": "text_lm", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": false, "comment": "Same trigger (bare filler+word) left unchanged 27x in GTs (8 fixed); comma vs stand-alone full stop (TE-035 h0, TE-005 h0) needs judgment → not a reliable text_rule. GT puts comma only after ('uh, were') whereas TE-014 wraps both sides – form not deterministic."}
+{"row": "TE-065", "h": 0, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "TE-062", "h": "missed", "comment": "Unfixed in GT: 'brazil nutsలో' → 'Brazil nutsలో' (proper noun, SOP Proper Noun Handling); text_lm."}
+{"row": "TE-040", "h": "missed", "comment": "Unfixed (debatable): 'arrhythmias' is a diagnosis → 'Arrhythmias' per RT diagnosis capitalisation; text_lm."}
+{"row": "TE-014", "h": "missed", "comment": "Unfixed (debatable): 'proteinuria' is a finding/diagnosis → 'Proteinuria' per RT; text_lm."}
+{"row": "TE-060", "h": "missed", "comment": "Unfixed: 'fiber హ్యా getting' – native-script token inside English clause is likely a sound/English word (RT: sounds in English only, e.g. 'huh'); audio."}
+{"row": "TE-039", "h": "missed", "comment": "GT glues two words 'బానేఉన్నాయా'/'బానేఉన్నాయి' (బానే ఉన్నాయా) – spacing error introduced by GT (p1 noted only inside h0 note, not in unfixed)."}

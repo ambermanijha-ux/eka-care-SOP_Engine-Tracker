@@ -1,0 +1,27 @@
+# systemd unit for a plain Linux server (no Docker). Install:
+#   sudo cp deploy/sop-tracker.service /etc/systemd/system/
+#   (edit the paths and User below)
+#   sudo systemctl daemon-reload && sudo systemctl enable --now sop-tracker
+#   journalctl -u sop-tracker -f
+[Unit]
+Description=Pulse SOP live tracker (transcript SOP checks for the annotation platform)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=sop-tracker
+WorkingDirectory=/opt/sop_live_tracker
+Environment=SOP_TRACKER_ENV_FILE=/etc/sop-tracker/sop-tracker.env
+Environment=PYTHONDONTWRITEBYTECODE=1
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/opt/sop_live_tracker/.venv/bin/python -m service
+Restart=always
+RestartSec=5
+# The service keeps checks in memory while their LLM run finishes; give it time to stop cleanly
+TimeoutStopSec=20
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

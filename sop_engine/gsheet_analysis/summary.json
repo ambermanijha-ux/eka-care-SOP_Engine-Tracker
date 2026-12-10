@@ -1,0 +1,362 @@
+{
+ "rows": 244,
+ "hunks": 511,
+ "by_lang": {
+  "Gujarati": {
+   "rows": 101,
+   "ref_words": 3976,
+   "word_errors": 355,
+   "wer_raw": 0.08928571428571429,
+   "wer_lenient(no punct, lowercase)": 0.06842767295597484,
+   "classes": {
+    "AFFIRM": {
+     "hunks": 10,
+     "rows": 6,
+     "oracle_wer_if_fixed": 0.085261569416499,
+     "abs_wer_drop": 0.004024144869215292,
+     "share_of_errors": 0.04507042253521127
+    },
+    "CASE": {
+     "hunks": 34,
+     "rows": 28,
+     "oracle_wer_if_fixed": 0.07570422535211267,
+     "abs_wer_drop": 0.01358148893360161,
+     "share_of_errors": 0.15211267605633802
+    },
+    "FILLER": {
+     "hunks": 16,
+     "rows": 15,
+     "oracle_wer_if_fixed": 0.08425553319919517,
+     "abs_wer_drop": 0.005030181086519115,
+     "share_of_errors": 0.056338028169014086
+    },
+    "IS_TAG": {
+     "hunks": 5,
+     "rows": 5,
+     "oracle_wer_if_fixed": 0.08601609657947686,
+     "abs_wer_drop": 0.0032696177062374247,
+     "share_of_errors": 0.036619718309859155
+    },
+    "LEX_DELETE": {
+     "hunks": 1,
+     "rows": 1,
+     "oracle_wer_if_fixed": 0.08903420523138833,
+     "abs_wer_drop": 0.00025150905432595576,
+     "share_of_errors": 0.0028169014084507044
+    },
+    "LEX_INSERT": {
+     "hunks": 3,
+     "rows": 3,
+     "oracle_wer_if_fixed": 0.08853118712273642,
+     "abs_wer_drop": 0.0007545271629778672,
+     "share_of_errors": 0.008450704225352112
+    },
+    "LEX_SPELL": {
+     "hunks": 25,
+     "rows": 21,
+     "oracle_wer_if_fixed": 0.07997987927565392,
+     "abs_wer_drop": 0.009305835010060362,
+     "share_of_errors": 0.10422535211267606
+    },
+    "LEX_SUB": {
+     "hunks": 24,
+     "rows": 21,
+     "oracle_wer_if_fixed": 0.0767102615694165,
+     "abs_wer_drop": 0.012575452716297788,
+     "share_of_errors": 0.14084507042253522
+    },
+    "NOTATION": {
+     "hunks": 9,
+     "rows": 6,
+     "oracle_wer_if_fixed": 0.08350100603621731,
+     "abs_wer_drop": 0.005784708249496982,
+     "share_of_errors": 0.0647887323943662
+    },
+    "NOTATION_CONTENT": {
+     "hunks": 4,
+     "rows": 4,
+     "oracle_wer_if_fixed": 0.08274647887323944,
+     "abs_wer_drop": 0.006539235412474849,
+     "share_of_errors": 0.07323943661971831
+    },
+    "NUMBER": {
+     "hunks": 0,
+     "rows": 0,
+     "oracle_wer_if_fixed": 0.08928571428571429,
+     "abs_wer_drop": 0.0,
+     "share_of_errors": 0.0
+    },
+    "PUNCT": {
+     "hunks": 13,
+     "rows": 12,
+     "oracle_wer_if_fixed": 0.085261569416499,
+     "abs_wer_drop": 0.004024144869215292,
+     "share_of_errors": 0.04507042253521127
+    },
+    "SCRIPT": {
+     "hunks": 5,
+     "rows": 5,
+     "oracle_wer_if_fixed": 0.08626760563380281,
+     "abs_wer_drop": 0.0030181086519114686,
+     "share_of_errors": 0.03380281690140845
+    },
+    "SPACING": {
+     "hunks": 41,
+     "rows": 23,
+     "oracle_wer_if_fixed": 0.068158953722334,
+     "abs_wer_drop": 0.02112676056338028,
+     "share_of_errors": 0.23661971830985915
+    }
+   }
+  },
+  "Telugu": {
+   "rows": 143,
+   "ref_words": 4258,
+   "word_errors": 604,
+   "wer_raw": 0.14185063410051668,
+   "wer_lenient(no punct, lowercase)": 0.1074283027738599,
+   "classes": {
+    "AFFIRM": {
+     "hunks": 50,
+     "rows": 34,
+     "oracle_wer_if_fixed": 0.1249412869891968,
+     "abs_wer_drop": 0.016909347111319868,
+     "share_of_errors": 0.11920529801324503
+    },
+    "CASE": {
+     "hunks": 40,
+     "rows": 32,
+     "oracle_wer_if_fixed": 0.12682010333489901,
+     "abs_wer_drop": 0.015030530765617662,
+     "share_of_errors": 0.10596026490066225
+    },
+    "FILLER": {
+     "hunks": 90,
+     "rows": 63,
+     "oracle_wer_if_fixed": 0.1162517613903241,
+     "abs_wer_drop": 0.02559887271019258,
+     "share_of_errors": 0.1804635761589404
+    },
+    "IS_TAG": {
+     "hunks": 17,
+     "rows": 16,
+     "oracle_wer_if_fixed": 0.1338656646312823,
+     "abs_wer_drop": 0.007984969469234382,
+     "share_of_errors": 0.056291390728476824
+    },
+    "LEX_DELETE": {
+     "hunks": 6,
+     "rows": 6,
+     "oracle_wer_if_fixed": 0.14044152184124,
+     "abs_wer_drop": 0.0014091122592766556,
+     "share_of_errors": 0.009933774834437087
+    },
+    "LEX_INSERT": {
+     "hunks": 4,
+     "rows": 4,
+     "oracle_wer_if_fixed": 0.14091122592766558,
+     "abs_wer_drop": 0.0009394081728511038,
+     "share_of_errors": 0.006622516556291391
+    },
+    "LEX_SPELL": {
+     "hunks": 24,
+     "rows": 21,
+     "oracle_wer_if_fixed": 0.13339596054485675,
+     "abs_wer_drop": 0.008454673555659934,
+     "share_of_errors": 0.059602649006622516
+    },
+    "LEX_SUB": {
+     "hunks": 17,
+     "rows": 13,
+     "oracle_wer_if_fixed": 0.11930483795209018,
+     "abs_wer_drop": 0.02254579614842649,
+     "share_of_errors": 0.15894039735099338
+    },
+    "NOTATION": {
+     "hunks": 5,
+     "rows": 4,
+     "oracle_wer_if_fixed": 0.13738844527947394,
+     "abs_wer_drop": 0.004462188821042743,
+     "share_of_errors": 0.03145695364238411
+    },
+    "NOTATION_CONTENT": {
+     "hunks": 6,
+     "rows": 6,
+     "oracle_wer_if_fixed": 0.12118365429779239,
+     "abs_wer_drop": 0.020666979802724285,
+     "share_of_errors": 0.1456953642384106
+    },
+    "NUMBER": {
+     "hunks": 2,
+     "rows": 2,
+     "oracle_wer_if_fixed": 0.14138093001409113,
+     "abs_wer_drop": 0.0004697040864255519,
+     "share_of_errors": 0.0033112582781456954
+    },
+    "PUNCT": {
+     "hunks": 45,
+     "rows": 45,
+     "oracle_wer_if_fixed": 0.12940347581023956,
+     "abs_wer_drop": 0.012447158290277125,
+     "share_of_errors": 0.08774834437086093
+    },
+    "SCRIPT": {
+     "hunks": 15,
+     "rows": 13,
+     "oracle_wer_if_fixed": 0.1369187411930484,
+     "abs_wer_drop": 0.004931892907468295,
+     "share_of_errors": 0.0347682119205298
+    },
+    "SPACING": {
+     "hunks": 0,
+     "rows": 0,
+     "oracle_wer_if_fixed": 0.14185063410051668,
+     "abs_wer_drop": 0.0,
+     "share_of_errors": 0.0
+    }
+   }
+  },
+  "ALL": {
+   "rows": 244,
+   "ref_words": 8234,
+   "word_errors": 959,
+   "wer_raw": 0.11646830216176828,
+   "wer_lenient(no punct, lowercase)": 0.08858913598250091,
+   "classes": {
+    "AFFIRM": {
+     "hunks": 60,
+     "rows": 40,
+     "oracle_wer_if_fixed": 0.10578090842846732,
+     "abs_wer_drop": 0.010687393733300948,
+     "share_of_errors": 0.09176225234619395
+    },
+    "CASE": {
+     "hunks": 74,
+     "rows": 60,
+     "oracle_wer_if_fixed": 0.1021374787466602,
+     "abs_wer_drop": 0.014330823415108088,
+     "share_of_errors": 0.12304483837330553
+    },
+    "FILLER": {
+     "hunks": 106,
+     "rows": 78,
+     "oracle_wer_if_fixed": 0.10080155452999758,
+     "abs_wer_drop": 0.015666747631770707,
+     "share_of_errors": 0.13451511991657977
+    },
+    "IS_TAG": {
+     "hunks": 22,
+     "rows": 21,
+     "oracle_wer_if_fixed": 0.11076026232693709,
+     "abs_wer_drop": 0.0057080398348311875,
+     "share_of_errors": 0.049009384775808136
+    },
+    "LEX_DELETE": {
+     "hunks": 7,
+     "rows": 7,
+     "oracle_wer_if_fixed": 0.1156181685693466,
+     "abs_wer_drop": 0.0008501335924216663,
+     "share_of_errors": 0.0072992700729927005
+    },
+    "LEX_INSERT": {
+     "hunks": 7,
+     "rows": 7,
+     "oracle_wer_if_fixed": 0.1156181685693466,
+     "abs_wer_drop": 0.0008501335924216663,
+     "share_of_errors": 0.0072992700729927005
+    },
+    "LEX_SPELL": {
+     "hunks": 49,
+     "rows": 42,
+     "oracle_wer_if_fixed": 0.1076026232693709,
+     "abs_wer_drop": 0.008865678892397377,
+     "share_of_errors": 0.07612095933263817
+    },
+    "LEX_SUB": {
+     "hunks": 41,
+     "rows": 34,
+     "oracle_wer_if_fixed": 0.09873694437697353,
+     "abs_wer_drop": 0.017731357784794753,
+     "share_of_errors": 0.15224191866527634
+    },
+    "NOTATION": {
+     "hunks": 14,
+     "rows": 10,
+     "oracle_wer_if_fixed": 0.11136750060723828,
+     "abs_wer_drop": 0.005100801554529998,
+     "share_of_errors": 0.043795620437956206
+    },
+    "NOTATION_CONTENT": {
+     "hunks": 10,
+     "rows": 10,
+     "oracle_wer_if_fixed": 0.10262326937090115,
+     "abs_wer_drop": 0.013845032790867136,
+     "share_of_errors": 0.11887382690302398
+    },
+    "NUMBER": {
+     "hunks": 2,
+     "rows": 2,
+     "oracle_wer_if_fixed": 0.1162254068496478,
+     "abs_wer_drop": 0.00024289531212047608,
+     "share_of_errors": 0.0020855057351407717
+    },
+    "PUNCT": {
+     "hunks": 58,
+     "rows": 57,
+     "oracle_wer_if_fixed": 0.10808841389361186,
+     "abs_wer_drop": 0.008379888268156424,
+     "share_of_errors": 0.07194994786235662
+    },
+    "SCRIPT": {
+     "hunks": 20,
+     "rows": 18,
+     "oracle_wer_if_fixed": 0.11246052951178043,
+     "abs_wer_drop": 0.004007772649987855,
+     "share_of_errors": 0.03441084462982273
+    },
+    "SPACING": {
+     "hunks": 41,
+     "rows": 23,
+     "oracle_wer_if_fixed": 0.10626669905270829,
+     "abs_wer_drop": 0.010201603109059995,
+     "share_of_errors": 0.08759124087591241
+    }
+   }
+  }
+ },
+ "subclasses": {
+  "Te | FILLER | filler variant/count changed": 70,
+  "Te | AFFIRM | affirmation/filler swap or insert": 50,
+  "Te | PUNCT | punctuation only": 44,
+  "Gu | SPACING | join/split only": 41,
+  "Te | CASE | case": 40,
+  "Gu | CASE | case": 34,
+  "Gu | LEX_SPELL | near spelling": 25,
+  "Gu | LEX_SUB | different words": 24,
+  "Te | LEX_SPELL | near spelling": 24,
+  "Te | LEX_SUB | different words": 17,
+  "Te | IS_TAG | <is> added/removed": 17,
+  "Te | SCRIPT | Latin vs native script": 15,
+  "Te | FILLER | filler inserted": 13,
+  "Gu | PUNCT | punctuation only": 12,
+  "Gu | AFFIRM | affirmation/filler swap or insert": 10,
+  "Gu | FILLER | filler variant/count changed": 9,
+  "Te | FILLER | filler deleted": 7,
+  "Gu | NOTATION | bracket format only, spoken side same": 6,
+  "Gu | FILLER | filler inserted": 6,
+  "Te | LEX_DELETE | extra words in original": 6,
+  "Te | NOTATION_CONTENT | bracket pair with spoken+written change": 6,
+  "Gu | IS_TAG | <is> added/removed": 5,
+  "Gu | SCRIPT | Latin vs native script": 5,
+  "Te | NOTATION | bracket format only, spoken side same": 5,
+  "Gu | NOTATION_CONTENT | bracket pair with spoken+written change": 4,
+  "Te | LEX_INSERT | words missing in original": 4,
+  "Gu | LEX_INSERT | words missing in original": 3,
+  "Gu | NOTATION | spoken side changed, written value same": 3,
+  "Te | NUMBER | digits vs words": 2,
+  "Gu | FILLER | filler deleted": 1,
+  "Gu | PUNCT | punctuation + spacing": 1,
+  "Gu | LEX_DELETE | extra words in original": 1,
+  "Te | PUNCT | punctuation + spacing": 1
+ }
+}

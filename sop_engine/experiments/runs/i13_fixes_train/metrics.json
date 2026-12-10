@@ -1,0 +1,349 @@
+{
+  "gu": {
+    "rows": 127,
+    "SOP_RER": 0.05600000000000005,
+    "tokWER_in": 0.023229882921390076,
+    "tokWER_out": 0.021929009477792232,
+    "edit_P": 0.5742574257425742,
+    "edit_R": 0.7532467532467533,
+    "edit_F1": 0.6516853932584269,
+    "tp": 58,
+    "fp": 43,
+    "fn": 19,
+    "identity_rate": 0.8181818181818182,
+    "identity_rate_lenient": 0.8787878787878788,
+    "identity_n": 66,
+    "guard_reverts_per100": 11.023622047244094,
+    "content_changes": 0,
+    "plain_WER": 0.021457308895842648,
+    "plain_WER_in": 0.014081358962896737,
+    "mWER": 0.12365591397849462,
+    "mWER_in": 0.1989247311827957,
+    "PER": 0.019527235354573486,
+    "PER_in": 0.02158273381294964,
+    "lint_remaining": 6,
+    "lint_in": 67,
+    "verdict_acc_sop": 0.7637795275590551,
+    "verdict_macroF1_sop": 0.7546935822797892,
+    "verdict_acc_reviewer": 0.6456692913385826,
+    "verdict_macroF1_reviewer": 0.52400947459087,
+    "cost_per_row": 0.02681542204724409,
+    "latency_per_row": 14.459690946293628,
+    "coverage": {
+      "code": {
+        "n": 57,
+        "fixed": 47,
+        "flagged": 5,
+        "missed": 5,
+        "fix_rate": 0.8245614035087719,
+        "coverage": 0.9122807017543859
+      },
+      "llm": {
+        "n": 20,
+        "fixed": 11,
+        "flagged": 2,
+        "missed": 7,
+        "fix_rate": 0.55,
+        "coverage": 0.65
+      },
+      "audio_flag": {
+        "n": 1,
+        "fixed": 0,
+        "flagged": 0,
+        "missed": 1,
+        "fix_rate": 0.0,
+        "coverage": 0.0
+      },
+      "sop": {
+        "n": 77,
+        "fixed": 58,
+        "flagged": 7,
+        "missed": 12,
+        "fix_rate": 0.7532467532467533,
+        "coverage": 0.8441558441558441
+      },
+      "suggestions": {
+        "n": 32,
+        "at_an_error": 8,
+        "precision": 0.25
+      },
+      "flags": {
+        "n": 32,
+        "at_an_error": 7,
+        "precision": 0.21875
+      }
+    },
+    "SOP_coverage": 0.8441558441558441,
+    "SOP_fix_rate": 0.7532467532467533
+  },
+  "all": {
+    "rows": 242,
+    "SOP_RER": 0.13815789473684215,
+    "tokWER_in": 0.03333333333333333,
+    "tokWER_out": 0.028728070175438596,
+    "edit_P": 0.5469613259668509,
+    "edit_R": 0.532258064516129,
+    "edit_F1": 0.5395095367847412,
+    "tp": 99,
+    "fp": 82,
+    "fn": 87,
+    "identity_rate": 0.8404255319148937,
+    "identity_rate_lenient": 0.8936170212765957,
+    "identity_n": 94,
+    "guard_reverts_per100": 19.00826446280992,
+    "content_changes": 0,
+    "plain_WER": 0.01914130001329257,
+    "plain_WER_in": 0.017280340289778016,
+    "mWER": 0.11984659635666348,
+    "mWER_in": 0.18024928092042186,
+    "PER": 0.05167518455423055,
+    "PER_in": 0.056218057921635436,
+    "lint_remaining": 34,
+    "lint_in": 151,
+    "verdict_acc_sop": 0.7603305785123967,
+    "verdict_macroF1_sop": 0.7359908919353079,
+    "verdict_acc_reviewer": 0.6115702479338843,
+    "verdict_macroF1_reviewer": 0.5238769767457705,
+    "cost_per_row": 0.02705225537190082,
+    "latency_per_row": 15.687093917003347,
+    "coverage": {
+      "code": {
+        "n": 115,
+        "fixed": 75,
+        "flagged": 30,
+        "missed": 10,
+        "fix_rate": 0.6521739130434783,
+        "coverage": 0.9130434782608695
+      },
+      "llm": {
+        "n": 71,
+        "fixed": 24,
+        "flagged": 24,
+        "missed": 23,
+        "fix_rate": 0.3380281690140845,
+        "coverage": 0.676056338028169
+      },
+      "audio_flag": {
+        "n": 28,
+        "fixed": 1,
+        "flagged": 25,
+        "missed": 2,
+        "fix_rate": 0.03571428571428571,
+        "coverage": 0.9285714285714286
+      },
+      "sop": {
+        "n": 186,
+        "fixed": 99,
+        "flagged": 54,
+        "missed": 33,
+        "fix_rate": 0.532258064516129,
+        "coverage": 0.8225806451612904
+      },
+      "suggestions": {
+        "n": 112,
+        "at_an_error": 42,
+        "precision": 0.375
+      },
+      "flags": {
+        "n": 179,
+        "at_an_error": 78,
+        "precision": 0.43575418994413406
+      }
+    },
+    "SOP_coverage": 0.8225806451612904,
+    "SOP_fix_rate": 0.532258064516129
+  },
+  "te": {
+    "rows": 115,
+    "SOP_RER": 0.1955307262569832,
+    "tokWER_in": 0.04787376303824552,
+    "tokWER_out": 0.03851297138272265,
+    "edit_P": 0.5125,
+    "edit_R": 0.3761467889908257,
+    "edit_F1": 0.4338624338624339,
+    "tp": 41,
+    "fp": 39,
+    "fn": 68,
+    "identity_rate": 0.8928571428571429,
+    "identity_rate_lenient": 0.9285714285714286,
+    "identity_n": 28,
+    "guard_reverts_per100": 27.82608695652174,
+    "content_changes": 0,
+    "plain_WER": 0.01574286651361102,
+    "plain_WER_in": 0.02197441784191538,
+    "mWER": 0.11773472429210134,
+    "mWER_in": 0.16989567809239942,
+    "PER": 0.09137055837563451,
+    "PER_in": 0.09898477157360407,
+    "lint_remaining": 28,
+    "lint_in": 84,
+    "verdict_acc_sop": 0.7565217391304347,
+    "verdict_macroF1_sop": 0.7189766081871345,
+    "verdict_acc_reviewer": 0.5739130434782609,
+    "verdict_macroF1_reviewer": 0.5156952154374834,
+    "cost_per_row": 0.02731380173913045,
+    "latency_per_row": 17.0425737194393,
+    "coverage": {
+      "code": {
+        "n": 58,
+        "fixed": 28,
+        "flagged": 25,
+        "missed": 5,
+        "fix_rate": 0.4827586206896552,
+        "coverage": 0.9137931034482759
+      },
+      "llm": {
+        "n": 51,
+        "fixed": 13,
+        "flagged": 22,
+        "missed": 16,
+        "fix_rate": 0.2549019607843137,
+        "coverage": 0.6862745098039216
+      },
+      "audio_flag": {
+        "n": 27,
+        "fixed": 1,
+        "flagged": 25,
+        "missed": 1,
+        "fix_rate": 0.037037037037037035,
+        "coverage": 0.9629629629629629
+      },
+      "sop": {
+        "n": 109,
+        "fixed": 41,
+        "flagged": 47,
+        "missed": 21,
+        "fix_rate": 0.3761467889908257,
+        "coverage": 0.8073394495412844
+      },
+      "suggestions": {
+        "n": 80,
+        "at_an_error": 34,
+        "precision": 0.425
+      },
+      "flags": {
+        "n": 147,
+        "at_an_error": 71,
+        "precision": 0.48299319727891155
+      }
+    },
+    "SOP_coverage": 0.8073394495412844,
+    "SOP_fix_rate": 0.3761467889908257
+  },
+  "per_category": {
+    "Caps": {
+      "tp": 23,
+      "fp": 15,
+      "fn": 25,
+      "P": 0.6052631578947368,
+      "R": 0.4791666666666667
+    },
+    "Comma missed": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 12,
+      "P": null,
+      "R": 0.0
+    },
+    "Double Representation": {
+      "tp": 9,
+      "fp": 7,
+      "fn": 3,
+      "P": 0.5625,
+      "R": 0.75
+    },
+    "Extra space": {
+      "tp": 14,
+      "fp": 2,
+      "fn": 1,
+      "P": 0.875,
+      "R": 0.9333333333333333
+    },
+    "Question mark": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 4,
+      "P": null,
+      "R": 0.0
+    },
+    "SOP not followed": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "P": 1.0,
+      "R": 1.0
+    },
+    "Spacing": {
+      "tp": 11,
+      "fp": 3,
+      "fn": 1,
+      "P": 0.7857142857142857,
+      "R": 0.9166666666666666
+    },
+    "Spell error": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 1,
+      "P": 1.0,
+      "R": 0.75
+    },
+    "code switch": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 2,
+      "P": null,
+      "R": 0.0
+    },
+    "combined word": {
+      "tp": 15,
+      "fp": 37,
+      "fn": 5,
+      "P": 0.28846153846153844,
+      "R": 0.75
+    },
+    "filler error": {
+      "tp": 20,
+      "fp": 18,
+      "fn": 33,
+      "P": 0.5263157894736842,
+      "R": 0.37735849056603776
+    }
+  },
+  "review": {
+    "P": 0.35074626865671643,
+    "R": 0.49473684210526314,
+    "F1": 0.4104803493449782,
+    "per_category": {
+      "caps": {
+        "tp": 12,
+        "fp": 18,
+        "fn": 6
+      },
+      "double_rep": {
+        "tp": 5,
+        "fp": 12,
+        "fn": 0
+      },
+      "filler": {
+        "tp": 17,
+        "fp": 10,
+        "fn": 12
+      },
+      "punct": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 24
+      },
+      "spacing": {
+        "tp": 12,
+        "fp": 38,
+        "fn": 3
+      },
+      "spell": {
+        "tp": 1,
+        "fp": 9,
+        "fn": 3
+      }
+    }
+  }
+}

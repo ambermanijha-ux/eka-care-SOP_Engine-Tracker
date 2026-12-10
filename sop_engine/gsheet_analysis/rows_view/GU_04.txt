@@ -1,0 +1,198 @@
+### GU-169  reviewer=R2 verdict=minor dup_group=None
+REVIEWER_COMMENT: Missed word:-  હા ->  હા, બસ
+ORIGINAL: Posture માટે, <is>, posture correction exercise આવે, પણ અત્યારે તમે pain છે ને, તો I will not suggest exercise કરો. Right? કારણ કે અત્યારે એની exercise હોય, એ posture correction હોય, જે looks good લાગે કે હા, હા, મારું posture perfect રહે, એના માટે છે.
+GT      : Posture માટે, <is>, posture correction exercise આવે, પણ અત્યારે તમે pain છે ને, તો I will not suggest exercise કરો. Right? કારણ કે અત્યારે એની exercise હોય, એ posture correction હોય, જે looks good લાગે કે હા, હા, મારું posture perfect રહે. હા બસ. એના માટે છે.
+word_errors=3 ref_words=47
+  h0 [LEX_SUB/different words (sim 0.43)] «રહે,» -> «રહે. હા બસ.»   ctx: perfect … એના
+
+### GU-170  reviewer=R2 verdict=minor dup_group=None
+REVIEWER_COMMENT: Capital error:- Injection, Steroid, Physiotherapy, Machine
+ORIGINAL: દવા, injection, steroid, physiotherapy, machine કે જાદુ, જાદુ શબ્દ વાપરું છું.
+GT      : દવા, Injection, Steroid, Physiotherapy, Machine કે જાદુ, જાદુ શબ્દ વાપરું છું.
+word_errors=4 ref_words=11
+  h0 [CASE/case (+punct/spacing)] «injection, steroid, physiotherapy, machine» -> «Injection, Steroid, Physiotherapy, Machine»   ctx: દવા, … કે
+
+### GU-175  reviewer=R2 verdict=minor dup_group=None
+REVIEWER_COMMENT: Incorrect word:- વરસથી -> વર્ષથી
+ORIGINAL: એ કહો કે Depression કેટલા timeથી દવા ચાલુ છે? Depressionની દવા દસ વરસથી. દસ વરસથી ચાલુ Depression ની દવા. હવે દાંત કાઢ્યો તો ક્યારે કાઢ્યોતો તમારો? [બે હજાર ઓગણીશ]{2019}માં. [બે હજાર ઓગણીસ]{2019}માં દાંત કાઢ્યા પછી તમને દુખાવો માથામાં થયો.
+GT      : એ કહો કે Depression કેટલા timeથી દવા ચાલુ છે? Depressionની દવા દસ વર્ષથી. દસ વર્ષથી ચાલુ Depression ની દવા. હવે દાંત કાઢ્યો તો ક્યારે કાઢ્યોતો તમારો? [બે હજાર ઓગણીસ]{2019}માં. [બે હજાર ઓગણીસ]{2019}માં દાંત કાઢ્યા પછી તમને દુખાવો માથામાં થયો.
+word_errors=3 ref_words=39
+  h0 [LEX_SPELL/near spelling (sim 0.67)] «વરસથી.» -> «વર્ષથી.»   ctx: દસ … દસ
+  h1 [LEX_SPELL/near spelling (sim 0.67)] «વરસથી» -> «વર્ષથી»   ctx: દસ … ચાલુ
+  h2 [NOTATION_CONTENT/bracket pair with spoken+written change] «ઓગણીશ]{2019}માં.» -> «ઓગણીસ]{2019}માં.»   ctx: હજાર … [બે
+
+### GU-177  reviewer=R2 verdict=minor dup_group=None
+REVIEWER_COMMENT: Incorrect word:- huh -> હા , huh -> હા
+ORIGINAL: તુ phone number આયી ગયો અંદર? huh, વાત કરીશ, તો તુ અત્યારે જ કર લે વાત. huh. કે Vachhani Hospitalમાંથી મને આ તમારો number આપ્યો છે. hmm. કે તમારું addressને એવું આ છે. હું આવીશ આજે આ timeએ.
+GT      : તુ phone number આયી ગયો અંદર? હા, વાત કરીશ, તો તુ અત્યારે જ કર લે વાત. હા. કે Vachhani Hospitalમાંથી મને આ તમારો number આપ્યો છે. hmm. કે તમારું addressને એવું આ છે. હું આવીશ આજે આ timeએ.
+word_errors=2 ref_words=38
+  h0 [AFFIRM/affirmation/filler swap or insert] «huh,» -> «હા,»   ctx: અંદર? … વાત
+  h1 [AFFIRM/affirmation/filler swap or insert] «huh.» -> «હા.»   ctx: વાત. … કે
+
+### GU-178  reviewer=R2 verdict=major dup_group=None
+REVIEWER_COMMENT: Incorrect word:- ખોલોન -> ખોલો, નય -> નઈ
+ORIGINAL: આંખ ખોલોન. Okay. કંઈ વાંધો નય. એ Atropine ના લીધે દેખાય છે. ટીપાં લાયા છો તમે? ના, એ ટીપા તો ઘરે છે. આ Atropine ના બદલે છે. બે ટીપાં છેન તમારી જોડે?  હા.Diclocause અને Atropine તો એના લીધે દેખાય છે. પણ હજી નાખો ટીપાં.
+GT      : આંખ ખોલો. Okay. કંઈ વાંધો નઈ. એ Atropine ના લીધે દેખાય છે. ટીપાં લાયા છો તમે? ના, એ ટીપા તો ઘરે છે. આ Atropine ના બદલે છે. બે ટીપાં છેન તમારી જોડે? હા. Diclocause અને Atropine તો એના લીધે દેખાય છે. પણ હજી નાખો ટીપાં.
+word_errors=4 ref_words=45
+  h0 [LEX_SPELL/near spelling (sim 0.80)] «ખોલોન.» -> «ખોલો.»   ctx: આંખ … Okay.
+  h1 [LEX_SUB/different words (sim 0.50)] «નય.» -> «નઈ.»   ctx: વાંધો … એ
+  h2 [SPACING/join/split only] «હા.Diclocause» -> «હા. Diclocause»   ctx: જોડે? … અને
+
+### GU-182  reviewer=R2 verdict=major dup_group=None
+REVIEWER_COMMENT: Incorrect word :- એ તમ કીધું ચાર પાંચ -> તમે કીધું તરત  પછી 
+Missed word :- hmm (જેટલી વાર લાગે એટલી વાર. hmm), ખાલી face પર -> ખાલી face પર. hmm hmm.
+ORIGINAL: રોજ સવારે એક જ જમ્યા પછી રોજ, lotion તો આ જ લગાવો. આ ત્રીસ ગોળી રાખો. આ ચહેરા ઉપર ચાલુ રાખજો Aadiબા. જેટલી વાર લગાઈ શકો એટલી વાર. ચાર પાંચ વખત લગાવો. હોવ. કાલથી ચાલુ કર્યુ છે એ તમ કીધું ચાર પાંચ. જેટલી વાર લાગે એટલી વાર ખાલી face પર.
+GT      : રોજ સવારે એક જ જમ્યા પછી રોજ, lotion તો આ જ લગાવો. આ ત્રીસ ગોળી રાખો. આ ચહેરા ઉપર ચાલુ રાખજો Aadiબા. જેટલી વાર લગાઈ શકો એટલી વાર. ચાર પાંચ વખત લગાવો. હોવ. કાલથી ચાલુ કર્યુ છે. તમે કીધું તરત પછી. hmm. જેટલી વાર લાગે એટલી વાર. hmm. ખાલી face પર.
+word_errors=8 ref_words=51
+  h0 [SCRIPT/Latin vs native script] «છે એ તમ કીધું ચાર પાંચ.» -> «છે. તમે કીધું તરત પછી. hmm.»   ctx: કર્યુ … જેટલી
+  h1 [FILLER/filler inserted] «વાર» -> «વાર. hmm.»   ctx: એટલી … ખાલી
+
+### GU-187  reviewer=R2 verdict=minor dup_group=None
+REVIEWER_COMMENT: Incorrect word :- જે -> એ
+ORIGINAL: કે જે આપણા bodyના મોટા ભાગના chemicals or chemicalનો control ત્યાંથી આવતો હોય. ઘણીવાર એવું હોય કે જે chemical એ produce કરતો હોય. ઘણીવાર એવું હોય chemical બીજેથી produce થતો હોય, પણ control અહીંયાથી થતો હોય.
+GT      : કે એ આપણા bodyના મોટા ભાગના chemicals or chemicalનો control ત્યાંથી આવતો હોય. ઘણીવાર એવું હોય કે જે chemical એ produce કરતો હોય. ઘણીવાર એવું હોય chemical બીજેથી produce થતો હોય, પણ control અહીંયાથી થતો હોય.
+word_errors=1 ref_words=36
+  h0 [LEX_SUB/different words (sim 0.00)] «જે» -> «એ»   ctx: કે … આપણા
+
+### GU-188  reviewer=R2 verdict=minor dup_group=None
+REVIEWER_COMMENT: Missed word :-  [L four]{L4}
+ORIGINAL: અને આમાં [L five]{L5} sacralization આવ્યું છે. તો [L four L five]{L4 L5} માં problem થોડો. [L five]{L5} જુઓ. Okay. આમાં [L five]{L5} means? [પાંચ]{5}માં મણકામાં. આ એક [વીસ]{20} છે, આ [વીસ]{20} છે, [અઢાર]{18}, આ [પંદર]{15} અને આ [દસ]{10}. hmm hmm hmm. એટલે આમાં સૌથી [L five]{L5} [S one]{S1} માં [દસ]{10} [m m]{mm} થઈ ગયેલી છે જગ્યા. ગાદી પરની જે હોય ને. Okay.
+GT      : અને આમાં [L five]{L5} sacralization આવ્યું છે. તો [L four L five]{L4 L5} માં problem થોડો. [L five]{L5} જુઓ. Okay. આમાં [L five]{L5} means? [પાંચ]{5}માં મણકામાં. આ એક [વીસ]{20} છે, આ [વીસ]{20} છે, [અઢાર]{18}, આ [પંદર]{15} અને આ [દસ]{10}. hmm hmm hmm. એટલે આમાં સૌથી [L five]{L5} [S one]{S1} માં [દસ]{10} [m m]{mm} થઈ ગયેલી છે જગ્યા. ગાદી પરની જે હોય ને. Okay.
+word_errors=0 ref_words=63
+
+### GU-190  reviewer=R2 verdict=major dup_group=None
+REVIEWER_COMMENT: Incorrect word:- આટલે:- આંખ એ
+ORIGINAL: સૌથી પહેલા, એ uh bouncer ball હતો તો કાચ ઉપર આમ કાચ સીધો આયા આયાં જ વાગ્યો. પણ આ દઈ કાચ દેખાતો નથી અંદર વાગેલો. આટલે કાચથી વાગેલું છે. hmm.
+GT      : સૌથી પહેલા, એ uh bouncer ball હતો તો કાચ ઉપર આમ કાચ સીધો આયા આયાં જ વાગ્યો. પણ આ દઈ કાચ દેખાતો નથી અંદર વાગેલો. આંખ જે, કાચથી વાગેલું છે. hmm.
+word_errors=2 ref_words=31
+  h0 [LEX_SUB/different words (sim 0.40)] «આટલે» -> «આંખ જે,»   ctx: વાગેલો. … કાચથી
+
+### GU-191  reviewer=R2 verdict=minor dup_group=None
+REVIEWER_COMMENT: Capital error:- lubricating -> Lubricating
+ORIGINAL: Okay. તેના માટે તમે normal એવા lubricating drops prescribe કરું છું, એ regular basis પર use કરી શકો. hmm. સાથે કે જ્યારે બી screen time તમારો રહેતો હોય તો continuous screen પર નહીં જોવાનું.
+GT      : Okay. તેના માટે તમે normal એવા Lubricating drops prescribe કરું છું, એ regular basis પર use કરી શકો. hmm. સાથે કે જ્યારે બી screen time તમારો રહેતો હોય તો continuous screen પર નહીં જોવાનું.
+word_errors=1 ref_words=34
+  h0 [CASE/case (+punct/spacing)] «lubricating» -> «Lubricating»   ctx: એવા … drops
+
+### GU-193  reviewer=R2 verdict=major dup_group=None
+REVIEWER_COMMENT: Incorrect word:- sir તો સાહેબ  પાસા આપશે તો -> જતો આવું સાહેબ પાસે એમ
+Capital Error:- Sensitive Pro Relief
+ORIGINAL: પછી મેં sensitive pro relief જે છે ને Colgate ખરીદી એટલે મને sensitivity જતી રહી. દુખાવાની દવા લેવી પડે છે? ના sir, મેં દવા નહોતી લીધી. મેં કીધું sir તો સાહેબ  પાસા આપશે તો. આપણે check up કરી લઈએ. જી sir.
+GT      : પછી મેં Sensitive Pro Relief જે છે ને Colgate ખરીદી એટલે મને sensitivity જતી રહી. દુખાવાની દવા લેવી પડે છે? ના sir, મેં દવા નહોતી લીધી. મેં કીધું જતો આવું સાહેબ પાસે. આપણે check up કરી લઈએ. જી sir.
+word_errors=8 ref_words=39
+  h0 [CASE/case (+punct/spacing)] «sensitive pro relief» -> «Sensitive Pro Relief»   ctx: મેં … જે
+  h1 [SCRIPT/Latin vs native script] «sir તો» -> «જતો આવું»   ctx: કીધું … સાહેબ
+  h2 [LEX_SUB/different words (sim 0.40)] «પાસા આપશે તો.» -> «પાસે.»   ctx: સાહેબ … આપણે
+
+### GU-196  reviewer=R2 verdict=minor dup_group=None
+REVIEWER_COMMENT: Incorrect :- ah -> uh
+ORIGINAL: ને ગળફા કેવા colourના નીકળે સે? અત્યારે. પીળા colour. પીળા colourના. તાવ આવે છે કે નથી આવતો? નહી તાવ. ખાલી ઉધરસ. ah મોડી રાત્રે વહેલી સવારે ઉધરસ વધારે આવે?
+GT      : ને ગળફા કેવા colourના નીકળે સે? અત્યારે. પીળા colour. પીળા colourના. તાવ આવે છે કે નથી આવતો? નહી તાવ. ખાલી ઉધરસ. uh મોડી રાત્રે વહેલી સવારે ઉધરસ વધારે આવે?
+word_errors=1 ref_words=29
+  h0 [FILLER/filler variant/count changed] «ah» -> «uh»   ctx: ઉધરસ. … મોડી
+
+### GU-197  reviewer=R2 verdict=major dup_group=None
+REVIEWER_COMMENT: Incorrect word:- કય કય -> કઈ કઈ, Atodin 20, Homochek
+ORIGINAL: દવા કય કય ચાલુ છે તમારી? Atodin [twenty]{20}. Atodin [twenty]{20}. HomoChek. રાત્રે લો છો? હા, એ બંને રાત્રે લવ. HomoChek ક્યારે લો છો? એ બી રાત્રે. રાત્રે? એક time.
+GT      : દવા કઈ કઈ ચાલુ છે તમારી? Atodin [twenty]{20}. Atodin [twenty]{20}. HomoChek. રાત્રે લો છો? હા, એ બંને રાત્રે લવ. HomoChek ક્યારે લો છો? એ બી રાત્રે. રાત્રે? એક time.
+word_errors=2 ref_words=29
+  h0 [LEX_SUB/different words (sim 0.50)] «કય કય» -> «કઈ કઈ»   ctx: દવા … ચાલુ
+
+### GU-198  reviewer=R2 verdict=correct dup_group=None
+REVIEWER_COMMENT: Extra word:- પડી
+ORIGINAL: Anshu ભાઈ, તમારી ઉંમર કેટલી છે? પચ્ચીસ વર્ષ છે, સાહેબ. શું થાય છે તકલીફ તમને? સાહેબ, પેટમાં જમણી બાજુ દુખે છે.
+GT      : Anshuભાઈ, તમારી ઉંમર કેટલી છે? પચ્ચીસ વર્ષ છે, સાહેબ. શું થાય છે તકલીફ તમને? સાહેબ, પેટમાં જમણી બાજુ દુખે છે.
+word_errors=2 ref_words=20
+  h0 [SPACING/join/split only] «Anshu ભાઈ,» -> «Anshuભાઈ,»   ctx: ^ … તમારી
+
+### GU-199  reviewer=R2 verdict=minor dup_group=None
+REVIEWER_COMMENT: Extra word:- પડી
+ORIGINAL: આપણે ખાતા, hmm, ખા ખા નથી કરતા, બરાબર? એટલે જ્યારે પણ તકલીફ પડી, આપણને જ્યારે પણ ખાવાનું જાય અંદર પેટમાં અને જ્યારે પિત્ત જોઈએ ત્યારે મોકલે. બાકી આખો દિવસ continuous.
+GT      : આપણે ખાતા, hmm, ખા ખા નથી કરતા, બરાબર? એટલે જ્યારે પણ તકલીફ, આપણને જ્યારે પણ ખાવાનું જાય અંદર પેટમાં અને જ્યારે પિત્ત જોઈએ ત્યારે મોકલે. બાકી આખો દિવસ continuous.
+word_errors=2 ref_words=29
+  h0 [LEX_SPELL/near spelling (sim 0.62)] «તકલીફ પડી,» -> «તકલીફ,»   ctx: પણ … આપણને
+
+### GU-200  reviewer=R2 verdict=major dup_group=None
+REVIEWER_COMMENT: Incorrect word:- અત્યાંનો -> અતિયારના, bone-> બઉં
+Missed word:- અચ્છા
+ORIGINAL: અત્યાંનો તો શું, baby bone નાનું છે તો off balance chances ઓછા છે. But as pregnancy advances, off balance ના chances વધી જાય. તો you have to be careful about that. તો usually you have to keep a bed, bedding below, and then do the cat and cow poses. પણ you have to. hmm. તુ back ને exercise નહીં કરાવે, ઈ stiff થઈને pain થશે.
+GT      : અત્યારનો તો શું, baby બઉ નાનું છે તો off balance chances ઓછા છે. But as pregnancy advances, off balance ના chances વધી જાય. તો you have to be careful about that. તો usually you have to keep a bed, bedding below, and then do the cat and cow poses. પણ you have to. hmm. તુ back ને exercise નહીં કરાવે, ઈ stiff થઈને pain થશે. અચ્છા.
+word_errors=3 ref_words=66
+  h0 [LEX_SPELL/near spelling (sim 0.88)] «અત્યાંનો» -> «અત્યારનો»   ctx: ^ … તો
+  h1 [SCRIPT/Latin vs native script] «bone» -> «બઉ»   ctx: baby … નાનું
+  h2 [LEX_INSERT/words missing in original] «» -> «અચ્છા.»   ctx: થશે. … $
+
+### GU-202  reviewer=R2 verdict=major dup_group=None
+REVIEWER_COMMENT: Incorrect word:- નઈ -> નતો
+Double representation :- [thirty]{30} [percent]{%} -> [thirty percent]{30%}
+ORIGINAL: હે? શ્વાસની તકલીફ થઈ એના પછી. શ્વાસની તકલીફ થઈ. શું તકલીફ થઈ શ્વાસની?.શ્વાસ નઈ લેવાતો.[L V]{LV} ejection fraction [thirty]{30} [percent]{%}.
+GT      : [thirty]{30} [percent]{%}.
+word_errors=18 ref_words=2
+  h0 [NOTATION_CONTENT/bracket pair with spoken+written change] «હે? શ્વાસની તકલીફ થઈ એના પછી. શ્વાસની તકલીફ થઈ. શું તકલીફ થઈ શ્વાસની?.શ્વાસ નઈ લેવાતો.[L V]{LV} ejection fraction» -> «»   ctx: ^ … [thirty]{30}
+
+### GU-206  reviewer=R2 verdict=major dup_group=None
+REVIEWER_COMMENT: Incorrect word :- નો રયો -> નો જયોને
+ORIGINAL: એ [બે હજાર બાવીસ]{2022}નો જયોને હમણા બતાવ્યો એ, એ તો [C T scan]{CT scan} છે. [M R I]{MRI} નથી. [M R I]{MRI} નથી. [M R I]{MRI} કરાવેલો નથી. [C T scan]{CT scan} માં ગાંઠ ના દેખાય. [C T scan]{CT scan} માં ખાલી દેખાય કે operation થયેલું છે. ગાંઠ ના દેખાય.
+GT      : એ [બે હજાર બાવીસ]{2022}નો રયો ને હમણા બતાવ્યો એ, એ તો [C T scan]{CT scan} છે. [M R I]{MRI} નથી. [M R I]{MRI} નથી. [M R I]{MRI} કરાવેલો નથી. [C T scan]{CT scan} માં ગાંઠ ના દેખાય. [C T scan]{CT scan} માં ખાલી દેખાય કે operation થયેલું છે. ગાંઠ ના દેખાય.
+word_errors=2 ref_words=51
+  h0 [LEX_SPELL/near spelling (sim 0.80)] «જયોને» -> «રયો ને»   ctx: બાવીસ]{2022}નો … હમણા
+
+### GU-207  reviewer=R2 verdict=major dup_group=None
+REVIEWER_COMMENT: Incorrect word:- એમને કરવાનું શું મન કેને હવે? -> એમ નઈ કરવાનું શું મને કે ને એટલે
+ORIGINAL: એમને કરવાનું શું મન કેને હવે? એ injection તો જે charge કરતા હશે એજ કરશે. એમાં.
+GT      : એમ નઈ કરવાનું શું મને કે ને એટલે? એ injection તો જે charge કરતા હશે એજ કરશે. એમાં.
+word_errors=6 ref_words=18
+  h0 [LEX_SPELL/near spelling (sim 0.75)] «એમને» -> «એમ નઈ»   ctx: ^ … કરવાનું
+  h1 [LEX_SPELL/near spelling (sim 0.64)] «મન કેને હવે?» -> «મને કે ને એટલે?»   ctx: શું … એ
+
+### GU-208  reviewer=R2 verdict=major dup_group=None
+REVIEWER_COMMENT: Double represent  error:-  [M R]{MR}angio -> [M R I Angio]{MRI Angio},  [twenty three millimeter cross twenty millimeter cross twenty millimeter]{23mm X 20mm X 20mm}. -> [twenty three]{23} [millimeter]{ml} cross [twenty]{20} [millimeter]{ml} cross [twenty]{20} [millimeter]{ml}
+ORIGINAL: hmm. આ જેવી રીતે [M R]{MR}angio છે, લખ્યું છે કે [twenty three millimeter cross twenty millimeter cross twenty millimeter]{23mm X 20mm X 20mm}.
+GT      : hmm. આ જેવી રીતે [M R I Angio]{MRI Angio} છે, લખ્યું છે કે [twenty three millimeter cross twenty millimeter cross twenty millimeter]{23mm X 20mm X 20mm}.
+word_errors=4 ref_words=26
+  h0 [NOTATION_CONTENT/bracket pair with spoken+written change] «R]{MR}angio» -> «R I Angio]{MRI Angio}»   ctx: [M … છે,
+
+### GU-210  reviewer=R2 verdict=minor dup_group=None
+REVIEWER_COMMENT: Capital Error:- Uh -> uh
+Missed word:-  patient. Same ->  patient. hmm. Same
+ORIGINAL: Uh second is risk of the patient. Same surgery વીસ વર્ષની ઉંમરે કરીએ, સાઈઠ વર્ષની ઉંમરે કરીએ, એંશી વર્ષે કરીએ, the risks are different.
+GT      : uh second is risk of the patient. hmm. Same surgery વીસ વર્ષની ઉંમરે કરીએ, સાઈઠ વર્ષની ઉંમરે કરીએ, એંશી વર્ષે કરીએ, the risks are different. Patient <is>.
+word_errors=4 ref_words=27
+  h0 [CASE/case (+punct/spacing)] «Uh» -> «uh»   ctx: ^ … second
+  h1 [FILLER/filler inserted] «» -> «hmm.»   ctx: patient. … Same
+  h2 [IS_TAG/<is> added/removed] «» -> «Patient <is>.»   ctx: different. … $
+
+### GU-212  reviewer=R2 verdict=minor dup_group=None
+REVIEWER_COMMENT: Capital error:- homeopathy -> Homeopathy
+ORIGINAL: સારી ખરાબ કેમ કે એ subjectનું મને knowledge zero છે. Ayurvedic બી સારું હશે, homeopathy એ સારું હશે, પણ કોઈ વસ્તુની નિદાન નથી.
+GT      : સારી ખરાબ કેમ કે એ subjectનું મને knowledge zero છે. Ayurvedic બી સારું હશે, Homeopathy એ સારું હશે, પણ કોઈ વસ્તુની નિદાન નથી.
+word_errors=1 ref_words=23
+  h0 [CASE/case (+punct/spacing)] «homeopathy» -> «Homeopathy»   ctx: હશે, … એ
+
+### GU-214  reviewer=R2 verdict=minor dup_group=None
+REVIEWER_COMMENT: Extra word:- hmm
+incorrect word:- બરાબર, [E E G]{EEG} -> hmm, [E E G]{EEG}
+ORIGINAL: તો આપડે બધે બધા પ્રયત્નો કરવા જોઈએ કે, hmm, કેવી રીતે? તો એના માટે આપડે [video E E G]{video EEG} નામનો test કરીએ. બરાબર, [video E E G]{video EEG}. સામે કેમેરો હોય, બરાબર, hmm [E E G]{EEG} સતત ચાલુ હોય, hmm, અને એ વસ્તુ આવે, પકડાઈ જાય. hmm, hmm.
+GT      : તો આપડે બધે બધા પ્રયત્નો કરવા જોઈએ કે, hmm, કેવી રીતે? તો એના માટે આપડે [video E E G]{video EEG} નામનો test કરીએ. બરાબર. [video E E G]{video EEG}. સામે કેમેરો હોય, hmm [E E G]{EEG} સતત ચાલુ હોય, hmm, અને એ વસ્તુ આવે, પકડાઈ જાય. hmm, hmm.
+word_errors=2 ref_words=48
+  h0 [PUNCT/punctuation only] «બરાબર,» -> «બરાબર.»   ctx: કરીએ. … [video
+  h1 [LEX_DELETE/extra words in original] «બરાબર,» -> «»   ctx: હોય, … hmm
+
+### GU-217  reviewer=R2 verdict=minor dup_group=None
+REVIEWER_COMMENT: incorrect word:- જે -> જેમ
+ORIGINAL: ના, બસ મેં તમને જે કીધું ને, એક જ બાજુ એ તે દુખે. આમ દુખાય. hmm. આગળની બાજુ ક્યારે ચહેરા પર આવ્યું છે? આંખો ના, uh, તમારી જમણી આંખ જીણી થઈ જાય, નાની થઈ જાય, લાલ થઈ જાય, પાણી પડે એવું કશું કંઈ?
+GT      : ના, બસ મેં તમને જેમ કીધું ને, એક જ બાજુ એ તે દુખે. આમ દુખાય. hmm. આગળની બાજુ ક્યારે ચહેરા પર આવ્યું છે? આંખો ના, uh, તમારી જમણી આંખ ઝીણી થઈ જાય, નાની થઈ જાય, લાલ થઈ જાય, પાણી પડે એવું કશું કંઈ?
+word_errors=2 ref_words=43
+  h0 [LEX_SPELL/near spelling (sim 0.67)] «જે» -> «જેમ»   ctx: તમને … કીધું
+  h1 [LEX_SPELL/near spelling (sim 0.75)] «જીણી» -> «ઝીણી»   ctx: આંખ … થઈ
+
+### GU-218  reviewer=R2 verdict=major dup_group=None
+REVIEWER_COMMENT: Incorrect word:- huh huh huh -> હા હા હા 
+Missed word:- તો હવે કઈ દવા લઉં?  -> તો હવે કઈ દવા લઉં તમને પૂછો કેવુ છે ? 
+Incorrect word:- આ Augmentin -> હા already.
+ORIGINAL: એવું છેને. huh huh huh. તો હવે કઈ દવા લઉં? બરાબરને બધું એવું જ હોય. તમને પૂછી ને કેવું છે. આ Augmentin.
+GT      : એવું છેને. હા, હા, હા. તો હવે કઈ દવા લઉં તમને પૂછો કેવુ છે? બરાબરને બધું એવું જ હોય. તમને પૂછી ને કેવું છે. હા already.
+word_errors=10 ref_words=26
+  h0 [AFFIRM/affirmation/filler swap or insert] «huh huh huh.» -> «હા, હા, હા.»   ctx: છેને. … તો
+  h1 [LEX_SUB/different words (sim 0.18)] «લઉં?» -> «લઉં તમને પૂછો કેવુ છે?»   ctx: દવા … બરાબરને
+  h2 [LEX_SUB/different words (sim 0.10)] «આ Augmentin.» -> «હા already.»   ctx: છે. … $

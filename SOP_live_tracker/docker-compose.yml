@@ -1,0 +1,15 @@
+# docker compose up -d --build      (reads .env from this folder; data in the named volume)
+services:
+  sop-live-tracker:
+    build: .
+    image: sop-live-tracker:latest
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      SOP_TRACKER_DATA_DIR: /data
+    ports:
+      - "8090:8090"
+    volumes:
+      - sop_tracker_data:/data
+volumes:
+  sop_tracker_data:

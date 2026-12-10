@@ -9,3 +9,8 @@ __pycache__/
 # confidential source docs and their extracted text
 SOP/
 sop_engine/docs_txt/
+
+# SOP live tracker: runtime data + keys (transcripts, never commit)
+sop_tracker_runtime/
+SOP_live_tracker/data/
+SOP_live_tracker/.env

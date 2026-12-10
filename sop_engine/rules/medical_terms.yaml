@@ -9,9 +9,9 @@ _meta:
     engine: engine generic list
   casing_rule: every main word capitalised; acronyms upper case; matching is case-insensitive on whole words
   counts:
-    capitalise: 1398
-    keep_lowercase: 358
-    needs_qc: 8
+    capitalise: 1416
+    keep_lowercase: 359
+    needs_qc: 23
     dropped_conflicts: 0
 capitalise:
   brand_product:
@@ -1594,6 +1594,12 @@ capitalise:
   - t: Wax
     src: train
   procedure:
+  - t: General Anesthesia
+    src: train
+  - t: Local Anesthesia
+    src: engine
+  - t: Spinal Anesthesia
+    src: engine
   - t: Abscess Drainage
     src: vocab
   - t: Adenoidectomy
@@ -2819,8 +2825,41 @@ capitalise:
     src: vocab
   - t: Weight
     src: rt,train,vocab
+  medical_adjective:   # suggest-only (listed in needs_qc): QC open question, capitalise a standalone medical adjective?
+  - t: Cardiac
+    src: engine
+  - t: Neurological
+    src: engine
+  - t: Renal
+    src: engine
+  - t: Hepatic
+    src: engine
+  - t: Pulmonary
+    src: engine
+  - t: Gastric
+    src: engine
+  - t: Respiratory
+    src: engine
+  - t: Cardiovascular
+    src: engine
+  - t: Cerebral
+    src: engine
+  - t: Viral
+    src: engine
+  - t: Bacterial
+    src: engine
+  - t: Fungal
+    src: engine
+  - t: Allergic
+    src: engine
+  - t: Orthopaedic
+    src: engine
+  - t: Psychiatric
+    src: engine
 keep_lowercase:
   body_part:
+  - t: antral
+    src: rt
   - t: abdomen
     src: rt,vocab
   - t: abductor
@@ -3543,6 +3582,66 @@ keep_lowercase:
   - t: wheezing
     src: vocab
 needs_qc:
+- term: Cardiac
+  dictionary_says: capitalise
+  source: [engine]
+  note: standalone medical adjective; suggest only until QC answers (OPEN_QUESTIONS §8)
+- term: Neurological
+  dictionary_says: capitalise
+  source: [engine]
+  note: standalone medical adjective; suggest only until QC answers (OPEN_QUESTIONS §8)
+- term: Renal
+  dictionary_says: capitalise
+  source: [engine]
+  note: standalone medical adjective; suggest only until QC answers (OPEN_QUESTIONS §8)
+- term: Hepatic
+  dictionary_says: capitalise
+  source: [engine]
+  note: standalone medical adjective; suggest only until QC answers (OPEN_QUESTIONS §8)
+- term: Pulmonary
+  dictionary_says: capitalise
+  source: [engine]
+  note: standalone medical adjective; suggest only until QC answers (OPEN_QUESTIONS §8)
+- term: Gastric
+  dictionary_says: capitalise
+  source: [engine]
+  note: standalone medical adjective; suggest only until QC answers (OPEN_QUESTIONS §8)
+- term: Respiratory
+  dictionary_says: capitalise
+  source: [engine]
+  note: standalone medical adjective; suggest only until QC answers (OPEN_QUESTIONS §8)
+- term: Cardiovascular
+  dictionary_says: capitalise
+  source: [engine]
+  note: standalone medical adjective; suggest only until QC answers (OPEN_QUESTIONS §8)
+- term: Cerebral
+  dictionary_says: capitalise
+  source: [engine]
+  note: standalone medical adjective; suggest only until QC answers (OPEN_QUESTIONS §8)
+- term: Viral
+  dictionary_says: capitalise
+  source: [engine]
+  note: standalone medical adjective; suggest only until QC answers (OPEN_QUESTIONS §8)
+- term: Bacterial
+  dictionary_says: capitalise
+  source: [engine]
+  note: standalone medical adjective; suggest only until QC answers (OPEN_QUESTIONS §8)
+- term: Fungal
+  dictionary_says: capitalise
+  source: [engine]
+  note: standalone medical adjective; suggest only until QC answers (OPEN_QUESTIONS §8)
+- term: Allergic
+  dictionary_says: capitalise
+  source: [engine]
+  note: standalone medical adjective; suggest only until QC answers (OPEN_QUESTIONS §8)
+- term: Orthopaedic
+  dictionary_says: capitalise
+  source: [engine]
+  note: standalone medical adjective; suggest only until QC answers (OPEN_QUESTIONS §8)
+- term: Psychiatric
+  dictionary_says: capitalise
+  source: [engine]
+  note: standalone medical adjective; suggest only until QC answers (OPEN_QUESTIONS §8)
 - term: Physiotherapy
   train_as_dictionary: 1
   train_other_casing: 4

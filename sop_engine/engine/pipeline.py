@@ -1,10 +1,12 @@
 """Pulse SOP compliance engine.
 
-normalizer (code) -> Gemini (language/script) -> GPT (formats/heuristics) -> guards (every edit)
--> Sarvam judge (a factual yes/no verification per risky edit; never sees SOP text; fails closed;
-also lists English words still in Indic script) -> <=1 retry of the owning stage on those
-misses (retry edits are guarded and judged again) -> final whole-text safety check -> code
-normalizer again (idempotent) -> review_writer -> verdict.
+normalizer (code) -> 1a filler lexicon -> 1b medical dictionary -> 1c QC code rules (engine/qc_rules.py;
+Telugu reply-position ah: the ah judge, Gemini + GPT must agree, else kept + audio flag) -> Gemini
+(language/script) -> GPT (formats/heuristics) -> guards (every edit) -> apply policy (advisory channel)
+-> judge (Gemini since 29 Nov 2026, was Sarvam: a factual yes/no verification per risky edit; never sees
+SOP text; fails closed; also lists English words still in Indic script) -> <=1 retry of the owning stage on
+those misses (retry edits are guarded and judged again) -> final whole-text safety check -> code normalizer
+again (idempotent) -> audio flags -> review_writer -> verdict.
 
 Usage:  python -m engine.pipeline --in X.xlsx --lang auto [--out outputs/X_engine.xlsx]
 """
@@ -26,7 +28,7 @@ from engine import qc_rules as QC
 from engine.medterms import find_casing_issues
 from engine.normalizer import normalize
 from engine.review_writer import write_review
-from engine.stages import ask_judge, owned, run_judge, run_stage, lint_hints, valid_rule_ids
+from engine.stages import ask_ah, ask_judge, owned, run_judge, run_stage, lint_hints, valid_rule_ids
 from engine.tokens import script_counts
 from engine.verdict import verdict
 from engine.categories import RULE_CATEGORY
@@ -70,7 +72,10 @@ def applies(rule_id: str, lang: str) -> bool:
 
 
 def _undecided(e: dict) -> bool:
-    """QC: Gujarati joins not on the approved list (એ જ -> એજ, X માટે -> Xમાટે) are suggestions only."""
+    """QC: Gujarati joins not on the approved list (એ જ -> એજ, X માટે -> Xમાટે) are suggestions only.
+    A clause comma (COMMA_LIST with clause=true) is never applied either: it becomes an audio flag."""
+    if e["rule_id"] == "COMMA_LIST" and e.get("clause") is True:
+        return True
     if e["rule_id"] != "SUFFIX_JOIN_NATIVE":
         return False
     joined = [w for w in e["before"].split() if w not in e["after"].split()]
@@ -127,7 +132,8 @@ def process(text: str, lang: str, llm: LLM, cfg: dict, opts: dict | None = None,
     audio_flags = []
     if opts["qc_rules"]:
         qc_owner = {"SUFFIX_JOIN_ENGLISH", "SUFFIX_JOIN_BRACKET", "SUFFIX_JOIN_NATIVE", "TELUGU_U_SUFFIX",
-                    "SPLIT_EXCEPTIONS", "COMMA_LIST", "FILLER_PUNCT", "FILLER_AH_EH", "AFFIRMATION_NOT_FILLER"}
+                    "SPLIT_EXCEPTIONS", "COMMA_LIST", "FILLER_PUNCT", "FILLER_AH_EH", "AFFIRMATION_NOT_FILLER",
+                    "DATE_SPOKEN_CASE", "NUM_UNDER3_WORDS", "BRACKET_PAIR_SPACING"}
 
         def qc_apply(t, es):
             es = sorted(es, key=lambda e: -e["char_start"])
@@ -139,7 +145,13 @@ def process(text: str, lang: str, llm: LLM, cfg: dict, opts: dict | None = None,
             nonlocal cost, lat
             if not opts["judge"]:
                 return False, "judge off"
-            r = ask_judge(llm, t_code, e, lang, pv["judge"], tag=f"{tag}:qc_judge")
+            txt, q = t_code, None
+            a, w = e.get("char_start", -1), e.get("before", "")
+            if e.get("rule_id") == "AFFIRMATION_NOT_FILLER" and t_code[a:a + len(w)] == w:  # mark the one occurrence
+                txt = t_code[:a] + "⟦" + w + "⟧" + t_code[a + len(w):]
+                q = (f"In this context, is the marked ⟦{w}⟧ a 'yes' / 'okay' / acknowledgement reply (rather than a "
+                     f"hesitation sound)? Look only at the marked one.")
+            r = ask_judge(llm, txt, e, lang, pv["judge"], tag=f"{tag}:qc_judge", question=q)
             cost += r["cost"]; lat += r["latency_s"]
             log["judge"].append({"edit": e, "decision": "accept" if r["yes"] else "reject", "reason": r["reason"],
                                  "question": r["question"]})
@@ -148,10 +160,32 @@ def process(text: str, lang: str, llm: LLM, cfg: dict, opts: dict | None = None,
         t_code, k = qc_apply(t_code, QC.split_honorific_edits(t_code, lang) + QC.join_edits(t_code, lang)
                              + QC.list_comma_edits(t_code))
         code_edits += k
-        suggestions += QC.join_suggestions(t_code, lang)
+        # RT examples GPT kept missing, made deterministic (each a separate pass: spans may touch)
+        for fn in (QC.bracket_glue_edits, QC.date_spoken_case_edits, QC.num_under3_edits):
+            t_code, k = qc_apply(t_code, fn(t_code))
+            code_edits += k
+        suggestions += QC.join_suggestions(t_code, lang) + QC.bracket_glue_suggestions(t_code)
         if lang == "te":
             c, cand = QC.te_ah_split(t_code)
-            t_code, k = qc_apply(t_code, c + QC.te_ah_resolve(t_code, cand, decide))
+
+            def decide_ah(e):  # three-way judge that sees the one marked ah (prompt gemini_ah_judge)
+                nonlocal cost, lat
+                if not opts["judge"]:
+                    return "unsure", "judge off"
+                # config ah_judge_vote: every listed model must give the same label, else "unsure" (kept + flagged).
+                # Train: Gemini alone 26 right / 14 wrong; Gemini+GPT agreement 16 / 5 (19 unsure).
+                labs, why = [], ""
+                for role in cfg.get("ah_judge_vote", ["gemini"]):
+                    r = ask_ah(llm, t_code, e["char_start"], e["before"], lang, pv.get("ah_judge", "v001"),
+                               tag=f"{tag}:qc_ah_judge", role=role)
+                    cost += r["cost"]; lat += r["latency_s"]
+                    labs.append(r["label"]); why = why or r["reason"]
+                lab = labs[0] if len(set(labs)) == 1 else "unsure"
+                log["judge"].append({"edit": e, "decision": lab, "votes": labs, "reason": why, "question": "ah_judge"})
+                return lab, (why if lab != "unsure" or len(set(labs)) == 1 else f"models disagree ({', '.join(labs)})")
+            ah_eds, ah_flags = QC.te_ah_resolve(t_code, cand, decide_ah)
+            t_code, k = qc_apply(t_code, c + ah_eds)
+            audio_flags += ah_flags  # unsure ah: left as typed, flagged (located later by text + position hint)
             code_edits += k
             # a judged ah (reply position) is a call made without audio: apply it AND flag the other reading
             for e in k:
@@ -257,9 +291,15 @@ def process(text: str, lang: str, llm: LLM, cfg: dict, opts: dict | None = None,
     if opts["qc_rules"]:
         # QC D: punctuation around fillers is an AUDIO FLAG (never applied, severity minor)
         audio_flags += QC.filler_audio_flags(final, lang)
+        audio_flags += QC.boundary_audio_flags(final)
         # LLM list commas: judge "list items vs clauses"; Gujarati clause commas -> audio flag, Telugu -> dropped
         keep_sug = []
         for e in suggestions:
+            if e.get("rule_id") == "COMMA_LIST" and e.get("stage") in ("gpt", "gemini") and e.get("clause") is True:
+                audio_flags.append({**e, "kind": "audio_flag", "severity": "minor",
+                                    "reason": "comma between clauses: depends on the audio (COMMA_LIST; QC B / Q3.2), "
+                                              "flag only" + (f" - {e['reason']}" if e.get("reason") else "")})
+                continue
             if e.get("rule_id") == "COMMA_LIST" and e.get("stage") in ("gpt", "gemini"):
                 yes, why = decide({**e})
                 if yes:

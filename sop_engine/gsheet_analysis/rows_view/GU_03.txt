@@ -1,0 +1,203 @@
+### GU-101  reviewer=R1 verdict=major dup_group=None
+REVIEWER_COMMENT: Double Representation -  [M R I brain]{MRI Brain}
+ORIGINAL: અહીંયા દુખાવો એવું અહિયા જ રે છે. hmm. તો પછી એક કામ કરીએ ને બહુ sir, જો [M R I]{MRI} કરવાનો હોય ને. હા. આપણે આનું કરીએ, તો જો ગરદનનું બી કરાઈ લઈએ. હા, જે કરાવાનું. હા, તો પછી હું આમાં લખી દઉં છું. હા, લખી દો. હા, તો [M R I]{MRI} brain with contrast and cervical screening. પેલા સાહેબને કીધું હતું Malhar સાહેબને.
+GT      : અહીંયા દુખાવો એવું અહિયા જ રે છે. hmm. તો પછી એક કામ કરીએ ને બહુ sir, જો [M R I]{MRI} કરવાનો હોય ને. હા. આપણે આનું કરીએ, તો જો ગરદનનું બી કરાઈ લઈએ. હા, જે કરાવાનું. હા, તો પછી હું આમાં લખી દઉં છું. હા, લખી દો. હા, તો [M R I brain]{MRI Brain} with contrast and cervical screening. પેલા સાહેબને કીધું હતું Malhar સાહેબને.
+word_errors=3 ref_words=65
+  h0 [NOTATION_CONTENT/bracket pair with spoken+written change] «I]{MRI} brain» -> «I brain]{MRI Brain}»   ctx: R … with
+
+### GU-103  reviewer=R1 verdict=minor dup_group=None
+REVIEWER_COMMENT: Combined word - Macular Holeની
+ORIGINAL: એટલે આમ ટપકા વધુ દેખાય છે તમને? ના, હવે હાલ તો નથ દેખાતા. હમણાં જ. Okay, okay. હવે એક વખત પડદાના doctorને બતાઈ જ દો તમે. Okay, આની surgery આવે, Macular Hole ની surgery આવે.
+GT      : એટલે આમ ટપકા વધુ દેખાય છે તમને? ના, હવે હાલ તો નથ દેખાતા. હમણાંજ. Okay, okay. હવે એક વખત પડદાના doctorને બતાઈજ દો તમે. Okay, આની surgery આવે, Macular Holeની surgery આવે.
+word_errors=6 ref_words=32
+  h0 [SPACING/join/split only] «હમણાં જ.» -> «હમણાંજ.»   ctx: દેખાતા. … Okay,
+  h1 [SPACING/join/split only] «બતાઈ જ» -> «બતાઈજ»   ctx: doctorને … દો
+  h2 [SPACING/join/split only] «Hole ની» -> «Holeની»   ctx: Macular … surgery
+
+### GU-104  reviewer=R2 verdict=minor dup_group=CH-FEF8BBE74C1AEC23130C13B24ECB4C44
+REVIEWER_COMMENT: Filler wrong :- ah -> uh
+ORIGINAL: કેટલા દિવસથી પેટમાં દુખે છે તમને? પાંચ દિવસથી. ઉલટી કે એવું કંઈ? હા. હા. ah, તાવ કે એવું કંઈ આવે છે?
+GT      : કેટલા દિવસથી પેટમાં દુખે છે તમને? પાંચ દિવસથી. ઉલટી કે એવું કંઈ? હા. હા. uh, તાવ કે એવું કંઈ આવે છે?
+word_errors=1 ref_words=21
+  h0 [FILLER/filler variant/count changed] «ah,» -> «uh,»   ctx: હા. … તાવ
+
+### GU-105  reviewer=R1 verdict=minor dup_group=CH-FEF8BBE74C1AEC23130C13B24ECB4C44
+REVIEWER_COMMENT: Incorrect filler - uh
+ORIGINAL: કેટલા દિવસથી પેટમાં દુખે છે તમને? પાંચ દિવસથી. ઉલટી કે એવું કંઈ? હા. હા. ah, તાવ કે એવું કંઈ આવે છે?
+GT      : કેટલા દિવસથી પેટમાં દુખે છે તમને? પાંચ દિવસથી. ઉલટી કે એવું કંઈ? હા. હા. uh, તાવ કે એવું કંઈ આવે છે?
+word_errors=1 ref_words=21
+  h0 [FILLER/filler variant/count changed] «ah,» -> «uh,»   ctx: હા. … તાવ
+
+### GU-109  reviewer=R1 verdict=minor dup_group=None
+REVIEWER_COMMENT: incorrect word - hmm 
+Spacing issue - [B P]{BP}, Diabetes
+ORIGINAL: પછી પાછી યાંથી મેં તો ready થઈ ગયું તુ.umhm. પછી નથી થઈ? નઈ પછી નથ થઈ.hmm, સમજાય ગયું.[B P]{BP},Diabetes એવું કંઈ છે? નહીં. એવું કાઈ નથી.
+GT      : પછી પાછી યાંથી મેં તો ready થઈ ગયુંતુ. hmm. પછી નથી થઈ? નઈ પછી નથ થઈ. hmm, સમજાય ગયું. [B P]{BP}, Diabetes એવું કંઈ છે? નહીં. એવું કાઈ નથી.
+word_errors=8 ref_words=29
+  h0 [SCRIPT/Latin vs native script] «ગયું તુ.umhm.» -> «ગયુંતુ. hmm.»   ctx: થઈ … પછી
+  h1 [SPACING/join/split only] «થઈ.hmm,» -> «થઈ. hmm,»   ctx: નથ … સમજાય
+  h2 [SPACING/join/split only] «ગયું.[B P]{BP},Diabetes» -> «ગયું. [B P]{BP}, Diabetes»   ctx: સમજાય … એવું
+
+### GU-110  reviewer=R2 verdict=minor dup_group=None
+REVIEWER_COMMENT: Missed word:- ઓછું છે -> ઓછું છે. hmm
+ORIGINAL: કેમ કે એ શું થાય, life saving surgery થઈ જાય. એટલે surgery એટલા માટે નથી કરવાની હોતી કે surgeryનું જોખમ ઓછું છે. Surgery એટલા માટે કરવાની હોય છે કેમ કે જરૂરી છે.
+GT      : કેમ કે એ શું થાય, life saving surgery થઈ જાય. એટલે surgery એટલા માટે નથી કરવાની હોતી કે surgeryનું જોખમ ઓછું છે. hmm. Surgery એટલા માટે કરવાની હોય છે કેમ કે જરૂરી છે.
+word_errors=1 ref_words=33
+  h0 [FILLER/filler inserted] «» -> «hmm.»   ctx: છે. … Surgery
+
+### GU-112  reviewer=R2 verdict=major dup_group=None
+REVIEWER_COMMENT: Incorrect word:- જરૂરત પડી શકે -> જરૂરત પડશે
+ORIGINAL: તો કદાચ એની લીધે પણ દુખાવો હોઈ શકે, તો આની કદાચ surgery કરવાની જરૂરત પડી શકે. આટલા report કરીને બતાવો. Blood ના report, X ray, [E C G]{ECG}, ને sonography જોઈને પછી આગળ નક્કી કરીએ.
+GT      : તો કદાચ એની લીધે પણ દુખાવો હોઈ શકે, તો આની કદાચ surgery કરવાની જરૂરત પડશે. આટલા report કરીને બતાવો. Blood ના report, X ray, [E C G]{ECG}, ને Sonography જોઈને પછી આગળ નક્કી કરીએ.
+word_errors=3 ref_words=34
+  h0 [LEX_SPELL/near spelling (sim 0.67)] «પડી શકે.» -> «પડશે.»   ctx: જરૂરત … આટલા
+  h1 [CASE/case (+punct/spacing)] «sonography» -> «Sonography»   ctx: ને … જોઈને
+
+### GU-115  reviewer=R1 verdict=minor dup_group=None
+REVIEWER_COMMENT: Combined word - [P C O D]{PCOD}ના
+ORIGINAL: પહોંચ્યા. hmm. [P C O D]{PCOD} ના. તો તમને તકલીફ શું થાય છે? umm, irregular period હતો. કેટલા કેટલા દિવસે આવે?
+GT      : પહોંચ્યા. hmm. [P C O D]{PCOD}ના. તો તમને તકલીફ શું થાય છે? umm, irregular period હતો. કેટલા કેટલા દિવસે આવે?
+word_errors=2 ref_words=20
+  h0 [SPACING/join/split only] «D]{PCOD} ના.» -> «D]{PCOD}ના.»   ctx: O … તો
+
+### GU-119  reviewer=R1 verdict=minor dup_group=None
+REVIEWER_COMMENT: Incorrect word - સાંભળો
+Caps missing - Oh
+SHEET_COMMENT: હાંભળો- written as spoken
+ORIGINAL: <is> બાકી છે <is> unfit એટલે ખાલી બતાડવાનું છે. એમ નહીં, હાંભળો, બેહી જાઓ, આમાં unfitમાં કેવું છે કે જૂનું unfit certificate હોય ને. oh. તો એને extensionમાં લખી શકાય.
+GT      : <is> બાકી છે <is> unfit એટલે ખાલી બતાડવાનું છે. એમ નહીં, હાંભળો, બેહી જાઓ, આમાં unfitમાં કેવું છે કે જૂનું unfit certificate હોય ને. Oh. તો એને extensionમાં લખી શકાય.
+word_errors=1 ref_words=30
+  h0 [CASE/case (+punct/spacing)] «oh.» -> «Oh.»   ctx: ને. … તો
+
+### GU-121  reviewer=R2 verdict=minor dup_group=None
+REVIEWER_COMMENT: incorrect word:- વારા -> વારો
+ORIGINAL: અને operation કરાવું પડે વારાફરથી વારા. પહેલા ડાબી આંખ, પછી જમણી આંખ. Cataract બંને આંખમાં છે. અને પડદો check કરી લીધો, normal છે બધું જ. Okay? એટલે ચિંતાનો કોઈ સવાલ નથી.
+GT      : અને operation કરાવું પડે વારાફરથી વારો. પહેલા ડાબી આંખ, પછી જમણી આંખ. Cataract બંને આંખમાં છે. અને પડદો check કરી લીધો, normal છે બધું જ. Okay? એટલે ચિંતાનો કોઈ સવાલ નથી.
+word_errors=1 ref_words=31
+  h0 [LEX_SPELL/near spelling (sim 0.75)] «વારા.» -> «વારો.»   ctx: વારાફરથી … પહેલા
+
+### GU-123  reviewer=R2 verdict=correct dup_group=None
+REVIEWER_COMMENT: Incorrect word:- પાન સો -> પાંચસો 
+Spacing error :- બે time
+ORIGINAL: ah, tablet છે ને Ceftum છે ને [પાન સો]{500} વાળી [B D]{BD} બે time જમ્યા પછી. tablet [Pantodac D S R]{Pantodac DSR} acidity ના થાય ને એટલે બેtime જમ્યા પહેલા. અને ખાંસી માટે Corex syrup છે ને બે બે ચમચી ત્રણ time લેજો અને [C T scan]{CT scan} કરાવીને પછી મને બતાવી જજો.
+GT      : ah, tablet છે ને Ceftum છે ને [પાનસો]{500} વાળી [B D]{BD} બે time જમ્યા પછી. tablet [Pantodac D S R]{Pantodac DSR} acidity ના થાય ને એટલે બે time જમ્યા પહેલા. અને ખાંસી માટે Corex syrup છે ને બે બે ચમચી ત્રણ time લેજો અને [C T scan]{CT scan} કરાવીને પછી મને બતાવી જજો.
+word_errors=4 ref_words=53
+  h0 [SPACING/join/split only] «[પાન સો]{500}» -> «[પાનસો]{500}»   ctx: ને … વાળી
+  h1 [SPACING/join/split only] «બેtime» -> «બે time»   ctx: એટલે … જમ્યા
+
+### GU-125  reviewer=R2 verdict=minor dup_group=None
+REVIEWER_COMMENT: Punctuation Error:- એના સિવાય -> એના સિવાય?
+ORIGINAL: નહીં, જ્યારે ગલતીથી ખાઈ લો ત્યારે. hmm. દવા લો? ના, કોઈ medication તો નથી લેતો. Okay. પછી અહીંયા આવાનું કારણ તમારું Diabetes છે. Diabetes છે. અને એના સિવાય.
+GT      : નહીં, જ્યારે ગલતીથી ખાઈ લો ત્યારે. hmm. દવા લો? ના, કોઈ medication તો નથી લેતો. Okay. પછી અહીંયા આવાનું કારણ તમારું Diabetes છે. Diabetes છે. અને એના સિવાય?
+word_errors=1 ref_words=28
+  h0 [PUNCT/punctuation only] «સિવાય.» -> «સિવાય?»   ctx: એના … $
+
+### GU-132  reviewer=R2 verdict=minor dup_group=None
+REVIEWER_COMMENT: Capital error:- Valve -> valve (v small)
+ORIGINAL: ડાબી બાજુ પર એક અને બે એમ total ચાર Valve આવતા હોય હૃદયની અંદર. umhm. આપણું જે finding હતું કે આ જે Valve છે એમાંથી લોહી જાય તો છે પણ, ઘણું ખરું લોહી પાછું આવે છે.
+GT      : ડાબી બાજુ પર એક અને બે એમ total ચાર valve આવતા હોય હૃદયની અંદર. umhm. આપણું જે finding હતું કે આ જે valve છે એમાંથી લોહી જાય તો છે પણ, ઘણું ખરું લોહી પાછું આવે છે.
+word_errors=2 ref_words=36
+  h0 [CASE/case (+punct/spacing)] «Valve» -> «valve»   ctx: ચાર … આવતા
+  h1 [CASE/case (+punct/spacing)] «Valve» -> «valve»   ctx: જે … છે
+
+### GU-135  reviewer=R2 verdict=minor dup_group=None
+REVIEWER_COMMENT: Capital error:- okay -> Okay
+ORIGINAL: હા, હા, હા. અત્યારે bodyમાં કોઈ પણ તકલીફ છે? ના, કોઈ તકલીફ નથી. પગમાં જે થોડું દુખે છે એ જ, બાકી કોઈ તકલીફ નઈ. okay. અને આ બધું કર્યા પછી શું ફેર લાગે છે? કશું ફેર છે કે નઈ?
+GT      : હા, હા, હા. અત્યારે bodyમાં કોઈ પણ તકલીફ છે? ના, કોઈ તકલીફ નથી. પગમાં જે થોડું દુખે છે એ જ, બાકી કોઈ તકલીફ નઈ. Okay. અને આ બધું કર્યા પછી શું ફેર લાગે છે? કશું ફેર છે કે નઈ?
+word_errors=1 ref_words=39
+  h0 [CASE/case (+punct/spacing)] «okay.» -> «Okay.»   ctx: નઈ. … અને
+
+### GU-141  reviewer=R2 verdict=minor dup_group=None
+REVIEWER_COMMENT: <is> replaced:- તે જો હમણાં જ marriage છે. -> <is>
+ORIGINAL: તે જો હમણાં જ marriage છે. પણ મારો excuse અત્યાર સુધી એવુ છે ને કે ભાગ્યે જ કોઈ મૂકવો પડ્યો હોય. હા. Okay. સૌથી પહેલા એક tube છે. હા. uh એની tip છે, nozzleની નાકમાં મૂકી દબાવી દો, અંદર જે <is> નીકળની, ઘસવાની નઈ. Okay. દિવસમાં ત્રણેક વખત લગાવાની અઠવાડિયા માટે. Okay. આ જે ગોળી છે, દિવસમાં ત્રણ વખત એવી પાંચ દિવસ લેવાની છે. આ સોજાની ગોળી સવાર સાંજ બે time લેવી.
+GT      : <is>. પણ મારો excuse અત્યાર સુધી એવુ છે ને કે ભાગ્યે જ કોઈ મૂકવો પડ્યો હોય. હા. Okay. સૌથી પહેલા એક tube છે. હા. uh એની tip છે, nozzleને નાકમાં મૂકી દબાવી દો, અંદર જે <is> નીકળની, ઘસવાની નઈ. Okay. દિવસમાં ત્રણેક વખત લગાવાની અઠવાડિયા માટે. Okay. આ જે ગોળી છે, દિવસમાં ત્રણ વખત એવી પાંચ દિવસ લેવાની છે. આ સોજાની ગોળી સવાર સાંજ બે time લેવી.
+word_errors=7 ref_words=67
+  h0 [IS_TAG/<is> added/removed] «તે જો હમણાં જ marriage છે.» -> «<is>.»   ctx: ^ … પણ
+  h1 [LEX_SPELL/near spelling (sim 0.88)] «nozzleની» -> «nozzleને»   ctx: છે, … નાકમાં
+
+### GU-142  reviewer=R2 verdict=minor dup_group=None
+REVIEWER_COMMENT: Filler wrong :- ah -> uh 
+missed word : કરાઈ દેજો -> કરાઈ દેજો સાહેબે
+ORIGINAL: પેશાબમાં બળતરા? ah, રાત્રે પેશાબ મારે કરવા ઉઠવું પડે છે. મતલબ કે બે થી ત્રણ વાર વધારે ઉઠવું પડે એવું લાગે છે મને. Sonography કે કોઈ report કરાવ્યા હતા પહેલા? ના sir, Sonography નો report નોતો કરાયો. સાહેબે કીધું તમારી પાહે જાય ને તયે કરાઈ દેજો .
+GT      : પેશાબમાં બળતરા? uh, રાત્રે પેશાબ મારે કરવા ઉઠવું પડે છે. મતલબ કે બે થી ત્રણ વાર વધારે ઉઠવું પડે એવું લાગે છે મને. Sonography કે કોઈ report કરાવ્યા હતા પહેલા? ના sir, Sonography નો report નોતો કરાયો. સાહેબે કીધું તમારી પાહે જાય ને તયે કરાઈ દેજો સાહેબે.
+word_errors=2 ref_words=47
+  h0 [FILLER/filler variant/count changed] «ah,» -> «uh,»   ctx: બળતરા? … રાત્રે
+  h1 [LEX_SUB/different words (sim 0.00)] «.» -> «સાહેબે.»   ctx: દેજો … $
+
+### GU-144  reviewer=R1 verdict=major dup_group=None
+REVIEWER_COMMENT: Incorrect word- એમ તો દાદર
+Incorrect word- સરખું cardiac
+Question mark - દિવસ થી એવું થાય છે?
+ORIGINAL: એમ થાય દાદર ચડવામાં તકલીફ પડે. આ બે ત્રણ દિવસ થી એવું થાય છે. હા. Mehul ભાઈ, મારું કેહવું એવું થાય છે. હરખું cardiac ને બતાઈ દયો.
+GT      : એમ તો દાદર ચડવામાં તકલીફ પડે. આ બે ત્રણ દિવસ થી એવું થાય છે? હા. Mehul ભાઈ, મારું કેહવું એવું થાય છે. હરખું Cardiac ને બતાઈ દયો.
+word_errors=3 ref_words=27
+  h0 [LEX_SUB/different words (sim 0.00)] «થાય» -> «તો»   ctx: એમ … દાદર
+  h1 [PUNCT/punctuation only] «છે.» -> «છે?»   ctx: થાય … હા.
+  h2 [CASE/case (+punct/spacing)] «cardiac» -> «Cardiac»   ctx: હરખું … ને
+
+### GU-145  reviewer=R1 verdict=minor dup_group=None
+REVIEWER_COMMENT: Comma missed - જો તમને ફરક ના પડે, તો પાછા આવજો.
+combined word - દિવસમાં
+ORIGINAL: Injection આપવાથી આ ફાયદો જલદી થાય. બરાબર? એટલે અત્યારે હું તમને દવા ચાલુ કરું છું. એ દવા ચાલુ કરી બે ત્રણ દિવસ માં જો તમને ફરક ના પડે તો પાછા આવજો. કોઈને લઈને આવજો. હા. કે જેથી આપણે injection આપવું હોય તો કોઈકની હાજરી જોઈશે.
+GT      : Injection આપવાથી આ ફાયદો જલદી થાય. બરાબર? એટલે અત્યારે હું તમને દવા ચાલુ કરું છું. એ દવા ચાલુ કરી બે ત્રણ દિવસમાં જો તમને ફરક ના પડે, તો પાછા આવજો. કોઈને લઈને આવજો. હા. કે જેથી આપણે injection આપવું હોય તો કોઈકની હાજરી જોઈશે.
+word_errors=3 ref_words=44
+  h0 [SPACING/join/split only] «દિવસ માં» -> «દિવસમાં»   ctx: ત્રણ … જો
+  h1 [PUNCT/punctuation only] «પડે» -> «પડે,»   ctx: ના … તો
+
+### GU-150  reviewer=R1 verdict=minor dup_group=None
+REVIEWER_COMMENT: combined word - ગયુંને
+no capital U - umhm, uh 
+capital - Tablet [Dolo six fifty]{Dolo 650}
+SHEET_COMMENT: Tablet [Dolo six fifty]{Dolo 650}
+ORIGINAL: ને, તો અહીંયા જ્યારે recording ચાલુ થઈ જશે ને, એક minute, recording ચાલુ થઈ ગયું ને, એ patientનું નથી સાંભળ. ખાલી તમને જ બોલવાનું હોય કે તમને શું શું છે, અહીં તમે બોલી નાખો prescription છે. Umhm. The patient is suffering from fever and headache. Uh, advise [C B C]{CBC}, [E S R]{ESR} અને treatment, tablet [Dolo six fifty]{Dolo 650} અને [S O S]{SOS}. Follow up tomorrow.
+GT      : ને, તો અહીંયા જ્યારે recording ચાલુ થઈ જશે ને, એક minute, recording ચાલુ થઈ ગયુંને, એ patientનું નથી સાંભળ. ખાલી તમને જ બોલવાનું હોય કે તમને શું શું છે, અહીં તમે બોલી નાખો prescription છે. umhm. The patient is suffering from fever and headache. Uh, advise [C B C]{CBC}, [E S R]{ESR} અને treatment, Tablet Dolo [six fifty]{650} અને [S O S]{SOS}. Follow up tomorrow.
+word_errors=8 ref_words=65
+  h0 [SPACING/join/split only] «ગયું ને,» -> «ગયુંને,»   ctx: થઈ … એ
+  h1 [CASE/case (+punct/spacing)] «Umhm.» -> «umhm.»   ctx: છે. … The
+  h2 [NOTATION/bracket format only, spoken side same] «tablet [Dolo six fifty]{Dolo 650}» -> «Tablet Dolo [six fifty]{650}»   ctx: treatment, … અને
+
+### GU-153  reviewer=R1 verdict=minor dup_group=None
+REVIEWER_COMMENT: Question mark - બરોબર?
+ORIGINAL: ત્યારે બંધ થાય. બરોબર. એટલે એના માટે આ નીકળશે ને, તો તમને ખાવાનું હજી વધારે સુધરી જશે. આપણે શું છે કે fix થઈ ગયું આટલા વખતથી અંદર નાખીને. હા. એ હલતું થશે ને, આ કાઢી નાખીશું એટલે અહીંથી હલતું થશે. એટલે.
+GT      : ત્યારે બંધ થાય. બરોબર? એટલે એના માટે આ નીકળશે ને, તો તમને ખાવાનું હજી વધારે સુધરી જશે. આપણે શું છે કે fix થઈ ગયું આટલા વખતથી અંદર નાખીને. હા. એ હલતું થશે ને, આ કાઢી નાખીશું એટલે અહીંથી હલતું થશે. એટલે.
+word_errors=1 ref_words=41
+  h0 [PUNCT/punctuation only] «બરોબર.» -> «બરોબર?»   ctx: થાય. … એટલે
+
+### GU-155  reviewer=R2 verdict=minor dup_group=None
+REVIEWER_COMMENT: Capital error:- antibiotic -> Antibiotic
+ORIGINAL: સવાર સાંજ બે વાર brush કરાવો બાકી દાંતમાં અગર કોઈ સડો હોય ને એની treatment કરાવતા હોય તો antibiotic લઈને જજો એની treatment કરાવાની આ એક જ આપણે ચિંતા હોય કે દાંતનો સડો અંદર હૃદયમાં નહીં પહોંચે.
+GT      : સવાર સાંજ બે વાર brush કરાવો બાકી દાંતમાં અગર કોઈ સડો હોય ને એની treatment કરાવતા હોય તો Antibiotic લઈને જજો એની treatment કરાવાની આ એક જ આપણે ચિંતા હોય કે દાંતનો સડો અંદર હૃદયમાં નહીં પહોંચે.
+word_errors=1 ref_words=37
+  h0 [CASE/case (+punct/spacing)] «antibiotic» -> «Antibiotic»   ctx: તો … લઈને
+
+### GU-157  reviewer=R2 verdict=minor dup_group=None
+REVIEWER_COMMENT: Filler wrong :- ah -> uh
+ORIGINAL: પછી વળી પેટ ah પેટ માટે પાછા આ એની દવા કરી. એની દવા કરી એટલે ખંજવાળ ચાલું થઈ. પેટમાં પેટમાં શું થયું? પેટમાં એટલે શું મને.
+GT      : પછી વળી પેટ uh પેટ માટે પાછા આ એની દવા કરી. એની દવા કરી એટલે ખંજવાળ ચાલું થઈ. પેટમાં પેટમાં શું થયું? પેટમાં એટલે શું મને.
+word_errors=1 ref_words=26
+  h0 [FILLER/filler variant/count changed] «ah» -> «uh»   ctx: પેટ … પેટ
+
+### GU-158  reviewer=R2 verdict=minor dup_group=None
+REVIEWER_COMMENT: Extra word :- છીએ
+ORIGINAL: હંમેશા આપણે જ્યારે કોઈ ભી બીમારી હોય, doctor પાસે જઈએ તો એ કહે કે હા, હારું થઈ જશે, હારું થઈ જશે. જો સારું થયું નથી તો કહે, ચલો આપણે injection લઈએ. આપણે હંમેશા પેલા shortcut શોધતા  હોઈયે છીએ. હા.
+GT      : હંમેશા આપણે જ્યારે કોઈ ભી બીમારી હોય, doctor પાસે જઈએ તો એ કહે કે હા, હારું થઈ જશે, હારું થઈ જશે. જો સારું થયું નથી તો કહે, ચલો આપણે injection લઈએ. આપણે હંમેશા પેલા shortcut શોધતા  હોઈયે. હા.
+word_errors=2 ref_words=38
+  h0 [LEX_SPELL/near spelling (sim 0.62)] «હોઈયે છીએ.» -> «હોઈયે.»   ctx: શોધતા … હા.
+
+### GU-163  reviewer=R2 verdict=major dup_group=None
+REVIEWER_COMMENT: Incorrect word :- બીજું કંઈ તને થાય છે? -> બીજું કઈ તકલીફ થાય છે? , hmm -> હ, એમ
+ORIGINAL: બધી વાતોને કંપાય છે. બીજું કંઈ તને થાય છે? સારું, ખાલી તાવ એકલો જ આવ્યો. ગળામાં દુખે છે તને? બોલવાનું. અને અવાજ બેસી ગયો છે? હા કે ના બોલ? હા. hmm, એમ. ઠંડી લાગે છે?
+GT      : બધી વાતોને કંપાય છે. બીજું કંઈ તકલીફ થાય છે? સારું, ખાલી તાવ એકલો જ આવ્યો. ગળામાં દુખે છે તને? બોલવાનું. અને અવાજ બેસી ગયો છે? હા કે ના બોલ? હા. hmm, એમ. ઠંડી લાગે છે?
+word_errors=1 ref_words=35
+  h0 [LEX_SUB/different words (sim 0.20)] «તને» -> «તકલીફ»   ctx: કંઈ … થાય
+
+### GU-167  reviewer=R2 verdict=major dup_group=None
+REVIEWER_COMMENT: Incorrect word:- પર આવું જ પડશે, huh. <is>. -> તો આવું જ પડશે. આવું જ પડશે <is>
+ORIGINAL: અવાશે અહીંયા exercise માટે? પર આવું જ પડશે, huh. <is>. હા basically શું છે કે તમારા case માં minimum thirty, હું આમ તો શું હોય, કોઈને પાંચ દિવસ ની જરૂર હોય, કોઈ દસ દિવસ ની. હવે તમારો thirty years થી છે, તો treatment અમારી જેવા minimum thirty sessions તો compulsory થશે. ત્રીસ દિવસ ની. ત્રીસ દિવસ તો compulsory થશે. એક બે દિવસ તમને હું.
+GT      : અવાશે અહીંયા exercise માટે? તો આવું જ પડશે. તો આવું જ પડશે<is>. હા basically શું છે કે તમારા case માં minimum thirty, હું આમ તો શું હોય, કોઈને પાંચ દિવસની જરૂર હોય, કોઈ દસ દિવસની. હવે તમારો thirty years થી છે, તો treatment અમારી જેવા minimum thirty sessions તો compulsory થશે. ત્રીસ દિવસની. ત્રીસ દિવસ તો compulsory થશે. એક બે દિવસ તમને હું.
+word_errors=12 ref_words=63
+  h0 [LEX_SUB/different words (sim 0.00)] «પર» -> «તો»   ctx: માટે? … આવું
+  h1 [LEX_SUB/different words (sim 0.42)] «પડશે, huh. <is>.» -> «પડશે. તો આવું જ પડશે<is>.»   ctx: જ … હા
+  h2 [SPACING/join/split only] «દિવસ ની» -> «દિવસની»   ctx: પાંચ … જરૂર
+  h3 [SPACING/join/split only] «દિવસ ની.» -> «દિવસની.»   ctx: દસ … હવે
+  h4 [SPACING/join/split only] «દિવસ ની.» -> «દિવસની.»   ctx: ત્રીસ … ત્રીસ

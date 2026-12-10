@@ -42,7 +42,7 @@
 - id: BRACKET_PAIR_SPACING
   source: RT p2 "Broken bracket" ([four]{4}[m g]{mg}); RT p3 "Next pair", "Vitals"
   owner: code
-  statement: "Adjacent bracket pairs are separated by one space."
+  statement: "Adjacent bracket pairs are separated by one space. A Latin word glued to the opening [ of a pair is separated by one space (code). A Latin word glued after } is a suggestion only (space, or the word belongs inside the pair: DOUBLE_REP_TEST_FULL). An Indic suffix after } stays joined (SUFFIX_JOIN_BRACKET)."
   examples: [{wrong: "{32 X 12}[m m]{mm}", right: "{32 X 12} [m m]{mm}"}, {wrong: "[ninety four]{94}[per minute]{/min}", right: "[ninety four]{94} [per minute]{/min}"}]
 - id: BRACKET_JUNCTION
   source: SOP p1 "[spoken format]{desired format}" no spaces
@@ -211,7 +211,7 @@
 - id: NUM_UNDER3_WORDS
   source: SOP p5 "Numbers Less Than 3 Digits"; RT p3 "Ordinary small number", "Anatomical segment"
   owner: gpt
-  statement: "Under-3-digit non-clinical numbers (age, durations, counts, segments) are written as words verbatim, no brackets and no digits."
+  statement: "Under-3-digit non-clinical numbers (age, durations, counts, segments) are written as words verbatim, no brackets and no digits. Code applies the certain case (a 1-2 digit duration/count between English words, not after a dose word); GPT owns the rest."
   examples: [{wrong: "Almost 10 months", right: "Almost ten months"}, {wrong: "segment [three]{3} and [four]{4} of liver", right: "segment three and four of liver"}]
 - id: ACRONYM_SPACED
   source: SOP p3-4 "Acronym Handling"
@@ -241,7 +241,7 @@
 - id: DATE_SPOKEN_CASE
   source: RT p4 "Date – spoken part", "Date – month"; RT p6
   owner: gpt
-  statement: "Inside the [spoken] side of a date only the month name is capitalised; everything else lowercase."
+  statement: "Inside the [spoken] side of a date only the month name is capitalised; everything else lowercase. Code applies it to every pair whose {value} is a date (dd/mm[/yy] or a month name); Indic words untouched."
   examples: [{wrong: "[Three June Twenty Five]{03/06/2025}", right: "[three June twenty five]{03/06/2025}"}, {wrong: "[twentieth may]{20 May}", right: "[twentieth May]{20 May}"}]
 - id: TIME_FORMAT
   source: SOP p5-6 "Time Format"

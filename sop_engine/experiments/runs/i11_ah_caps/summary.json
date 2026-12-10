@@ -1,0 +1,745 @@
+{
+  "clean": {
+    "gu": {
+      "rows": 40,
+      "SOP_RER": 0.04166666666666663,
+      "tokWER_in": 0.030710172744721688,
+      "tokWER_out": 0.02943058221369162,
+      "edit_P": 0.46875,
+      "edit_R": 0.625,
+      "edit_F1": 0.5357142857142857,
+      "tp": 15,
+      "fp": 17,
+      "fn": 9,
+      "identity_rate": 0.5555555555555556,
+      "identity_rate_lenient": 0.6111111111111112,
+      "identity_n": 18,
+      "guard_reverts_per100": 2.5,
+      "content_changes": 0,
+      "plain_WER": 0.024849397590361446,
+      "plain_WER_in": 0.02108433734939759,
+      "mWER": 0.1793103448275862,
+      "mWER_in": 0.19310344827586207,
+      "PER": 0.030927835051546393,
+      "PER_in": 0.03436426116838488,
+      "lint_remaining": 8,
+      "lint_in": 24,
+      "verdict_acc_sop": 0.6,
+      "verdict_macroF1_sop": 0.6364741641337386,
+      "verdict_acc_reviewer": 0.45,
+      "verdict_macroF1_reviewer": 0.4721299372462164,
+      "cost_per_row": 0.025879049999999997,
+      "latency_per_row": 13.941663235425949,
+      "coverage": {
+        "code": {
+          "n": 19,
+          "fixed": 13,
+          "flagged": 2,
+          "missed": 4,
+          "fix_rate": 0.6842105263157895,
+          "coverage": 0.7894736842105263
+        },
+        "llm": {
+          "n": 5,
+          "fixed": 2,
+          "flagged": 1,
+          "missed": 2,
+          "fix_rate": 0.4,
+          "coverage": 0.6
+        },
+        "audio_flag": {
+          "n": 0,
+          "fixed": 0,
+          "flagged": 0,
+          "missed": 0,
+          "fix_rate": null,
+          "coverage": null
+        },
+        "sop": {
+          "n": 24,
+          "fixed": 15,
+          "flagged": 3,
+          "missed": 6,
+          "fix_rate": 0.625,
+          "coverage": 0.75
+        },
+        "suggestions": {
+          "n": 19,
+          "at_an_error": 5,
+          "precision": 0.2631578947368421
+        },
+        "flags": {
+          "n": 14,
+          "at_an_error": 0,
+          "precision": 0.0
+        }
+      },
+      "SOP_coverage": 0.75,
+      "SOP_fix_rate": 0.625
+    },
+    "te": {
+      "rows": 39,
+      "SOP_RER": 0.21999999999999997,
+      "tokWER_in": 0.03787878787878788,
+      "tokWER_out": 0.029545454545454545,
+      "edit_P": 0.6296296296296297,
+      "edit_R": 0.5,
+      "edit_F1": 0.5573770491803278,
+      "tp": 17,
+      "fp": 10,
+      "fn": 17,
+      "identity_rate": 0.9,
+      "identity_rate_lenient": 1.0,
+      "identity_n": 10,
+      "guard_reverts_per100": 23.076923076923077,
+      "content_changes": 0,
+      "plain_WER": 0.018726591760299626,
+      "plain_WER_in": 0.02153558052434457,
+      "mWER": 0.0958904109589041,
+      "mWER_in": 0.1598173515981735,
+      "PER": 0.054945054945054944,
+      "PER_in": 0.07692307692307693,
+      "lint_remaining": 5,
+      "lint_in": 32,
+      "verdict_acc_sop": 0.6666666666666666,
+      "verdict_macroF1_sop": 0.44761904761904764,
+      "verdict_acc_reviewer": 0.5384615384615384,
+      "verdict_macroF1_reviewer": 0.3781676413255361,
+      "cost_per_row": 0.024216835897435902,
+      "latency_per_row": 14.188907641630907,
+      "coverage": {
+        "code": {
+          "n": 20,
+          "fixed": 15,
+          "flagged": 3,
+          "missed": 2,
+          "fix_rate": 0.75,
+          "coverage": 0.9
+        },
+        "llm": {
+          "n": 14,
+          "fixed": 2,
+          "flagged": 9,
+          "missed": 3,
+          "fix_rate": 0.14285714285714285,
+          "coverage": 0.7857142857142857
+        },
+        "audio_flag": {
+          "n": 7,
+          "fixed": 0,
+          "flagged": 5,
+          "missed": 2,
+          "fix_rate": 0.0,
+          "coverage": 0.7142857142857143
+        },
+        "sop": {
+          "n": 34,
+          "fixed": 17,
+          "flagged": 12,
+          "missed": 5,
+          "fix_rate": 0.5,
+          "coverage": 0.8529411764705882
+        },
+        "suggestions": {
+          "n": 23,
+          "at_an_error": 13,
+          "precision": 0.5652173913043478
+        },
+        "flags": {
+          "n": 48,
+          "at_an_error": 19,
+          "precision": 0.3958333333333333
+        }
+      },
+      "SOP_coverage": 0.8529411764705882,
+      "SOP_fix_rate": 0.5
+    },
+    "all": {
+      "rows": 79,
+      "SOP_RER": 0.13265306122448983,
+      "tokWER_in": 0.03399236906000694,
+      "tokWER_out": 0.029483177245924384,
+      "edit_P": 0.5423728813559322,
+      "edit_R": 0.5517241379310345,
+      "edit_F1": 0.547008547008547,
+      "tp": 32,
+      "fp": 27,
+      "fn": 26,
+      "identity_rate": 0.6785714285714286,
+      "identity_rate_lenient": 0.75,
+      "identity_n": 28,
+      "guard_reverts_per100": 12.658227848101266,
+      "content_changes": 0,
+      "plain_WER": 0.022120200333889815,
+      "plain_WER_in": 0.021285475792988316,
+      "mWER": 0.12912087912087913,
+      "mWER_in": 0.17307692307692307,
+      "PER": 0.0425531914893617,
+      "PER_in": 0.0549645390070922,
+      "lint_remaining": 13,
+      "lint_in": 56,
+      "verdict_acc_sop": 0.6329113924050633,
+      "verdict_macroF1_sop": 0.6343261399441175,
+      "verdict_acc_reviewer": 0.4936708860759494,
+      "verdict_macroF1_reviewer": 0.45379723157500934,
+      "cost_per_row": 0.02505846329113924,
+      "latency_per_row": 14.063720600514472,
+      "coverage": {
+        "code": {
+          "n": 39,
+          "fixed": 28,
+          "flagged": 5,
+          "missed": 6,
+          "fix_rate": 0.717948717948718,
+          "coverage": 0.8461538461538461
+        },
+        "llm": {
+          "n": 19,
+          "fixed": 4,
+          "flagged": 10,
+          "missed": 5,
+          "fix_rate": 0.21052631578947367,
+          "coverage": 0.7368421052631579
+        },
+        "audio_flag": {
+          "n": 7,
+          "fixed": 0,
+          "flagged": 5,
+          "missed": 2,
+          "fix_rate": 0.0,
+          "coverage": 0.7142857142857143
+        },
+        "sop": {
+          "n": 58,
+          "fixed": 32,
+          "flagged": 15,
+          "missed": 11,
+          "fix_rate": 0.5517241379310345,
+          "coverage": 0.8103448275862069
+        },
+        "suggestions": {
+          "n": 42,
+          "at_an_error": 18,
+          "precision": 0.42857142857142855
+        },
+        "flags": {
+          "n": 62,
+          "at_an_error": 19,
+          "precision": 0.3064516129032258
+        }
+      },
+      "SOP_coverage": 0.8103448275862069,
+      "SOP_fix_rate": 0.5517241379310345
+    }
+  },
+  "qc_target": {
+    "gu": {
+      "rows": 40,
+      "SOP_RER": 0.6956521739130435,
+      "tokWER_in": 0.0444015444015444,
+      "tokWER_out": 0.013513513513513514,
+      "edit_P": 0.875,
+      "edit_R": 0.7567567567567568,
+      "edit_F1": 0.8115942028985507,
+      "tp": 28,
+      "fp": 4,
+      "fn": 9,
+      "identity_rate": 0.5555555555555556,
+      "identity_rate_lenient": 0.6111111111111112,
+      "identity_n": 18,
+      "guard_reverts_per100": 2.5,
+      "content_changes": 0,
+      "plain_WER": 0.008339651250947688,
+      "plain_WER_in": 0.034874905231235785,
+      "mWER": 0.09090909090909091,
+      "mWER_in": 0.24675324675324675,
+      "PER": 0.027491408934707903,
+      "PER_in": 0.030927835051546393,
+      "lint_remaining": 8,
+      "lint_in": 24,
+      "verdict_acc_sop": 0.6,
+      "verdict_macroF1_sop": 0.6364741641337386,
+      "verdict_acc_reviewer": 0.45,
+      "verdict_macroF1_reviewer": 0.4721299372462164,
+      "cost_per_row": 0.025879049999999997,
+      "latency_per_row": 13.941663235425949,
+      "coverage": {
+        "code": {
+          "n": 32,
+          "fixed": 26,
+          "flagged": 2,
+          "missed": 4,
+          "fix_rate": 0.8125,
+          "coverage": 0.875
+        },
+        "llm": {
+          "n": 5,
+          "fixed": 2,
+          "flagged": 1,
+          "missed": 2,
+          "fix_rate": 0.4,
+          "coverage": 0.6
+        },
+        "audio_flag": {
+          "n": 0,
+          "fixed": 0,
+          "flagged": 0,
+          "missed": 0,
+          "fix_rate": null,
+          "coverage": null
+        },
+        "sop": {
+          "n": 37,
+          "fixed": 28,
+          "flagged": 3,
+          "missed": 6,
+          "fix_rate": 0.7567567567567568,
+          "coverage": 0.8378378378378378
+        },
+        "suggestions": {
+          "n": 19,
+          "at_an_error": 8,
+          "precision": 0.42105263157894735
+        },
+        "flags": {
+          "n": 14,
+          "at_an_error": 0,
+          "precision": 0.0
+        }
+      },
+      "SOP_coverage": 0.8378378378378378,
+      "SOP_fix_rate": 0.7567567567567568
+    },
+    "te": {
+      "rows": 39,
+      "SOP_RER": 0.3653846153846154,
+      "tokWER_in": 0.03945371775417299,
+      "tokWER_out": 0.02503793626707132,
+      "edit_P": 0.7037037037037037,
+      "edit_R": 0.5428571428571428,
+      "edit_F1": 0.6129032258064516,
+      "tp": 19,
+      "fp": 8,
+      "fn": 16,
+      "identity_rate": 0.9,
+      "identity_rate_lenient": 1.0,
+      "identity_n": 10,
+      "guard_reverts_per100": 23.076923076923077,
+      "content_changes": 0,
+      "plain_WER": 0.0150093808630394,
+      "plain_WER_in": 0.025328330206378986,
+      "mWER": 0.07692307692307693,
+      "mWER_in": 0.1583710407239819,
+      "PER": 0.054945054945054944,
+      "PER_in": 0.07692307692307693,
+      "lint_remaining": 5,
+      "lint_in": 32,
+      "verdict_acc_sop": 0.6666666666666666,
+      "verdict_macroF1_sop": 0.44761904761904764,
+      "verdict_acc_reviewer": 0.5384615384615384,
+      "verdict_macroF1_reviewer": 0.3781676413255361,
+      "cost_per_row": 0.024216835897435902,
+      "latency_per_row": 14.188907641630907,
+      "coverage": {
+        "code": {
+          "n": 22,
+          "fixed": 17,
+          "flagged": 3,
+          "missed": 2,
+          "fix_rate": 0.7727272727272727,
+          "coverage": 0.9090909090909091
+        },
+        "llm": {
+          "n": 13,
+          "fixed": 2,
+          "flagged": 9,
+          "missed": 2,
+          "fix_rate": 0.15384615384615385,
+          "coverage": 0.8461538461538461
+        },
+        "audio_flag": {
+          "n": 7,
+          "fixed": 0,
+          "flagged": 5,
+          "missed": 2,
+          "fix_rate": 0.0,
+          "coverage": 0.7142857142857143
+        },
+        "sop": {
+          "n": 35,
+          "fixed": 19,
+          "flagged": 12,
+          "missed": 4,
+          "fix_rate": 0.5428571428571428,
+          "coverage": 0.8857142857142857
+        },
+        "suggestions": {
+          "n": 23,
+          "at_an_error": 13,
+          "precision": 0.5652173913043478
+        },
+        "flags": {
+          "n": 48,
+          "at_an_error": 19,
+          "precision": 0.3958333333333333
+        }
+      },
+      "SOP_coverage": 0.8857142857142857,
+      "SOP_fix_rate": 0.5428571428571428
+    },
+    "all": {
+      "rows": 79,
+      "SOP_RER": 0.5537190082644627,
+      "tokWER_in": 0.04213091922005571,
+      "tokWER_out": 0.018802228412256268,
+      "edit_P": 0.7966101694915254,
+      "edit_R": 0.6527777777777778,
+      "edit_F1": 0.7175572519083969,
+      "tp": 47,
+      "fp": 12,
+      "fn": 25,
+      "identity_rate": 0.6785714285714286,
+      "identity_rate_lenient": 0.75,
+      "identity_n": 28,
+      "guard_reverts_per100": 12.658227848101266,
+      "content_changes": 0,
+      "plain_WER": 0.011320754716981131,
+      "plain_WER_in": 0.030607966457023062,
+      "mWER": 0.08266666666666667,
+      "mWER_in": 0.19466666666666665,
+      "PER": 0.040780141843971635,
+      "PER_in": 0.05319148936170213,
+      "lint_remaining": 13,
+      "lint_in": 56,
+      "verdict_acc_sop": 0.6329113924050633,
+      "verdict_macroF1_sop": 0.6343261399441175,
+      "verdict_acc_reviewer": 0.4936708860759494,
+      "verdict_macroF1_reviewer": 0.45379723157500934,
+      "cost_per_row": 0.02505846329113924,
+      "latency_per_row": 14.063720600514472,
+      "coverage": {
+        "code": {
+          "n": 54,
+          "fixed": 43,
+          "flagged": 5,
+          "missed": 6,
+          "fix_rate": 0.7962962962962963,
+          "coverage": 0.8888888888888888
+        },
+        "llm": {
+          "n": 18,
+          "fixed": 4,
+          "flagged": 10,
+          "missed": 4,
+          "fix_rate": 0.2222222222222222,
+          "coverage": 0.7777777777777778
+        },
+        "audio_flag": {
+          "n": 7,
+          "fixed": 0,
+          "flagged": 5,
+          "missed": 2,
+          "fix_rate": 0.0,
+          "coverage": 0.7142857142857143
+        },
+        "sop": {
+          "n": 72,
+          "fixed": 47,
+          "flagged": 15,
+          "missed": 10,
+          "fix_rate": 0.6527777777777778,
+          "coverage": 0.8611111111111112
+        },
+        "suggestions": {
+          "n": 42,
+          "at_an_error": 21,
+          "precision": 0.5
+        },
+        "flags": {
+          "n": 62,
+          "at_an_error": 19,
+          "precision": 0.3064516129032258
+        }
+      },
+      "SOP_coverage": 0.8611111111111112,
+      "SOP_fix_rate": 0.6527777777777778
+    }
+  },
+  "literal": {
+    "gu": {
+      "rows": 40,
+      "SOP_RER": -0.042553191489361764,
+      "tokWER_in": 0.030070377479206652,
+      "tokWER_out": 0.03134996801023673,
+      "edit_P": 0.40625,
+      "edit_R": 0.5652173913043478,
+      "edit_F1": 0.4727272727272727,
+      "tp": 13,
+      "fp": 19,
+      "fn": 10,
+      "identity_rate": 0.5555555555555556,
+      "identity_rate_lenient": 0.6111111111111112,
+      "identity_n": 18,
+      "guard_reverts_per100": 2.5,
+      "content_changes": 0,
+      "plain_WER": 0.024849397590361446,
+      "plain_WER_in": 0.02108433734939759,
+      "mWER": 0.19727891156462585,
+      "mWER_in": 0.1836734693877551,
+      "PER": 0.03436426116838488,
+      "PER_in": 0.037800687285223365,
+      "lint_remaining": 8,
+      "lint_in": 24,
+      "verdict_acc_sop": 0.6,
+      "verdict_macroF1_sop": 0.6364741641337386,
+      "verdict_acc_reviewer": 0.45,
+      "verdict_macroF1_reviewer": 0.4721299372462164,
+      "cost_per_row": 0.025879049999999997,
+      "latency_per_row": 13.941663235425949,
+      "coverage": {
+        "code": {
+          "n": 17,
+          "fixed": 11,
+          "flagged": 2,
+          "missed": 4,
+          "fix_rate": 0.6470588235294118,
+          "coverage": 0.7647058823529411
+        },
+        "llm": {
+          "n": 6,
+          "fixed": 2,
+          "flagged": 1,
+          "missed": 3,
+          "fix_rate": 0.3333333333333333,
+          "coverage": 0.5
+        },
+        "audio_flag": {
+          "n": 0,
+          "fixed": 0,
+          "flagged": 0,
+          "missed": 0,
+          "fix_rate": null,
+          "coverage": null
+        },
+        "sop": {
+          "n": 23,
+          "fixed": 13,
+          "flagged": 3,
+          "missed": 7,
+          "fix_rate": 0.5652173913043478,
+          "coverage": 0.6956521739130435
+        },
+        "suggestions": {
+          "n": 19,
+          "at_an_error": 5,
+          "precision": 0.2631578947368421
+        },
+        "flags": {
+          "n": 14,
+          "at_an_error": 0,
+          "precision": 0.0
+        }
+      },
+      "SOP_coverage": 0.6956521739130435,
+      "SOP_fix_rate": 0.5652173913043478
+    },
+    "te": {
+      "rows": 39,
+      "SOP_RER": 0.06521739130434778,
+      "tokWER_in": 0.03484848484848485,
+      "tokWER_out": 0.03257575757575758,
+      "edit_P": 0.48148148148148145,
+      "edit_R": 0.43333333333333335,
+      "edit_F1": 0.456140350877193,
+      "tp": 13,
+      "fp": 14,
+      "fn": 17,
+      "identity_rate": 0.9,
+      "identity_rate_lenient": 1.0,
+      "identity_n": 10,
+      "guard_reverts_per100": 23.076923076923077,
+      "content_changes": 0,
+      "plain_WER": 0.018726591760299626,
+      "plain_WER_in": 0.02153558052434457,
+      "mWER": 0.1085972850678733,
+      "mWER_in": 0.14027149321266968,
+      "PER": 0.054945054945054944,
+      "PER_in": 0.07692307692307693,
+      "lint_remaining": 5,
+      "lint_in": 32,
+      "verdict_acc_sop": 0.6666666666666666,
+      "verdict_macroF1_sop": 0.44761904761904764,
+      "verdict_acc_reviewer": 0.5384615384615384,
+      "verdict_macroF1_reviewer": 0.3781676413255361,
+      "cost_per_row": 0.024216835897435902,
+      "latency_per_row": 14.188907641630907,
+      "coverage": {
+        "code": {
+          "n": 16,
+          "fixed": 11,
+          "flagged": 3,
+          "missed": 2,
+          "fix_rate": 0.6875,
+          "coverage": 0.875
+        },
+        "llm": {
+          "n": 14,
+          "fixed": 2,
+          "flagged": 9,
+          "missed": 3,
+          "fix_rate": 0.14285714285714285,
+          "coverage": 0.7857142857142857
+        },
+        "audio_flag": {
+          "n": 7,
+          "fixed": 0,
+          "flagged": 5,
+          "missed": 2,
+          "fix_rate": 0.0,
+          "coverage": 0.7142857142857143
+        },
+        "sop": {
+          "n": 30,
+          "fixed": 13,
+          "flagged": 12,
+          "missed": 5,
+          "fix_rate": 0.43333333333333335,
+          "coverage": 0.8333333333333334
+        },
+        "suggestions": {
+          "n": 23,
+          "at_an_error": 13,
+          "precision": 0.5652173913043478
+        },
+        "flags": {
+          "n": 48,
+          "at_an_error": 19,
+          "precision": 0.3958333333333333
+        }
+      },
+      "SOP_coverage": 0.8333333333333334,
+      "SOP_fix_rate": 0.43333333333333335
+    },
+    "all": {
+      "rows": 79,
+      "SOP_RER": 0.010752688172043001,
+      "tokWER_in": 0.03225806451612903,
+      "tokWER_out": 0.03191120360735345,
+      "edit_P": 0.4406779661016949,
+      "edit_R": 0.49056603773584906,
+      "edit_F1": 0.46428571428571425,
+      "tp": 26,
+      "fp": 33,
+      "fn": 27,
+      "identity_rate": 0.6785714285714286,
+      "identity_rate_lenient": 0.75,
+      "identity_n": 28,
+      "guard_reverts_per100": 12.658227848101266,
+      "content_changes": 0,
+      "plain_WER": 0.022120200333889815,
+      "plain_WER_in": 0.021285475792988316,
+      "mWER": 0.14402173913043478,
+      "mWER_in": 0.15760869565217392,
+      "PER": 0.044326241134751775,
+      "PER_in": 0.05673758865248227,
+      "lint_remaining": 13,
+      "lint_in": 56,
+      "verdict_acc_sop": 0.6329113924050633,
+      "verdict_macroF1_sop": 0.6343261399441175,
+      "verdict_acc_reviewer": 0.4936708860759494,
+      "verdict_macroF1_reviewer": 0.45379723157500934,
+      "cost_per_row": 0.02505846329113924,
+      "latency_per_row": 14.063720600514472,
+      "coverage": {
+        "code": {
+          "n": 33,
+          "fixed": 22,
+          "flagged": 5,
+          "missed": 6,
+          "fix_rate": 0.6666666666666666,
+          "coverage": 0.8181818181818182
+        },
+        "llm": {
+          "n": 20,
+          "fixed": 4,
+          "flagged": 10,
+          "missed": 6,
+          "fix_rate": 0.2,
+          "coverage": 0.7
+        },
+        "audio_flag": {
+          "n": 7,
+          "fixed": 0,
+          "flagged": 5,
+          "missed": 2,
+          "fix_rate": 0.0,
+          "coverage": 0.7142857142857143
+        },
+        "sop": {
+          "n": 53,
+          "fixed": 26,
+          "flagged": 15,
+          "missed": 12,
+          "fix_rate": 0.49056603773584906,
+          "coverage": 0.7735849056603774
+        },
+        "suggestions": {
+          "n": 42,
+          "at_an_error": 18,
+          "precision": 0.42857142857142855
+        },
+        "flags": {
+          "n": 62,
+          "at_an_error": 19,
+          "precision": 0.3064516129032258
+        }
+      },
+      "SOP_coverage": 0.7735849056603774,
+      "SOP_fix_rate": 0.49056603773584906
+    }
+  },
+  "review": {
+    "P": 0.37209302325581395,
+    "R": 0.45714285714285713,
+    "F1": 0.41025641025641024,
+    "per_category": {
+      "caps": {
+        "tp": 3,
+        "fp": 5,
+        "fn": 2
+      },
+      "double_rep": {
+        "tp": 2,
+        "fp": 1,
+        "fn": 0
+      },
+      "filler": {
+        "tp": 6,
+        "fp": 3,
+        "fn": 7
+      },
+      "punct": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 9
+      },
+      "spacing": {
+        "tp": 4,
+        "fp": 14,
+        "fn": 0
+      },
+      "spell": {
+        "tp": 1,
+        "fp": 4,
+        "fn": 1
+      }
+    }
+  },
+  "spend": 0.2997999999999976,
+  "rejections": {
+    "lowercases_sentence_start": 6,
+    "shape:script_rule_changed_suffix": 2,
+    "rule_not_owned_by_stage": 1,
+    "before_not_in_text": 1
+  }
+}

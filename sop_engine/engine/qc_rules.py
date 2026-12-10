@@ -13,18 +13,24 @@ Code rules here (all rule ids are rulebook ids):
   SUFFIX_JOIN_NATIVE    Gujarati word + થી માં નો ની નું નાં -> glued   (QC B; ને/ના after a Gujarati word are
                         mostly the tag "right?/and" and "no/not" -> left to the LLM path with a justification)
   SPLIT_EXCEPTIONS      English name glued to an honorific -> split (Doctorસાહેબ -> Doctor સાહેબ) (QC A7)
-  FILLER_AH_EH (te)     Telugu ah/eh never stays: mid-sentence ah -> uh in code; reply-position ah goes to the
-                        judge ("yes/okay" -> ఆ, else uh); eh -> uh           (QC C)
+  FILLER_AH_EH (te)     Telugu ah/eh: mid-sentence ah -> uh in code; eh -> uh; reply-position ah goes to the
+                        ah judge (yes -> ఆ, hesitation -> uh; models in ah_judge_vote must agree, else the ah is
+                        kept and flagged for the reviewer)                      (QC C)
   COMMA_LIST            commas between 2+ adjacent dictionary medical terms (noun-list safety guard) (QC A4)
   FILLER_PUNCT (gu)     a Gujarati transcript ending in a filler gets a full stop (QC D3)
+  DATE_SPOKEN_CASE      spoken side of a date pair: only the month capitalised (RT example)
+  NUM_UNDER3_WORDS      `Almost 10 months` -> `Almost ten months` (English context only, RT example)
+  BRACKET_PAIR_SPACING  Latin word glued before `[` -> space; glued after `}` -> suggestion
 Audio flags (severity minor): comma after a mid-sentence filler (D1), filler between two sentences (D2),
-  filler at transcript start/end where punctuation depends on audio (D3; all of Telugu D3).
+  filler at transcript start/end where punctuation depends on audio (D3; all of Telugu D3), `, okay` that may
+  start a new sentence (SENTENCE_BOUNDARY), Telugu ah the judges do not agree on.
 
 TODO(QC, open): Gujarati - when may ah/eh stay? (left untouched, not an error)
 TODO(QC, open): Gujarati - confirm commas between clauses are flag-only.
 TODO(QC, open): Telugu Q2.3 filler at start/end (flag only), Q3.2 list scope (noun lists only),
                 Q4.5 which honorifics stay separate (గారు provisional).
-TODO(QC, open): Telugu mid-sentence `ah` before a noun can be the word ఆ ("that"); QC rule makes it uh."""
+TODO(QC, open): Telugu mid-sentence `ah` before a noun can be the word ఆ ("that"); QC rule makes it uh.
+TODO(QC, open): see rules/OPEN_QUESTIONS.md §8 (medical adjectives, joins off the list, undecided ah)."""
 from __future__ import annotations
 
 import re
@@ -174,18 +180,25 @@ def te_ah_split(text: str):
     return code, cand
 
 
-def te_ah_resolve(text: str, cand: list[dict], decide) -> list[dict]:
-    """decide(edit) -> (is_yes: bool, reason). Every candidate becomes ఆ (yes/okay) or uh: ah never stays."""
-    out = []
+def te_ah_resolve(text: str, cand: list[dict], decide) -> tuple[list[dict], list[dict]]:
+    """decide(candidate) -> (label, reason), label in yes | hesitation | unsure (the judge sees the one marked ah).
+    yes -> ఆ (AFFIRMATION_NOT_FILLER), hesitation -> uh (FILLER_AH_EH). unsure -> left as typed and returned as an
+    audio flag (QC C says ah may not stay, but which word it becomes depends on the audio). Returns (edits, flags)."""
+    out, flags = [], []
     for c in cand:
-        yes, why = decide({**c, "after": "ఆ"})
-        if yes:
+        lab, why = decide({**c, "after": "ఆ"})
+        if lab == "yes":
             out.append(_edit("AFFIRMATION_NOT_FILLER", c["before"], "ఆ", c["char_start"],
                              f"ah is a 'yes/okay' reply -> ఆ (judge: {why})"))
-        else:
+        elif lab == "hesitation":
             out.append(_edit("FILLER_AH_EH", c["before"], "uh", c["char_start"],
                              "Telugu ah is not a 'yes' reply -> uh (QC C)" + (f" (judge: {why})" if why else "")))
-    return out
+        else:
+            flags.append({"rule_id": "FILLER_AH_EH", "before": c["before"], "after": "uh / ఆ", "char_start": c["char_start"],
+                          "stage": "code", "severity": "minor", "advisory": True,
+                          "reason": "Telugu ah may not stay (QC C): listen - write ఆ if it is a 'yes/okay' reply, "
+                                    "uh if it is a hesitation" + (f" (judge unsure: {why})" if why else "")})
+    return out, flags
 
 
 def gu_yes_candidates(text: str) -> list[dict]:
@@ -236,7 +249,98 @@ def gu_final_filler_stop(text: str) -> list[dict]:
     return []
 
 
+# ───────────────────────────── format rules made deterministic (RT examples) ─────────────────────────────
+_MONTHS = ("January February March April May June July August September October November December").split()
+_MONTH_CF = {m.casefold(): m for m in _MONTHS} | {"sept": "Sept"}
+_DATE_VAL = re.compile(r"^\s*(?:\d{1,2}/\d{1,2}(?:/\d{2,4})?|.*\b(?:" + "|".join(_MONTHS) + r")\b.*)\s*$", re.I)
+_PAIR = re.compile(r"\[([^\[\]]*)\]\{([^{}]*)\}")
+
+
+def date_spoken_case_edits(text: str) -> list[dict]:
+    """DATE_SPOKEN_CASE: inside the [spoken] side of a date pair only the month name is capitalised; every other
+    Latin word is lowercase (`[Three June Twenty Five]{03/06/2025}` -> `[three June twenty five]{03/06/2025}`).
+    Indic words are untouched. Only pairs whose {value} is a date (dd/mm[/yy]) or names a month."""
+    out = []
+    for m in _PAIR.finditer(text):
+        sp, val = m.group(1), m.group(2)
+        if not _DATE_VAL.match(val):
+            continue
+        new = re.sub(r"[A-Za-z]+", lambda w: _MONTH_CF.get(w.group(0).casefold(), w.group(0).lower()), sp)
+        if new != sp:
+            a = m.start(1)
+            out.append(_edit("DATE_SPOKEN_CASE", sp, new, a, "spoken side of a date: only the month name is capitalised"))
+    return out
+
+
+_ONES = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen " \
+        "seventeen eighteen nineteen".split()
+_TENS = "twenty thirty forty fifty sixty seventy eighty ninety".split()
+_DUR = r"(?:years?|months?|weeks?|days?|hours?|times?)"
+
+
+def en_words(n: int) -> str:
+    assert 0 <= n < 100
+    return _ONES[n] if n < 20 else _TENS[n // 10 - 2] + ("" if n % 10 == 0 else " " + _ONES[n % 10])
+
+
+def num_under3_edits(text: str) -> list[dict]:
+    """NUM_UNDER3_WORDS: a bare 1-2 digit duration/count between English words (`Almost 10 months`) is written as
+    English words (`Almost ten months`). Only when the word before is a Latin word and the noun after is a duration
+    / count, never inside brackets, never after a unit or dose word."""
+    prot, out = _prot(text), []
+    for m in re.finditer(r"(?<![\w\]}.,/-])([A-Za-z]+) (\d{1,2}) (" + _DUR + r")(?![\w\[{])", text):
+        a = m.start(2)
+        if _inside(prot, m.start(), m.end()) or m.group(1).casefold() in ("tablet", "tab", "capsule", "cap", "mg", "ml",
+                                                                          "dose", "number", "no", "page", "room", "bed"):
+            continue
+        n = int(m.group(2))
+        out.append(_edit("NUM_UNDER3_WORDS", m.group(0), f"{m.group(1)} {en_words(n)} {m.group(3)}", m.start(),
+                         "an under-3-digit duration / count in English is written in words (RT)"))
+    return out
+
+
+def bracket_glue_edits(text: str) -> list[dict]:
+    """BRACKET_PAIR_SPACING: a Latin word glued to the opening `[` of a pair gets one space (`Glycemic[two fifty]{250}`
+    -> `Glycemic [two fifty]{250}`)."""
+    return [_edit("BRACKET_PAIR_SPACING", m.group(0), m.group(1) + " " + m.group(2), m.start(), "a bracket pair is "
+                  "separated from the word before it by one space")
+            for m in re.finditer(r"(?<![\w\]}])([A-Za-z]+)(\[[^\[\]]*\]\{[^{}]*\})", text)]
+
+
+def bracket_glue_suggestions(text: str) -> list[dict]:
+    """A Latin word glued right after `}` (`{250}unit`, `{MR}angio`): either a space is missing or the word belongs
+    inside the pair (DOUBLE_REP_TEST_FULL). Which one needs judgement: suggestion only."""
+    out = []
+    for m in re.finditer(r"\}([A-Za-z]+)", text):
+        if m.group(1) == "s":
+            continue  # plural of an acronym ({BP}s)
+        pair = re.search(r"\[[^\[\]]*\]\{[^{}]*$", text[:m.start()])
+        if not pair:
+            continue
+        a = pair.start()
+        out.append(_edit("BRACKET_PAIR_SPACING", text[a:m.end()], text[a:m.start() + 1] + " " + m.group(1), a,
+                         "word glued after a bracket pair: add a space, or put the word inside the pair if it is part "
+                         "of the test name (DOUBLE_REP_TEST_FULL)", advisory=True, severity="minor"))
+    return out
+
+
 # ───────────────────────────── audio flags (QC D) ─────────────────────────────
+def boundary_audio_flags(text: str) -> list[dict]:
+    """SENTENCE_BOUNDARY ("boundary placement that depends on intonation is audio-owned"): a comma right before
+    `okay`/`ok` may be a sentence end (`, okay` -> `. Okay`). Flag only, never applied; a tag question
+    (`, okay?`) is skipped."""
+    prot, out = _prot(text), []
+    for m in re.finditer(r",( )(okay|ok)(?![\w?])(?!\s*\?)", text, flags=re.I):
+        a = m.start()
+        if _inside(prot, a, m.end()):
+            continue
+        w = m.group(2)
+        out.append({"rule_id": "SENTENCE_BOUNDARY", "before": ", " + w, "after": ". " + w[0].upper() + w[1:],
+                    "char_start": a, "stage": "code", "severity": "minor", "advisory": True,
+                    "reason": "if 'okay' starts a new sentence or reply, end the sentence before it (audio)"})
+    return out
+
+
 def filler_audio_flags(text: str, lang: str) -> list[dict]:
     """Punctuation around fillers that depends on hearing a pause: flagged, never applied (severity minor)."""
     from engine.punctuation import filler_comma_edits

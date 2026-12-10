@@ -1,0 +1,471 @@
+### TE-071 | reviewer=R3 | dup_group=None
+REVIEWER_COMMENT: incorrect filler: ah > uh
+ORIGINAL : Ah అట్లా ఉంది. So weight side అసలు ఆయె ఇంకా పెరుగుతుందనే కానీ తగ్గట్లేదు. I am currently [seventy three]{73}.
+GT       : uh అట్లా ఉంది. So weight side అసలు ఆయె ఇంకా పెరుగుతుందనే కానీ తగ్గట్లేదు. I am currently [seventy three]{73}.
+GT_FIXED : uh అట్లా ఉంది. So weight side అసలు ఆయె ఇంకా పెరుగుతుందనే కానీ తగ్గట్లేదు. I am currently [seventy three]{73}.
+  FLAG [FILLER_PUNCT] «uh అట్లా ఉంది»: clip-start filler with no comma/full stop after it (RT p1 'umm, కానీ అడు'); which punctuation applies depends on the audio
+  FLAG [CASE_UNSURE] «So weight side»: patient talking about own weight; RT p5 lists Weight as a vital, but here it is everyday speech - unclear whether the vital term
+
+### TE-073 | reviewer=R3 | dup_group=None
+REVIEWER_COMMENT: Capitalisation: Left Hip Replacement
+ORIGINAL : వాళ్లొక tablet ఇచ్చిండు sir. ఏత్తె కొంచెం అప్పుడు కొంచెం relief అనిపించింది sir. Part past history of left hip replacement three years back. Sir. Complaining of reflex symptoms.
+GT       : వాళ్లొక tablet ఇచ్చిండు sir. ఏత్తె కొంచెం అప్పుడు కొంచెం relief అనిపించింది sir. Part past history of Left Hip Replacement three years back. Sir. Complaining of reflex symptoms.
+GT_FIXED : వాళ్లొక tablet ఇచ్చిండు sir. ఏత్తె కొంచెం అప్పుడు కొంచెం relief అనిపించింది sir. Part past history of left Hip Replacement three years back. Sir. Complaining of reflex symptoms.
+  E0: [REVERT_TO_RT] «Left Hip Replacement» → «left Hip Replacement»
+       context: f అనిపించింది sir. Part past history of ⟦Left Hip Replacement⟧ three years back. Sir. Complaining of r
+       ref: RT p5 Keep lowercase - Left / right: 'left Hip Replacement' (common mistake 'Left Hip Replacement') | why: reviewer capitalised laterality 'Left' (ORIGINAL lowercase); procedure name Hip Replacement stays capital, laterality lowercase
+  FLAG [POSSIBLE_MISHEARD] «reflex symptoms»: probably 'reflux symptoms'; spoken word, needs audio
+
+### TE-074 | reviewer=R3 | dup_group=None
+REVIEWER_COMMENT: Incorrect filler: ah? > uh? Missed letter: Kidney size > Kidney sizeఉ
+ORIGINAL : Recentగానే చేశాం Ultrasound. ఈ year ah?  I'll show you so you can see. Ultrasoundలో kidney size, liver చూసుకోవాలే.
+GT       : Recentగానే చేశాం Ultrasound. ఈ year uh?  I'll show you so you can see. Ultrasoundలో kidney sizeఉ, liver చూసుకోవాలే.
+GT_FIXED : Recentగానే చేశాం Ultrasound. ఈ year uh? I'll show you so you can see. Ultrasoundలో kidney sizeఉ, liver చూసుకోవాలే.
+  E0: [SPACING] «uh?  I'll» → «uh? I'll»
+       context: Recentగానే చేశాం Ultrasound. ఈ year ⟦uh?  I'll⟧ show you so you can see. Ultrasoundలో k
+       ref: RT p6 Double space: 'Twin?  <is>.' -> 'Twin? <is>.' | why: double space after '?'
+  FLAG [AH_AMBIGUOUS] «ఈ year uh?»: reviewer mapped question-tag 'ah?' to 'uh?'; a hesitation with '?' is odd - may be Telugu ఆ? or huh?; audio
+  FLAG [CASE_UNSURE] «kidney sizeఉ»: comment and RT p10 Missed-words line write 'Kidney sizeఉ' with capital K, but RT p5 keeps body parts (kidney) lowercase; left as is
+
+### TE-075 | reviewer=R3 | dup_group=None
+REVIEWER_COMMENT: Comma missed: after అర్థమవుతుంది,
+ORIGINAL : So, ఆ ఆ ఆ micro nutrients అనేది మనం fix చేసుకుంటే, ఏదో అమ్మానాన్న నీకు చెప్పి నాకు చెప్పిస్తున్నారు కాదు, నాకు చూస్తేనే అర్థమవుతుంది I looked at the.
+GT       : So, ఆ ఆ ఆ micro nutrients అనేది మనం fix చేసుకుంటే, ఏదో అమ్మానాన్న నీకు చెప్పి నాకు చెప్పిస్తున్నారు కాదు, నాకు చూస్తేనే అర్థమవుతుంది, I looked at the.
+GT_FIXED : So, ఆ ఆ ఆ micro nutrients అనేది మనం fix చేసుకుంటే, ఏదో అమ్మానాన్న నీకు చెప్పి నాకు చెప్పిస్తున్నారు కాదు, నాకు చూస్తేనే అర్థమవుతుంది, I looked at the.
+  FLAG [AH_AMBIGUOUS] «So, ఆ ఆ ఆ micro»: repeated ఆ after 'So,' may be a hesitation (uh) rather than the word ఆ; audio
+
+### TE-076 | reviewer=R3 | dup_group=None
+REVIEWER_COMMENT: incorrect filler: ah > uh
+ORIGINAL : Hello, I am with patients anything urgent? ah, ఇయ్యలేదు మర్చిపోయిన. Okay madam, <is> okay, bye.
+GT       : Hello, I am with patients anything urgent? uh, ఇయ్యలేదు మర్చిపోయిన. Okay madam, <is> okay, bye.
+GT_FIXED : Hello, I am with patients anything urgent? uh, ఇయ్యలేదు మర్చిపోయిన. Okay madam, <is> okay, bye.
+  FLAG [SENTENCE_BREAK] «I am with patients anything urgent?»: run-on; likely 'I am with patients. Anything urgent?' - sentence break depends on audio
+  FLAG [AH_AMBIGUOUS] «urgent? uh, ఇయ్యలేదు»: reply after a question: reviewer's uh (from ah) may be Telugu ఆ (yes); audio
+
+### TE-077 | reviewer=R3 | dup_group=None
+REVIEWER_COMMENT: Punctuation: కొన్ని, ఎలా అండి మరీ? Structure > Okay. So ఈ weekకి ఇది discuss చేయాలి, ఆ weekకి అంటే, therapist పరంగా.Okay. So ఈ weekకి ఇది discuss చేయాలి, ఆ weekకి అంటే, therapist పరంగా. కొన్ని, ఎలా అండి మరీ? Structure ఉంటుంది ఆ structure పరంగా కొన్ని విషయాలు, అన్నీ ఒకేసారి discuss చేయకుండా, session threeకి ఇది, session fourకి అది అట్లా ఉంటది. కొన్ని, ఎలా అండి మరీ? Structure ఉంటుంది ఆ structure పరంగా కొన్ని విషయాలు, అన్నీ ఒకేసారి discuss చేయకుండా, session threeకి ఇది, session fourకి అది అట్లా ఉంటది.
+ORIGINAL : Okay. So ఈ weekకి ఇది discuss చేయాలి, ఆ weekకి అంటే, therapist పరంగా. కొన్ని, ఎలా అండి మరీ? Structure ఉంటుంది ఆ structure పరంగా కొన్ని విషయాలు, అన్నీ ఒకేసారి discuss చేయకుండా, session threeకి ఇది, session fourకి అది అట్లా ఉంటది.
+GT       : Okay. So ఈ weekకి ఇది discuss చేయాలి, ఆ weekకి అంటే, therapist పరంగా. కొన్ని, ఎలా అండి మరీ? Structure ఉంటుంది ఆ structure పరంగా కొన్ని విషయాలు, అన్నీ ఒకేసారి discuss చేయకుండా, session threeకి ఇది, session fourకి అది అట్లా ఉంటది.
+GT_FIXED : Okay. So ఈ weekకి ఇది discuss చేయాలి, ఆ weekకి అంటే, therapist పరంగా. కొన్ని, ఎలా అండి మరీ? Structure ఉంటుంది ఆ structure పరంగా కొన్ని విషయాలు, అన్నీ ఒకేసారి discuss చేయకుండా, session threeకి ఇది, session fourకి అది అట్లా ఉంటది.
+  FLAG [SENTENCE_BREAK] «కొన్ని, ఎలా అండి మరీ? Structure»: RT p7 'Break in the wrong place' (కొ, ఎలా అండి మరీ? Structure -> ఎలా అండి మరీ? కొ structure) matches this context and the comment flags it, but the comment is garbled (no target) and RT's fix reorders words / GT has కొన్ని not కొ; needs audio
+  FLAG [CASE_UNSURE] «therapist పరంగా»: generic 'therapist' - unclear whether a specialist title to capitalise (RT p5)
+
+### TE-078 | reviewer=R3 | dup_group=None
+REVIEWER_COMMENT: incorrect filler: ah > uh comma missed after filler: umm,
+ORIGINAL : umm బయటి foodఉ. So that's showing up in the Cholesterol, because we are not giving you any medication for Cholesterol కదా? ah అవును. hmm, tch so the diet and no exercise part of it is a reflection of that.
+GT       : umm, బయటి foodఉ. So that's showing up in the Cholesterol, because we are not giving you any medication for Cholesterol కదా? uh అవును. hmm, tch so the diet and no exercise part of it is a reflection of that.
+GT_FIXED : umm, బయటి foodఉ. So that's showing up in the Cholesterol, because we are not giving you any medication for Cholesterol కదా? uh అవును. hmm, tch so the diet and no exercise part of it is a reflection of that.
+  FLAG [AH_AMBIGUOUS] «కదా? uh అవును»: after a question and before అవును the original 'ah' is plausibly ఆ (yes); reviewer chose uh; audio
+  FLAG [FILLER_PUNCT] «uh అవును»: filler not followed by comma (RT p1); audio
+  FLAG [FILLER_PUNCT] «hmm, tch so»: tch not followed by punctuation; standalone vs mid-sentence depends on audio
+
+### TE-079 | reviewer=R3 | dup_group=None
+REVIEWER_COMMENT: missed word: పడ్డాను sir అట్ల, పడ్డాను. మీకు ఏమి కాదండీ.
+ORIGINAL : మొదలైంది ఎంత కాలం అయ్యి? మొదలైంది ఈ మధ్యలో ఒక one month back పడ్డాను sir అట్ల. మీకు ఎమ్మి కాదండీ. Sir sir.
+GT       : మొదలైంది ఎంత కాలం అయ్యి? మొదలైంది ఈ మధ్యలో ఒక one month back పడ్డాను sir అట్ల, పడ్డాను. మీకు ఏమి కాదండీ. Sir sir.
+GT_FIXED : మొదలైంది ఎంత కాలం అయ్యి? మొదలైంది ఈ మధ్యలో ఒక one month back పడ్డాను sir అట్ల, పడ్డాను. మీకు ఏమి కాదండీ. Sir sir.
+  FLAG [DIALECT] «మీకు ఏమి కాదండీ»: reviewer (comment) changed ORIGINAL ఎమ్మి to ఏమి; if ఎమ్మి was the spoken dialect form RT p10 says keep it - audio
+
+### TE-085 | reviewer=R3 | dup_group=None
+REVIEWER_COMMENT: Incorrect tablet name: Glycomet [two fifty]{250} [m g]{mg} Tablet
+ORIGINAL : Glycemic[two fifty]{250}unit tablet ఉంటది అదిమాత్రం. Left tumor.
+GT       : Glycomet [two fifty]{250} [m g]{mg} Tablet ఉంటది అదిమాత్రం. Left tumor.
+GT_FIXED : Glycomet [two fifty]{250} [m g]{mg} Tablet ఉంటది అదిమాత్రం. Left Tumor.
+  E0: [CASE] «tumor» → «Tumor»
+       context:  [m g]{mg} Tablet ఉంటది అదిమాత్రం. Left ⟦tumor⟧.
+       ref: RT p4 Diagnoses: Tumor (common mistake 'tumor') | why: 'Left tumor' names a diagnosis; 'Left' stays capital as sentence start
+  FLAG [OTHER] «అదిమాత్రం»: two Telugu words glued (అది మాత్రం); splitting Telugu words is not an allowed category
+
+### TE-088 | reviewer=R5 | dup_group=None
+REVIEWER_COMMENT: Spell error : ninth -> not nineth SOP not followed -> CAP is verbatim here , Weight -> capital (vital) Spell error : [one nought six]-> not [one not six]
+ORIGINAL : [nineth July two thousand twenty five]{09/07/2025} showed [L S M]{LSM} [five point two]{5.2}, [C A P]{CAP} nine, [two ninety six]{296}. He has increased weight from [one not six]{106}.
+GT       : [ninth July two thousand twenty five]{09/07/2025} showed [L S M]{LSM} [five point two]{5.2}, CAP nine, [two ninety six]{296}. He has increased Weight from [one nought six]{106}.
+GT_FIXED : [ninth July two thousand twenty five]{09/07/2025} showed [L S M]{LSM} [five point two]{5.2}, CAP nine, [two ninety six]{296}. He has increased Weight from [one nought six]{106}.
+  FLAG [OTHER] «CAP nine»: if 'nine' is the CAP reading it is a clinical value -> [nine]{9}; but CAP is normally 3 digits and [two ninety six]{296} follows, so what 'nine' refers to is unclear from text
+
+### TE-089 | reviewer=R3 | dup_group=None
+REVIEWER_COMMENT: Place <is> in place of అలాగజెప్
+ORIGINAL : Okay, అలాగజెప్.
+GT       : Okay, <is>
+GT_FIXED : Okay, <is>.
+  E0: [PUNCT_END] «<is>» → «<is>.»
+       context: Okay, ⟦<is>⟧
+       ref: RT p6 'Twin? <is>.'; RT p7 sentence cut off at clip end - keep the full stop | why: transcript ends in '<is>' without end punctuation (ORIGINAL ended with '.')
+
+### TE-091 | reviewer=R3 | dup_group=None
+REVIEWER_COMMENT: incorrect filler: ah > uh filler in small letters: Umm > umm
+ORIGINAL : Okay, okay, ah. Online చూసుకొని. What weight, umm, is enough for you అని. Umm, initial, oh. First body movement body's, తోటి కూడా, hmm, strength training చేసుకోవచ్చు body weight.
+GT       : Okay, okay, uh. Online చూసుకొని. What weight, umm, is enough for you అని. umm, initial, oh. First body movement body's, తోటి కూడా, hmm, strength training చేసుకోవచ్చు body weight.
+GT_FIXED : Okay, okay, uh. Online చూసుకొని. What weight, umm, is enough for you అని. umm, initial, oh. First body movement body's, తోటి కూడా, hmm, strength training చేసుకోవచ్చు body weight.
+
+### TE-092 | reviewer=R4 | dup_group=CH-0AD359620C791535BBCF4C4B9D935CAA
+REVIEWER_COMMENT: ah--->ఆ, umm---> hmm, punctuation: Okay, general---> Okay. General, చేస్తాము, okay.--->చేస్తాము. Okay.
+ORIGINAL : ah రేపు చేసేస్తా. umm, రేపు surgery morningఉ చేస్తాము, okay. ఒక గంటలో అయిపోతది. umm, full Anesthesia ఇచ్చి చేస్తాం. Okay, general anesthesia, hmm.
+GT       : ఆ రేపు చేసేస్తా. hmm, రేపు surgery morningఉ చేస్తాము. Okay. ఒక గంటలో అయిపోతది. umm, full Anesthesia ఇచ్చి చేస్తాం. Okay. General Anesthesia. hmm.
+GT_FIXED : ఆ రేపు చేసేస్తా. hmm, రేపు surgery morningఉ చేస్తాము. Okay. ఒక గంటలో అయిపోతది. umm, full Anesthesia ఇచ్చి చేస్తాం. Okay. General Anesthesia. hmm.
+  FLAG [DUP_DIFF] «ఆ రేపు చేసేస్తా.»: dup TE-093 (same clip) has 'uh' here (ah->ఆ vs ah->uh); spoken word, audio
+  FLAG [DUP_DIFF] «hmm, రేపు»: dup TE-093 has 'umm.' - filler type and its punctuation differ; audio
+  FLAG [FILLER_PUNCT] «ఆ రేపు»: no comma after affirmation ఆ (RT p1 'ఆ, నెలసరి'); audio
+
+### TE-093 | reviewer=R3 | dup_group=CH-0AD359620C791535BBCF4C4B9D935CAA
+REVIEWER_COMMENT: incorrect filler: ah > uh punctuation errors: umm, రేపు > umm. రేపు చేస్తాము, okay. ఒక > చేస్తాము. Okay. ఒక చేస్తాం. Okay, general anesthesia > చేస్తాం. Okay. General Anesthesia. hmm
+ORIGINAL : ah రేపు చేసేస్తా. umm, రేపు surgery morningఉ చేస్తాము, okay. ఒక గంటలో అయిపోతది. umm, full Anesthesia ఇచ్చి చేస్తాం. Okay, general anesthesia, hmm.
+GT       : uh రేపు చేసేస్తా. umm. రేపు surgery morningఉ చేస్తాము. Okay. ఒక గంటలో అయిపోతది. umm, full Anesthesia ఇచ్చి చేస్తాం. Okay. General Anesthesia. hmm.
+GT_FIXED : uh రేపు చేసేస్తా. umm. రేపు surgery morningఉ చేస్తాము. Okay. ఒక గంటలో అయిపోతది. umm, full Anesthesia ఇచ్చి చేస్తాం. Okay. General Anesthesia. hmm.
+  FLAG [DUP_DIFF] «uh రేపు చేసేస్తా.»: dup TE-092 (same clip) has ఆ here; context 'ah రేపు చేసేస్తా' reads like ఆ (yes); audio
+  FLAG [DUP_DIFF] «umm. రేపు»: dup TE-092 has 'hmm,' - filler type and its punctuation differ; audio
+  FLAG [FILLER_PUNCT] «uh రేపు»: filler not followed by comma (RT p1); audio
+
+### TE-095 | reviewer=R4 | dup_group=None
+REVIEWER_COMMENT: incorrect words: ah--->ఆ. uh--->ఆ. punctuation> okay.
+ORIGINAL : Okay, గోలీలు రాసెయి sir మొత్తమైతే గోలీలు రాసేటిను. Okay sir, నేను medication మొత్తం మీకు రాసిచ్చేస్తా, okay. ah, just a minute sir. మళ్ళీ ఎప్పుడు రావాల sir మళ్ళీ? మళ్ళీ మీరూ, uh, ఒక రెండ్రోజుల తర్వాత రండి uh. ah. ఒక test కూడా రాసిస్తున్న, ఇలాగే గాని ఇలాగే గనక ఉంటే ఆ test చేపించుకొని ఆ report తీసుకొని రావాలి, okay?
+GT       : Okay, గోలీలు రాసెయి sir మొత్తమైతే గోలీలు రాసేటిను. Okay sir, నేను medication మొత్తం మీకు రాసిచ్చేస్తా, okay. ఆ, just a minute sir. మళ్ళీ ఎప్పుడు రావాల sir మళ్ళీ? మళ్ళీ మీరూ, ఆ, ఒక రెండ్రోజుల తర్వాత రండి uh. ah. ఒక test కూడా రాసిస్తున్న, ఇలాగే గాని ఇలాగే గనక ఉంటే ఆ test చేపించుకొని ఆ report తీసుకొని రావాలి, okay.
+GT_FIXED : Okay, గోలీలు రాసెయి sir మొత్తమైతే గోలీలు రాసేటిను. Okay sir, నేను medication మొత్తం మీకు రాసిచ్చేస్తా, okay. ఆ, just a minute sir. మళ్ళీ ఎప్పుడు రావాల sir మళ్ళీ? మళ్ళీ మీరూ, ఆ, ఒక రెండ్రోజుల తర్వాత రండి uh. ah. ఒక test కూడా రాసిస్తున్న, ఇలాగే గాని ఇలాగే గనక ఉంటే ఆ test చేపించుకొని ఆ report తీసుకొని రావాలి, okay.
+  FLAG [AH_AMBIGUOUS] «రండి uh. ah.»: remaining Telugu-row 'ah' (comment 'ah--->ఆ' was applied once, to 'ఆ, just a minute'); may be ఆ or uh; not edited
+  FLAG [AH_AMBIGUOUS] «మీరూ, ఆ, ఒక»: reviewer changed mid-clause hesitation uh to ఆ (comment 'uh--->ఆ'); 'yes' is implausible here but only audio decides
+  FLAG [QUESTION_INTONATION] «రావాలి, okay.»: reviewer changed tag 'okay?' to 'okay.'; same row keeps 'రాసిచ్చేస్తా, okay.' - question only by intonation
+
+### TE-096 | reviewer=R4 | dup_group=None
+REVIEWER_COMMENT: ah ah--->ఆ ఆ,
+ORIGINAL : Hello Usha, ah ah లేదు, ఎంత డో?  లేదు madam. ah అదే వాడుతున్నాను madam dose ఎం తగ్గించలేదు. ఈసారీ Triglycerides కొంచం పెరిగాయి మీకు last time [ninety]{90} ఉండే అనుకుంటాను, ఇపుడు [one sixty nine]{169} ఉంది, ఏమన్నా fried foodఉ  అవేమన్నా తీస్కుంటున్నారా?
+GT       : Hello Usha, ఆ ఆ లేదు, ఎంత డో?  లేదు madam. ah అదే వాడుతున్నాను madam dose ఎం తగ్గించలేదు. ఈసారీ Triglycerides కొంచం పెరిగాయి మీకు last time [ninety]{90} ఉండే అనుకుంటాను, ఇపుడు [one sixty nine]{169} ఉంది, ఏమన్నా fried foodఉ  అవేమన్నా తీస్కుంటున్నారా?
+GT_FIXED : Hello Usha, ఆ ఆ లేదు, ఎంత డో? లేదు madam. ah అదే వాడుతున్నాను madam dose ఎం తగ్గించలేదు. ఈసారీ Triglycerides కొంచం పెరిగాయి మీకు last time [ninety]{90} ఉండే అనుకుంటాను, ఇపుడు [one sixty nine]{169} ఉంది, ఏమన్నా fried foodఉ అవేమన్నా తీస్కుంటున్నారా?
+  E0: [SPACING] «డో?  లేదు» → «డో? లేదు»
+       context: Hello Usha, ఆ ఆ లేదు, ఎంత ⟦డో?  లేదు⟧ madam. ah అదే వాడుతున్నాను madam dose ఎ
+       ref: RT p6 Double space: 'Twin?  <is>.' -> 'Twin? <is>.' | why: double space after '?'
+  E1: [SPACING] «foodఉ  అవేమన్నా» → «foodఉ అవేమన్నా»
+       context: one sixty nine]{169} ఉంది, ఏమన్నా fried ⟦foodఉ  అవేమన్నా⟧ తీస్కుంటున్నారా?
+       ref: RT p6 Double space | why: double space between words
+  FLAG [AH_AMBIGUOUS] «ah అదే వాడుతున్నాను»: comment only maps the 'ah ah' pair; this reply-initial ah may be ఆ (yes); not edited
+  FLAG [FILLER_PUNCT] «ఆ ఆ లేదు»: comment writes 'ఆ ఆ,' - the trailing comma may be part of the fix or a list separator; audio
+
+### TE-097 | reviewer=R4 | dup_group=None
+REVIEWER_COMMENT: punctuation: రక్తంలో, Vitamin D----> రక్తంలో. Vitamin
+ORIGINAL : <is> తక్కువుంది కదా నీకు? ఇది రక్తంలో, Vitamin గురించి ఏదో tablet ఇచ్చారు sir. రక్తంలో, Vitamin D తక్కువ ఉందని ఏదో tablet ఇచ్చారు. అది ఇలా ఇయ్.
+GT       : <is> తక్కువుంది కదా నీకు? ఇది రక్తంలో. Vitamin గురించి ఏదో tablet ఇచ్చారు sir. రక్తంలో, Vitamin D తక్కువ ఉందని ఏదో tablet ఇచ్చారు. అది ఇలా ఇయ్.
+GT_FIXED : <is> తక్కువుంది కదా నీకు? ఇది రక్తంలో. Vitamin గురించి ఏదో tablet ఇచ్చారు sir. రక్తంలో, Vitamin D తక్కువ ఉందని ఏదో tablet ఇచ్చారు. అది ఇలా ఇయ్.
+
+### TE-099 | reviewer=R4 | dup_group=None
+REVIEWER_COMMENT: Incorrect word: అన్ని ఎక్కువ-> అదే ఎక్కువ, ఆరో---> బరువు, ఏంది బరువు---> బింది బరువు <is> missed: లేద్ sir only ఇంట్లో పనోకటి చేస్తా వెనక్కి తిరుగు---> లేద్ sir <is> వెనక్కి తిరుగు.
+ORIGINAL : బాగా ఎక్కువ ఇబ్బంది పెట్టేంతదేటి? చాలా ఇబ్బంది పడేతనానండి, అస్సలు బరించలేపోతున్నను. hmm. అన్ని ఎక్కువ నొప్పోచేతంది sirఊ. <is> పడుకోలేపోతున్నాను, కూచోలేపోతున్నాను. బరువు గట్ట ఎత్తేసావేటో ఏవో నువ్వ ఆరో. బరువు ఏం ఎత్తలేదు నేను. ఏంది బరువు గట్ట ఎత్తేశావు ఇలా నువ్ నిలబడు ఒకసారి. hmm. ఇంట్లో పనేనా ఇంకేం జేస్తావ్? ఇంట్లోపలే లేద్ sir only ఇంట్లో పనోకటి చేస్తా వెనక్కి తిరుగు.
+GT       : బాగా ఎక్కువ ఇబ్బంది పెట్టేంతదేటి? చాలా ఇబ్బంది పడేతనానండి, అస్సలు బరించలేపోతున్నను. hmm.  అదే ఎక్కువ నొప్పోచేతంది sirఊ. <is> పడుకోలేపోతున్నాను, కూచోలేపోతున్నాను. బరువు గట్ట ఎత్తేసావేటో ఏవో నువ్వ బరువు, బరువు ఏం ఎత్తలేదు నేను. బింది బరువు గట్ట ఎత్తేశావు ఇలా నువ్ నిలబడు ఒకసారి. hmm. ఇంట్లో పనేనా ఇంకేం జేస్తావ్? ఇంట్లోపలే లేద్ sir <is> వెనక్కి తిరుగు.
+GT_FIXED : బాగా ఎక్కువ ఇబ్బంది పెట్టేంతదేటి? చాలా ఇబ్బంది పడేతనానండి, అస్సలు బరించలేపోతున్నను. hmm. అదే ఎక్కువ నొప్పోచేతంది sirఊ. <is> పడుకోలేపోతున్నాను, కూచోలేపోతున్నాను. బరువు గట్ట ఎత్తేసావేటో ఏవో నువ్వ బరువు, బరువు ఏం ఎత్తలేదు నేను. బింది బరువు గట్ట ఎత్తేశావు ఇలా నువ్ నిలబడు ఒకసారి. hmm. ఇంట్లో పనేనా ఇంకేం జేస్తావ్? ఇంట్లోపలే లేద్ sir <is> వెనక్కి తిరుగు.
+  E0: [SPACING] «hmm.  అదే» → «hmm. అదే»
+       context: ది పడేతనానండి, అస్సలు బరించలేపోతున్నను. ⟦hmm.  అదే⟧ ఎక్కువ నొప్పోచేతంది sirఊ. <is> పడుకోలేప
+       ref: RT p6 Double space | why: double space after 'hmm.' (GT-introduced)
+  FLAG [SENTENCE_BREAK] «నువ్వ బరువు, బరువు ఏం ఎత్తలేదు నేను.»: doctor's question and patient's answer joined by a comma (reviewer replaced '. ' when fixing ఆరో->బరువు, RT p9); likely a '?' / full stop between them - audio
+
+### TE-100 | reviewer=R4 | dup_group=None
+REVIEWER_COMMENT: ఏమన్నా అట్లాఏమీలేదు ఏంలేదు అవుతుందా?---> ఏమన్నా <is> అవుతుందా? <is>
+ORIGINAL : ఇప్పుడు కూడా ఇంకా BowelLoops కుడా ఉన్నాయి madamకి. మీకూ only Omentum ఉంది. మీకు ఎమన్నా నొప్పి రావడము, suddenగా అట్లా cough చేస్తు పెద్దగా అవ్వడము అట్లా ఏమన్నా అట్లాఏమీలేదు ఏంలేదు అవుతుందా?
+GT       : ఇప్పుడు కూడా ఇంకా BowelLoops కుడా ఉన్నాయి madamకి. మీకూ only Omentum ఉంది. మీకు ఎమన్నా నొప్పి రావడము, suddenగా అట్లా cough చేస్తు పెద్దగా అవ్వడము అట్లా ఏమన్నా <is> అవుతుందా? <is>
+GT_FIXED : ఇప్పుడు కూడా ఇంకా BowelLoops కుడా ఉన్నాయి madamకి. మీకూ only omentum ఉంది. మీకు ఎమన్నా నొప్పి రావడము, suddenగా అట్లా cough చేస్తు పెద్దగా అవ్వడము అట్లా ఏమన్నా <is> అవుతుందా? <is>.
+  E0: [CASE] «Omentum» → «omentum»
+       context: elLoops కుడా ఉన్నాయి madamకి. మీకూ only ⟦Omentum⟧ ఉంది. మీకు ఎమన్నా నొప్పి రావడము, sudden
+       ref: RT p5 Keep lowercase - Body parts: valve, abdomen, liver (common mistake 'Valve') | why: omentum is anatomy (contents described), not a diagnosis or test
+  E1: [PUNCT_END] «<is>» → «<is>.»
+       context: దగా అవ్వడము అట్లా ఏమన్నా <is> అవుతుందా? ⟦<is>⟧
+       ref: RT p6 'Twin? <is>.'; RT p7 keep the full stop at clip end | why: transcript ends in '<is>' without end punctuation
+  FLAG [OTHER] «BowelLoops»: two words glued and body part capitalised (bowel loops, RT p5/p6); splitting English words is not an allowed category
+
+### TE-101 | reviewer=R5 | dup_group=None
+REVIEWER_COMMENT: Spell error: [one nought two]-> not [one not two]
+ORIGINAL : Fasting Glucose [one not two]{102}, Postprandial [one fifty eight]{158}, కొంచుం, I mean you're maintaining it. hmm. As Diabetesఉ and you're, ఏం medication తీస్కుంటున్నారు మీరు?
+GT       : Fasting Glucose [one nought two]{102}, Postprandial [one fifty eight]{158}, కొంచుం, I mean you're maintaining it. hmm. As Diabetesఉ and you're, ఏం medication తీస్కుంటున్నారు మీరు?
+GT_FIXED : Fasting Glucose [one nought two]{102}, Postprandial [one fifty eight]{158}, కొంచుం, I mean you're maintaining it. hmm. As Diabetesఉ and you're, ఏం medication తీస్కుంటున్నారు మీరు?
+
+### TE-103 | reviewer=R4 | dup_group=None | PROPOSED EXCLUDE: GT is TE-101's transcript (Fasting Glucose [one naught  two]{102} ...), not this clip (ORIGINAL: Redotil ... Probiotic ...)
+REVIEWER_COMMENT: 
+ORIGINAL : Redotil వేసుకున్నాక్కూడా motionలు ఆగకపోతే. Okay. Pulse Rate అది బానే ఉంది [ninety four]{94} [per minute]{/min}ఉ, okay. Okay sir. Mainఉ Probiotic ఒకటి start చెయ్యండి.
+GT       : Fasting Glucose [one naught  two]{102}, Postprandial [one fifty eight]{158}, కొంచుం, I mean you're maintaining it. hmm. As Diabetesఉ and you're, ఏం medication తీస్కుంటున్నారు మీరు?
+GT_FIXED : Fasting Glucose [one naught  two]{102}, Postprandial [one fifty eight]{158}, కొంచుం, I mean you're maintaining it. hmm. As Diabetesఉ and you're, ఏం medication తీస్కుంటున్నారు మీరు?
+
+### TE-106 | reviewer=R4 | dup_group=None
+REVIEWER_COMMENT: బాగే వుంది.---> బానే వుంది. పెద్దగా అంటే మా--->పెద్దగా <is>
+ORIGINAL : వినబడుతుందా? బాగే వుంది. ఇప్పుడు? No. ఏదీ పెద్దదిగా వుంది? ముందుదా? వెనకదా? ముందుది పెద్ద, పెద్దగా ఉంది. పెద్దగా అంటే మా.
+GT       : వినబడుతుందా? బానే వుంది. ఇప్పుడు? No. ఏదీ పెద్దదిగా వుంది? ముందుదా? వెనకదా? ముందుది పెద్ద, పెద్దగా ఉంది. పెద్దగా <is>
+GT_FIXED : వినబడుతుందా? బానే వుంది. ఇప్పుడు? No. ఏదీ పెద్దదిగా వుంది? ముందుదా? వెనకదా? ముందుది పెద్ద, పెద్దగా ఉంది. పెద్దగా <is>.
+  E0: [PUNCT_END] «<is>» → «<is>.»
+       context: ా? ముందుది పెద్ద, పెద్దగా ఉంది. పెద్దగా ⟦<is>⟧
+       ref: RT p6 'Twin? <is>.'; RT p7 keep the full stop at clip end | why: transcript ends in '<is>' without end punctuation (ORIGINAL ended with '.')
+
+### TE-107 | reviewer=R4 | dup_group=None
+REVIEWER_COMMENT: a, ah th---> uh uh uh, ah --->uh,
+ORIGINAL : hmm. Three months తర్వాత కలవొచ్చు. మీరు reintroduction మాత్రము, ఒక one month తర్వాత try చేయండి. But in a, ah th qualified, ah dieticians ah guidance. Under qualified dieticians guidance you can do it. Meghana. hmm. ఈ Curcumin, ఒక bottle ఉంది వాడేన అండి?
+GT       : hmm. Three months తర్వాత కలవొచ్చు. మీరు reintroduction మాత్రము, ఒక one month తర్వాత try చేయండి. But in uh uh uh, qualified, uh, dieticians ah guidance. Under qualified dieticians guidance you can do it. Meghana. hmm. ఈ Curcumin, ఒక bottle ఉంది వాడేన అండి?
+GT_FIXED : hmm. Three months తర్వాత కలవొచ్చు. మీరు reintroduction మాత్రము, ఒక one month తర్వాత try చేయండి. But in uh uh uh, qualified, uh, dieticians ah guidance. Under qualified dieticians guidance you can do it. Meghana. hmm. ఈ Curcumin, ఒక bottle ఉంది వాడేన అండి?
+  FLAG [AH_AMBIGUOUS] «dieticians ah guidance»: clearly a hesitation in an English sentence, but Telugu-row ah is not edited; comment 'ah --->uh,' was applied once ('qualified, uh,') and does not explicitly cover this one
+  FLAG [FILLER_PUNCT] «uh uh uh, qualified»: repeated fillers without commas (RT p1 'But uh, uh, if the'); reviewer wrote this form in the comment; audio
+  FLAG [CASE_UNSURE] «dieticians guidance»: dietician may count as a specialist title (RT p5) - unclear
+
+### TE-110 | reviewer=R5 | dup_group=None
+REVIEWER_COMMENT: double representation error: [Upper G I Endoscopy]{Upper GI Endoscopy} ->Procedure name together Capitalisation error : Antral and Body Biopsies. -> Procedure name
+ORIGINAL : Complaining of odynophagia to food for last seven days, on Pan D for last three days with no improvement. Plan Upper [G I]{GI} Endoscopy with or without antral and body Biopsies.
+GT       : Complaining of odynophagia to food for last seven days, on Pan D for last three days with no improvement. Plan [Upper G I Endoscopy]{Upper GI Endoscopy} with or without Antral and Body Biopsies.
+GT_FIXED : Complaining of odynophagia to food for last seven days, on Pan D for last three days with no improvement. Plan [Upper G I Endoscopy]{Upper GI Endoscopy} with or without antral and body Biopsies.
+  E0: [REVERT_TO_RT] «Antral and Body» → «antral and body»
+       context: py]{Upper GI Endoscopy} with or without ⟦Antral and Body⟧ Biopsies.
+       ref: RT p5 Keep lowercase - Anatomy describing a procedure: 'antral and body Biopsies' (common mistake 'Antral and Body Biopsies') | why: reviewer capitalised the anatomy words (ORIGINAL was RT-correct); Biopsies stays capital
+
+### TE-112 | reviewer=R4 | dup_group=None
+REVIEWER_COMMENT: ah--->uh, umhm--->hmm
+ORIGINAL : But ah nothing to worry about and Ultrasound చేశారు అన్నీ normal ఉంది అన్నారు liverఉ, liverలో Fatty Liver ఉంది అనని చెప్పారు. Post Void Cannula Iron Mandrin కూడా [thirty]{30} [percent]{%} అన్నారు. [Grade one]{Grade 1} రాశారు. ah, Post Void. Post Voidఉ [thirty]{30} [c c]{cc}. umhm, ah, Post Void Residue చ్.
+GT       : But uh nothing to worry about and Ultrasound చేశారు అన్నీ normal ఉంది అన్నారు liverఉ, liverలో Fatty Liver ఉంది అనని చెప్పారు. Post Void Cannula Iron Mandrin కూడా [thirty]{30} [percent]{%} అన్నారు. [Grade one]{Grade 1} రాశారు. uh, Post Void. Post Voidఉ [thirty]{30} [c c]{cc}. hmm, uh, Post Void Residue చ్.
+GT_FIXED : But uh nothing to worry about and Ultrasound చేశారు అన్నీ normal ఉంది అన్నారు liverఉ, liverలో Fatty Liver ఉంది అనని చెప్పారు. Post Void Cannula Iron Mandrin కూడా [thirty]{30} [percent]{%} అన్నారు. [Grade one]{Grade 1} రాశారు. uh, Post Void. Post Voidఉ [thirty]{30} [c c]{cc}. hmm, uh, Post Void Residue చ్.
+  FLAG [FILLER_PUNCT] «But uh nothing»: filler without commas (RT p1 'So, uh,'); audio
+  FLAG [POSSIBLE_MISHEARD] «Post Void Cannula Iron Mandrin»: phrase does not read as a real term; likely misheard
+  FLAG [OTHER] «Residue చ్.»: clip-final చ్ may be a tongue click (SOP sound 'tch', English only) or a cut-off word; audio
+
+### TE-113 | reviewer=R4 | dup_group=None
+REVIEWER_COMMENT: incorrect word : umm--->hmm, <is> missed: తీస్తాను, uh sir, X ray---->తీస్తాను <is> X ray
+ORIGINAL : Urine పోసుకుంటే మంట రాడం? అలాంటివి ఏంలేదు sir. Sugarఉ, [B P]{BP}, Thyroid, Asthama. అలాంటివి ఏం లేవు sir. umhm X ray తీస్తాను, uh sir, X ray Lumbar spine, Dorsal Lumbar spine, [A P]{AP} Lateral view. umm then [C B P]{CBP}, [S R C R P]{Sr CRP}, Cholecalciferol and కా Calcium, Magnesium.
+GT       : Urine పోసుకుంటే మంట రాడం? అలాంటివి ఏంలేదు sir. Sugarఉ, [B P]{BP}, Thyroid, Asthama. అలాంటివి ఏం లేవు sir. umhm X ray తీస్తాను <is> X ray Lumbar spine, Dorsal Lumbar spine, [A P]{AP} Lateral view. hmm then [C B P]{CBP}, [S R C R P]{Sr CRP}, Cholecalciferol and కా Calcium, Magnesium.
+GT_FIXED : Urine పోసుకుంటే మంట రాడం? అలాంటివి ఏంలేదు sir. Sugarఉ, [B P]{BP}, Thyroid, Asthama. అలాంటివి ఏం లేవు sir. umhm X ray తీస్తాను <is> X ray Lumbar Spine, Dorsal Lumbar Spine, [A P]{AP} Lateral view. hmm then [C B P]{CBP}, [S R C R P]{Sr CRP}, Cholecalciferol and కా Calcium, Magnesium.
+  E0: [CASE] «Lumbar spine» → «Lumbar Spine»
+       context: ేవు sir. umhm X ray తీస్తాను <is> X ray ⟦Lumbar spine⟧, Dorsal Lumbar spine, [A P]{AP} Lateral
+       ref: RT p2 '[M R I Brain]{MRI Brain}'; RT p6 exception - anatomy inside a test name: Ultrasound Abdomen | why: 'X ray Lumbar spine' is an imaging test name; every main word capital
+  E1: [CASE] «Lumbar spine» → «Lumbar Spine»
+       context: ీస్తాను <is> X ray Lumbar spine, Dorsal ⟦Lumbar spine⟧, [A P]{AP} Lateral view. hmm then [C B 
+       ref: RT p2 '[M R I Brain]{MRI Brain}'; RT p6 exception - anatomy inside a test name: Ultrasound Abdomen | why: second X ray test name 'Dorsal Lumbar spine'
+  FLAG [POSSIBLE_MISHEARD] «Asthama»: misspelling of Asthma (or mispronunciation kept verbatim); spelling of spoken word not edited
+  FLAG [FILLER_PUNCT] «umhm X ray»: filler without punctuation; audio
+  FLAG [FILLER_PUNCT] «hmm then»: filler without punctuation; audio
+  FLAG [CASE_UNSURE] «[A P]{AP} Lateral view»: SOP p3 example has lowercase 'and lateral' after [A P]{AP}; unclear whether 'Lateral' is part of the test name
+
+### TE-114 | reviewer=R4 | dup_group=None
+REVIEWER_COMMENT: incorrect words: ah---> ఆ, umm--->hmm, surgery. Okay.--->surgery. hmm, తర్వాత uh---> తర్వాత
+ORIGINAL : ah, Monday admit చేస్తాను, Tuesday చేస్తాను surgery. Okay. Okay? So ఎందుకనంటే Monday వచ్చి admit అయిన తర్వాత [two D Echo]{2D Echo} అంటే anesthesia doctor గారు కూడా ఇవన్నీ చూస్తారు files. umm. So.
+GT       : ఆ, Monday admit చేస్తాను, Tuesday చేస్తాను surgery. hmm. Okay? So ఎందుకనంటే Monday వచ్చి admit అయిన తర్వాత uh [two D Echo]{2D Echo} అంటే anesthesia doctor గారు కూడా ఇవన్నీ చూస్తారు files. hmm. So.
+GT_FIXED : ఆ, Monday admit చేస్తాను, Tuesday చేస్తాను surgery. hmm. Okay? So ఎందుకనంటే Monday వచ్చి admit అయిన తర్వాత [two D Echo]{2D Echo} అంటే anesthesia doctor గారు కూడా ఇవన్నీ చూస్తారు files. hmm. So.
+  E0: [COMMENT_FIX] «తర్వాత uh» → «తర్వాత»  (CHANGES SPOKEN WORDS)
+       context: y? So ఎందుకనంటే Monday వచ్చి admit అయిన ⟦తర్వాత uh⟧ [two D Echo]{2D Echo} అంటే anesthesia d
+       ref: REVIEWER_COMMENT: 'తర్వాత uh---> తర్వాత' | why: reviewer heard no filler after తర్వాత and asked to drop it; GT still has 'తర్వాత uh [two D Echo]'
+  FLAG [CASE_UNSURE] «anesthesia doctor»: Anesthesia is capitalised as a therapy elsewhere (TE-092/093), but here it describes the doctor; unclear
+
+### TE-115 | reviewer=R4 | dup_group=None
+REVIEWER_COMMENT: ah okay.--> ఆ, ah--->ఆ
+ORIGINAL : Leftకి కానీ rightకి గాని తిప్పండి. ah okay. నొప్పోస్తే చెప్పండి. ah, pain ఉంది madam. ఎటుపక్కా? Left ah, right ah? Left గంటే left.
+GT       : Leftకి కానీ rightకి గాని తిప్పండి. ఆ, నొప్పోస్తే చెప్పండి. ఆ,  pain ఉంది madam. ఎటుపక్కా? Left ah, right ah? Left గంటే left.
+GT_FIXED : Leftకి కానీ rightకి గాని తిప్పండి. ఆ, నొప్పోస్తే చెప్పండి. ఆ, pain ఉంది madam. ఎటుపక్కా? Left ah, right ah? Left గంటే left.
+  E0: [SPACING] «ఆ,  pain» → «ఆ, pain»
+       context:  గాని తిప్పండి. ఆ, నొప్పోస్తే చెప్పండి. ⟦ఆ,  pain⟧ ఉంది madam. ఎటుపక్కా? Left ah, right ah
+       ref: RT p6 Double space | why: double space after comma (GT-introduced)
+  FLAG [AH_AMBIGUOUS] «Left ah, right ah?»: likely the Telugu question particle ఆ; comment 'ah--->ఆ' was applied to 'ఆ, pain' only; not edited
+
+### TE-118 | reviewer=R4 | dup_group=None
+REVIEWER_COMMENT: ah---> ఆ
+ORIGINAL : You are either right or wrong, good or bad. No difference in differences షెగ్. Grey అన్నది ah vacabulalyలో ah vocabularyలో లేదు.
+GT       : You are either right or wrong, good or bad. No difference in differences షెగ్. Grey అన్నది ఆ vacabulalyలో ఆ vocabularyలో లేదు.
+GT_FIXED : You are either right or wrong, good or bad. No difference in differences షెగ్. Grey అన్నది ఆ vacabulalyలో ఆ vocabularyలో లేదు.
+  FLAG [POSSIBLE_MISHEARD] «షెగ్»: unclear token (possibly an English word typed in Telugu script or a cut-off word); audio
+
+### TE-119 | reviewer=R4 | dup_group=None
+REVIEWER_COMMENT: punctuation: చేసినామో hmm uh---> చేసినామో. hmm. ఆ, Okay అదైతే---> Okay. అదైతే, అనిపియట్లేదు. ah---->అనిపియట్లేదు. ఆ, remove extra spaces incorrect word: uh---> ఆ
+ORIGINAL : uh నాకైతే ఇప్పుడు దేనికోసం అయితే, surgery చేసినామో  hmm uh Mucus Retention Cyst అంటారు దాన్ని. Okay  అదైతే ఉన్నట్లు ఏమీ అనిపియట్లేదు.  ah అది ఏమీలేదు sir అలా. అది generalగా transparentగా,  translucentగా ఉంటది.
+GT       : ఆ నాకైతే ఇప్పుడు దేనికోసం అయితే, surgery చేసినామో. hmm. ఆ, Mucus Retention Cyst అంటారు దాన్ని. Okay. అదైతే, అనిపియట్లేదు.  అనిపియట్లేదు. అది ఏమీలేదు sir అలా. అది generalగా transparentగా,  translucentగా ఉంటది.
+GT_FIXED : ఆ నాకైతే ఇప్పుడు దేనికోసం అయితే, surgery చేసినామో. hmm. ఆ, Mucus Retention Cyst అంటారు దాన్ని. Okay. అదైతే, అనిపియట్లేదు. అనిపియట్లేదు. ఆ, అది ఏమీలేదు sir అలా. అది generalగా transparentగా, translucentగా ఉంటది.
+  E0: [SPACING] «.  » → «. »
+       context: అంటారు దాన్ని. Okay. అదైతే, అనిపియట్లేదు⟦.  ⟧అనిపియట్లేదు. అది ఏమీలేదు sir అలా. అది g
+       ref: RT p6 Double space; comment 'remove extra spaces' | why: double space after 'అనిపియట్లేదు.'
+  E1: [COMMENT_FIX] «అనిపియట్లేదు. అది» → «అనిపియట్లేదు. ఆ, అది»  (CHANGES SPOKEN WORDS)
+       context: ారు దాన్ని. Okay. అదైతే, అనిపియట్లేదు.  ⟦అనిపియట్లేదు. అది⟧ ఏమీలేదు sir అలా. అది generalగా transpar
+       ref: REVIEWER_COMMENT: 'అనిపియట్లేదు. ah---->అనిపియట్లేదు. ఆ,' | why: ORIGINAL 'అనిపియట్లేదు.  ah అది'; reviewer asked ah->ఆ, but GT dropped the token entirely
+  E2: [SPACING] «,  translucentగా» → «, translucentగా»
+       context: ేదు sir అలా. అది generalగా transparentగా⟦,  translucentగా⟧ ఉంటది.
+       ref: RT p6 Double space; comment 'remove extra spaces' | why: double space after comma
+  FLAG [OTHER] «అదైతే, అనిపియట్లేదు.»: GT corrupted by pasting comment text: ORIGINAL 'అదైతే ఉన్నట్లు ఏమీ అనిపియట్లేదు.' lost 'ఉన్నట్లు ఏమీ' and 'అనిపియట్లేదు.' is duplicated; comment only asked 'Okay. అదైతే' - restoring words is outside allowed categories, needs human fix
+  FLAG [FILLER_PUNCT] «ఆ నాకైతే»: no comma after clip-start affirmation ఆ (RT p1 'ఆ, నెలసరి'); audio
+
+### TE-120 | reviewer=R4 | dup_group=None
+REVIEWER_COMMENT: ఒచ్చి ---> ఒకటొచ్చి
+ORIGINAL : నా preferable ఒచ్చి no surgery is the best surgery for you. If it is, if it is on అంటే నీకు దేవుడు అన్నీ కల్పిస్తే? అది అతుక్కుపోయేటట్టు చేస్తే, అంతే.
+GT       : నా preferable ఒకటొచ్చి no surgery is the best surgery for you. If it is, if it is on అంటే నీకు దేవుడు అన్నీ కల్పిస్తే? అది అతుక్కుపోయేటట్టు చేస్తే, అంతే.
+GT_FIXED : నా preferable ఒకటొచ్చి no surgery is the best surgery for you. If it is, if it is on అంటే నీకు దేవుడు అన్నీ కల్పిస్తే? అది అతుక్కుపోయేటట్టు చేస్తే, అంతే.
+  FLAG [QUESTION_INTONATION] «అన్నీ కల్పిస్తే?»: conditional clause marked '?' (from ORIGINAL); question only by intonation, so not changed
+
+### TE-121 | reviewer=R5 | dup_group=None
+REVIEWER_COMMENT: No hifen : {Thioblis A 8}
+ORIGINAL : Before breakfast for thirty tablets. Tablet [Thioblis A eight]{Thioblis A-8} one per day after lunch.
+GT       : Before breakfast for thirty tablets. Tablet [Thioblis A eight]{Thioblis A 8} one per day after lunch.
+GT_FIXED : Before breakfast for thirty tablets. Tablet [Thioblis A eight]{Thioblis A 8} one per day after lunch.
+
+### TE-124 | reviewer=R4 | dup_group=None
+REVIEWER_COMMENT: incorrect words: ah -->ఆ, umm--->hmm punctuation: ఇక్కడ umm ఇది---> ఇక్కడ. hmm. ఇది, అనుకో umm అరే---> అనుకో. hmm. అరే <is> missed: ఇప్పుడు umm బావుంది అనిపిస్తుంది. ఇటు---> ఇప్పుడు <is> బావుంది అనిపిస్తుంది. hmm
+ORIGINAL : ah అంటే ఈ bone విరిగింది కదా ఇక్కడ umm ఇది ఇట్లా అతుక్కుని ఉంది అనుకో umm. ఇప్పుడు నువ్వు ఇట్లా తిప్పితే ఆ ఇప్పుడు umm బావుంది అనిపిస్తుంది. ఇటు తిప్పితే బావుంది అనిపిస్తుంది అంటే ఇటు చేస్తే బావుంది అనిపిస్తుంది. అదే మళ్ళీ నువ్వు ఇటు తిప్పావు అనుకో umm అరే tightగా ఉంది మళ్ళీ ఇటు తిప్పాలి. tch మళ్ళీ నాకు ఈ muscle కూడా ఇది ఇటు వచ్చి ఇక్కడ నన్ను తట్టుకుంటుంది.
+GT       : ఆ అంటే ఈ bone విరిగింది కదా ఇక్కడ. hmm. ఇది ఇట్లా అతుక్కుని ఉంది అనుకో hmm. ఇప్పుడు నువ్వు ఇట్లా తిప్పితే ఆ ఇప్పుడు <is> బావుంది అనిపిస్తుంది. hmm తిప్పితే బావుంది అనిపిస్తుంది అంటే ఇటు చేస్తే బావుంది అనిపిస్తుంది. అదే మళ్ళీ నువ్వు ఇటు తిప్పావు అనుకో. hmm. అరే tightగా ఉంది మళ్ళీ ఇటు తిప్పాలి. tch మళ్ళీ నాకు ఈ muscle కూడా ఇది ఇటు వచ్చి ఇక్కడ నన్ను తట్టుకుంటుంది.
+GT_FIXED : ఆ అంటే ఈ bone విరిగింది కదా ఇక్కడ. hmm. ఇది ఇట్లా అతుక్కుని ఉంది అనుకో hmm. ఇప్పుడు నువ్వు ఇట్లా తిప్పితే ఆ ఇప్పుడు <is> బావుంది అనిపిస్తుంది. hmm తిప్పితే బావుంది అనిపిస్తుంది అంటే ఇటు చేస్తే బావుంది అనిపిస్తుంది. అదే మళ్ళీ నువ్వు ఇటు తిప్పావు అనుకో. hmm. అరే tightగా ఉంది మళ్ళీ ఇటు తిప్పాలి. tch మళ్ళీ నాకు ఈ muscle కూడా ఇది ఇటు వచ్చి ఇక్కడ నన్ను తట్టుకుంటుంది.
+  FLAG [MISSING_WORD] «hmm తిప్పితే»: comment '...అనిపిస్తుంది. ఇటు---> ...అనిపిస్తుంది. hmm' is ambiguous (add hmm or replace ఇటు); GT replaced ఇటు, likely losing a word; audio
+  FLAG [FILLER_PUNCT] «అనుకో hmm. ఇప్పుడు»: stand-alone filler may need its own full stop ('అనుకో. hmm.' as in the later fix); audio
+  FLAG [FILLER_PUNCT] «tch మళ్ళీ»: tch without punctuation; audio
+  FLAG [FILLER_PUNCT] «ఆ అంటే»: no comma after clip-start affirmation ఆ (RT p1); audio
+
+### TE-125 | reviewer=R4 | dup_group=None
+REVIEWER_COMMENT: ah--->hmm
+ORIGINAL : Altonil [ten]{10} [m g]{mg} night time వాడొచ్చు నిద్రకి. ah. Melocure గాని Altonil [ten]{10} [m g]{mg}.
+GT       : Altonil [ten]{10} [m g]{mg} night time వాడొచ్చు నిద్రకి. hmm. Melocure గాని Altonil [ten]{10} [m g]{mg}.
+GT_FIXED : Altonil [ten]{10} [m g]{mg} night time వాడొచ్చు నిద్రకి. hmm. Melocure గాని Altonil [ten]{10} [m g]{mg}.
+
+### TE-126 | reviewer=R4 | dup_group=None
+REVIEWER_COMMENT: punctuation: ఉంటుంది, hmm ఇలా ---->ఉంటుంది. hmm. ఇలా, చేయాలంటే, hmm, okay--->చేయాలంటే. hmm. Okay incorrect word: uh--> ఆ
+ORIGINAL : <is>. కూర్చోడానికి ఇబ్బందిగానే ఉంటుంది, hmm ఇలా కూర్చొని పని చేయాలంటే, hmm, okay. అదే అదే <is> మొన్న neurologist రాశారు sir. uhuh. <is> తగ్గింది sir ఇపుడు. uh.
+GT       : <is>. కూర్చోడానికి ఇబ్బందిగానే ఉంటుంది. hmm. ఇలా కూర్చొని పని చేయాలంటే. hmm. Okay. అదే అదే <is> మొన్న neurologist రాశారు sir. uhuh. <is> తగ్గింది sir ఇపుడు.ఆ .
+GT_FIXED : <is>. కూర్చోడానికి ఇబ్బందిగానే ఉంటుంది. hmm. ఇలా కూర్చొని పని చేయాలంటే. hmm. Okay. అదే అదే <is> మొన్న Neurologist రాశారు sir. uhuh. <is> తగ్గింది sir ఇపుడు. ఆ.
+  E0: [SPACING] «.ఆ» → «. ఆ»
+       context: ాశారు sir. uhuh. <is> తగ్గింది sir ఇపుడు⟦.ఆ⟧ .
+       ref: RT p6 No space after punctuation: 'તુ.umhm.' -> 'તુ. umhm.' | why: missing space after full stop in 'ఇపుడు.ఆ'
+  E1: [SPACING] « .» → «.»
+       context: ారు sir. uhuh. <is> తగ్గింది sir ఇపుడు.ఆ⟦ .⟧
+       ref: RT p6 Space before punctuation: 'કરાઈ દેજાે .' -> 'કરાઈ દેજાે.' | why: space before the final full stop in 'ఆ .'
+  E2: [CASE] «neurologist» → «Neurologist»
+       context: చేయాలంటే. hmm. Okay. అదే అదే <is> మొన్న ⟦neurologist⟧ రాశారు sir. uhuh. <is> తగ్గింది sir ఇపు
+       ref: RT p5 Specialist titles: Cardiologist, Neurosurgeon (common mistake 'cardiologist'); guide lists Neurologist | why: specialist title
+
+### TE-127 | reviewer=R4 | dup_group=None
+REVIEWER_COMMENT: punctuation: కూర్చొని, hmm వాళ్ళకి ---> కూర్చొని. hmm. వాళ్ళకి
+ORIGINAL : ఇది కష్టం అవుతుంది అని చెప్తది. hmm ఇప్పుడు గూడా వీళ్ళు మాట్లాడతా వున్నారు నా కూతురు పక్కన కూర్చొని, hmm వాళ్ళకి explain చేయాలంటే కష్టంగా, ఎందుకు మాట్లాడాల అనిపిస్తది.
+GT       : ఇది కష్టం అవుతుంది అని చెప్తది. hmm ఇప్పుడు గూడా వీళ్ళు మాట్లాడతా వున్నారు నా కూతురు పక్కన కూర్చొని. hmm. వాళ్ళకి explain చేయాలంటే కష్టంగా, ఎందుకు మాట్లాడాల అనిపిస్తది.
+GT_FIXED : ఇది కష్టం అవుతుంది అని చెప్తది. hmm ఇప్పుడు గూడా వీళ్ళు మాట్లాడతా వున్నారు నా కూతురు పక్కన కూర్చొని. hmm. వాళ్ళకి explain చేయాలంటే కష్టంగా, ఎందుకు మాట్లాడాల అనిపిస్తది.
+  FLAG [FILLER_PUNCT] «చెప్తది. hmm ఇప్పుడు»: stand-alone hmm may need its own full stop (RT p1); audio
+
+### TE-128 | reviewer=R4 | dup_group=None
+REVIEWER_COMMENT: incorrect word: ah---> ఆ, uhuh--->అహ, సరె--->సరే, uh--->ఆ, Actually ఐతే ఎక్కువ---> As usualగా వేసకోవాలి. punctuation: patientకి uh---> patientకి. ఆ, <is> missed: Yeah something. Ten----> Yeah <is> Ten
+ORIGINAL : Testsసుసు తర్వత రావాలి కదా? Yeah something. Ten ten days actually [twenty sixth March]{26 March}, ah అవును, అప్పుడు blood test కావాలి. uhuh నేనొక్క పని చేద్దాము సరె. నేనొక్క tablet extra ten days కోసం రాస్తా. రాయండి sir, అప్పుడు తీస్కరండి patientకి uh. So ఇవి tablets అన్నీ నడుస్తాయి. Actually ఐతే ఎక్కువ, ఇదీ అంటే నరాల problem ఎకువైనై బట్టి దానికి వేరే tablet రాస్తున్నాను.
+GT       : Testsసుసు తర్వత రావాలి కదా? Yeah <is> Ten ten days actually [twenty sixth March]{26 March}, ఆ అవును, అప్పుడు blood test కావాలి.  అహ నేనొక్క పని చేద్దాము సరే. నేనొక్క tablet extra ten days కోసం రాస్తా. రాయండి sir, అప్పుడు తీస్కరండి patientకి. ఆ, So ఇవి tablets అన్నీ నడుస్తాయి. As usualగా వేసకోవాలి. ఇదీ అంటే నరాల problem ఎకువైనై బట్టి దానికి వేరే tablet రాస్తున్నాను.
+GT_FIXED : Testsసుసు తర్వత రావాలి కదా? Yeah <is> Ten ten days actually [twenty sixth March]{26 March}, ఆ అవును, అప్పుడు blood test కావాలి. అహ నేనొక్క పని చేద్దాము సరే. నేనొక్క tablet extra ten days కోసం రాస్తా. రాయండి sir, అప్పుడు తీస్కరండి patientకి. ఆ, So ఇవి tablets అన్నీ నడుస్తాయి. As usualగా వేసకోవాలి. ఇదీ అంటే నరాల problem ఎకువైనై బట్టి దానికి వేరే tablet రాస్తున్నాను.
+  E0: [SPACING] «కావాలి.  అహ» → «కావాలి. అహ»
+       context: {26 March}, ఆ అవును, అప్పుడు blood test ⟦కావాలి.  అహ⟧ నేనొక్క పని చేద్దాము సరే. నేనొక్క table
+       ref: RT p6 Double space | why: double space after full stop (GT-introduced)
+  FLAG [SENTENCE_BREAK] «Yeah <is> Ten ten days»: reviewer replaced 'something.' with '<is>', dropping the full stop; 'Ten' is now capital mid-sentence - either '<is>. Ten' or 'ten'; audio
+  FLAG [SENTENCE_BREAK] «ఆ, So ఇవి»: capital 'So' after a comma; either 'ఆ. So' or 'ఆ, so' - audio
+  FLAG [OTHER] «అహ నేనొక్క»: agreement sound uhuh changed to Telugu-script అహ per comment; whether a Telugu word or the SOP sound uhuh is audio
+  FLAG [POSSIBLE_MISHEARD] «Testsసుసు»: garbled token; likely misheard
+
+### TE-129 | reviewer=R4 | dup_group=None
+REVIEWER_COMMENT: ah-->ఆ extra word: ఈ Lipase---> Lipase
+ORIGINAL : నేనే చెప్పిన కదా మీకు Elastase సంగతి.  ఈ  Lipase ఇచ్చిండ్రు, మీకు Elastase చేయించిండ్రా అంటే చేయించలేదన్నారు. చేయించలేదు. Correct, correct. నాకు గుర్తు వచ్చి నేను enquiry చేస్తుండే ఇవ్విగొండి different labsఉ. ah.
+GT       : నేనే చెప్పిన కదా మీకు Elastase సంగతి. Lipase ఇచ్చిండ్రు, మీకు Elastase చేయించిండ్రా అంటే చేయించలేదన్నారు. చేయించలేదు. Correct, correct. నాకు గుర్తు వచ్చి నేను enquiry చేస్తుండే ఇవ్విగొండి different labsఉ. ఆ.
+GT_FIXED : నేనే చెప్పిన కదా మీకు Elastase సంగతి. Lipase ఇచ్చిండ్రు, మీకు Elastase చేయించిండ్రా అంటే చేయించలేదన్నారు. చేయించలేదు. Correct, correct. నాకు గుర్తు వచ్చి నేను enquiry చేస్తుండే ఇవ్విగొండి different labsఉ. ఆ.
+
+### TE-133 | reviewer=R4 | dup_group=None
+REVIEWER_COMMENT: incorrect words: ah--->ఆ, చెప్పండి మనకి---> చప్పరియా మనీ, huh--->hmm punctuation: రాసిస్తాను, ఇది ---> రాసిస్తాను. ఇది, ఏసుకోవచ్చు, huh--->ఏసుకోవచ్చు. hmm, ఇచ్చిండ్రు, ah---> ఇచ్చిండ్రు. ఆ
+ORIGINAL : వి మరి నెల రోజుల్ రాసిండ్రు వద్దు మనకు నేను వేరే గోలీ రాసిస్తాను, ఇది ఏందో చెప్పండి మనకి <is>, ఇది Vitamin D కొనుక్కున్నారు గాబట్టి ఏసుకోవచ్చు, huh, దీంతోటి ఏం problem ఏమి ఉండది ఇదేంటి ఇది, Nyle [sixty K]{60k} ఎన్ని ఇచ్చిండ్రు అమ్మ ఇవి? అవి నాలుగు ఇచ్చిండ్రు, ah ఏసుకోండి ఏం కాదు వారానికొ.
+GT       : వి మరి నెల రోజుల్ రాసిండ్రు వద్దు మనకు నేను వేరే గోలీ రాసిస్తాను. ఇది, ఏందో చప్పరియా మనీ <is>, ఇది Vitamin D కొనుక్కున్నారు గాబట్టి ఏసుకోవచ్చు. hmm, దీంతోటి ఏం problem ఏమి ఉండది ఇదేంటి ఇది, Nyle [sixty K]{60k} ఎన్ని ఇచ్చిండ్రు అమ్మ ఇవి? అవి నాలుగు ఇచ్చిండ్రు. ఆ ఏసుకోండి ఏం కాదు వారానికొ.
+GT_FIXED : వి మరి నెల రోజుల్ రాసిండ్రు వద్దు మనకు నేను వేరే గోలీ రాసిస్తాను. ఇది, ఏందో చప్పరియా మనీ <is>, ఇది Vitamin D కొనుక్కున్నారు గాబట్టి ఏసుకోవచ్చు. hmm, దీంతోటి ఏం problem ఏమి ఉండది ఇదేంటి ఇది, Nyle [sixty K]{60k} ఎన్ని ఇచ్చిండ్రు అమ్మ ఇవి? అవి నాలుగు ఇచ్చిండ్రు. ఆ ఏసుకోండి ఏం కాదు వారానికొ.
+  FLAG [OTHER] «ఇది, ఏందో»: comma after ఇది probably comes from the comment's list-separator comma ('రాసిస్తాను. ఇది, ఏసుకోవచ్చు...'); reviewer-added comma not removed
+  FLAG [FILLER_PUNCT] «ఆ ఏసుకోండి»: no comma after affirmation ఆ (RT p1); audio
+  FLAG [SENTENCE_BREAK] «ఇదేంటి ఇది, Nyle»: question 'ఇదేంటి ఇది' run into the next clause with a comma; audio
+  FLAG [DRUG_SPELLING] «Nyle [sixty K]{60k}»: brand 'Nyle' unverified; {60k} lowercase k vs spoken K (60K) - case inside {} not edited
+
+### TE-134 | reviewer=R4 | dup_group=None
+REVIEWER_COMMENT: ah--->ఆ
+ORIGINAL : So ఈలోపు ఏదైనా ఇబ్బంది ఉంటే మాకు message చేయండి మేము మీకు, ah, get back అవుతాం. Okay అండి. Okay, ah, ఏదైనా ఒకవేళు నిద్ర గనక ఒస్తే అది వాడిన తర్వాతా, night timeకి మార్చండి.
+GT       : So ఈలోపు ఏదైనా ఇబ్బంది ఉంటే మాకు message చేయండి మేము మీకు, ఆ, get back అవుతాం. Okay అండి. Okay, ఆ, ఏదైనా ఒకవేళు నిద్ర గనక ఒస్తే అది వాడిన తర్వాతా, night timeకి మార్చండి
+GT_FIXED : So ఈలోపు ఏదైనా ఇబ్బంది ఉంటే మాకు message చేయండి మేము మీకు, ఆ, get back అవుతాం. Okay అండి. Okay, ఆ, ఏదైనా ఒకవేళు నిద్ర గనక ఒస్తే అది వాడిన తర్వాతా, night timeకి మార్చండి.
+  E0: [REVERT_TO_RT] «మార్చండి» → «మార్చండి.»
+       context: క ఒస్తే అది వాడిన తర్వాతా, night timeకి ⟦మార్చండి⟧
+       ref: RT p7 Sentence cut off at the clip end - keep the full stop; SOP p8 full stops at sentence end | why: reviewer removed the final full stop present in ORIGINAL
+  FLAG [AH_AMBIGUOUS] «మీకు, ఆ, get back»: mid-clause hesitation changed ah->ఆ per comment; RT p1 default hesitation is uh; audio
+
+### TE-136 | reviewer=R4 | dup_group=None | PROPOSED EXCLUDE: GT is TE-137's ORIGINAL text (అది చేయదానికి vitamin D ...), not this clip (ORIGINAL: Olanzapine [five]{5} [m g]{mg} ...)
+REVIEWER_COMMENT: 
+ORIGINAL : Olanzapine [five]{5} [m g]{mg} once daily at night. Tablet.
+GT       : అది చేయదానికి vitamin D is very important. So, we will replace your vitamin D. ah, ఎవరు మీ function Akshay ah, okay he gives very high doses అమ్మ. అంత high doses మనం ఇవ్వరాదు. I don't believe in that and there is no validation in that. So, మనం మీకు ఎంత అవసరం మీకు ఏమి ఇచ్చాడు?
+GT_FIXED : అది చేయదానికి vitamin D is very important. So, we will replace your vitamin D. ah, ఎవరు మీ function Akshay ah, okay he gives very high doses అమ్మ. అంత high doses మనం ఇవ్వరాదు. I don't believe in that and there is no validation in that. So, మనం మీకు ఎంత అవసరం మీకు ఏమి ఇచ్చాడు?
+
+### TE-137 | reviewer=R4 | dup_group=None
+REVIEWER_COMMENT: ah--->ఆ, మీకు ఏమి ఇచ్చాడు---> మీకేమిచ్చాడు
+ORIGINAL : అది చేయదానికి vitamin D is very important. So, we will replace your vitamin D. ah, ఎవరు మీ function Akshay ah, okay he gives very high doses అమ్మ. అంత high doses మనం ఇవ్వరాదు. I don't believe in that and there is no validation in that. So, మనం మీకు ఎంత అవసరం మీకు ఏమి ఇచ్చాడు?
+GT       : అది చేయదానికి vitamin D is very important. So, we will replace your vitamin D. ఆ, ఎవరు మీ function Akshay ah, okay he gives very high doses అమ్మ. అంత high doses మనం ఇవ్వరాదు. I don't believe in that and there is no validation in that. So, మనం మీకు ఎంత అవసరం మీకేమిచ్చాడు?
+GT_FIXED : అది చేయదానికి Vitamin D is very important. So, we will replace your Vitamin D. ఆ, ఎవరు మీ function Akshay ah, okay he gives very high doses అమ్మ. అంత high doses మనం ఇవ్వరాదు. I don't believe in that and there is no validation in that. So, మనం మీకు ఎంత అవసరం మీకేమిచ్చాడు?
+  E0: [CASE] «vitamin D» → «Vitamin D»
+       context: అది చేయదానికి ⟦vitamin D⟧ is very important. So, we will replace 
+       ref: RT p5 Drug names capital (Brilinta, Aspirin); RT p3 'Vitamin D'; SOP p14 '[Vitamin B twelve]{Vitamin B12}' | why: vitamin/drug name
+  E1: [CASE] «vitamin D» → «Vitamin D»
+       context: ery important. So, we will replace your ⟦vitamin D⟧. ఆ, ఎవరు మీ function Akshay ah, okay he
+       ref: RT p5 Drug names capital; RT p3 'Vitamin D' | why: second 'replace your vitamin D'
+  FLAG [AH_AMBIGUOUS] «Akshay ah, okay»: comment 'ah--->ఆ' applied once ('ఆ, ఎవరు'); this ah may be ఆ or hesitation; not edited
+
+### TE-138 | reviewer=R4 | dup_group=None
+REVIEWER_COMMENT: Punctuation: కదా, umhm. ah----> కదా. umhm. ఆ.
+ORIGINAL : Sugarకి ఏం medicines వాడడం అలాంటిదేంలేదు. మరి ఎక్కడికి ఎల్లేదంటన్నావు? అంటే three monthsఉ three monthsఉ test చేయించుకుండేదాన్ని, నాకు Thyroid ఉంది కదా, umhm. ah Thyroid దగ్గరకి ఎళ్ళేసరికి వాళ్లు Sugar test కూడా three months చేసేవాళ్ళు.
+GT       : Sugarకి ఏం medicines వాడడం అలాంటిదేంలేదు. మరి ఎక్కడికి ఎల్లేదంటన్నావు? అంటే three monthsఉ three monthsఉ test చేయించుకుండేదాన్ని, నాకు Thyroid ఉంది కదా. umhm. ఆ. Thyroid దగ్గరకి ఎళ్ళేసరికి వాళ్లు Sugar test కూడా three months చేసేవాళ్ళు.
+GT_FIXED : Sugarకి ఏం medicines వాడడం అలాంటిదేంలేదు. మరి ఎక్కడికి ఎల్లేదంటన్నావు? అంటే three monthsఉ three monthsఉ test చేయించుకుండేదాన్ని, నాకు Thyroid ఉంది కదా. umhm. ఆ. Thyroid దగ్గరకి ఎళ్ళేసరికి వాళ్లు Sugar test కూడా three months చేసేవాళ్ళు.
+
+### TE-141 | reviewer=R4 | dup_group=None
+REVIEWER_COMMENT: uhuh--->hmm
+ORIGINAL : ఉమ్ము బయటకొచ్చేసిన తర్వాత ఈ వాపు కూడా తగ్గిపోతది. uhuh. Okayనా? Diagnosis Acute, Right Parotitis.
+GT       : ఉమ్ము బయటకొచ్చేసిన తర్వాత ఈ వాపు కూడా తగ్గిపోతది. hmm. Okayనా? Diagnosis Acute, Right Parotitis
+GT_FIXED : ఉమ్ము బయటకొచ్చేసిన తర్వాత ఈ వాపు కూడా తగ్గిపోతది. hmm. Okayనా? Diagnosis Acute, right Parotitis.
+  E0: [CASE] «Right» → «right»
+       context: ్గిపోతది. hmm. Okayనా? Diagnosis Acute, ⟦Right⟧ Parotitis
+       ref: RT p5 Keep lowercase - Left / right: 'left Hip Replacement, right eye' | why: laterality inside diagnosis 'Right Parotitis', mid-sentence
+  E1: [REVERT_TO_RT] «Parotitis» → «Parotitis.»
+       context: ది. hmm. Okayనా? Diagnosis Acute, Right ⟦Parotitis⟧
+       ref: RT p7 keep the full stop at clip end; SOP p8 | why: reviewer removed the final full stop present in ORIGINAL
+
+### TE-143 | reviewer=R4 | dup_group=None
+REVIEWER_COMMENT: Incorrect words: ah--->ఆ, umm --->hmm punctuation: ఏమన్నా తగిలిద్దేమో అని, ah తెలుసు ---> ఏమన్నా తగిలిద్దేమో అని. ఆ తెలుసు, పడిపోతామేమో, umm అని ---->పడిపోతామేమో. hmm. అని , ఎప్పడైనా తగిల్నా, ఇప్పుడు---->ఎప్పడైనా తగిల్నా. ఇప్పుడు <is> missed: umm వాడికి వాడే ఉంటాడు, ఏమన్నా ----> hmm <is> ఏమన్నా
+ORIGINAL : ah, కానీ emotional regulations లేదు. So అది లేదు. Safety awareness? అంటే భయం ఉంటది, umm వాడికి వాడే ఉంటాడు, ఏమన్నా తగిలిద్దేమో అని, ah తెలుసు umm little care. ఎప్పడైనా తగిల్నా, ఇప్పుడు బండి మీద వెనకమాల కూర్చోబెట్టుకున్నా పడిపోతామేమో, umm అని జాగ్రత్తగా పట్టు.
+GT       : ఆ, కానీ emotional regulations లేదు. So అది లేదు. Safety awareness? అంటే భయం ఉంటది, hmm <is> ఏమన్నా తగిలిద్దేమో అని. ఆ తెలుసు hmm little care. ఎప్పడైనా తగిల్నా. ఇప్పుడు బండి మీద వెనకమాల కూర్చోబెట్టుకున్నా పడిపోతామేమో. hmm. అని జాగ్రత్తగా పట్టు.
+GT_FIXED : ఆ, కానీ emotional regulations లేదు. So అది లేదు. Safety awareness? అంటే భయం ఉంటది, hmm <is> ఏమన్నా తగిలిద్దేమో అని. ఆ తెలుసు hmm little care. ఎప్పడైనా తగిల్నా. ఇప్పుడు బండి మీద వెనకమాల కూర్చోబెట్టుకున్నా పడిపోతామేమో. hmm. అని జాగ్రత్తగా పట్టు.
+  FLAG [FILLER_PUNCT] «ఉంటది, hmm <is>»: filler between comma and <is>; punctuation around it depends on audio
+  FLAG [FILLER_PUNCT] «ఆ తెలుసు hmm little care»: affirmation and filler without commas (RT p1); audio
+
+### TE-144 | reviewer=R4 | dup_group=None
+REVIEWER_COMMENT: incorrect word: umm--->hmm, uh--->hmm. punctuation: Hormonal ----> hormonal
+ORIGINAL : Generalగా ఏమవుతుందంటే when you change your schedules and all that, కొంచెము timings will be altered. uh. You sleep pattern is డిస్చా I mean change. umm. Then your stress levels are increase. So దాంతోటి కొంచెం Hormonal imbalance రావచ్చు. Okay.
+GT       : Generalగా ఏమవుతుందంటే when you change your schedules and all that, కొంచెము timings will be altered. hmm. You sleep pattern is డిస్చా I mean change. hmm. Then your stress levels are increase. So దాంతోటి కొంచెం hormonal imbalance రావచ్చు. Okay.
+GT_FIXED : Generalగా ఏమవుతుందంటే when you change your schedules and all that, కొంచెము timings will be altered. hmm. You sleep pattern is డిస్చా I mean change. hmm. Then your stress levels are increase. So దాంతోటి కొంచెం hormonal imbalance రావచ్చు. Okay.
+  FLAG [NATIVE_SCRIPT_ENGLISH] «డిస్చా»: cut-off English word (disturb?) typed in Telugu script; audio
+
+### TE-145 | reviewer=R4 | dup_group=None
+REVIEWER_COMMENT: incorrect word: umm--->hmm
+ORIGINAL : Healthy food తినాలి, oily food తినద్దు red meet తినద్దు, umm. Fishఉ eggsఉ అయి తినోచ్చా mam?
+GT       : Healthy food తినాలి, oily food తినద్దు red meet తినద్దు, hmm. Fishఉ eggsఉ అయి తినోచ్చా mam?
+GT_FIXED : Healthy food తినాలి, oily food తినద్దు red meet తినద్దు, hmm. Fishఉ eggsఉ అయి తినోచ్చా mam?
+  FLAG [POSSIBLE_MISHEARD] «red meet»: English misspelling of 'red meat'; spelling of spoken word not edited
+  FLAG [FILLER_PUNCT] «తినద్దు, hmm.»: stand-alone hmm after a comma may need its own sentence ('. hmm.'); audio
+
+### TE-147 | reviewer=R4 | dup_group=None
+REVIEWER_COMMENT: incorrect word: umm--->hmm, ah--->ఆ.
+ORIGINAL : ఇప్పుడేమైందది ball బయట సగం ఉంది. umm. Joint లోపలికి లేదు. నేనేం చెప్తున్నాను, దాన్ని లోపలికి తోసిపెట్టురా అని చెప్తున్నాను. Okay. అర్థమైందా? ఉంచితే నీకు ఎంతవరకు అవుతుందో. ఒకవేళ పంతొమ్, పజ్జేనిమిదేళ్ళు పంతొమ్మిదేళ్ళకి, ప్రతి ఒక మూడు నెలలకో ఆరు నెలలకో ఒకసారి కనపడాలి. ఎలా ఉందో చూస్తా నేను. Okay. So, ah ఇది, బయటికి వచ్చి ఉండేది, ఇలా లోపలికి వెళ్తూ ఉందనుకో, very good, operations అవసరం లేదు. లేదంటే ప్రతిసారి.
+GT       : ఇప్పుడేమైందది ball బయట సగం ఉంది. hmm. Joint లోపలికి లేదు. నేనేం చెప్తున్నాను, దాన్ని లోపలికి తోసిపెట్టురా అని చెప్తున్నాను. Okay. అర్థమైందా? ఉంచితే నీకు ఎంతవరకు అవుతుందో. ఒకవేళ పంతొమ్, పజ్జేనిమిదేళ్ళు పంతొమ్మిదేళ్ళకి, ప్రతి ఒక మూడు నెలలకో ఆరు నెలలకో ఒకసారి కనపడాలి. ఎలా ఉందో చూస్తా నేను. Okay. So, ఆ. ఇది, బయటికి వచ్చి ఉండేది, ఇలా లోపలికి వెళ్తూ ఉందనుకో, very good, operations అవసరం లేదు. లేదంటే ప్రతిసారి
+GT_FIXED : ఇప్పుడేమైందది ball బయట సగం ఉంది. hmm. Joint లోపలికి లేదు. నేనేం చెప్తున్నాను, దాన్ని లోపలికి తోసిపెట్టురా అని చెప్తున్నాను. Okay. అర్థమైందా? ఉంచితే నీకు ఎంతవరకు అవుతుందో. ఒకవేళ పంతొమ్, పజ్జేనిమిదేళ్ళు పంతొమ్మిదేళ్ళకి, ప్రతి ఒక మూడు నెలలకో ఆరు నెలలకో ఒకసారి కనపడాలి. ఎలా ఉందో చూస్తా నేను. Okay. So, ఆ. ఇది, బయటికి వచ్చి ఉండేది, ఇలా లోపలికి వెళ్తూ ఉందనుకో, very good, operations అవసరం లేదు. లేదంటే ప్రతిసారి.
+  E0: [REVERT_TO_RT] «ప్రతిసారి» → «ప్రతిసారి.»
+       context: ery good, operations అవసరం లేదు. లేదంటే ⟦ప్రతిసారి⟧
+       ref: RT p7 Sentence cut off at the clip end: '…సూర కిరణాలు మనా.' (keep the full stop) | why: reviewer removed the final full stop present in ORIGINAL
+  FLAG [FILLER_PUNCT] «So, ఆ. ఇది,»: full stop after mid-sentence ఆ probably copied from the comment 'ah--->ఆ.'; ah here may also be a hesitation (uh); audio
+
+### TE-148 | reviewer=R5 | dup_group=CH-1476E77E10B6F43466D21F9E71CA71FB
+REVIEWER_COMMENT: Capitalisation error: Physiotherapy (procedure name) Filler word : uh not eh -> But uh, uh,
+ORIGINAL : Frozen Shoulder. But why can't physio can help, no? I had twice doctor, physio helped me. If it is a very little amount of Frozen Shoulder, huh, you could do it by physiotherapy. Okay. Okay? huh. But eh, eh, if the, oh freeze is so bad, hmm, physiotherapy it will only, add more pain to it. So watch. So why this in calf rotation and you don't need to see this, you know what it is. Yeah, yeah, I'll do it. I mean I'll have a look at it. Okay. There would be other things associated.
+GT       : Frozen Shoulder. But why can't physio can help, no? I had twice doctor, physio helped me. If it is a very little amount of Frozen Shoulder, huh, you could do it by Physiotherapy. Okay. Okay? huh. But uh, uh, if the, oh freeze is so bad, hmm, physiotherapy it will only, add more pain to it. So watch. So why this in calf rotation and you don't need to see this, you know what it is. Yeah, yeah, I'll do it. I mean I'll have a look at it. Okay. There would be other things associated.
+GT_FIXED : Frozen Shoulder. But why can't physio can help, no? I had twice doctor, physio helped me. If it is a very little amount of Frozen Shoulder, huh, you could do it by Physiotherapy. Okay. Okay? huh. But uh, uh, if the, oh freeze is so bad, hmm, Physiotherapy it will only, add more pain to it. So watch. So why this in calf rotation and you don't need to see this, you know what it is. Yeah, yeah, I'll do it. I mean I'll have a look at it. Okay. There would be other things associated.
+  E0: [CASE] «physiotherapy it» → «Physiotherapy it»
+       context: , uh, if the, oh freeze is so bad, hmm, ⟦physiotherapy it⟧ will only, add more pain to it. So watc
+       ref: RT p5 Drug classes and therapies: Physiotherapy (common mistake lowercase); DUP_HARMONISE with TE-149 | why: reviewer capitalised the first Physiotherapy but left this one lowercase
+  FLAG [DUP_DIFF] «Frozen Shoulder, huh, you»: dup TE-149 has 'Frozen Shoulder. huh. You' - filler punctuation differs; audio
+  FLAG [DUP_DIFF] «bad, hmm,»: dup TE-149 has 'bad. hmm,' - punctuation before filler differs; audio
+  FLAG [CASE_UNSURE] «physio»: short form of Physiotherapy ('why can't physio', 'physio helped me') - unclear whether to capitalise
+
+### TE-149 | reviewer=R4 | dup_group=CH-1476E77E10B6F43466D21F9E71CA71FB
+REVIEWER_COMMENT: punctuation: bad, hmm--->bad. hmm, of Frozen Shoulder, huh, you---->of frozen shoulder. huh. You
+ORIGINAL : Frozen Shoulder. But why can't physio can help, no? I had twice doctor, physio helped me. If it is a very little amount of Frozen Shoulder, huh, you could do it by physiotherapy. Okay. Okay? huh. But eh, eh, if the, oh freeze is so bad, hmm, physiotherapy it will only, add more pain to it. So watch. So why this in calf rotation and you don't need to see this, you know what it is. Yeah, yeah, I'll do it. I mean I'll have a look at it. Okay. There would be other things associated.
+GT       : Frozen Shoulder. But why can't physio can help, no? I had twice doctor, physio helped me. If it is a very little amount of Frozen Shoulder. huh. You could do it by physiotherapy. Okay. Okay? huh. But eh, eh, if the, oh freeze is so bad. hmm, physiotherapy it will only, add more pain to it. So watch. So why this in calf rotation and you don't need to see this, you know what it is. Yeah, yeah, I'll do it. I mean I'll have a look at it. Okay. There would be other things associated.
+GT_FIXED : Frozen Shoulder. But why can't physio can help, no? I had twice doctor, physio helped me. If it is a very little amount of Frozen Shoulder. huh. You could do it by Physiotherapy. Okay. Okay? huh. But uh, uh, if the, oh freeze is so bad. hmm, Physiotherapy it will only, add more pain to it. So watch. So why this in calf rotation and you don't need to see this, you know what it is. Yeah, yeah, I'll do it. I mean I'll have a look at it. Okay. There would be other things associated.
+  E0: [FILLER_FORM] «But eh,» → «But uh,»
+       context: o it by physiotherapy. Okay. Okay? huh. ⟦But eh,⟧ eh, if the, oh freeze is so bad. hmm, p
+       ref: RT p1 'But eh, eh, if the' -> 'But uh, uh, if the' (eh is not an SOP sound); DUP_HARMONISE with TE-148 | why: exact RT example; dup TE-148 already has uh
+  E1: [FILLER_FORM] «eh, if» → «uh, if»
+       context: physiotherapy. Okay. Okay? huh. But eh, ⟦eh, if⟧ the, oh freeze is so bad. hmm, physioth
+       ref: RT p1 'But eh, eh, if the' -> 'But uh, uh, if the' | why: second eh of the same RT example
+  E2: [CASE] «by physiotherapy» → «by Physiotherapy»
+       context: f Frozen Shoulder. huh. You could do it ⟦by physiotherapy⟧. Okay. Okay? huh. But eh, eh, if the, o
+       ref: RT p5 Drug classes and therapies: Physiotherapy; DUP_HARMONISE with TE-148 | why: therapy name; dup TE-148 has 'by Physiotherapy'
+  E3: [CASE] «physiotherapy it» → «Physiotherapy it»
+       context: , eh, if the, oh freeze is so bad. hmm, ⟦physiotherapy it⟧ will only, add more pain to it. So watc
+       ref: RT p5 Drug classes and therapies: Physiotherapy | why: therapy name, mid-sentence
+  FLAG [DUP_DIFF] «Frozen Shoulder. huh. You»: dup TE-148 has 'Frozen Shoulder, huh, you'; filler punctuation is audio-dependent
+  FLAG [DUP_DIFF] «bad. hmm,»: dup TE-148 has 'bad, hmm,'; audio
+  FLAG [COMMENT_MISMATCH] «of Frozen Shoulder»: comment asks for lowercase 'frozen shoulder', which contradicts RT p4 (Frozen Shoulder is a diagnosis); GT correctly kept capitals
+  FLAG [CASE_UNSURE] «physio»: short form of Physiotherapy - unclear whether to capitalise

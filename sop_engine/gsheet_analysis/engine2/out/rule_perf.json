@@ -1,0 +1,416 @@
+[
+ {
+  "src": "ground_truth",
+  "rule": "A01_WS_COLLAPSE",
+  "edits": 21,
+  "better": 0,
+  "worse": 0,
+  "neutral": 21,
+  "word_errors_delta": 0
+ },
+ {
+  "src": "ground_truth",
+  "rule": "A02_SPACE_BEFORE_PUNCT",
+  "edits": 5,
+  "better": 4,
+  "worse": 0,
+  "neutral": 1,
+  "word_errors_delta": -8
+ },
+ {
+  "src": "ground_truth",
+  "rule": "A03_SPACE_AFTER_PUNCT",
+  "edits": 3,
+  "better": 3,
+  "worse": 0,
+  "neutral": 0,
+  "word_errors_delta": -6
+ },
+ {
+  "src": "ground_truth",
+  "rule": "A04_BRACKET_INNER_SPACE",
+  "edits": 1,
+  "better": 1,
+  "worse": 0,
+  "neutral": 0,
+  "word_errors_delta": -2
+ },
+ {
+  "src": "ground_truth",
+  "rule": "A06_PAIR_SEPARATION",
+  "edits": 1,
+  "better": 1,
+  "worse": 0,
+  "neutral": 0,
+  "word_errors_delta": -2
+ },
+ {
+  "src": "ground_truth",
+  "rule": "A07_BROKEN_BRACKET",
+  "edits": 1,
+  "better": 1,
+  "worse": 0,
+  "neutral": 0,
+  "word_errors_delta": -1
+ },
+ {
+  "src": "ground_truth",
+  "rule": "A11_NAME_HONORIFIC",
+  "edits": 3,
+  "better": 3,
+  "worse": 0,
+  "neutral": 0,
+  "word_errors_delta": -6
+ },
+ {
+  "src": "ground_truth",
+  "rule": "A12_FILLER_LOWER",
+  "edits": 1,
+  "better": 1,
+  "worse": 0,
+  "neutral": 0,
+  "word_errors_delta": -1
+ },
+ {
+  "src": "ground_truth",
+  "rule": "A13_EH_TO_UH",
+  "edits": 2,
+  "better": 2,
+  "worse": 0,
+  "neutral": 0,
+  "word_errors_delta": -2
+ },
+ {
+  "src": "ground_truth",
+  "rule": "A15_JOIN_LATIN_SUFFIX",
+  "edits": 32,
+  "better": 32,
+  "worse": 0,
+  "neutral": 0,
+  "word_errors_delta": -64
+ },
+ {
+  "src": "ground_truth",
+  "rule": "A16_JOIN_PAIR_SUFFIX",
+  "edits": 8,
+  "better": 8,
+  "worse": 0,
+  "neutral": 0,
+  "word_errors_delta": -15
+ },
+ {
+  "src": "ground_truth",
+  "rule": "A17_JOIN_GU_NATIVE",
+  "edits": 7,
+  "better": 7,
+  "worse": 0,
+  "neutral": 0,
+  "word_errors_delta": -14
+ },
+ {
+  "src": "ground_truth",
+  "rule": "A18_DOCTOR_LOWER",
+  "edits": 1,
+  "better": 1,
+  "worse": 0,
+  "neutral": 0,
+  "word_errors_delta": -1
+ },
+ {
+  "src": "ground_truth",
+  "rule": "A20_DATE_SPOKEN_CASE",
+  "edits": 1,
+  "better": 1,
+  "worse": 0,
+  "neutral": 0,
+  "word_errors_delta": -1
+ },
+ {
+  "src": "ground_truth",
+  "rule": "A26_DATE_WRITTEN",
+  "edits": 1,
+  "better": 1,
+  "worse": 0,
+  "neutral": 0,
+  "word_errors_delta": -1
+ },
+ {
+  "src": "ground_truth",
+  "rule": "A27_FINAL_STOP",
+  "edits": 20,
+  "better": 20,
+  "worse": 0,
+  "neutral": 0,
+  "word_errors_delta": -20
+ },
+ {
+  "src": "ground_truth",
+  "rule": "B_BRACKET_FORMAT",
+  "edits": 1,
+  "better": 1,
+  "worse": 0,
+  "neutral": 0,
+  "word_errors_delta": -4
+ },
+ {
+  "src": "ground_truth",
+  "rule": "B_CASE",
+  "edits": 57,
+  "better": 25,
+  "worse": 32,
+  "neutral": 0,
+  "word_errors_delta": 7
+ },
+ {
+  "src": "ground_truth",
+  "rule": "B_LIST_COMMA",
+  "edits": 1,
+  "better": 1,
+  "worse": 0,
+  "neutral": 0,
+  "word_errors_delta": -1
+ },
+ {
+  "src": "ground_truth",
+  "rule": "B_QUESTION_MARK",
+  "edits": 3,
+  "better": 2,
+  "worse": 1,
+  "neutral": 0,
+  "word_errors_delta": -1
+ },
+ {
+  "src": "ground_truth",
+  "rule": "B_SENTENCE_BREAK",
+  "edits": 1,
+  "better": 0,
+  "worse": 1,
+  "neutral": 0,
+  "word_errors_delta": 1
+ },
+ {
+  "src": "original",
+  "rule": "A01_WS_COLLAPSE",
+  "edits": 30,
+  "better": 0,
+  "worse": 0,
+  "neutral": 30,
+  "word_errors_delta": 0
+ },
+ {
+  "src": "original",
+  "rule": "A02_SPACE_BEFORE_PUNCT",
+  "edits": 2,
+  "better": 1,
+  "worse": 1,
+  "neutral": 0,
+  "word_errors_delta": -1
+ },
+ {
+  "src": "original",
+  "rule": "A03_SPACE_AFTER_PUNCT",
+  "edits": 7,
+  "better": 5,
+  "worse": 1,
+  "neutral": 1,
+  "word_errors_delta": -9
+ },
+ {
+  "src": "original",
+  "rule": "A06_PAIR_SEPARATION",
+  "edits": 2,
+  "better": 2,
+  "worse": 0,
+  "neutral": 0,
+  "word_errors_delta": -3
+ },
+ {
+  "src": "original",
+  "rule": "A07_BROKEN_BRACKET",
+  "edits": 1,
+  "better": 1,
+  "worse": 0,
+  "neutral": 0,
+  "word_errors_delta": -1
+ },
+ {
+  "src": "original",
+  "rule": "A08_IDENTICAL_SIDES",
+  "edits": 1,
+  "better": 1,
+  "worse": 0,
+  "neutral": 0,
+  "word_errors_delta": -3
+ },
+ {
+  "src": "original",
+  "rule": "A09_SEGMENT_WORDS",
+  "edits": 2,
+  "better": 2,
+  "worse": 0,
+  "neutral": 0,
+  "word_errors_delta": -2
+ },
+ {
+  "src": "original",
+  "rule": "A10_NATIVE_LATIN_SPLIT",
+  "edits": 2,
+  "better": 1,
+  "worse": 1,
+  "neutral": 0,
+  "word_errors_delta": -1
+ },
+ {
+  "src": "original",
+  "rule": "A12_FILLER_LOWER",
+  "edits": 8,
+  "better": 8,
+  "worse": 0,
+  "neutral": 0,
+  "word_errors_delta": -8
+ },
+ {
+  "src": "original",
+  "rule": "A13_EH_TO_UH",
+  "edits": 4,
+  "better": 4,
+  "worse": 0,
+  "neutral": 0,
+  "word_errors_delta": -4
+ },
+ {
+  "src": "original",
+  "rule": "A14_GU_AH_MID",
+  "edits": 3,
+  "better": 3,
+  "worse": 0,
+  "neutral": 0,
+  "word_errors_delta": -3
+ },
+ {
+  "src": "original",
+  "rule": "A15_JOIN_LATIN_SUFFIX",
+  "edits": 40,
+  "better": 40,
+  "worse": 0,
+  "neutral": 0,
+  "word_errors_delta": -78
+ },
+ {
+  "src": "original",
+  "rule": "A16_JOIN_PAIR_SUFFIX",
+  "edits": 13,
+  "better": 13,
+  "worse": 0,
+  "neutral": 0,
+  "word_errors_delta": -25
+ },
+ {
+  "src": "original",
+  "rule": "A17_JOIN_GU_NATIVE",
+  "edits": 19,
+  "better": 19,
+  "worse": 0,
+  "neutral": 0,
+  "word_errors_delta": -38
+ },
+ {
+  "src": "original",
+  "rule": "A18_DOCTOR_LOWER",
+  "edits": 1,
+  "better": 1,
+  "worse": 0,
+  "neutral": 0,
+  "word_errors_delta": -1
+ },
+ {
+  "src": "original",
+  "rule": "A20_DATE_SPOKEN_CASE",
+  "edits": 4,
+  "better": 4,
+  "worse": 0,
+  "neutral": 0,
+  "word_errors_delta": -4
+ },
+ {
+  "src": "original",
+  "rule": "A21_NOUGHT",
+  "edits": 2,
+  "better": 2,
+  "worse": 0,
+  "neutral": 0,
+  "word_errors_delta": -2
+ },
+ {
+  "src": "original",
+  "rule": "A22_SPELLING",
+  "edits": 1,
+  "better": 1,
+  "worse": 0,
+  "neutral": 0,
+  "word_errors_delta": -1
+ },
+ {
+  "src": "original",
+  "rule": "A23_SMALL_COUNT_WORDS",
+  "edits": 2,
+  "better": 2,
+  "worse": 0,
+  "neutral": 0,
+  "word_errors_delta": -2
+ },
+ {
+  "src": "original",
+  "rule": "A26_DATE_WRITTEN",
+  "edits": 1,
+  "better": 1,
+  "worse": 0,
+  "neutral": 0,
+  "word_errors_delta": -1
+ },
+ {
+  "src": "original",
+  "rule": "B_BRACKET_FORMAT",
+  "edits": 5,
+  "better": 5,
+  "worse": 0,
+  "neutral": 0,
+  "word_errors_delta": -20
+ },
+ {
+  "src": "original",
+  "rule": "B_CASE",
+  "edits": 77,
+  "better": 52,
+  "worse": 23,
+  "neutral": 2,
+  "word_errors_delta": -29
+ },
+ {
+  "src": "original",
+  "rule": "B_JOIN_SUFFIX",
+  "edits": 1,
+  "better": 1,
+  "worse": 0,
+  "neutral": 0,
+  "word_errors_delta": -2
+ },
+ {
+  "src": "original",
+  "rule": "B_LIST_COMMA",
+  "edits": 2,
+  "better": 2,
+  "worse": 0,
+  "neutral": 0,
+  "word_errors_delta": -2
+ },
+ {
+  "src": "original",
+  "rule": "B_QUESTION_MARK",
+  "edits": 2,
+  "better": 1,
+  "worse": 1,
+  "neutral": 0,
+  "word_errors_delta": 0
+ }
+]

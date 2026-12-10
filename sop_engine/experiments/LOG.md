@@ -163,3 +163,39 @@ Global aim (owner): every SOP error is either fixed or flagged. Headline metric 
 - Audio flags are noisy by design (listen-check list): train 36/126 sit at a reviewer change.
 - The test split was **not** re-run after the QC changes (locked); the reported test numbers remain the frozen Phase-5 ones. A fresh set of about 100 newly reviewed rows is needed as proof.
 - Total spend: **$32.85 of $50**.
+
+## i11 (30 Nov 2026): Telugu ah judge + Telugu CAPS_MEDICAL
+- Telugu reply-position `ah`: new three-way judge `prompts/gemini_ah_judge_v001.md` (AFFIRMATION_NOT_FILLER / FILLER_AH_EH). The judge now sees the one marked ⟦ah⟧ (the old yes/no question never said which `ah`). yes -> ఆ, hesitation -> uh, unsure -> left as typed + audio flag. Gujarati `ah`/`huh` yes-check also marks the occurrence. Offline on train candidates: 24 right / 14 wrong / 2 unsure (old: 24 / 16). A v002 with a confidence field did not help (the judge said "high" almost always).
+- Text-only ceiling: reviewer labels on train are inconsistent (e.g. `uh` right before అవును after a question), so judge accuracy stays about 63%.
+- Dictionary: + General / Local / Spinal Anesthesia (procedure), + antral (keep lowercase, RT example).
+- New audio flag SENTENCE_BOUNDARY: `, okay` -> `. Okay` (flag only; 3/11 train reviewers made it).
+- Per-rule (train+dev vs reviewer): FP 126 -> 119, missed 52 -> 48, fixed 138 -> 135, coverage 79% -> 80%. Dev P 0.531 -> 0.542, train P 0.520 -> 0.528. Tables: experiments/i10_rule_table.md, experiments/i11_rule_table.md.
+
+## i12 (30 Nov 2026): filler-punctuation coverage + clause commas
+- Scoring bug fixed (eval/metrics.py, scripts/rule_table.py): a suggestion/flag that proposed exactly the reviewer's change was dropped, because its hunk key was in the excluded (audio-flag) set. Flags are now measured against the engine output's own hunks. Audio-flag coverage was under-reported: Telugu FILLER_PUNCT 13/34 -> 32/34 flagged (+1 fixed); dev audio flags 5/7 -> 7/7, train 8/28 -> 26/28. P/R unchanged.
+- Clause commas (COMMA_LIST, audio-owned): GPT prompt v005 proposes clause commas marked `clause: true` -> audio flag, never applied. Result: gu COMMA_LIST 0/4 -> 2/4 covered, te 2/10 unchanged; +93 flags (2 at a comma error); GPT run-to-run variance lost 3 SPOKEN_SIDE_VERBATIM fixes. **Reverted** to gpt v004 (code path kept, dormant). Spend $4.28.
+
+## i13 (30 Nov 2026): remaining engine work (budget cap removed by the owner)
+- Code rules for RT examples GPT kept missing (`engine/qc_rules.py`, step 1c, through the guards):
+  - DATE_SPOKEN_CASE: the spoken side of a date pair keeps only the month capitalised.
+  - NUM_UNDER3_WORDS: a 1-2 digit duration/count between English words becomes English words.
+  - BRACKET_PAIR_SPACING: a Latin word glued before `[` gets a space; glued after `}` is a suggestion.
+  - Tests added; the safety check now compares numbers by value (0 spoken-word changes, 413 rows).
+- Medical adjectives (cardiac, neurological, …): suggest-only dictionary terms (`needs_qc`); reviewers capitalised 5 of 7 in train.
+- Telugu reply-position `ah`: Gemini and GPT must agree (`ah_judge_vote`), else kept + flagged. Train offline: Gemini alone 26 right / 14 wrong; agreement 16 / 5 (19 flagged).
+- Reference verdict excludes QC not-error items (Gujarati ah/eh). Verdict variants with suggestions/flags were tested offline and were worse on train, so the verdict stays "applied edits only".
+- New QC questions: `rules/OPEN_QUESTIONS.md` §8.
+- Results (vs i11, today's scorer):
+  - Train+dev per-rule: FP 119 -> 108, missed 47 -> 44, fixed 135 -> 128, coverage 81% -> 82%.
+  - Train: P 0.528 -> 0.547, R 0.554 -> 0.532, coverage 80.6% -> 82.3%, identity (lenient) 0.883 -> 0.894.
+  - Dev: P 0.542 -> 0.527, R 0.552 -> 0.500, coverage 81.0% (=).
+  - The recall loss is the Telugu `ah` agreement rule; set `ah_judge_vote: [gemini]` to undo it.
+  - Spend $4.62 (total $43.45, no cap).
+
+## Test split, post-freeze run (30 Nov 2026, owner request)
+- `i13_test_postfreeze` (81 rows, $0.02). **Not clean proof**: the engine changed after the freeze and the split was seen; nothing was tuned on it. Report: `experiments/test_postfreeze_report.md`, per-rule table `experiments/i13_test_rule_table.md`.
+- vs `final_test`, both scored with today's scorer:
+  - fix rate 34.6% -> 57.7%, coverage 80.8% -> 88.5%, F1 0.424 -> 0.526, verdict macro-F1 0.664 -> 0.792
+  - P 0.545 -> 0.484, identity (lenient) 0.968 -> 0.806, content changes 0
+- Gujarati 20/20 errors fixed; 20 of its 22 FPs are QC-required joins and caps.
+- Also: the 413-row export was regenerated with the i13 engine (`outputs/batch1_engine_output.xlsx`; the old one is kept as `..._frozen_phase5.xlsx`), $2.55. Total spend $46.02.

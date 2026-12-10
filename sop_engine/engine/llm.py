@@ -1,6 +1,6 @@
 """Shared LLM client: JSON output, retries w/ backoff, concurrency limit,
-sqlite cache keyed on (model, prompt_version, input hash), token+USD tracking,
-and a hard budget cap. Never prints/logs secret values."""
+sqlite cache keyed on (model, prompt_version, input hash), token+USD tracking
+(spend is recorded, no budget cap: removed by the owner on 30 Nov 2026). Never prints/logs secret values."""
 from __future__ import annotations
 
 import hashlib
@@ -21,7 +21,7 @@ from openai import OpenAI
 ROOT = Path(__file__).resolve().parents[1]
 
 
-class BudgetExceeded(RuntimeError):
+class BudgetExceeded(RuntimeError):  # unused since the cap was removed (30 Nov 2026); kept for old imports
     pass
 
 
@@ -37,7 +37,6 @@ class LLM:
         self.sem = threading.Semaphore(conc)
         self.concurrency = conc
         self.timeout = float(self.env.get("REQUEST_TIMEOUT_S") or self.cfg.get("request_timeout_s", 180))
-        self.budget = float(self.cfg.get("budget_usd", 20))
         self._clients: dict[str, OpenAI] = {}
         self._lock = threading.Lock()
         db = ROOT / self.cfg["paths"]["cache_db"]
@@ -84,9 +83,6 @@ class LLM:
             return {"json": parse_json(row[0]), "raw": row[0], "cached": True, "cost": 0.0, "cost_nominal": row[1],
                     "latency_s": row[2]}
 
-        with self._lock:
-            if self.total_spend() >= self.budget:
-                raise BudgetExceeded(f"budget cap {self.budget} USD reached")
         kw = dict(model=model, messages=messages, **params)
         kw["max_completion_tokens" if role == "gpt" else "max_tokens"] = max_tokens
         if mcfg.get("response_format"):
@@ -123,8 +119,6 @@ class LLM:
                     continue
                 return {"json": parsed, "raw": content, "cached": False, "cost": cost, "cost_nominal": cost, "latency_s": lat,
                         "prompt_tokens": pt, "completion_tokens": ct}
-            except BudgetExceeded:
-                raise
             except Exception as ex:  # noqa: BLE001
                 last_err = f"{type(ex).__name__}: {str(ex)[:200]}"
                 status = getattr(ex, "status_code", None)

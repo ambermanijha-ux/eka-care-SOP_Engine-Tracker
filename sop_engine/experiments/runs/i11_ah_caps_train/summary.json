@@ -1,0 +1,749 @@
+{
+  "clean": {
+    "gu": {
+      "rows": 127,
+      "SOP_RER": 0.06399999999999995,
+      "tokWER_in": 0.023229882921390076,
+      "tokWER_out": 0.02174317041442111,
+      "edit_P": 0.58,
+      "edit_R": 0.7532467532467533,
+      "edit_F1": 0.655367231638418,
+      "tp": 58,
+      "fp": 42,
+      "fn": 19,
+      "identity_rate": 0.8181818181818182,
+      "identity_rate_lenient": 0.8787878787878788,
+      "identity_n": 66,
+      "guard_reverts_per100": 11.811023622047244,
+      "content_changes": 0,
+      "plain_WER": 0.021457308895842648,
+      "plain_WER_in": 0.014081358962896737,
+      "mWER": 0.12096774193548387,
+      "mWER_in": 0.1989247311827957,
+      "PER": 0.019527235354573486,
+      "PER_in": 0.02158273381294964,
+      "lint_remaining": 6,
+      "lint_in": 67,
+      "verdict_acc_sop": 0.7637795275590551,
+      "verdict_macroF1_sop": 0.7546935822797892,
+      "verdict_acc_reviewer": 0.6456692913385826,
+      "verdict_macroF1_reviewer": 0.5244421906693711,
+      "cost_per_row": 0.026265773228346466,
+      "latency_per_row": 14.198801352283148,
+      "coverage": {
+        "code": {
+          "n": 57,
+          "fixed": 47,
+          "flagged": 4,
+          "missed": 6,
+          "fix_rate": 0.8245614035087719,
+          "coverage": 0.8947368421052632
+        },
+        "llm": {
+          "n": 20,
+          "fixed": 11,
+          "flagged": 3,
+          "missed": 6,
+          "fix_rate": 0.55,
+          "coverage": 0.7
+        },
+        "audio_flag": {
+          "n": 1,
+          "fixed": 0,
+          "flagged": 0,
+          "missed": 1,
+          "fix_rate": 0.0,
+          "coverage": 0.0
+        },
+        "sop": {
+          "n": 77,
+          "fixed": 58,
+          "flagged": 7,
+          "missed": 12,
+          "fix_rate": 0.7532467532467533,
+          "coverage": 0.8441558441558441
+        },
+        "suggestions": {
+          "n": 33,
+          "at_an_error": 8,
+          "precision": 0.24242424242424243
+        },
+        "flags": {
+          "n": 32,
+          "at_an_error": 7,
+          "precision": 0.21875
+        }
+      },
+      "SOP_coverage": 0.8441558441558441,
+      "SOP_fix_rate": 0.7532467532467533
+    },
+    "te": {
+      "rows": 115,
+      "SOP_RER": 0.24022346368715086,
+      "tokWER_in": 0.04787376303824552,
+      "tokWER_out": 0.036373361861460285,
+      "edit_P": 0.47368421052631576,
+      "edit_R": 0.41284403669724773,
+      "edit_F1": 0.44117647058823534,
+      "tp": 45,
+      "fp": 50,
+      "fn": 64,
+      "identity_rate": 0.8571428571428571,
+      "identity_rate_lenient": 0.8928571428571429,
+      "identity_n": 28,
+      "guard_reverts_per100": 17.391304347826086,
+      "content_changes": 0,
+      "plain_WER": 0.013775008199409643,
+      "plain_WER_in": 0.02197441784191538,
+      "mWER": 0.10432190760059612,
+      "mWER_in": 0.16989567809239942,
+      "PER": 0.0850253807106599,
+      "PER_in": 0.09898477157360407,
+      "lint_remaining": 8,
+      "lint_in": 84,
+      "verdict_acc_sop": 0.7913043478260869,
+      "verdict_macroF1_sop": 0.6943162756246868,
+      "verdict_acc_reviewer": 0.6347826086956522,
+      "verdict_macroF1_reviewer": 0.5313771675976401,
+      "cost_per_row": 0.02581407391304348,
+      "latency_per_row": 15.178735581688258,
+      "coverage": {
+        "code": {
+          "n": 58,
+          "fixed": 28,
+          "flagged": 22,
+          "missed": 8,
+          "fix_rate": 0.4827586206896552,
+          "coverage": 0.8620689655172413
+        },
+        "llm": {
+          "n": 51,
+          "fixed": 17,
+          "flagged": 17,
+          "missed": 17,
+          "fix_rate": 0.3333333333333333,
+          "coverage": 0.6666666666666666
+        },
+        "audio_flag": {
+          "n": 27,
+          "fixed": 0,
+          "flagged": 8,
+          "missed": 19,
+          "fix_rate": 0.0,
+          "coverage": 0.2962962962962963
+        },
+        "sop": {
+          "n": 109,
+          "fixed": 45,
+          "flagged": 39,
+          "missed": 25,
+          "fix_rate": 0.41284403669724773,
+          "coverage": 0.7706422018348624
+        },
+        "suggestions": {
+          "n": 100,
+          "at_an_error": 52,
+          "precision": 0.52
+        },
+        "flags": {
+          "n": 110,
+          "at_an_error": 34,
+          "precision": 0.3090909090909091
+        }
+      },
+      "SOP_coverage": 0.7706422018348624,
+      "SOP_fix_rate": 0.41284403669724773
+    },
+    "all": {
+      "rows": 242,
+      "SOP_RER": 0.16776315789473684,
+      "tokWER_in": 0.03333333333333333,
+      "tokWER_out": 0.027741228070175438,
+      "edit_P": 0.5282051282051282,
+      "edit_R": 0.553763440860215,
+      "edit_F1": 0.5406824146981628,
+      "tp": 103,
+      "fp": 92,
+      "fn": 83,
+      "identity_rate": 0.8297872340425532,
+      "identity_rate_lenient": 0.8829787234042553,
+      "identity_n": 94,
+      "guard_reverts_per100": 14.462809917355372,
+      "content_changes": 0,
+      "plain_WER": 0.018343745846072047,
+      "plain_WER_in": 0.017280340289778016,
+      "mWER": 0.11025886864813039,
+      "mWER_in": 0.18024928092042186,
+      "PER": 0.0488358886996025,
+      "PER_in": 0.056218057921635436,
+      "lint_remaining": 14,
+      "lint_in": 151,
+      "verdict_acc_sop": 0.7768595041322314,
+      "verdict_macroF1_sop": 0.7279643617819708,
+      "verdict_acc_reviewer": 0.640495867768595,
+      "verdict_macroF1_reviewer": 0.536858456208115,
+      "cost_per_row": 0.02605112272727274,
+      "latency_per_row": 14.664472577000453,
+      "coverage": {
+        "code": {
+          "n": 115,
+          "fixed": 75,
+          "flagged": 26,
+          "missed": 14,
+          "fix_rate": 0.6521739130434783,
+          "coverage": 0.8782608695652174
+        },
+        "llm": {
+          "n": 71,
+          "fixed": 28,
+          "flagged": 20,
+          "missed": 23,
+          "fix_rate": 0.39436619718309857,
+          "coverage": 0.676056338028169
+        },
+        "audio_flag": {
+          "n": 28,
+          "fixed": 0,
+          "flagged": 8,
+          "missed": 20,
+          "fix_rate": 0.0,
+          "coverage": 0.2857142857142857
+        },
+        "sop": {
+          "n": 186,
+          "fixed": 103,
+          "flagged": 46,
+          "missed": 37,
+          "fix_rate": 0.553763440860215,
+          "coverage": 0.8010752688172043
+        },
+        "suggestions": {
+          "n": 133,
+          "at_an_error": 60,
+          "precision": 0.45112781954887216
+        },
+        "flags": {
+          "n": 142,
+          "at_an_error": 41,
+          "precision": 0.2887323943661972
+        }
+      },
+      "SOP_coverage": 0.8010752688172043,
+      "SOP_fix_rate": 0.553763440860215
+    }
+  },
+  "qc_target": {
+    "gu": {
+      "rows": 127,
+      "SOP_RER": 0.7883597883597884,
+      "tokWER_in": 0.0353205008409643,
+      "tokWER_out": 0.007475238273219959,
+      "edit_P": 0.93,
+      "edit_R": 0.8378378378378378,
+      "edit_F1": 0.8815165876777251,
+      "tp": 93,
+      "fp": 7,
+      "fn": 18,
+      "identity_rate": 0.8181818181818182,
+      "identity_rate_lenient": 0.8787878787878788,
+      "identity_n": 66,
+      "guard_reverts_per100": 11.811023622047244,
+      "content_changes": 0,
+      "plain_WER": 0.004500450045004501,
+      "plain_WER_in": 0.02857785778577858,
+      "mWER": 0.038461538461538464,
+      "mWER_in": 0.24871794871794872,
+      "PER": 0.014388489208633094,
+      "PER_in": 0.022610483042137718,
+      "lint_remaining": 6,
+      "lint_in": 67,
+      "verdict_acc_sop": 0.7637795275590551,
+      "verdict_macroF1_sop": 0.7546935822797892,
+      "verdict_acc_reviewer": 0.6456692913385826,
+      "verdict_macroF1_reviewer": 0.5244421906693711,
+      "cost_per_row": 0.026265773228346466,
+      "latency_per_row": 14.198801352283148,
+      "coverage": {
+        "code": {
+          "n": 90,
+          "fixed": 81,
+          "flagged": 4,
+          "missed": 5,
+          "fix_rate": 0.9,
+          "coverage": 0.9444444444444444
+        },
+        "llm": {
+          "n": 21,
+          "fixed": 12,
+          "flagged": 3,
+          "missed": 6,
+          "fix_rate": 0.5714285714285714,
+          "coverage": 0.7142857142857143
+        },
+        "audio_flag": {
+          "n": 1,
+          "fixed": 0,
+          "flagged": 0,
+          "missed": 1,
+          "fix_rate": 0.0,
+          "coverage": 0.0
+        },
+        "sop": {
+          "n": 111,
+          "fixed": 93,
+          "flagged": 7,
+          "missed": 11,
+          "fix_rate": 0.8378378378378378,
+          "coverage": 0.9009009009009009
+        },
+        "suggestions": {
+          "n": 33,
+          "at_an_error": 9,
+          "precision": 0.2727272727272727
+        },
+        "flags": {
+          "n": 32,
+          "at_an_error": 5,
+          "precision": 0.15625
+        }
+      },
+      "SOP_coverage": 0.9009009009009009,
+      "SOP_fix_rate": 0.8378378378378378
+    },
+    "te": {
+      "rows": 115,
+      "SOP_RER": 0.4427860696517413,
+      "tokWER_in": 0.05378645972705379,
+      "tokWER_out": 0.02997056462402997,
+      "edit_P": 0.631578947368421,
+      "edit_R": 0.4878048780487805,
+      "edit_F1": 0.5504587155963302,
+      "tp": 60,
+      "fp": 35,
+      "fn": 63,
+      "identity_rate": 0.8571428571428571,
+      "identity_rate_lenient": 0.8928571428571429,
+      "identity_n": 28,
+      "guard_reverts_per100": 17.391304347826086,
+      "content_changes": 0,
+      "plain_WER": 0.009845749917952083,
+      "plain_WER_in": 0.025927141450607153,
+      "mWER": 0.07445255474452554,
+      "mWER_in": 0.1897810218978102,
+      "PER": 0.08121827411167512,
+      "PER_in": 0.10279187817258884,
+      "lint_remaining": 8,
+      "lint_in": 84,
+      "verdict_acc_sop": 0.7913043478260869,
+      "verdict_macroF1_sop": 0.6943162756246868,
+      "verdict_acc_reviewer": 0.6347826086956522,
+      "verdict_macroF1_reviewer": 0.5313771675976401,
+      "cost_per_row": 0.02581407391304348,
+      "latency_per_row": 15.178735581688258,
+      "coverage": {
+        "code": {
+          "n": 73,
+          "fixed": 43,
+          "flagged": 22,
+          "missed": 8,
+          "fix_rate": 0.589041095890411,
+          "coverage": 0.8904109589041096
+        },
+        "llm": {
+          "n": 50,
+          "fixed": 17,
+          "flagged": 17,
+          "missed": 16,
+          "fix_rate": 0.34,
+          "coverage": 0.68
+        },
+        "audio_flag": {
+          "n": 27,
+          "fixed": 0,
+          "flagged": 9,
+          "missed": 18,
+          "fix_rate": 0.0,
+          "coverage": 0.3333333333333333
+        },
+        "sop": {
+          "n": 123,
+          "fixed": 60,
+          "flagged": 39,
+          "missed": 24,
+          "fix_rate": 0.4878048780487805,
+          "coverage": 0.8048780487804879
+        },
+        "suggestions": {
+          "n": 100,
+          "at_an_error": 52,
+          "precision": 0.52
+        },
+        "flags": {
+          "n": 110,
+          "at_an_error": 39,
+          "precision": 0.35454545454545455
+        }
+      },
+      "SOP_coverage": 0.8048780487804879,
+      "SOP_fix_rate": 0.4878048780487805
+    },
+    "all": {
+      "rows": 242,
+      "SOP_RER": 0.6102564102564103,
+      "tokWER_in": 0.042913732394366196,
+      "tokWER_out": 0.016725352112676055,
+      "edit_P": 0.7846153846153846,
+      "edit_R": 0.6538461538461539,
+      "edit_F1": 0.7132867132867133,
+      "tp": 153,
+      "fp": 42,
+      "fn": 81,
+      "identity_rate": 0.8297872340425532,
+      "identity_rate_lenient": 0.8829787234042553,
+      "identity_n": 94,
+      "guard_reverts_per100": 14.462809917355372,
+      "content_changes": 0,
+      "plain_WER": 0.006674676278200507,
+      "plain_WER_in": 0.02749966626618609,
+      "mWER": 0.061395348837209304,
+      "mWER_in": 0.2111627906976744,
+      "PER": 0.044293015332197615,
+      "PER_in": 0.05848949460533787,
+      "lint_remaining": 14,
+      "lint_in": 151,
+      "verdict_acc_sop": 0.7768595041322314,
+      "verdict_macroF1_sop": 0.7279643617819708,
+      "verdict_acc_reviewer": 0.640495867768595,
+      "verdict_macroF1_reviewer": 0.536858456208115,
+      "cost_per_row": 0.02605112272727274,
+      "latency_per_row": 14.664472577000453,
+      "coverage": {
+        "code": {
+          "n": 163,
+          "fixed": 124,
+          "flagged": 26,
+          "missed": 13,
+          "fix_rate": 0.7607361963190185,
+          "coverage": 0.9202453987730062
+        },
+        "llm": {
+          "n": 71,
+          "fixed": 29,
+          "flagged": 20,
+          "missed": 22,
+          "fix_rate": 0.4084507042253521,
+          "coverage": 0.6901408450704225
+        },
+        "audio_flag": {
+          "n": 28,
+          "fixed": 0,
+          "flagged": 9,
+          "missed": 19,
+          "fix_rate": 0.0,
+          "coverage": 0.32142857142857145
+        },
+        "sop": {
+          "n": 234,
+          "fixed": 153,
+          "flagged": 46,
+          "missed": 35,
+          "fix_rate": 0.6538461538461539,
+          "coverage": 0.8504273504273504
+        },
+        "suggestions": {
+          "n": 133,
+          "at_an_error": 61,
+          "precision": 0.45864661654135336
+        },
+        "flags": {
+          "n": 142,
+          "at_an_error": 44,
+          "precision": 0.30985915492957744
+        }
+      },
+      "SOP_coverage": 0.8504273504273504,
+      "SOP_fix_rate": 0.6538461538461539
+    }
+  },
+  "literal": {
+    "gu": {
+      "rows": 127,
+      "SOP_RER": -0.19999999999999996,
+      "tokWER_in": 0.020446096654275093,
+      "tokWER_out": 0.02453531598513011,
+      "edit_P": 0.45,
+      "edit_R": 0.6923076923076923,
+      "edit_F1": 0.5454545454545455,
+      "tp": 45,
+      "fp": 55,
+      "fn": 20,
+      "identity_rate": 0.8181818181818182,
+      "identity_rate_lenient": 0.8787878787878788,
+      "identity_n": 66,
+      "guard_reverts_per100": 11.811023622047244,
+      "content_changes": 0,
+      "plain_WER": 0.02236636099306643,
+      "plain_WER_in": 0.013196152985909192,
+      "mWER": 0.15485564304461943,
+      "mWER_in": 0.15748031496062992,
+      "PER": 0.022610483042137718,
+      "PER_in": 0.018499486125385406,
+      "lint_remaining": 6,
+      "lint_in": 67,
+      "verdict_acc_sop": 0.7637795275590551,
+      "verdict_macroF1_sop": 0.7546935822797892,
+      "verdict_acc_reviewer": 0.6456692913385826,
+      "verdict_macroF1_reviewer": 0.5244421906693711,
+      "cost_per_row": 0.026265773228346466,
+      "latency_per_row": 14.198801352283148,
+      "coverage": {
+        "code": {
+          "n": 46,
+          "fixed": 36,
+          "flagged": 4,
+          "missed": 6,
+          "fix_rate": 0.782608695652174,
+          "coverage": 0.8695652173913043
+        },
+        "llm": {
+          "n": 19,
+          "fixed": 9,
+          "flagged": 3,
+          "missed": 7,
+          "fix_rate": 0.47368421052631576,
+          "coverage": 0.631578947368421
+        },
+        "audio_flag": {
+          "n": 1,
+          "fixed": 0,
+          "flagged": 0,
+          "missed": 1,
+          "fix_rate": 0.0,
+          "coverage": 0.0
+        },
+        "sop": {
+          "n": 65,
+          "fixed": 45,
+          "flagged": 7,
+          "missed": 13,
+          "fix_rate": 0.6923076923076923,
+          "coverage": 0.8
+        },
+        "suggestions": {
+          "n": 33,
+          "at_an_error": 8,
+          "precision": 0.24242424242424243
+        },
+        "flags": {
+          "n": 32,
+          "at_an_error": 5,
+          "precision": 0.15625
+        }
+      },
+      "SOP_coverage": 0.8,
+      "SOP_fix_rate": 0.6923076923076923
+    },
+    "te": {
+      "rows": 115,
+      "SOP_RER": 0.16384180790960456,
+      "tokWER_in": 0.04736419587904737,
+      "tokWER_out": 0.039603960396039604,
+      "edit_P": 0.3894736842105263,
+      "edit_R": 0.3557692307692308,
+      "edit_F1": 0.3718592964824121,
+      "tp": 37,
+      "fp": 58,
+      "fn": 67,
+      "identity_rate": 0.8571428571428571,
+      "identity_rate_lenient": 0.8928571428571429,
+      "identity_n": 28,
+      "guard_reverts_per100": 17.391304347826086,
+      "content_changes": 0,
+      "plain_WER": 0.015096816540859863,
+      "plain_WER_in": 0.020676074827699377,
+      "mWER": 0.1224188790560472,
+      "mWER_in": 0.1592920353982301,
+      "PER": 0.08629441624365482,
+      "PER_in": 0.09898477157360407,
+      "lint_remaining": 8,
+      "lint_in": 84,
+      "verdict_acc_sop": 0.7913043478260869,
+      "verdict_macroF1_sop": 0.6943162756246868,
+      "verdict_acc_reviewer": 0.6347826086956522,
+      "verdict_macroF1_reviewer": 0.5313771675976401,
+      "cost_per_row": 0.02581407391304348,
+      "latency_per_row": 15.178735581688258,
+      "coverage": {
+        "code": {
+          "n": 54,
+          "fixed": 23,
+          "flagged": 22,
+          "missed": 9,
+          "fix_rate": 0.42592592592592593,
+          "coverage": 0.8333333333333334
+        },
+        "llm": {
+          "n": 50,
+          "fixed": 14,
+          "flagged": 19,
+          "missed": 17,
+          "fix_rate": 0.28,
+          "coverage": 0.66
+        },
+        "audio_flag": {
+          "n": 27,
+          "fixed": 0,
+          "flagged": 8,
+          "missed": 19,
+          "fix_rate": 0.0,
+          "coverage": 0.2962962962962963
+        },
+        "sop": {
+          "n": 104,
+          "fixed": 37,
+          "flagged": 41,
+          "missed": 26,
+          "fix_rate": 0.3557692307692308,
+          "coverage": 0.75
+        },
+        "suggestions": {
+          "n": 100,
+          "at_an_error": 49,
+          "precision": 0.49
+        },
+        "flags": {
+          "n": 110,
+          "at_an_error": 34,
+          "precision": 0.3090909090909091
+        }
+      },
+      "SOP_coverage": 0.75,
+      "SOP_fix_rate": 0.3557692307692308
+    },
+    "all": {
+      "rows": 242,
+      "SOP_RER": 0.024390243902439046,
+      "tokWER_in": 0.03147965339475705,
+      "tokWER_out": 0.03071185697049468,
+      "edit_P": 0.4205128205128205,
+      "edit_R": 0.48520710059171596,
+      "edit_F1": 0.45054945054945056,
+      "tp": 82,
+      "fp": 113,
+      "fn": 87,
+      "identity_rate": 0.8297872340425532,
+      "identity_rate_lenient": 0.8829787234042553,
+      "identity_n": 94,
+      "guard_reverts_per100": 14.462809917355372,
+      "content_changes": 0,
+      "plain_WER": 0.01942005852620378,
+      "plain_WER_in": 0.016227720138334664,
+      "mWER": 0.13408876298394712,
+      "mWER_in": 0.15864022662889518,
+      "PER": 0.05110732538330494,
+      "PER_in": 0.054514480408858604,
+      "lint_remaining": 14,
+      "lint_in": 151,
+      "verdict_acc_sop": 0.7768595041322314,
+      "verdict_macroF1_sop": 0.7279643617819708,
+      "verdict_acc_reviewer": 0.640495867768595,
+      "verdict_macroF1_reviewer": 0.536858456208115,
+      "cost_per_row": 0.02605112272727274,
+      "latency_per_row": 14.664472577000453,
+      "coverage": {
+        "code": {
+          "n": 100,
+          "fixed": 59,
+          "flagged": 26,
+          "missed": 15,
+          "fix_rate": 0.59,
+          "coverage": 0.85
+        },
+        "llm": {
+          "n": 69,
+          "fixed": 23,
+          "flagged": 22,
+          "missed": 24,
+          "fix_rate": 0.3333333333333333,
+          "coverage": 0.6521739130434783
+        },
+        "audio_flag": {
+          "n": 28,
+          "fixed": 0,
+          "flagged": 8,
+          "missed": 20,
+          "fix_rate": 0.0,
+          "coverage": 0.2857142857142857
+        },
+        "sop": {
+          "n": 169,
+          "fixed": 82,
+          "flagged": 48,
+          "missed": 39,
+          "fix_rate": 0.48520710059171596,
+          "coverage": 0.7692307692307693
+        },
+        "suggestions": {
+          "n": 133,
+          "at_an_error": 57,
+          "precision": 0.42857142857142855
+        },
+        "flags": {
+          "n": 142,
+          "at_an_error": 39,
+          "precision": 0.2746478873239437
+        }
+      },
+      "SOP_coverage": 0.7692307692307693,
+      "SOP_fix_rate": 0.48520710059171596
+    }
+  },
+  "review": {
+    "P": 0.3829787234042553,
+    "R": 0.5684210526315789,
+    "F1": 0.4576271186440678,
+    "per_category": {
+      "caps": {
+        "tp": 12,
+        "fp": 18,
+        "fn": 6
+      },
+      "double_rep": {
+        "tp": 5,
+        "fp": 8,
+        "fn": 0
+      },
+      "filler": {
+        "tp": 24,
+        "fp": 17,
+        "fn": 5
+      },
+      "punct": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 24
+      },
+      "spacing": {
+        "tp": 12,
+        "fp": 37,
+        "fn": 3
+      },
+      "spell": {
+        "tp": 1,
+        "fp": 7,
+        "fn": 3
+      }
+    }
+  },
+  "spend": 0.508674500000005,
+  "rejections": {
+    "lowercases_sentence_start": 22,
+    "before_not_in_text": 3,
+    "shape:script_rule_not_same_sound(translation?)": 3,
+    "shape:num_words_language_unknown(audio)": 2,
+    "ambiguous_before": 1,
+    "shape:spelling_rule_not_a_respelling": 2,
+    "shape:filler_map_violated": 1,
+    "rule_not_owned_by_stage": 1
+  }
+}

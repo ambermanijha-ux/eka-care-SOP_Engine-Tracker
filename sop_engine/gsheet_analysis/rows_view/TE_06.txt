@@ -1,0 +1,172 @@
+### TE-182  reviewer=R4 verdict=minor dup_group=None
+REVIEWER_COMMENT: incorrect word: ah--->ఆ, umm--->hmm
+missed word: ఉంది. అవును---> ఉంది. hmm.
+ORIGINAL: జ్వరమేమో ఇప్పుడు కొంచెం మేలు. ah. [తొంబై ఎనిమిది degreeలు]{98°} ఉంది. అవును, నొప్పులు జేస్తున్నాయ్ sir. Saturation [ninety eight]{98}. umm.
+GT      : జ్వరమేమో ఇప్పుడు కొంచెం మేలు. ఆ, [తొంబై ఎనిమిది degreeలు]{98°} ఉంది. hmm. అవును, నొప్పులు జేస్తున్నాయ్ sir. Saturation [ninety eight]{98}. hmm.
+word_errors=3 ref_words=18
+  h0 [AFFIRM/affirmation/filler swap or insert] «ah.» -> «ఆ,»   ctx: మేలు. … [తొంబై
+  h1 [FILLER/filler inserted] «» -> «hmm.»   ctx: ఉంది. … అవును,
+  h2 [FILLER/filler variant/count changed] «umm.» -> «hmm.»   ctx: eight]{98}. … $
+
+### TE-183  reviewer=R4 verdict=minor dup_group=None
+REVIEWER_COMMENT: incorrect words: umm---> hmm, ah---> ఆ, safety, umm, umm, height---> safety. hmm. hmm. ఆ height
+punctuation> ah, బాగుంటది ah,--->ఆ బాగుంటది. ఆ
+ORIGINAL: One to two step instructions. umm, umm అది పెట్టు మధ్యలో. నిద్ర బానే ఉంటదా? ah, బాగుంటది ah, నిద్ర. Danger అంటాం  కదా ah, danger awareness నేర్పియ్యాలి. umm, umm road safety, fire safety, umm, umm, height safety, umm, ది uh sharp objects. Okay. ah.
+GT      : One to two step instructions. umm, umm అది పెట్టు మధ్యలో. నిద్ర బానే ఉంటదా? ఆ  బాగుంటది. ఆ నిద్ర. Danger అంటాం కదా ఆ , danger awareness నేర్పియ్యాలి. hmm, hmm road safety, fire safety. hmm. hmm. ఆ height safety, umm, ది uh sharp objects. Okay. ఆ.
+word_errors=12 ref_words=43
+  h0 [AFFIRM/affirmation/filler swap or insert] «ah, బాగుంటది ah,» -> «ఆ బాగుంటది. ఆ»   ctx: ఉంటదా? … నిద్ర.
+  h1 [AFFIRM/affirmation/filler swap or insert] «ah,» -> «ఆ ,»   ctx: కదా … danger
+  h2 [FILLER/filler variant/count changed] «umm, umm» -> «hmm, hmm»   ctx: నేర్పియ్యాలి. … road
+  h3 [AFFIRM/affirmation/filler swap or insert] «safety, umm, umm,» -> «safety. hmm. hmm. ఆ»   ctx: fire … height
+  h4 [AFFIRM/affirmation/filler swap or insert] «ah.» -> «ఆ.»   ctx: Okay. … $
+
+### TE-185  reviewer=R4 verdict=minor dup_group=None
+REVIEWER_COMMENT: incorrect word: umm--->hmm.
+ORIGINAL: Senocoba, Movamixఉ, lumbar beltఉ, umm, Gabacheckఉ, umm, అంతే కదా sir. అంతే.
+GT      : Senocoba, Movamixఉ, lumbar beltఉ, hmm. Gabacheckఉ, hmm, అంతే కదా sir. అంతే
+word_errors=3 ref_words=11
+  h0 [FILLER/filler variant/count changed] «umm,» -> «hmm.»   ctx: beltఉ, … Gabacheckఉ,
+  h1 [FILLER/filler variant/count changed] «umm,» -> «hmm,»   ctx: Gabacheckఉ, … అంతే
+  h2 [PUNCT/punctuation only] «అంతే.» -> «అంతే»   ctx: sir. … $
+
+### TE-186  reviewer=R4 verdict=minor dup_group=None
+REVIEWER_COMMENT: punctuation> Disease --->disease
+extra word: its
+ORIGINAL: Chronic Ischemic Cerebrovascular Disease అంటున్నాము. Thigh pain, leg pain అని చెప్పింది మొన్నొచ్చి. మనం మందులు రాశాము. మళ్ళీ Augustలో కూడా వచ్చింది, its Senocoba hy, Rosubus Gold, Rabidac. Deactive.
+GT      : Chronic Ischemic Cerebrovascular disease అంటున్నాము. Thigh pain, leg pain అని చెప్పింది మొన్నొచ్చి. మనం మందులు రాశాము. మళ్ళీ Augustలో కూడా వచ్చింది, Senocoba hy, Rosubus Gold, Rabidac. Deactive.
+word_errors=2 ref_words=25
+  h0 [CASE/case (+punct/spacing)] «Disease» -> «disease»   ctx: Cerebrovascular … అంటున్నాము.
+  h1 [LEX_DELETE/extra words in original] «its» -> «»   ctx: వచ్చింది, … Senocoba
+
+### TE-187  reviewer=R5 verdict=minor dup_group=None
+REVIEWER_COMMENT: Capitalisation error : Ultrasound Abdomen done on [twentieth May]{20 May}
+Abdomen ,  May -> capital
+ORIGINAL: Ultrasound abdomen done on [twentieth may]{20 May} showed small fluid pockets in subcutaneous tissue at operated site in the anterior abdominal wall largest
+[thirty two into twelve]{32 X 12}[m m]{mm} in umbilical region post operative changes.
+GT      : Ultrasound Abdomen done on [twentieth May]{20 May} showed small fluid pockets in subcutaneous tissue at operated site in the anterior abdominal wall largest
+[thirty two into twelve]{32 X 12}[m m]{mm} in umbilical region post operative changes.
+word_errors=2 ref_words=36
+  h0 [CASE/case (+punct/spacing)] «abdomen» -> «Abdomen»   ctx: Ultrasound … done
+  h1 [CASE/case (+punct/spacing)] «may]{20» -> «May]{20»   ctx: [twentieth … May}
+
+### TE-189  reviewer=R4 verdict=minor dup_group=None
+REVIEWER_COMMENT: incorrect word: చిల్లర ఉంది--->చిల్లర mam.
+ORIGINAL: [Six nine]{69} normal ఉన్నది. Calcium కూడా, Calcium ఎంత్ ఉన్నది. [Ten]{10} ఎంతో చిల్లర ఉంది. Calcium two times చేద్దాం ఇంకేంది?
+GT      : [Six nine]{69} normal ఉన్నది. Calcium కూడా, Calcium ఎంత్ ఉన్నది. [Ten]{10} ఎంతో చిల్లర mam. Calcium two times చేద్దాం ఇంకేంది?
+word_errors=1 ref_words=18
+  h0 [SCRIPT/Latin vs native script] «ఉంది.» -> «mam.»   ctx: చిల్లర … Calcium
+
+### TE-190  reviewer=R4 verdict=minor dup_group=None
+REVIEWER_COMMENT: extra words: well. hmm. So, ---> well. So, ఉంటది. hmm.----> ఉంటది.
+missed filler: Guar Gum Fiber ఉంటది----> hmm. Guar gum fiber ఉంటది.
+punctuation: Guar Gum Fiber --->Guar gum fiber
+ORIGINAL: Guar Gum Fiber ఉంటది. hmm. మీరు వేరే Fiber use చేశారు. ఈ Guar Gum Fiber, gut issues ఉన్నోళ్ళుగూడ, they tolerate it well. hmm. So, మనం try చేసి చూద్దాం ఏమన్నా help అవుతదేమో అని. hmm.
+GT      : hmm. Guar gum fiber ఉంటది. మీరు వేరే Fiber use చేశారు. ఈ Guar gum fiber, gut issues ఉన్నోళ్ళుగూడ, they tolerate it well. So, మనం try చేసి చూద్దాం ఏమన్నా help అవుతదేమో అని. hmm.
+word_errors=7 ref_words=31
+  h0 [FILLER/filler inserted] «» -> «hmm.»   ctx: ^ … Guar
+  h1 [CASE/case (+punct/spacing)] «Gum Fiber» -> «gum fiber»   ctx: Guar … ఉంటది.
+  h2 [FILLER/filler deleted] «hmm.» -> «»   ctx: ఉంటది. … మీరు
+  h3 [CASE/case (+punct/spacing)] «Gum Fiber,» -> «gum fiber,»   ctx: Guar … gut
+  h4 [FILLER/filler deleted] «hmm.» -> «»   ctx: well. … So,
+
+### TE-191  reviewer=R4 verdict=minor dup_group=None
+REVIEWER_COMMENT: fillers missed: చూస్తాను--->చూస్తాను. hmm.
+incorrect word: ah-->ఆ,  umm--->hmm, huh ---> ఊ
+ORIGINAL: నూనెలో గోలిచ్చినవి కూడా ఏం ఇయ్యొద్దండి. umm. Time సరిగ్గా తింటారు కదా. huh <is>. ఇప్పుడు ah దగ్గు తప్ప వేరే సమస్య లేదు కదమ్మా? అదే sir ఇప్పుడు తేలలోడకు అంటే, హ అక్క ఒక రెండు నిమిషాలు అంతే sir. [B P]{BP} చూస్తాను.
+GT      : నూనెలో గోలిచ్చినవి కూడా ఏం ఇయ్యొద్దండి. hmm. Time సరిగ్గా తింటారు కదా. ఊ  <is>. ఇప్పుడు ఆ దగ్గు తప్ప వేరే సమస్య లేదు కదమ్మా? అదే sir ఇప్పుడు తేలలోడకు అంటే, హ అక్క ఒక రెండు నిమిషాలు అంతే sir. [B P]{BP} చూస్తాను. hmm.
+word_errors=4 ref_words=36
+  h0 [FILLER/filler variant/count changed] «umm.» -> «hmm.»   ctx: ఇయ్యొద్దండి. … Time
+  h1 [SCRIPT/Latin vs native script] «huh» -> «ఊ»   ctx: కదా. … <is>.
+  h2 [AFFIRM/affirmation/filler swap or insert] «ah» -> «ఆ»   ctx: ఇప్పుడు … దగ్గు
+  h3 [FILLER/filler inserted] «» -> «hmm.»   ctx: చూస్తాను. … $
+
+### TE-192  reviewer=R4 verdict=minor dup_group=None
+REVIEWER_COMMENT: <is> missed: ah మీది అయిపోయింది. ---> <is> అయిపోయింది. 
+incorrect word: Sir hmm పంపిస్తాం sir---> hmm. Sir పంపిస్తాం అండి.
+ORIGINAL: Bhavani. Bhavani K. ah మీది అయిపోయింది. [B P]{BP} [one ten by sixty]{110/60}. Sir hmm పంపిస్తాం sir.
+GT      : Bhavani. Bhavani K. <is> అయిపోయింది. [B P]{BP} [one ten by sixty]{110/60}. hmm. Sir పంపిస్తాం అండి.
+word_errors=5 ref_words=15
+  h0 [IS_TAG/<is> added/removed] «ah మీది» -> «<is>»   ctx: K. … అయిపోయింది.
+  h1 [FILLER/filler inserted] «» -> «hmm.»   ctx: sixty]{110/60}. … Sir
+  h2 [FILLER/filler deleted] «hmm» -> «»   ctx: Sir … పంపిస్తాం
+  h3 [SCRIPT/Latin vs native script] «sir.» -> «అండి.»   ctx: పంపిస్తాం … $
+
+### TE-193  reviewer=R4 verdict=minor dup_group=None
+REVIEWER_COMMENT: Incorrect word: ah-->uh,
+extra word: అవి, hmm, start----> అవి start
+ORIGINAL: మళ్ళీ three, four months తర్వాత చేద్దామంటే, just start replacing your Zinc and Seleniumకి Brazil nutsఉ అవి, hmm, start చేసేసేయండి. So, that is something that you can do, and then we will, ah.
+GT      : మళ్ళీ three, four months తర్వాత చేద్దామంటే, just start replacing your Zinc and Seleniumకి Brazil nutsఉ అవి start చేసేసేయండి. So, that is something that you can do, and then we will, uh.
+word_errors=3 ref_words=31
+  h0 [FILLER/filler deleted] «అవి, hmm,» -> «అవి»   ctx: nutsఉ … start
+  h1 [FILLER/filler variant/count changed] «ah.» -> «uh.»   ctx: will, … $
+
+### TE-194  reviewer=R4 verdict=minor dup_group=None
+REVIEWER_COMMENT: incorrect word> umm--->hmm. తను, వాల్లెక్కడుంటారమ్మా---> ఎక్కడుంటారండి?
+ORIGINAL: Doctor Lahari ఉంటారండి. umm, తను uh బాజూస్తారు నేను మాట్లాడతాను Lahari తోటి ఒకసారి. <is> uh. వాల్లెక్కడుంటారమ్మా?  ఇక్కడే Hyderabadలో ఉంటారిక్కాడా.
+GT      : Doctor Lahari ఉంటారండి. hmm. తను uh బాజూస్తారు నేను మాట్లాడతాను Lahari తోటి ఒకసారి. <is> uh. ఎక్కడుంటారండి? ఇక్కడే Hyderabadలో ఉంటారిక్కాడా.
+word_errors=2 ref_words=18
+  h0 [FILLER/filler variant/count changed] «umm,» -> «hmm.»   ctx: ఉంటారండి. … తను
+  h1 [LEX_SUB/different words (sim 0.47)] «వాల్లెక్కడుంటారమ్మా?» -> «ఎక్కడుంటారండి?»   ctx: uh. … ఇక్కడే
+
+### TE-195  reviewer=R4 verdict=minor dup_group=None
+REVIEWER_COMMENT: incorrect word: ah ---> ఆ
+ORIGINAL: ఇంట్లో ఎవరికైనా ఇలాంటి సంబంధ problems ఏమైనా ఉన్నాయా అమ్మా? దేవుడి దయవల్ల లేవండి. అలా ఎవరికీ లేవా అమ్మ? లేవండి. ah అండి. Okay.
+GT      : ఇంట్లో ఎవరికైనా ఇలాంటి సంబంధ problems ఏమైనా ఉన్నాయా అమ్మా? దేవుడి దయవల్ల లేవండి. అలా ఎవరికీ లేవా అమ్మ? లేవండి. ఆ  అండి. Okay.
+word_errors=1 ref_words=19
+  h0 [AFFIRM/affirmation/filler swap or insert] «ah» -> «ఆ»   ctx: లేవండి. … అండి.
+
+### TE-196  reviewer=R4 verdict=minor dup_group=None
+REVIEWER_COMMENT: Incorrect word: అమైతుందంటే ---> ఎమైతుందంటే
+filler missed: అయితాయి. కాబట్టి ----> అయితాయి. hmm. కాబట్టి
+ORIGINAL: అంతా, అంతా. Sugar నుంచే. Sugar. Sugar ఎక్కువైనప్పుడు అమైతుందంటే నరాలు weak అయి. hmm. అలా మంటలు start అయితాయి. కాబట్టి ఇప్పటినుంచే Sugar controlగా పెట్టుకుంటే, మీరు happyగా ఉండొచ్చు.
+GT      : అంతా, అంతా. Sugar నుంచే. Sugar. Sugar ఎక్కువైనప్పుడు ఎమైతుందంటే నరాలు weak అయి. hmm. అలా మంటలు start అయితాయి. hmm. కాబట్టి ఇప్పటినుంచే Sugar controlగా పెట్టుకుంటే, మీరు happyగా ఉండొచ్చు.
+word_errors=2 ref_words=25
+  h0 [LEX_SPELL/near spelling (sim 0.90)] «అమైతుందంటే» -> «ఎమైతుందంటే»   ctx: ఎక్కువైనప్పుడు … నరాలు
+  h1 [FILLER/filler inserted] «» -> «hmm.»   ctx: అయితాయి. … కాబట్టి
+
+### TE-200  reviewer=R4 verdict=minor dup_group=None
+REVIEWER_COMMENT: incorrect word: ah --->ఆ
+<is>missed: సరేనండి ---> <is>సరేనండి
+ORIGINAL: సరేనండి నేను afternoon వేసుకుంటాను mam మధ్యాహ్నం. ah ఎప్పుడైనా వేసుకోవచ్చు అది ఏమి ఇబ్బంది లేదు కాకపోతే, ఒకే ఒకే timeకి ఏ ఏసుకోవాలి అంటే ఈరోజు మధ్యాహ్నం వేసుకుంటే ఇంక continueగా మధ్యాహ్నం వేసుకోవాలి, లేదు ఈరోజు morning వేసుకుంటే continueగా morningఏ వేసుకోవాలి అంతే. <is>.
+GT      : <is>సరేనండి నేను afternoon వేసుకుంటాను mam మధ్యాహ్నం. ఆ ఎప్పుడైనా వేసుకోవచ్చు అది ఏమి ఇబ్బంది లేదు కాకపోతే, ఒకే ఒకే timeకి ఏ ఏసుకోవాలి అంటే ఈరోజు మధ్యాహ్నం వేసుకుంటే ఇంక continueగా మధ్యాహ్నం వేసుకోవాలి, లేదు ఈరోజు morning వేసుకుంటే continueగా morningఏ వేసుకోవాలి అంతే. <is>.
+word_errors=2 ref_words=36
+  h0 [IS_TAG/<is> added/removed] «సరేనండి» -> «<is>సరేనండి»   ctx: ^ … నేను
+  h1 [AFFIRM/affirmation/filler swap or insert] «ah» -> «ఆ»   ctx: మధ్యాహ్నం. … ఎప్పుడైనా
+
+### TE-201  reviewer=R4 verdict=minor dup_group=None
+REVIEWER_COMMENT: <is> missed: Madhavi, Ramadevi. Tablets uh? Ramadevi. Stent-----> Madhavi, <is>. Tablets uh? <is> Stent
+ORIGINAL: K. Madhavi, Ramadevi. Tablets uh? Ramadevi. Stent ఏసింది Jayadevaలో గదా? Jayadeva. Jayadevaలో.
+GT      : K. Madhavi, <is>. Tablets uh? <is> Stent ఏసింది Jayadevaలో గదా? Jayadeva. Jayadevaలో.
+word_errors=2 ref_words=12
+  h0 [IS_TAG/<is> added/removed] «Ramadevi.» -> «<is>.»   ctx: Madhavi, … Tablets
+  h1 [IS_TAG/<is> added/removed] «Ramadevi.» -> «<is>»   ctx: uh? … Stent
+
+### TE-202  reviewer=R4 verdict=minor dup_group=None
+REVIEWER_COMMENT: filler missed: తెలవవు. Microscopically----> తెలవవు. hmm. Microscopically, 
+Incorrect word: అయినంక --->అయినక, 
+<is> replaced: మళ్ళా <is> uterus---> మళ్ళా tube లొంచి uterus
+ORIGINAL: Egg పెరిగిందా? Release అయిందా అంటే release అయింది. Sperm count చూస్తే [వంద]{100}. లోపలికి పొయినంక ఏమైతుందనేది again మనకి తెలవవు. Microscopically అంటే sperm పోయి egg ని కలుస్తుందా? Fertilization అవుతుందా? పోనీ baby form అయినంక అది మళ్ళా <is> uterus లోకి పోతుందా లేదా? ఎందుకంటే ఇవన్నీ tube లో అవుతాయి tube వరకు పోవాలె tube నుంచి మళ్ళా baby uterus.
+GT      : Egg పెరిగిందా? Release అయిందా అంటే release అయింది. Sperm count చూస్తే [వంద]{100}. లోపలికి పొయినంక ఏమైతుందనేది again మనకి తెలవవు. hmm. Microscopically, అంటే sperm పోయి egg ని కలుస్తుందా? Fertilization అవుతుందా? పోనీ baby form అయినక, అది మళ్ళా tube లొంచి uterus లోకి పోతుందా లేదా? ఎందుకంటే ఇవన్నీ tube లో అవుతాయి tube వరకు పోవాలె tube నుంచి మళ్ళా baby uterus.
+word_errors=5 ref_words=52
+  h0 [FILLER/filler inserted] «Microscopically» -> «hmm. Microscopically,»   ctx: తెలవవు. … అంటే
+  h1 [LEX_SPELL/near spelling (sim 0.83)] «అయినంక» -> «అయినక,»   ctx: form … అది
+  h2 [IS_TAG/<is> added/removed] «<is>» -> «tube లొంచి»   ctx: మళ్ళా … uterus
+
+### TE-203  reviewer=R4 verdict=minor dup_group=None
+REVIEWER_COMMENT: filler missed: ఉంది.---> ఉంది. hmm.
+incorrect word: లోపుగుంటే---> లోపులుంటే, umhm--->hmm.
+ORIGINAL: Sir [B P]{BP} [one fifty two by eighty]{152/80} ఉంది. [One thirty]{130} లోపుగుంటే, umhm, safe గా ఉంటాం sir.
+GT      : Sir [B P]{BP} [one fifty two by eighty]{152/80} ఉంది. hmm. [One thirty]{130} లోపులుంటే, hmm, safe గా ఉంటాం sir.
+word_errors=3 ref_words=18
+  h0 [FILLER/filler inserted] «» -> «hmm.»   ctx: ఉంది. … [One
+  h1 [LEX_SPELL/near spelling (sim 0.77)] «లోపుగుంటే, umhm,» -> «లోపులుంటే, hmm,»   ctx: thirty]{130} … safe
+
+### TE-204  reviewer=R4 verdict=minor dup_group=None
+REVIEWER_COMMENT: filler sounds: umm-->hmm, ah ---->uh
+<is> missed: related nights ah stress---> related <is> stress
+ORIGINAL: Constipation కూడా on and off అప్పుడు start అయింది. umm. దాంతో పాటు sleep disturbancesఉ, దాంతో పాటు మనకు panic attacks కూడా ఆ timeలో. Ma'am panic attacks ఇంకా అప్పుడు కాదు <is> ఏ అప్పుడు నుండి start అయింది. ah అదే okay. So around that time only study related nights ah stress start అయ్యాక start అయింది.
+GT      : Constipation కూడా on and off అప్పుడు start అయింది. hmm. దాంతో పాటు sleep disturbancesఉ, దాంతో పాటు మనకు panic attacks కూడా ఆ timeలో. Ma'am panic attacks ఇంకా అప్పుడు కాదు <is> ఏ అప్పుడు నుండి start అయింది. uh అదే okay. So around that time only study related <is> stress start అయ్యాక start అయింది.
+word_errors=4 ref_words=49
+  h0 [FILLER/filler variant/count changed] «umm.» -> «hmm.»   ctx: అయింది. … దాంతో
+  h1 [FILLER/filler variant/count changed] «ah» -> «uh»   ctx: అయింది. … అదే
+  h2 [IS_TAG/<is> added/removed] «nights ah» -> «<is>»   ctx: related … stress

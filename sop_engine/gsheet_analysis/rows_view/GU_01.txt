@@ -1,0 +1,213 @@
+### GU-002  reviewer=R1 verdict=minor dup_group=None
+REVIEWER_COMMENT: Comma missed - દિવસમાં બે વાર જયમાં પહેલા, પાંચ દિવસ માટે. 
+                          - પાણીનો શેક. આ જમણા ગોઠણે કરવાનો.
+ORIGINAL: એક Pantoprazole લેવાની દિવસમાં બે વાર જયમાં પહેલા પાંચ દિવસ માટે. અને ખાસ ધ્યાન ઈ રાખવાનું કે તમારે સવારે નાહતા હો ને ત્યારે ગરમ પાણીનો શેક આ જમણા ગોઠણે કરવાનો.
+GT      : એક Pantoprazole લેવાની દિવસમાં બે વાર જઈમાં પહેલા, પાંચ દિવસ માટે. અને ખાસ ધ્યાન ઈ રાખવાનું કે તમારે સવારે નાહતા હો ને ત્યારે ગરમ પાણીનો શેક. આ જમણા ગોઠણે કરવાનો.
+word_errors=3 ref_words=30
+  h0 [LEX_SPELL/near spelling (sim 0.90)] «જયમાં પહેલા» -> «જઈમાં પહેલા,»   ctx: વાર … પાંચ
+  h1 [PUNCT/punctuation only] «શેક» -> «શેક.»   ctx: પાણીનો … આ
+
+### GU-004  reviewer=R1 verdict=major dup_group=None
+REVIEWER_COMMENT: Extra space between થાય and hmm and comma wont come - થાય. hmm. કે જ્યારે પણ
+Extra space - hmm. અને કોઈક
+combined word - partમાં
+Caps - Paralysis
+ORIGINAL: પણ કોઈક વાર અમુક દર્દીઓ માં એવું થાય,  hmm કે જ્યારે પણ operation કરતા હોય, તો brain hyper react કરે. hmm.  અને કોઈક ભાગ માં blood vessel માંથી લોહી પહોંચવાનું ઓછું થઈ જાય. એ part માં paralysis થવાનો risk રહેતું હોય છે.
+GT      : પણ કોઈક વાર અમુક દર્દીઓ માં એવું થાય. hmm કે જ્યારે પણ operation કરતા હોય, તો brain hyper react કરે. hmm. અને કોઈક ભાગ માં blood vessel માંથી લોહી પહોંચવાનું ઓછું થઈ જાય. એ partમાં Paralysis થવાનો risk રહેતું હોય છે.
+word_errors=4 ref_words=41
+  h0 [PUNCT/punctuation only] «થાય,» -> «થાય.»   ctx: એવું … hmm
+  h1 [CASE/case (+punct/spacing)] «part માં paralysis» -> «partમાં Paralysis»   ctx: એ … થવાનો
+
+### GU-005  reviewer=R1 verdict=minor dup_group=None
+REVIEWER_COMMENT: Combined word - ચાર દિવસથી તાવ
+                           -  બે દિવસથી માથું
+ORIGINAL: ચાર દિવસ થી તાવ આવે છે, બે દિવસ થી માથું દુખે છે. Dolo [છસો પચાસ]{650} લેવાની છે દિવસ માં બે વાર.
+GT      : ચાર દિવસથી તાવ આવે છે, બે દિવસથી માથું દુખે છે. Dolo [છસો પચાસ]{650} લેવાની છે દિવસમાં બે વાર.
+word_errors=6 ref_words=18
+  h0 [SPACING/join/split only] «દિવસ થી» -> «દિવસથી»   ctx: ચાર … તાવ
+  h1 [SPACING/join/split only] «દિવસ થી» -> «દિવસથી»   ctx: બે … માથું
+  h2 [SPACING/join/split only] «દિવસ માં» -> «દિવસમાં»   ctx: છે … બે
+
+### GU-007  reviewer=R1 verdict=major dup_group=None
+REVIEWER_COMMENT: Incorrect word - થોડું હજુ મૂક્યું નથી ને.
+hmm wont come (hmm extra) - એ નથી, hmm, એટલે આપડે
+missed word હા - option નથી. હા. પહેલા
+ORIGINAL: જે જાડા પેશાબમાં, પણ આને તમે થોડું હજુ રોડું નથી તો. Control ના કરી <is>. પછી એ જ operationમાં એ, અત્યારે તો આપણા caseમાં operation એ નથી, hmm, એટલે આપડે હવે થોડું treatment કરી અને clear કરીશું તો ધીમે ધીમે progression થતું જશે. પણ આમાં તમારું mindset રાખવાનું કે થાકી જવું, નથી ફાવતું, નથી કરવું એ છોડી દેજો, કઈ કે હવે option નથી. પહેલા તો શું હોય કે આપણે.
+GT      : જે જાડા પેશાબમાં, પણ આને તમે થોડું હજુ મુક્યું નથી ને. Control ના કરી <is>. પછી એ જ operationમાં એ, અત્યારે તો આપણા caseમાં operation એ નથી. એટલે આપડે હવે થોડું treatment કરી અને clear કરીશું તો ધીમે ધીમે progression થતું જશે. પણ આમાં તમારું mindset રાખવાનું કે થાકી જવું, નથી ફાવતું, નથી કરવું એ છોડી દેજો, કઈ કે હવે option નથી. હા. પહેલા તો શું હોય કે આપણે.
+word_errors=5 ref_words=69
+  h0 [LEX_SUB/different words (sim 0.29)] «રોડું» -> «મુક્યું»   ctx: હજુ … નથી
+  h1 [LEX_SUB/different words (sim 0.00)] «તો.» -> «ને.»   ctx: નથી … Control
+  h2 [FILLER/filler deleted] «નથી, hmm,» -> «નથી.»   ctx: એ … એટલે
+  h3 [AFFIRM/affirmation/filler swap or insert] «» -> «હા.»   ctx: નથી. … પહેલા
+
+### GU-011  reviewer=R1 verdict=major dup_group=None
+REVIEWER_COMMENT: missed word - થોડું. Posture. થોડું.
+incorrect word - લીધે એમ લાગે
+ORIGINAL: તો મારું pelvic turn થઈ ગયું છે ખરું? થોડું. થોડું. Weak છે. Pelvic તમારું એ છે, પણ because જે glutes muscles છે ને એ weak થઈ ગયા છે. એના લીધે એવી લાગે છે. Okay.
+GT      : તો મારું pelvic turn થઈ ગયું છે ખરું? થોડું. Posture થોડું. Weak છે. Pelvic તમારું એ છે, પણ because જે glutes muscles છે ને એ weak થઈ ગયા છે. એના લીધે એમ લાગે છે. Okay.
+word_errors=2 ref_words=35
+  h0 [LEX_INSERT/words missing in original] «» -> «Posture»   ctx: થોડું. … થોડું.
+  h1 [LEX_SUB/different words (sim 0.33)] «એવી» -> «એમ»   ctx: લીધે … લાગે
+
+### GU-013  reviewer=R1 verdict=minor dup_group=None
+REVIEWER_COMMENT: caps missing - Over the last
+ORIGINAL: Correct. પણ બે ત્રણ વર્ષ થી આવું situation ચાલુ છે? હા, ચાલુ જ છે. Overall તમને એમ લાગે છે થોડું, થોડું worse જેવું, like stiffness જેવું વધારે જેવું લાગે છે? hmm. over the last થોડા months? અને મને શું [T V]{TV} કરતા આમાં બધી બે એક બે serial ને બધું પછી મને એમ થાય મેં આ mobile પકડ્યો હશે, એનાથી પછી stand લઈ આવી ને એના પર મૂકીને કરું.
+GT      : Correct. પણ બે ત્રણ વર્ષ થી આવું situation ચાલુ છે? હા, ચાલુ જ છે. Overall તમને એમ લાગે છે થોડું, થોડું worse જેવું, like stiffness જેવું વધારે જેવું લાગે છે? hmm. Over the last થોડા months? અને મને શું [T V]{TV} કરતા આમાં બધી બે એક બે serial ને બધું પછી મને એમ થાય મેં આ mobile પકડ્યો હશે, એનાથી પછી stand લઈ આવી ને એના પર મૂકીને કરું.
+word_errors=1 ref_words=69
+  h0 [CASE/case (+punct/spacing)] «over» -> «Over»   ctx: hmm. … the
+
+### GU-017  reviewer=R1 verdict=major dup_group=None
+REVIEWER_COMMENT: <is> missed - <is> તો clinically
+Caps missed - Seasonal Viral
+ORIGINAL: તો clinically તો મને seasonal viral જેવું જ લાગે છે. ના, એમને છે એવું જ લાગ્યું. એટલે બે દિવસ દવા આપીશું. ગરમ પાણીના કોગળા, પાણી ગરમ કરી વરાળનો નાશ, વતા જે દવા આપું છું, બે દિવસ લો. કંઈ તકલીફ હશે તો આગળ વિચારીશું. હમણાં તો બીજું કંઈ ખાસ કરવા જેવું એવું લાગતું નથી.
+GT      : <is> તો clinically તો મને Seasonal Viral જેવું જ લાગે છે. ના, એમને છે એવું જ લાગ્યું. એટલે બે દિવસ દવા આપીશું. ગરમ પાણીના કોગળા, પાણી ગરમ કરી વરાળનો નાસ, વતા જે દવા આપું છું, બે દિવસ લો. કંઈ તકલીફ હશે તો આગળ વિચારીશું. હમણાં તો બીજું કંઈ ખાસ કરવા જેવું એવું લાગતું નથી.
+word_errors=4 ref_words=54
+  h0 [IS_TAG/<is> added/removed] «» -> «<is>»   ctx: ^ … તો
+  h1 [CASE/case (+punct/spacing)] «seasonal viral» -> «Seasonal Viral»   ctx: મને … જેવું
+  h2 [LEX_SPELL/near spelling (sim 0.67)] «નાશ,» -> «નાસ,»   ctx: વરાળનો … વતા
+
+### GU-018  reviewer=R1 verdict=minor dup_group=None
+REVIEWER_COMMENT: code switch - numberની
+Incorrect word - જામી જાય.
+ORIGINAL: એ સાત નંબરની નસનો problem હોય. હવે Radiation આપે ને, Radiation primarily શું હોય કે Radiationના કારણે ત્યાં બધું ચામી જાય. Radiation આપ્યા પછી.
+GT      : એ સાત numberની નસનો problem હોય. હવે Radiation આપે ને, Radiation primarily શું હોય કે Radiationના કારણે ત્યાં બધું જામી જાય. Radiation આપ્યા પછી.
+word_errors=2 ref_words=24
+  h0 [LEX_SUB/different words (sim 0.25)] «નંબરની» -> «numberની»   ctx: સાત … નસનો
+  h1 [LEX_SPELL/near spelling (sim 0.75)] «ચામી» -> «જામી»   ctx: બધું … જાય.
+
+### GU-021  reviewer=R1 verdict=minor dup_group=None
+REVIEWER_COMMENT: Combined word - [T B]{TB}ના
+ORIGINAL: એટલે એમાં [T B]{TB} ના જંતુ પહેલા કરતા કેટલા છે કે ઓછા થયા એ ખબર પડે. બરાબર? એ પાણી ખેંચ્યા પછી જો તમારે આ દુખાવો અને સોજો બેસી જાય માથાની પાછળનો.
+GT      : એટલે એમાં [T B]{TB}ના જંતુ પહેલા કરતા કેટલા છે કે ઓછા થયા એ ખબર પડે. બરાબર? એ પાણી ખેંચ્યા પછી જો તમારે આ દુખાવો અને સોજો બેસી જાય માથાની પાછળનો.
+word_errors=2 ref_words=30
+  h0 [SPACING/join/split only] «B]{TB} ના» -> «B]{TB}ના»   ctx: [T … જંતુ
+
+### GU-022  reviewer=R1 verdict=minor dup_group=None
+REVIEWER_COMMENT: Incorrect word હશે- Brilinta. હા sir. Brilinta.
+caps - Cardiologist
+ORIGINAL: Brilinta. હા. Brilinta હશે. એ ખાલી Brilinta એક જ ચાલુ છે કે બીજી કોઈ છે? એ લોહી પાતળું થવાની ગોળી. એ Aspirin. Brilinta બી લોહી પાતળું કરવાની છે, Aspirin બી લોહી પાતળું કરવાની છે. hmm. એટલે Aspirin લોહી પાતળું કરવાની conventional દવા છે. Brilinta powerful દવા છે. એટલે ઘણી વાર stent મૂક્યા હોય ને, hmm. તો છ મહિના માટે આપતા હોય. હવે તમારા અહીંયા regular cardiologist કોણ છે?
+GT      : Brilinta. હા sir. Brilinta હશે. એ ખાલી Brilinta એક જ ચાલુ છે કે બીજી કોઈ છે? એ લોહી પાતળું થવાની ગોળી. એ Aspirin. Brilinta બી લોહી પાતળું કરવાની છે, Aspirin બી લોહી પાતળું કરવાની છે. hmm. એટલે Aspirin લોહી પાતળું કરવાની conventional દવા છે. Brilinta powerful દવા છે. એટલે ઘણી વાર stent મૂક્યા હોય ને, hmm. તો છ મહિના માટે આપતા હોય. હવે તમારા અહીંયા regular Cardiologist કોણ છે?
+word_errors=3 ref_words=69
+  h0 [AFFIRM/affirmation/filler swap or insert] «હા.» -> «હા sir.»   ctx: Brilinta. … Brilinta
+  h1 [CASE/case (+punct/spacing)] «cardiologist» -> «Cardiologist»   ctx: regular … કોણ
+
+### GU-024  reviewer=R1 verdict=minor dup_group=None
+REVIEWER_COMMENT: Caps missing - Orthopedic Surgeon
+Caps missing - Spine Surgeon
+Caps missing - Neurosurgeon 
+Caps missing - Anaesthetist
+ORIGINAL: બરાબર? એ શબ્દ બધા અલગ અલગ છે. હા. Suppose તમે orthopedic surgeon પાસે જાઓ તો અલગ શબ્દ વાપરે. Spine surgeon. Spine surgeon એટલે Orthopedic surgery માં જે spine ની training લીધી હોય, એ અલગ શબ્દ વાપરે. એમા neurosurgeon અલગ શબ્દ વાપરે. hmm. આ Hitesh છે, એ anaesthetist છે એટલે anaesthesiaના doctor છે. umhm.
+GT      : બરાબર? એ શબ્દ બધા અલગ અલગ છે. હા. Suppose તમે Orthopedic Surgeon પાસે જાઓ તો અલગ શબ્દ વાપરે. Spine Surgeon. Spine Surgeon એટલે Orthopedic surgery માં જે spine ની training લીધી હોય, એ અલગ શબ્દ વાપરે. એમા Neurosurgeon અલગ શબ્દ વાપરે. hmm. આ Hitesh છે, એ Anaesthetist છે એટલે anaesthesiaના doctor છે. umhm.
+word_errors=6 ref_words=53
+  h0 [CASE/case (+punct/spacing)] «orthopedic surgeon» -> «Orthopedic Surgeon»   ctx: તમે … પાસે
+  h1 [CASE/case (+punct/spacing)] «surgeon.» -> «Surgeon.»   ctx: Spine … Spine
+  h2 [CASE/case (+punct/spacing)] «surgeon» -> «Surgeon»   ctx: Spine … એટલે
+  h3 [CASE/case (+punct/spacing)] «neurosurgeon» -> «Neurosurgeon»   ctx: એમા … અલગ
+  h4 [CASE/case (+punct/spacing)] «anaesthetist» -> «Anaesthetist»   ctx: એ … છે
+
+### GU-026  reviewer=R1 verdict=minor dup_group=None
+REVIEWER_COMMENT: incorrect word - જેવું કઈ છે?
+Remove extra spacing -  englishમાં Stye કહેવાય.
+ORIGINAL: Okay. જય સ્વામિનારાયણ. હા જય સ્વામિનારાયણ. આ ક્યારનું થયું છે આ? આ ઝાઝો time થયો છે. Okay uh Diabetes એવું કઈ છે? Diabetes છે. એક તો જો આને છેને સાદી ભાષામાં આંજણી કહેવાય, english માં  Stye  કહેવાય. એક Diabetes હોય તો થાય, [Vitamin B twelve]{Vitamin B12},[Vitamin D]{Vitamin D} ઓછું હોય તો થાય, માથાનો dandruff આંખમાં જતો હોય તો થાય. Okay.
+GT      : Okay. જય સ્વામિનારાયણ. હા જય સ્વામિનારાયણ. આ ક્યારનું થયું છે આ? આ ઝાઝો time થયો છે. Okay uh Diabetes જેવું કઈ છે? Diabetes છે. એક તો જો આને છેને સાદી ભાષામાં આંજણી કહેવાય, englishમાં  Stye  કહેવાય. એક Diabetes હોય તો થાય, [Vitamin B twelve]{Vitamin B12},Vitamin D ઓછું હોય તો થાય, માથાનો dandruff આંખમાં જતો હોય તો થાય. Okay.
+word_errors=6 ref_words=58
+  h0 [LEX_SPELL/near spelling (sim 0.60)] «એવું» -> «જેવું»   ctx: Diabetes … કઈ
+  h1 [SPACING/join/split only] «english માં» -> «englishમાં»   ctx: કહેવાય, … Stye
+  h2 [NOTATION/bracket format only, spoken side same] «B12},[Vitamin D]{Vitamin D}» -> «B12},Vitamin D»   ctx: twelve]{Vitamin … ઓછું
+
+### GU-027  reviewer=R1 verdict=major dup_group=None
+REVIEWER_COMMENT: Incorrect sentence - બેહી જાવ કંઈ ઊભા રેવાની જરૂર નથી
+ORIGINAL: બેહીજા, બેહીજા. કેવું ખરાબ છે મને કે. હવે [આઠ August]{8 August} મળ્યા હતા, ત્યારે overall સારું હતું અને આપણે.
+GT      : બેહી જાવ, કઈં ઊભા રેવાની જરૂર નથી. હવે [આઠ August]{8 August} મળ્યા હતા, ત્યારે overall સારું હતું અને આપણે.
+word_errors=7 ref_words=19
+  h0 [LEX_SUB/different words (sim 0.32)] «બેહીજા, બેહીજા. કેવું ખરાબ છે મને કે.» -> «બેહી જાવ, કઈં ઊભા રેવાની જરૂર નથી.»   ctx: ^ … હવે
+
+### GU-028  reviewer=R1 verdict=minor dup_group=None
+REVIEWER_COMMENT: Caps missing - Tumor
+Combined word - Radiationથી
+ORIGINAL: In case જો doctor એવું કહે કે ભાઈ, આમાં Radiation આપવાનું થોડું જોખમી થઈ જશે. કેમ કે Radiation થી tumor ગાયબ નહીં થઈ જાય.
+GT      : In case જો doctor એવું કહે કે ભાઈ, આમાં Radiation આપવાનું થોડું જોખમી થઈ જશે. કેમ કે Radiationથી Tumor ગાયબ નહીં થઈ જાય.
+word_errors=3 ref_words=23
+  h0 [CASE/case (+punct/spacing)] «Radiation થી tumor» -> «Radiationથી Tumor»   ctx: કે … ગાયબ
+
+### GU-029  reviewer=R1 verdict=major dup_group=None
+REVIEWER_COMMENT: Double Representation - [Gablion N T]{Gablion NT}
+ORIGINAL: ત્રણ ગોળી લખી આપી. એક Gablion [N T]{NT} હા. [ચારસો]{400} [milligrams]{mg}, [દસ]{10} [milligrams]{mg} વાળી રાત્રે એક, Ambitron Plus after lunch અને Juviana Plus after breakfast અને after dinner. હાં. એટલે કે મેં ત્રણ ગોળી લખી તી, વીસ દિવસ માટે. હા.
+GT      : ત્રણ ગોળી લખી આપી. એક [Gablion N T]{Gablion NT} હા. [ચારસો]{400} [milligrams]{mg}, [દસ]{10} [milligrams]{mg} વાળી રાત્રે એક, Ambitron Plus after lunch અને Juviana Plus after breakfast અને after dinner. હાં. એટલે કે મેં ત્રણ ગોળી લખી તી, વીસ દિવસ માટે. હા.
+word_errors=4 ref_words=41
+  h0 [NOTATION/bracket format only, spoken side same] «Gablion [N T]{NT}» -> «[Gablion N T]{Gablion NT}»   ctx: એક … હા.
+
+### GU-031  reviewer=R1 verdict=minor dup_group=None
+REVIEWER_COMMENT: <is> replaced - દેખાઈ
+ORIGINAL: એ timeમાં ભલે પછી એ [T V]{TV} ભી જોતી, કંઈ story book વાંચે, phone જુએ, જે ભી કરે. પણ દિવસમાં ચાર થી છ કલાક એ compulsory કરવાનું છે, એ નહીં કરે, કારણ કે એને જમણી આંખથી નથી દેખાતું, પણ એ તમારે જબરજસ્તી કરાવું પડશે, કારણ કે જે તમે કરશો ને, એ કેવુ અત્યારે ભી એ જેમ કે એક આંખ બંધ કરવાનું કહે તો એ નહીં કરે, કારણ કે એને એનાથી જ દેખાય છે, <is>.
+GT      : એ timeમાં ભલે પછી એ [T V]{TV} ભી જોતી, કંઈ story book વાંચે, phone જુએ, જે ભી કરે. પણ દિવસમાં ચાર થી છ કલાક એ compulsory કરવાનું છે, એ નહીં કરે, કારણ કે એને જમણી આંખથી નથી દેખાતું, પણ એ તમારે જબરજસ્તી કરાવું પડશે, કારણ કે જે તમે કરશો ને, એ કેવુ અત્યારે ભી એ જેમ કે એક આંખ બંધ કરવાનું કહે તો એ નહીં કરે, કારણ કે એને એનાથી જ દેખાય છે. દેખાઈ.
+word_errors=2 ref_words=74
+  h0 [IS_TAG/<is> added/removed] «છે, <is>.» -> «છે. દેખાઈ.»   ctx: દેખાય … $
+
+### GU-032  reviewer=R1 verdict=minor dup_group=None
+REVIEWER_COMMENT: Punctation error - કરો. હા. ને એના માટે.
+ORIGINAL: આટલું ત્રણ વસ્તુ કરશો એ like તમારો જે pain છે એ ફરીથી પાછો ના આવે. તમારે આ આખા ત્રણે phase પૂરા કરવા compulsory છે તમે કોઈ પણ ગોળી લો, તેનો dose ખતમ કરો, હા, ને એના માટે. I know થોડું અમુક ઘણી વાર બધા patients ને exercise નો phase આવે ને એટલે એવું થાય કે હવે કંટાળો આવે છે pain જતું રહ્યું છે પણ માય હું બધાને .
+GT      : આટલું ત્રણ વસ્તુ કરશો, એ like તમારો જે pain છે એ ફરીથી પાછો ના આવે. તમારે આ આખા ત્રણે phase પૂરા કરવા compulsory છે તમે કોઈ પણ ગોળી લો, તેનો dose ખતમ કરો. હા. ને એના માટે. I know થોડું અમુક ઘણી વાર બધા patients ને exercise નો phase આવે ને એટલે એવું થાય કે હવે કંટાળો આવે છે pain જતું રહ્યું છે પણ માય હું બધાને .
+word_errors=3 ref_words=68
+  h0 [PUNCT/punctuation only] «કરશો» -> «કરશો,»   ctx: વસ્તુ … એ
+  h1 [PUNCT/punctuation only] «કરો, હા,» -> «કરો. હા.»   ctx: ખતમ … ને
+
+### GU-033  reviewer=R1 verdict=major dup_group=None
+REVIEWER_COMMENT: Caps missing - Sugar
+Missed word - normal check up.
+ORIGINAL: કઈશું. કે જે અમારે કેવું ખાલી અમારું minor operation કહેવાય, તો એના [C B C]{CBC} pre op minor કરીને જ થશે report. તો [C B C]{CBC}, [H I V]{HIV}, [H B S A G]{HBsAg} અને sugar. Sugar પણ random time વાળું ચાલશે કે તમે જેમ કે Diabetesએ નથી. <is> normal check. હા, તો એ normal timeમાં મારા ચાર report જોઈશે. એ કોઈ બી laboratoryમાં કરાય.
+GT      : કઈશું. કે જે અમારે કેવું ખાલી અમારું minor operation કહેવાય, તો એના [C B C]{CBC} pre op minor કરીને જ થશે report. તો [C B C]{CBC}, [H I V]{HIV}, [H B S A G]{HBsAg} અને Sugar. Sugar પણ random time વાળું ચાલશે કે તમે જેમ કે Diabetesએ નથી. <is> normal check up. હા, તો એ normal timeમાં મારા ચાર report જોઈશે. એ કોઈ બી laboratoryમાં કરાય.
+word_errors=3 ref_words=66
+  h0 [CASE/case (+punct/spacing)] «sugar.» -> «Sugar.»   ctx: અને … Sugar
+  h1 [LEX_SPELL/near spelling (sim 0.71)] «check.» -> «check up.»   ctx: normal … હા,
+
+### GU-034  reviewer=R5 verdict=minor dup_group=None
+REVIEWER_COMMENT: Incorrect word : since fifteen days -> instead of date
+english audio
+ORIGINAL: <is>. Patient presented with complaint of headache holocranial since fifteen date, associated with vertigo since five days.
+GT      : <is>. Patient presented with complaint of headache holocranial since fifteen days, associated with vertigo since five days.
+word_errors=1 ref_words=17
+  h0 [LEX_SUB/different words (sim 0.50)] «date,» -> «days,»   ctx: fifteen … associated
+
+### GU-036  reviewer=R1 verdict=minor dup_group=None
+REVIEWER_COMMENT: Extra hmm is there and full stop will come - ચાલતું હોય. hmm. અને માથું દુખતું હોય [બે વાગ્યા]{02:00}
+ORIGINAL: ઘણાને એવું હોય કે ઉજાગરાની આદત પડી હોય, રોજ binge watching ચાલતું હોય hmm hmm અને માથું દુખતું હોય [બે વાગ્યા]{02:00} સુધી ઊંઘ ના આવતી હોય, તો પછી એ બંધ કરવાનું હોય rather than treating headache.
+GT      : ઘણાને એવું હોય કે ઉજાગરાની આદત પડી હોય, રોજ binge watching ચાલતું હોય. hmm. અને માથું દુખતું હોય [બે વાગ્યા]{02:00} સુધી ઊંઘ ના આવતી હોય, તો પછી એ બંધ કરવાનું હોય rather than treating headache.
+word_errors=3 ref_words=35
+  h0 [FILLER/filler variant/count changed] «હોય hmm hmm» -> «હોય. hmm.»   ctx: ચાલતું … અને
+
+### GU-038  reviewer=R1 verdict=minor dup_group=None
+REVIEWER_COMMENT: Incorrect punctation - Indiaમાં ચાલે છે. ચાલે છે.
+Caps missing - Advanced Therapy
+ORIGINAL: એમાં પણ circulation વધે. So, I’ll suggest, અહીંયા બારની countryમાં એ banned છે. આપણે Indiaમાં ચાલે છે, ચાલે છે. પણ મારું advanced therapy છે, એટલે હું નથી આપતી. Okay. હું તમને clear કરીને કહું તો, તમને જે છે.
+GT      : એમાં પણ circulation વધે. So, I’ll suggest, અહીંયા બારની countryમાં એ banned છે. આપણે Indiaમાં ચાલે છે. ચાલે છે. પણ મારું Advanced Therapy છે, એટલે હું નથી આપતી. Okay. હું તમને clear કરીને કહું તો, તમને જે છે.
+word_errors=3 ref_words=38
+  h0 [PUNCT/punctuation only] «છે,» -> «છે.»   ctx: ચાલે … ચાલે
+  h1 [CASE/case (+punct/spacing)] «advanced therapy» -> «Advanced Therapy»   ctx: મારું … છે,
+
+### GU-039  reviewer=R1 verdict=minor dup_group=None
+REVIEWER_COMMENT: Extra spacing between  સ્થિતિને and Varicose Veins -  સ્થિતિને Varicose Veins
+ORIGINAL: જવાને બદલે પાછળ leak થવા લાગે છે. જેમ ટપકતો નળ ધીમે ધીમે પાણીનો બગાડ કરે છે, તેમ આ પાછળનો પ્રવાહ જેમ જેમ દબાણ વધે છે, તેમ હું ફૂલવા લાગું છું, વાંકી ચૂંકી થઈ જાઉં છું અને ચામડીની નીચે સ્પષ્ટ દેખાવા લાગું છું. આ જ સ્થિતિને  Varicose Veins કહેવાય છે. તમે પગમાં ભારેપણું, ઘૂંટીથી નીચે દુખાવો swelling.
+GT      : જવાને બદલે પાછળ leak થવા લાગે છે. જેમ ટપકતો નળ ધીમે ધીમે પાણીનો બગાડ કરે છે, તેમ આ પાછળનો પ્રવાહ જેમ જેમ દબાણ વધે છે, તેમ હું ફૂલવા લાગું છું, વાંકી ચૂંકી થઈ જાઉં છું અને ચામડીની નીચે સ્પષ્ટ દેખાવા લાગું છું. આ જ સ્થિતિને Varicose Veins કહેવાય છે. તમે પગમાં ભારેપણું, ઘૂંટીથી નીચે દુખાવો swelling.
+word_errors=0 ref_words=56
+
+### GU-040  reviewer=R1 verdict=minor dup_group=None
+REVIEWER_COMMENT: Caps missing - Cardiologist
+ORIGINAL: તો uh આ doctor uh Sanjeev Bhatia, cardiologist સાહેબ છે, એમણે જોયેલું જ છે. એમને બતાડજો. તો પછી એ Bhatia સાહેબ તમને [B P]{BP} ની દવા લખી આપે અત્યારે. અને પછી આગળની દવા તમારે જો [B P]{BP} normal રહેતું હોય તો ચાલુ રાખજો નઇતર પછી તમારે મહિના પછી ત્યાં સાહેબને મળીને [B P]{BP} ની દવા જે આઘી પાછી કરવી હોય એ કરાઈ દેજો.
+GT      : તો uh આ doctor uh Sanjeev Bhatia, Cardiologist સાહેબ છે, એમણે જોયેલું જ છે. એમને બતાડજો. તો પછી એ Bhatia સાહેબ તમને [B P]{BP} ની દવા લખી આપે અત્યારે. અને પછી આગળની દવા તમારે જો [B P]{BP} normal રહેતું હોય તો ચાલુ રાખજો નઇતર પછી તમારે મહિના પછી ત્યાં સાહેબને મળીને [B P]{BP} ની દવા જે આઘી પાછી કરવી હોય એ કરાઈ દેજો.
+word_errors=1 ref_words=63
+  h0 [CASE/case (+punct/spacing)] «cardiologist» -> «Cardiologist»   ctx: Bhatia, … સાહેબ
+
+### GU-041  reviewer=R1 verdict=minor dup_group=None
+REVIEWER_COMMENT: Full stop missing - hmm. આ ડાબી
+ORIGINAL: તૈયારી કરવી પડે. hmm. કેમ? કેમ? તમે જુઓ છો, ડાબી sideનું મગજ જમણી બાજુનું મગજ છે. hmm આ ડાબી sideનું છે. hmm.
+GT      : તૈયારી કરવી પડે. hmm. કેમ? કેમ? તમે જુઓ છો, ડાબી sideનું મગજ જમણી બાજુનું મગજ છે. hmm. આ ડાબી sideનું છે. hmm.
+word_errors=1 ref_words=22
+  h0 [PUNCT/punctuation only] «hmm» -> «hmm.»   ctx: છે. … આ
+
+### GU-043  reviewer=R1 verdict=minor dup_group=None
+REVIEWER_COMMENT: Combined word - Joshnaબેન
+ORIGINAL: Joshna બેન Patel. Okay, okay sir. Done છે, done છે, sir.
+GT      : Joshnaબેન Patel. Okay, okay sir. Done છે, done છે, sir.
+word_errors=2 ref_words=10
+  h0 [SPACING/join/split only] «Joshna બેન» -> «Joshnaબેન»   ctx: ^ … Patel.

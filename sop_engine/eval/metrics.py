@@ -173,15 +173,18 @@ def score(row_ids, outputs, rows=None, hunks=None, comments=None, target: str = 
             ek = {_hkey(h): h for h in eng if _hkey(h) not in excl}
             tp = set(gk) & set(ek)
             # coverage: every SOP error fixed, or suggested / flagged at its place
-            sug_h = _side_hunks(inp, out, set(ek) | excl, o.get("suggestion_edits", []))
-            flg_h = _side_hunks(inp, out, set(ek) | excl, o.get("audio_flags", []))
+            # a suggestion/flag counts by the hunks it adds on top of the engine output; gold keys are NOT excluded
+            # (an audio flag that proposes exactly the reviewer's change must count as covering it)
+            eng_all = {_hkey(h) for h in eng}
+            sug_h = _side_hunks(inp, out, eng_all, o.get("suggestion_edits", []))
+            flg_h = _side_hunks(inp, out, eng_all, o.get("audio_flags", []))
             for h in gold:
                 k, b = _hkey(h), gb[_hkey(h)]
                 if b == "not_error":
                     continue
                 C = CV[g][b]
                 C["n"] += 1
-                if k in tp:
+                if k in tp or (b == "audio_flag" and k in eng_all):
                     C["fixed"] += 1
                 elif any(_overlap(h.i1, h.i2, x.i1, x.i2) for x in sug_h) or any(
                         _overlap(h.i1 - 1, h.i2 + 1, x.i1, x.i2) for x in flg_h):  # a flag is on the filler token
@@ -230,7 +233,9 @@ def score(row_ids, outputs, rows=None, hunks=None, comments=None, target: str = 
             A["lint_in"] += len(lint(inp, r["lang"]))
             A["cost"] += o.get("cost_usd", 0.0); A["latency"] += o.get("latency_s", 0.0)
             # verdict
-            gold_v = verdict_from_rules([h["rule_id"] for h in lab])
+            # QC: Gujarati ah/eh is not an error, so it cannot make the reference verdict minor
+            gold_v = verdict_from_rules([h["rule_id"] for h in lab
+                                         if bucket(h["rule_id"], r["lang"]) != "not_error"])
             verdict_pairs[g].append((gold_v, o.get("verdict", "correct"), r["verdict"]))
             if g == "all":
                 # review comments: canonical category sets

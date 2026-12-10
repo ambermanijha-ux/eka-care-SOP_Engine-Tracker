@@ -1,0 +1,29 @@
+SPACE_AFTER_PUNCT (x.y → x. y, not numbers/brackets)         g3 b2 n0 | GU-109: «eady થઈ ગયું તુ.umhm. પછી નથી થ» → «. » || TE-003: «<is>.Tablet {Calvoli» → «. »
+SPACE_BEFORE_PUNCT removed (x . → x.)                        g0 b2 n0 | GU-032: «ણ માય હું બધાને .» → «.» || GU-142: «ે તયે કરાઈ દેજો .» → «.»
+NATIVE+LATIN glued → space (બેtime)                          g1 b1 n0 | TE-011: «లేదని చూస్తున్నాtch. umhm. అది చ» → «ా t»
+FILLER_LOWERCASE (Umm/Uh/Hmm…)                               g7 b1 n0 | GU-150: « and headache. Uh, advise [C B C» → «uh»
+AH/EH → uh (Gujarati)                                        g8 b1 n0 | GU-123: «ah, tablet છે ને » → «uh»
+AH/EH → uh (Telugu)                                          g37 b9 n50 | TE-095: «ర్వాత రండి uh. ah. ఒక test కూడా » → «uh» || TE-096: «?  లేదు madam. ah అదే వాడుతున్నా» → «uh» || TE-107: « ah dieticians ah guidance. Unde» → «uh»
+EH → uh (all)                                                g2 b2 n0 | TE-149: «Okay? huh. But eh, eh, if the, o» → «uh» || TE-149: «? huh. But eh, eh, if the, oh fr» → «uh»
+'? ah' → '? ఆ' (Telugu)                                      g0 b0 n6 | 
+huh (not ?) → હા (Gujarati)                                  g3 b0 n3 | 
+FILLER + word → add comma                                    g7 b35 n27 | GU-004: «માં એવું થાય,  hmm કે જ્યારે પણ o» → «hmm,» || GU-026: «e થયો છે. Okay uh Diabetes એવું » → «uh,» || GU-040: «તો uh આ doctor uh Sa» → «uh,»
+', F word' → '. F. Word' standalone filler                   g4 b7 n2 | GU-073: «y will give you, uh uh, grounding t» → «. uh. » || GU-214: «મેરો હોય, બરાબર, hmm [E E G]{EEG} સત» → «. hmm. » || TE-078: «? ah అవును. hmm, tch so the diet and» → «. tch. »
+', F.' → '. F.'                                              g3 b9 n2 | GU-022: «t મૂક્યા હોય ને, hmm. તો છ મહિના માટ» → «. hmm.» || GU-214: « પકડાઈ જાય. hmm, hmm.» → «. hmm.» || TE-027: «istic. <is> umm, umm. So, తక్కువ fre» → «. umm.»
+OKAY/OH at sentence start → Okay/Oh                          g2 b0 n0 | 
+', okay.' → '. Okay.'                                        g5 b5 n0 | GU-059: «Okay, okay. બરાબર. જે disc» → «. Okay.» || GU-103: «. હમણાં જ. Okay, okay. હવે એક વખત પડદ» → «. Okay.» || TE-025: «Okay, okay. hmm దానికి tes» → «. Okay.»
+FIRST WORD Latin lowercase → capital (non-filler)            g1 b0 n0 | 
+AFTER '. ' Latin lowercase → capital (non-filler)            g3 b2 n0 | GU-123: «ime જમ્યા પછી. tablet [Pantodac» → «T» || TE-180: « ఇచ్చానా మీకు? last time. లేదండ» → «L»
+SPECIALIST titles → Title Case                               g6 b1 n0 | TE-126: «అదే <is> మొన్న neurologist రాశారు sir. uh» → «Neurologist»
+DRUG CLASS/therapy → Capital                                 g5 b3 n0 | TE-148: «s so bad, hmm, physiotherapy it will only, » → «Physiotherapy» || TE-149: «could do it by physiotherapy. Okay. Okay? h» → «Physiotherapy» || TE-149: «s so bad, hmm, physiotherapy it will only, » → «Physiotherapy»
+MONTH inside [..] → capital                                  g1 b0 n0 | 
+BODY PART capitalised mid-sentence → lower                   g2 b1 n0 | TE-112: « liverలో Fatty Liver ఉంది అనని చెప్» → «liver»
+[X]{X} identical sides → X                                   g1 b0 n0 | 
+not → nought inside number [..]                              g2 b0 n0 | 
+nineth/ninty spelling                                        g1 b0 n0 | 
+1–2 digit count + months/days/years → words                  g2 b0 n0 | 
+segment [n]{n} → word                                        g1 b0 n0 | 
+દિવસ + થી/માં join                                           g8 b2 n0 | GU-062: «દાડા પહેલા. બે દિવસ થી. હા. કેવો આવે?» → «દિવસથી» || GU-144: «પડે. આ બે ત્રણ દિવસ થી એવું થાય છે. હ» → «દિવસથી»
+Latin word + GU postposition (માં/થી/ની/નો/નું) join         g7 b11 n0 | GU-024: «hopedic surgery માં જે spine ની tr» → «માં» || GU-024: «ry માં જે spine ની training લીધી » → «ની» || GU-032: «nts ને exercise નો phase આવે ને એ» → «નો»
+'}' + GU postposition join                                   g6 b7 n1 | GU-029: «milligrams]{mg} વાળી રાત્રે એક, Amb» → «વાળી» || GU-040: « તમને [B P]{BP} ની દવા લખી આપે અત» → «ની» || GU-040: «મળીને [B P]{BP} ની દવા જે આઘી પાછ» → «ની»
+GU word + postposition join (any)                            g12 b9 n0 | GU-004: «વાર અમુક દર્દીઓ માં એવું થાય,  hmm» → «માં» || GU-004: «.  અને કોઈક ભાગ માં blood vessel મ» → «માં» || GU-013: «પણ બે ત્રણ વર્ષ થી આવું situation» → «થી»

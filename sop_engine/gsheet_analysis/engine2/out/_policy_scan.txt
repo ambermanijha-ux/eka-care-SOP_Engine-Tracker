@@ -1,0 +1,58 @@
+CASE GU-101 «[M R I brain]» → «[M R I Brain]» | Brain is part of the test name; {} side already has MRI Brain, spoken side lowercase | RT p2 Test: [M R I]{MRI} brain -> [M R I Brain]{MRI Brain}; RT p6 anatomy inside a test name is capital
+CASE GU-123 «tablet [Pantodac» → «Tablet [Pantodac» | first Latin word of the sentence after 'જમ્યા પછી.' | RT p5 Sentence start: Okay. / Oh. (capital after a full stop)
+CASE GU-150 «Uh,» → «uh,» | filler capitalised at sentence start; comment also says no capital for umhm, uh | RT p1 Case: Umm. / Uh, / Hmm. -> umm. / uh, / hmm. (fillers always lowercase)
+CASE GU-214 «[video E E G]{video EEG}» → «[Video E E G]{Video EEG}» | 'નામનો test' - the text itself names Video EEG as a test | RT p5 Tests capitalised (Colour Doppler); RT p2 [M R I Brain]{MRI Brain} capitalises both sides
+CASE GU-214 «[video E E G]{video EEG}» → «[Video E E G]{Video EEG}» | same test name repeated | RT p5 Tests capitalised; RT p2 [M R I Brain]{MRI Brain}
+CASE TE-040 «arrhythmias» → «Arrhythmias» | arrhythmia is a diagnosis (palpitations, the symptom, stays lowercase) | RT p4 Diagnoses capitalised (Tumor, Paralysis, Diabetes…)
+CASE TE-040 «heart rate» → «Heart Rate» | vital sign in lowercase | RT p5 Vitals: 'Heart Rate' (common mistake 'heart rate')
+CASE TE-085 «tumor» → «Tumor» | 'Left tumor' names a diagnosis; 'Left' stays capital as sentence start | RT p4 Diagnoses: Tumor (common mistake 'tumor')
+CASE TE-100 «Omentum» → «omentum» | omentum is anatomy (contents described), not a diagnosis or test | RT p5 Keep lowercase - Body parts: valve, abdomen, liver (common mistake 'Valve')
+CASE TE-113 «Lumbar spine» → «Lumbar Spine» | 'X ray Lumbar spine' is an imaging test name; every main word capital | RT p2 '[M R I Brain]{MRI Brain}'; RT p6 exception - anatomy inside a test name: Ultrasound Abdomen
+CASE TE-113 «Lumbar spine» → «Lumbar Spine» | second X ray test name 'Dorsal Lumbar spine' | RT p2 '[M R I Brain]{MRI Brain}'; RT p6 exception - anatomy inside a test name: Ultrasound Abdomen
+CASE TE-126 «neurologist» → «Neurologist» | specialist title | RT p5 Specialist titles: Cardiologist, Neurosurgeon (common mistake 'cardiologist'); guide lists Neurologist
+CASE TE-137 «vitamin D» → «Vitamin D» | vitamin/drug name | RT p5 Drug names capital (Brilinta, Aspirin); RT p3 'Vitamin D'; SOP p14 '[Vitamin B twelve]{Vitamin B12}'
+CASE TE-137 «vitamin D» → «Vitamin D» | second 'replace your vitamin D' | RT p5 Drug names capital; RT p3 'Vitamin D'
+CASE TE-141 «Right» → «right» | laterality inside diagnosis 'Right Parotitis', mid-sentence | RT p5 Keep lowercase - Left / right: 'left Hip Replacement, right eye'
+CASE TE-148 «physiotherapy it» → «Physiotherapy it» | reviewer capitalised the first Physiotherapy but left this one lowercase | RT p5 Drug classes and therapies: Physiotherapy (common mistake lowercase); DUP_HARMONISE with TE-149
+CASE TE-149 «by physiotherapy» → «by Physiotherapy» | therapy name; dup TE-148 has 'by Physiotherapy' | RT p5 Drug classes and therapies: Physiotherapy; DUP_HARMONISE with TE-148
+CASE TE-149 «physiotherapy it» → «Physiotherapy it» | therapy name, mid-sentence | RT p5 Drug classes and therapies: Physiotherapy
+CASE TE-180 «last» → «Last» | first Latin word after '?' is lowercase | RT p5 Sentence start: 'Okay. / Oh. / Over the last…' (after a full stop)
+CASE TE-180 «so what» → «So what» | first Latin word after 'ఆ.' is lowercase; 'so' is not an SOP filler | RT p5 Sentence start: 'Okay. / Oh. / Over the last…' (after a full stop)
+
+=== Doctor/doctor occurrences (GT_fixed / original) ===
+GT  GU-024: st છે એટલે anaesthesiaના doctor છે.
+GT  GU-028: In case જો doctor એવું
+GT  GU-040: તો uh આ doctor uh
+GT  GU-053: eની દવા તારે [B P]{BP}ના doctor, [B
+GT  GU-068: છું. કાલે આપણે એક પડદાના doctorને બતાવી
+GT  GU-068:  કરી દઉં છું એમનું. ઈ જે doctorને બત
+GT  GU-080: y અને guided dilatation. Doctor Bhavesh
+GT  GU-103:  okay. હવે એક વખત પડદાના doctorને બતાઈજ
+GT  GU-158: ્યારે કોઈ ભી બીમારી હોય, doctor પાસે
+GT  TE-025: ా రాస్తాను. ఒకసారి చర్మం doctor దగ్గర
+GT  TE-056: Sure, I will speak uh, doctor నాకు
+GT  TE-056: కాళ్ళవాపులు ఒస్తున్నాయి. Doctor I
+GT  TE-061: డు recent పడ్ పడ్డాం గదా doctorగారు, umm.
+GT  TE-114: 2D Echo} అంటే anesthesia doctor గారు
+GT  TE-148: an help, no? I had twice doctor, physio
+GT  TE-149: an help, no? I had twice doctor, physio
+GT  TE-162: ే మీకు ముందు నుంచి చూసిన doctor తోటి
+GT  TE-194: Doctor Lahari
+ORI GU-024: st છે એટલે anaesthesiaના doctor છે.
+ORI GU-028: In case જો doctor એવું
+ORI GU-040: તો uh આ doctor uh
+ORI GU-053: ી દેવા તારે [B P]{BP} ના doctor [B
+ORI GU-068: છું. કાલે આપણે એક પડદાના doctor ને
+ORI GU-068:  કરી દઉં છું એમનું. ઈ જે doctorને બત
+ORI GU-080: y અને guided dilatation. Doctor Bhavesh
+ORI GU-103:  okay. હવે એક વખત પડદાના doctorને બતાઈ
+ORI GU-158: ્યારે કોઈ ભી બીમારી હોય, doctor પાસે
+ORI TE-025: ా రాస్తాను. ఒకసారి చర్మం doctor దగ్గర
+ORI TE-056: Sure I will speak. ah doctor నాకు
+ORI TE-056: కాళ్ళవాపులు ఒస్తున్నాయి. Doctor I
+ORI TE-061: డు recent పడ్ పడ్డాం గదా doctorగారు, umm.
+ORI TE-114: 2D Echo} అంటే anesthesia doctor గారు
+ORI TE-148: an help, no? I had twice doctor, physio
+ORI TE-149: an help, no? I had twice doctor, physio
+ORI TE-162: ే మీకు ముందు నుంచి చూసిన doctor తోటి
+ORI TE-194: Doctor Lahari

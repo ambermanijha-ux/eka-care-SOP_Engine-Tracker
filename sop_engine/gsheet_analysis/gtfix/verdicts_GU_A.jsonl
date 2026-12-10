@@ -1,0 +1,40 @@
+{"id": "GU-002", "k": 0, "verdict": "accept", "comment": "Exact RT p7 Batch-1 case (Pantoprazole … દિવસમાં બે વાર જયમાં પહેલા → જમ્યા પહેલા) matches this clip's ORIGINAL, so જઈમાં → જમ્યા is QC-documented."}
+{"id": "GU-004", "k": 0, "verdict": "accept", "comment": "Locative માં after the Gujarati noun દર્દીઓ is the postposition; RT p6 દવસ માં → દવસમાં."}
+{"id": "GU-004", "k": 1, "verdict": "accept", "comment": "Reviewer comment explicitly writes 'થાય. hmm. કે જ્યારે પણ' for this clip; GT omitted the full stop after hmm."}
+{"id": "GU-004", "k": 2, "verdict": "accept", "comment": "Locative માં after the Gujarati noun ભાગ; RT p6 Gujarati word + postposition."}
+{"id": "GU-004", "k": 3, "verdict": "accept", "comment": "Ablative માંથી after the English word vessel must be joined (RT p6 part માં → partમાં)."}
+{"id": "GU-007", "k": 0, "verdict": "accept", "comment": "Reviewer comment for this clip explicitly writes 'થોડું હજુ મૂક્યું નથી ને.'; GT has the misspelt મુક્યું."}
+{"id": "GU-011", "k": 0, "verdict": "accept", "comment": "Reviewer comment and RT p9 both give 'થોડું. Posture. થોડું.'; the full stop after Posture is missing in GT."}
+{"id": "GU-013", "k": 0, "verdict": "accept", "comment": "'બે ત્રણ વર્ષ થી' = since two-three years (થી is the postposition, not a number range), same as RT 'બે ત્રણ દવસ થી' → દવસથી."}
+{"id": "GU-022", "k": 0, "verdict": "accept", "comment": "RT p8 Batch-1 case and this row's reviewer comment both say what was said is 'Brilinta. હા sir. Brilinta.' with no હશે."}
+{"id": "GU-024", "k": 0, "verdict": "accept", "comment": "Locative માં after the English word surgery must be joined (RT p6)."}
+{"id": "GU-024", "k": 1, "verdict": "accept", "comment": "Genitive ની after the English word spine must be joined (RT p6)."}
+{"id": "GU-026", "k": 0, "verdict": "accept", "comment": "Double spaces around Stye; reviewer comment explicitly asks to remove the extra spacing (RT p6 double space)."}
+{"id": "GU-026", "k": 1, "verdict": "accept", "comment": "Missing space after the comma before Vitamin D (RT p6 ',Diabetes' → ', Diabetes')."}
+{"id": "GU-027", "k": 0, "verdict": "accept", "comment": "Reviewer comment for this clip writes 'બેહી જાવ કંઈ ઊભા રેવાની જરૂર નથી'; GT typed the misspelling કઈં."}
+{"id": "GU-027", "k": 1, "verdict": "accept", "comment": "SOP date format uses a two-digit day in braces ([seventh of November]{07 November}), so {8 August} → {08 August}."}
+{"id": "GU-029", "k": 0, "verdict": "accept", "comment": "વાળી after the [milligrams]{mg} bracket pair must be joined (RT p6 [L five]{L5}વાળો)."}
+{"id": "GU-032", "k": 0, "verdict": "accept", "comment": "Dative ને after the English word patients ('to all patients') must be joined (RT p6 doctorને)."}
+{"id": "GU-032", "k": 1, "verdict": "accept", "comment": "Genitive નો after the English word exercise must be joined (RT p6)."}
+{"id": "GU-032", "k": 2, "verdict": "accept", "comment": "Space before the final full stop (RT p6 'કરાઈ દેજાે .' → 'કરાઈ દેજાે.')."}
+{"id": "GU-033", "k": 0, "verdict": "accept", "comment": "વાળું after the English word time belongs in the English-word join list (guide JOIN, RT p6 [L five]{L5}વાળો)."}
+{"id": "GU-039", "k": 0, "verdict": "accept", "comment": "Symptoms are listed as items (ભારેપણું, … દુખાવો, swelling), and the last comma is missing; RT p7 says list items take commas."}
+{"id": "GU-040", "k": 0, "verdict": "accept", "comment": "Genitive ની after the [B P]{BP} pair must be joined (RT p6 [T B]{TB}ના)."}
+{"id": "GU-040", "k": 1, "verdict": "accept", "comment": "Second occurrence of the same rule: ની after [B P]{BP} is joined (RT p6)."}
+{"id": "GU-043", "k": 0, "verdict": "accept", "comment": "Reviewer joined name and honorific, which RT p6 marks wrong (Sufiyanભાઈ → Sufiyan ભાઈ); ORIGINAL had Joshna બેન."}
+{"id": "GU-045", "k": 0, "verdict": "accept", "comment": "Stray space inside the bracket '[C B C ]' introduced by the reviewer; SOP bracket notation has no inner padding (RT p2)."}
+{"id": "GU-046", "k": 0, "verdict": "accept", "comment": "'હાથ પગ નું Paralysis': નું is the genitive postposition after the Gujarati noun પગ (RT p6), consistent with મોઢાનું in the same row."}
+{"id": "GU-047", "k": 0, "verdict": "accept", "comment": "Double space after the comma (RT p6 double space)."}
+{"id": "GU-050", "k": 0, "verdict": "accept", "comment": "થી after the English word time must be joined (RT p6 Radiation થી → Radiationથી)."}
+{"id": "GU-052", "k": 0, "verdict": "accept", "comment": "વાળું after the English word Anatomy belongs in the English-word join list (guide JOIN, RT p6)."}
+{"id": "GU-053", "k": 0, "verdict": "accept", "comment": "Genitive ની after the English term Blood pressure must be joined (RT p6 Macular Hole ની → Macular Holeની)."}
+{"id": "GU-062", "k": 0, "verdict": "accept", "comment": "'બે દિવસ થી' = since two days; same as RT p6 દવસ થી → દવસથી, not a number range."}
+{"id": "GU-064", "k": 0, "verdict": "accept", "comment": "RT p9 Batch-1 case and this row's reviewer comment both give 'Stress, binge eating trigger her Acne.'; GT wrote 'your Acne'."}
+{"id": "GU-064", "k": 1, "verdict": "accept", "comment": "Object marker ને after the English word trigger ('identify that trigger') must be joined (RT p6 doctorને)."}
+{"id": "GU-072", "k": 0, "verdict": "accept", "comment": "Dative ને after the English word cough ('for that cough') must be joined (RT p6 doctorને); not a tag or a conjunction."}
+{"id": "GU-075", "k": 0, "verdict": "accept", "comment": "Locative માં after the English word calf must be joined (RT p6)."}
+{"id": "GU-075", "k": 1, "verdict": "accept", "comment": "Second occurrence: માં after calf is joined (RT p6)."}
+{"id": "GU-075", "k": 2, "verdict": "accept", "comment": "Locative માં after the Gujarati noun પગ (RT p6 દવસ માં → દવસમાં)."}
+{"id": "GU-079", "k": 0, "verdict": "accept", "comment": "This is exactly RT p6's wrong form: Sufiyanભાઈ → Sufiyan ભાઈ."}
+{"id": "GU-080", "k": 0, "verdict": "accept", "comment": "Month name stays capital inside the spoken date (RT p4 [twentieth may] → [twentieth May]); the reviewer lowercased June too."}
+{"id": "GU-080", "k": 1, "verdict": "accept", "comment": "Dative ને after the English name Thakkar ('show to Doctor Thakkar') must be joined (RT p6 doctor ને → doctorને)."}

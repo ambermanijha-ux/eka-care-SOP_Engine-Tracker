@@ -1,0 +1,35 @@
+{"id": "TE-073", "k": 0, "verdict": "accept", "comment": "Exact RT p5 case: laterality stays lowercase in 'left Hip Replacement'; reviewer's capital Left contradicts RT."}
+{"id": "TE-074", "k": 0, "verdict": "accept", "comment": "Double space after '?' (RT p6 double space)."}
+{"id": "TE-085", "k": 0, "verdict": "accept", "comment": "Tumor is an RT p4 diagnosis example (common mistake 'tumor'); 'Left' stays capital as sentence start."}
+{"id": "TE-089", "k": 0, "verdict": "accept", "comment": "Transcript ends in '<is>' without end punctuation; RT p7 keep the full stop at clip end (ORIGINAL had '.')."}
+{"id": "TE-096", "k": 0, "verdict": "accept", "comment": "Double space after '?' (RT p6)."}
+{"id": "TE-096", "k": 1, "verdict": "accept", "comment": "Double space between words (RT p6)."}
+{"id": "TE-099", "k": 0, "verdict": "accept", "comment": "Double space after 'hmm.' introduced in GT (RT p6)."}
+{"id": "TE-100", "k": 0, "verdict": "accept", "comment": "Omentum is an anatomical structure (hernia content), not a diagnosis/test; RT p5 body parts stay lowercase."}
+{"id": "TE-100", "k": 1, "verdict": "accept", "comment": "Final '<is>' has no end punctuation; RT p7 keep the full stop at clip end; occ 2 targets the final tag correctly."}
+{"id": "TE-106", "k": 0, "verdict": "accept", "comment": "Transcript ends in '<is>' without end punctuation; ORIGINAL ended with '.' (RT p7)."}
+{"id": "TE-110", "k": 0, "verdict": "accept", "comment": "Exact RT p5 example 'antral and body Biopsies' (common mistake 'Antral and Body'); RT outranks the reviewer comment."}
+{"id": "TE-113", "k": 0, "verdict": "accept", "comment": "'X ray Lumbar Spine' is an imaging test name; anatomy inside a test name is capital (RT p6 Ultrasound Abdomen, SOP 'X ray Left Foot', '[L five S one Spine]')."}
+{"id": "TE-113", "k": 1, "verdict": "accept", "comment": "Same X ray test list ('Dorsal Lumbar Spine'); consistent with the first fix and the already-capital 'Lumbar'."}
+{"id": "TE-114", "k": 0, "verdict": "reject", "comment": "ORIGINAL has no 'uh' after తర్వాత (the reviewer added it in the GT), so the comment's left side matches no source text and is most likely a reversed arrow; deleting a filler without clear backing undoes the reviewer's audio edit."}
+{"id": "TE-115", "k": 0, "verdict": "accept", "comment": "Double space after comma introduced in GT (RT p6)."}
+{"id": "TE-119", "k": 0, "verdict": "accept", "comment": "Double space after 'అనిపియట్లేదు.'; RT p6 and comment 'remove extra spaces'."}
+{"id": "TE-119", "k": 1, "verdict": "accept", "comment": "Explicit comment fix 'అనిపియట్లేదు. ah---->అనిపియట్లేదు. ఆ,' for this clip (ORIGINAL has 'అనిపియట్లేదు.  ah అది'); GT dropped the token."}
+{"id": "TE-119", "k": 2, "verdict": "accept", "comment": "Double space after comma; RT p6 and comment 'remove extra spaces'."}
+{"id": "TE-126", "k": 0, "verdict": "accept", "comment": "Missing space after full stop in 'ఇపుడు.ఆ' (RT p6 'તુ.umhm.' -> 'તુ. umhm.')."}
+{"id": "TE-126", "k": 1, "verdict": "accept", "comment": "Space before final full stop (RT p6 'કરાઈ દેજાે .' -> 'કરાઈ દેજાે.')."}
+{"id": "TE-126", "k": 2, "verdict": "accept", "comment": "Neurologist is a specialist title (RT p5 Cardiologist, Neurosurgeon)."}
+{"id": "TE-128", "k": 0, "verdict": "accept", "comment": "Double space after full stop introduced in GT (RT p6)."}
+{"id": "TE-134", "k": 0, "verdict": "accept", "comment": "Reviewer removed the final full stop present in ORIGINAL; RT p7 keep the full stop at clip end."}
+{"id": "TE-137", "k": 0, "verdict": "accept", "comment": "Vitamin D as supplement/drug is capitalised (RT p3/p8 'Vitamin D', RT p5 drug names)."}
+{"id": "TE-137", "k": 1, "verdict": "accept", "comment": "Second 'replace your vitamin D' is the same drug term; capitalise consistently."}
+{"id": "TE-141", "k": 0, "verdict": "accept", "comment": "Laterality inside a diagnosis stays lowercase (RT p5 'left Hip Replacement, right eye')."}
+{"id": "TE-141", "k": 1, "verdict": "accept", "comment": "Reviewer removed the final full stop present in ORIGINAL; RT p7 keep the full stop."}
+{"id": "TE-147", "k": 0, "verdict": "accept", "comment": "Reviewer removed the final full stop present in ORIGINAL; RT p7 '…సూర కిరణాలు మనా.' keep the full stop."}
+{"id": "TE-148", "k": 0, "verdict": "accept", "comment": "Physiotherapy is an RT p5 therapy example; reviewer capitalised only the first occurrence."}
+{"id": "TE-149", "k": 0, "verdict": "accept", "comment": "Exact RT p1 example 'But eh, eh, if the' -> 'But uh, uh, if the'; matches dup TE-148."}
+{"id": "TE-149", "k": 1, "verdict": "accept", "comment": "Second eh of the same RT p1 example."}
+{"id": "TE-149", "k": 2, "verdict": "accept", "comment": "Physiotherapy is an RT p5 therapy; harmonises with dup TE-148."}
+{"id": "TE-149", "k": 3, "verdict": "accept", "comment": "Physiotherapy is an RT p5 therapy; harmonises with fixed TE-148."}
+{"id": "TE-103", "k": "exclude", "verdict": "accept", "comment": "GT is TE-101's transcript (Fasting Glucose ...) while ORIGINAL is about Redotil/Probiotic; not this clip."}
+{"id": "TE-136", "k": "exclude", "verdict": "accept", "comment": "GT is TE-137's text (vitamin D ... Akshay) while ORIGINAL is the Olanzapine dictation; not this clip."}

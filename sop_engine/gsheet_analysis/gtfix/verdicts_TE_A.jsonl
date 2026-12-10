@@ -1,0 +1,29 @@
+{"id": "TE-003", "k": 0, "verdict": "accept", "comment": "Exact RT p6 example '<is>.Tablet' -> '<is>. Tablet' (missing space after punctuation)."}
+{"id": "TE-003", "k": 1, "verdict": "accept", "comment": "Broken bracket: spoken side opens with '{' instead of '[', RT p2 broken-bracket rule; second occurrence in the GT already uses the correct form."}
+{"id": "TE-009", "k": "exclude", "verdict": "accept", "comment": "GT is TE-010's transcript verbatim while this clip's ORIGINAL and the reviewer comment ('అలా అనిపిస్తుంది. umhm, umm.') are about different words, so the GT is a mis-paste and unusable."}
+{"id": "TE-010", "k": 0, "verdict": "accept", "comment": "Telugu postposition లో after the English word Ultrasound must be joined (guide JOIN, RT p6)."}
+{"id": "TE-010", "k": 1, "verdict": "accept", "comment": "Telugu suffix గా after the English word Slow is in the JOIN list and must be glued."}
+{"id": "TE-013", "k": 0, "verdict": "accept", "comment": "Reviewer removed the clip-final full stop; RT p7 'Sentence cut off at the clip end -> keep the full stop' restores it."}
+{"id": "TE-022", "k": 0, "verdict": "accept", "comment": "Double space introduced by the GT edit; RT p6 double-space rule."}
+{"id": "TE-022", "k": 1, "verdict": "accept", "comment": "This is the exact RT p7 example '…సూర్య కిరణాలు మనా' -> '…మనా.'; reviewer's removal of the full stop contradicts RT."}
+{"id": "TE-029", "k": 0, "verdict": "accept", "comment": "RT p4 Findings lists 'Tree-in-bud Appearance' exactly; ORIGINAL had this form and the reviewer's unrequested change contradicts RT without changing spoken words."}
+{"id": "TE-032", "k": 0, "verdict": "accept", "comment": "Reviewer comment explicitly writes 'ఆ, నెలసరి రాలేదండి' and it is the exact RT p1 Telugu 'yes' example; GT dropped the comma."}
+{"id": "TE-032", "k": 1, "verdict": "accept", "comment": "RT p7 half-pronounced repeat 'పి. పిల్లలు (keep it)' is this exact Batch-1 Telugu case (same clip as RT's 'ఆ, నెలసరి రాలేదండి'), and QC's RT overrides the reviewer's 'remove పి'; restores ORIGINAL."}
+{"id": "TE-032", "k": 2, "verdict": "accept", "comment": "'ఎంతమంది పిల్లలు నీ' contains the question word ఎంతమంది (how many) and is a direct question, so '?' is required by its words."}
+{"id": "TE-034", "k": 0, "verdict": "accept", "comment": "Space before full stop introduced by the reviewer's word edit; RT p6 'કરાઈ દેજાે .' -> 'કરાઈ દેજાે.'."}
+{"id": "TE-034", "k": 1, "verdict": "accept", "comment": "Reviewer removed the clip-final full stop; RT p7 says keep it."}
+{"id": "TE-035", "k": 0, "verdict": "accept", "comment": "Transcript ends in <is> with no terminal punctuation; PUNCT_END adds '.' as in RT 'Twin? <is>.'."}
+{"id": "TE-036", "k": 0, "verdict": "accept", "comment": "Reviewer's written correction for this clip contains 'monthsఉ, two years nunchi' and ORIGINAL has 'two'; GT dropped it by mistake."}
+{"id": "TE-038", "k": 0, "verdict": "accept", "comment": "ORIGINAL ended 'మీకు.' and GT lost the final full stop; RT p7 keep the clip-end full stop."}
+{"id": "TE-040", "k": 0, "verdict": "accept", "comment": "Vital sign 'Heart Rate' is the exact RT p5 example (common mistake 'heart rate')."}
+{"id": "TE-040", "k": 1, "verdict": "accept", "comment": "Arrhythmias is a diagnosis (unlike the symptom 'palpitations'), so it takes an initial capital per RT p4 / SOP capitalisation."}
+{"id": "TE-042", "k": 0, "verdict": "accept", "comment": "Reviewer removed the clip-final full stop ('Remove fullstop at last'); RT p7 says keep it."}
+{"id": "TE-045", "k": 0, "verdict": "accept", "comment": "Postposition లో (with emphatic -నే) after the English word ankle must be joined (guide JOIN, RT p6)."}
+{"id": "TE-047", "k": 0, "verdict": "accept", "comment": "RT p5 keeps 'neurological recovery' lowercase as an exact example, overriding the reviewer's capital, and this harmonises with dup TE-046."}
+{"id": "TE-049", "k": 0, "verdict": "accept", "comment": "Comment says 'comma missed after fillers: umm,' (plural) for this clip, which has two umm; GT fixed only the first."}
+{"id": "TE-053", "k": 0, "verdict": "accept", "comment": "Postposition లొ (= లో) after the English word body must be joined; the same GT already writes 'bodyలొ' later."}
+{"id": "TE-055", "k": 0, "verdict": "accept", "comment": "Space before full stop introduced by the GT edit; RT p6 space-before-punctuation rule."}
+{"id": "TE-055", "k": 1, "verdict": "accept", "comment": "Reviewer removed the clip-final full stop ('remove fullstop at last'); RT p7 says keep it."}
+{"id": "TE-056", "k": 0, "verdict": "accept", "comment": "RT p5 keeps the symptom 'dysuria' lowercase and names 'Dysuria' as the common mistake, overriding the reviewer's comment."}
+{"id": "TE-060", "k": 0, "verdict": "accept", "comment": "ORIGINAL ended 'least.' and the GT lost the final full stop; RT p7 keep the clip-end full stop."}
+{"id": "TE-061", "k": 0, "verdict": "accept", "comment": "ORIGINAL ended 'I think.' and the GT lost the final full stop; RT p7 keep the clip-end full stop."}

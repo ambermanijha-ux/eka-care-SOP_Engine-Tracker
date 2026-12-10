@@ -1,0 +1,45 @@
+== GU-039 original []
+  APPLIED B_LIST_COMMA 'દુખાવો' -> 'દુખાવો,'
+== GU-039 ground_truth []
+  APPLIED B_LIST_COMMA 'દુખાવો' -> 'દુખાવો,'
+== TE-003 original []
+  SUGG gpt B_CASE 'overlap' -> 'Overlap'
+== TE-003 ground_truth []
+  SUGG gpt B_CASE 'overlap' -> 'Overlap'
+== TE-032 original []
+  APPLIED B_QUESTION_MARK 'నీ.' -> 'నీ?'
+  SUGG gpt B_CASE 'tests' -> 'Tests'
+== TE-032 ground_truth []
+  APPLIED B_QUESTION_MARK 'నీ.' -> 'నీ?'
+== TE-040 original []
+  APPLIED B_CASE 'rate' -> 'Rate'
+  APPLIED B_CASE 'heart' -> 'Heart'
+  SUGG gpt B_CASE 'arrhythmias.' -> 'Arrhythmias.'
+== TE-040 ground_truth []
+  APPLIED B_CASE 'rate' -> 'Rate'
+  APPLIED B_CASE 'heart' -> 'Heart'
+  SUGG gpt B_CASE 'arrhythmias.' -> 'Arrhythmias.'
+== TE-113 original []
+  APPLIED B_CASE 'spine,' -> 'Spine,'
+  APPLIED B_CASE 'spine,' -> 'Spine,'
+  APPLIED B_CASE 'ray' -> 'Ray'
+  APPLIED B_CASE 'ray' -> 'Ray'
+  SUGG gemini B_CASE 'view.' -> 'View.'
+  SUGG gpt B_BRACKET_FORMAT 'P]{AP}' -> 'P'
+  SUGG gpt B_BRACKET_FORMAT 'view.' -> 'View]{AP Lateral View}.'
+== TE-113 ground_truth []
+  SUGG gemini B_BRACKET_FORMAT 'X' -> '[X'
+  SUGG gemini B_BRACKET_FORMAT 'spine, Dorsal' -> 'Spine]{X-ray'
+  SUGG gemini B_BRACKET_FORMAT 'spine,' -> 'Spine}, [Dorsal Lumbar Spine]{Dorsal Lumbar Spine},'
+  SUGG gpt B_CASE 'ray' -> 'Ray'
+  SUGG gpt B_CASE 'ray' -> 'Ray'
+  SUGG gpt B_CASE 'spine,' -> 'Spine,'
+  SUGG gpt B_CASE 'spine,' -> 'Spine,'
+  SUGG gpt B_CASE 'view.' -> 'View.'
+  REJ gemini B_CASE 'Sugarఉ' -> 'Sugar' spoken content would change
+  REJ gemini B_CASE 'Asthama' -> 'Asthma' spoken content would change
+  REJ gemini B_CASE 'X ray' -> 'X-ray' CASE edit changes more than letter case
+== TE-175 original []
+  APPLIED B_BRACKET_FORMAT 'Disperzyme [C D]{CD}' -> '[Disperzyme C D]{Disperzyme CD}'
+== TE-175 ground_truth []
+  SUGG gpt B_BRACKET_FORMAT 'Disperzyme [C D]{CD}' -> '[Disperzyme C D]{Disperzyme CD}'

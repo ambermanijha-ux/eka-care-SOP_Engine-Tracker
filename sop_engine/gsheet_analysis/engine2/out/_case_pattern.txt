@@ -1,0 +1,93 @@
+CAPITALISATIONS proposed by Tier B (applied + suggested), by POSITION vs GT_fixed
+  1_SENTENCE_START                           GT agrees   1  GT disagrees   0  unclear   3
+  2_AFTER_FILLER_AT_START                    GT agrees   3  GT disagrees  13  unclear   2
+  3_FIRST_ENGLISH_WORD_IN_NATIVE_SENTENCE    GT agrees   7  GT disagrees 260  unclear   7
+  4_MID_SENTENCE                             GT agrees  47  GT disagrees 178  unclear   5
+
+by STATED REASON
+  MEDICAL_TERM_GROUP                         GT agrees  51  GT disagrees 165  unclear   6
+  OTHER                                      GT agrees   0  GT disagrees   3  unclear   0
+  SENTENCE_START                             GT agrees   2  GT disagrees 258  unclear  10
+  TITLE                                      GT agrees   5  GT disagrees  25  unclear   1
+
+--- 1_SENTENCE_START / GT_AGREES
+   TE-171 suggested gemini: [kilo]{kg} తగ్గాను. అంతేనా? ah, అంతే. ⟦Non-diabetic?⟧ -> Non-Diabetic?   [Capitalise diagnoses and medical conditions like Non-Diabetic.]
+
+--- 1_SENTENCE_START / UNCLEAR
+   TE-039 suggested gpt: ఏది ఇలగీ. ఇదేంటిది Polio ఒచ్చింది? ⟦ah⟧ -> Ah   [Capitalise the first Latin-script word of the sentence; ah is not an SOP-listed filler.]
+   TE-056 suggested gpt: Sure I will speak. ⟦ah⟧ -> Ah   [SOP: capitalise the first Latin-script word of a sentence; ah is not a designated filler.]
+   TE-168 suggested gpt: రాత్రి. చేస్తున్నా అదీ ఎలా చేయాలంటే. ⟦ah.⟧ -> Ah.   [Capitalise the first Latin-script word of a sentence; ah is not a listed filler.]
+
+--- 2_AFTER_FILLER_AT_START / GT_AGREES
+   TE-092 suggested gpt: full Anesthesia ఇచ్చి చేస్తాం. Okay, ⟦general⟧ -> General   [SOP capitalises every main word of multi-word medical terms.]
+   TE-093 applied gemini+gpt: full Anesthesia ఇచ్చి చేస్తాం. Okay, ⟦general⟧ -> General   [Capitalise medical therapies/procedures like General Anesthesia as per SOP. | SOP capitali]
+   TE-180 suggested gemini: Last time. లేదండి. umm. ah, ⟦so⟧ -> So   [Capitalize the first Latin-script word of a sentence.]
+
+--- 2_AFTER_FILLER_AT_START / GT_DISAGREES
+   GU-022 suggested gpt: Brilinta. હા ⟦sir.⟧ -> Sir.   [SOP: capitalise the first Latin-script word of a sentence.]
+   GU-115 suggested gpt: તકલીફ શું થાય છે? umm, ⟦irregular⟧ -> Irregular   [SOP: capitalise the first Latin-script word of a sentence.]
+   GU-150 applied gemini+gpt: from fever and headache. uh, ⟦advise⟧ -> Advise   [Capitalise the first Latin-script word of a sentence, ignoring preceding fillers. | Capita]
+   GU-167 suggested gpt: જ પડશે, huh. <is>. હા ⟦basically⟧ -> Basically   [Capitalise the first Latin-script word of a sentence.]
+   GU-167 suggested gpt: તો આવું જ પડશે<is>. હા ⟦basically⟧ -> Basically   [SOP: capitalise the first Latin-script word of a sentence.]
+   GU-210 suggested gemini: uh ⟦second⟧ -> Second   [Capitalise the first Latin-script word of a sentence.]
+
+--- 2_AFTER_FILLER_AT_START / UNCLEAR
+   GU-123 suggested gemini: ah, ⟦tablet⟧ -> Tablet   [Capitalise the first Latin-script word of a sentence, even when preceded by a filler.]
+   GU-123 suggested gemini: ah, ⟦tablet⟧ -> Tablet   [Capitalize the first Latin-script word of a sentence (SOP Case rule).]
+
+--- 3_FIRST_ENGLISH_WORD_IN_NATIVE_SENTENCE / GT_AGREES
+   GU-038 suggested gpt: છે, ચાલે છે. પણ મારું ⟦advanced⟧ -> Advanced   [SOP: capitalise the first Latin-script word of a sentence.]
+   GU-144 suggested gemini: કેહવું એવું થાય છે. હરખું ⟦cardiacને⟧ -> Cardiacને   [Capitalise medical terms and specialist titles as per CASE category rules.]
+   GU-170 suggested gemini: દવા, ⟦injection,⟧ -> Injection,   [Capitalize drug classes, therapies, and procedures such as Injection according to the CASE]
+   GU-193 applied gemini+gpt: પછી મેં ⟦sensitive⟧ -> Sensitive   [Capitalise brand names of medical/dental products like Sensitive Pro Relief. | RT/SOP: cap]
+   TE-137 applied gemini+gpt: అది చేయదానికి ⟦vitamin⟧ -> Vitamin   [Capitalize Vitamin D as it is a drug/supplement class. | Capitalise the medical supplement]
+   TE-137 applied gemini+gpt: అది చేయదానికి ⟦vitamin⟧ -> Vitamin   [Capitalise vitamins, supplements, and drug classes as per CASE rules. | SOP capitalises ev]
+
+--- 3_FIRST_ENGLISH_WORD_IN_NATIVE_SENTENCE / GT_DISAGREES
+   GU-004 suggested gemini: થાય. hmm કે જ્યારે પણ ⟦operation⟧ -> Operation   [Capitalise medical procedures like Operation as per CASE rules.]
+   GU-007 suggested gpt: કરી <is>. પછી એ જ ⟦operationમાં⟧ -> Operationમાં   [SOP: capitalise the first Latin-script word of a sentence.]
+   GU-007 suggested gpt: થતું જશે. પણ આમાં તમારું ⟦mindset⟧ -> Mindset   [SOP: capitalise the first Latin-script word of a sentence.]
+   GU-007 suggested gpt: કરી <is>. પછી એ જ ⟦operationમાં⟧ -> Operationમાં   [SOP: capitalise the first Latin-script word of a sentence.]
+   GU-007 suggested gpt: નથી. એટલે આપડે હવે થોડું ⟦treatment⟧ -> Treatment   [SOP: capitalise the first Latin-script word of a sentence.]
+   GU-007 suggested gpt: થતું જશે. પણ આમાં તમારું ⟦mindset⟧ -> Mindset   [SOP: capitalise the first Latin-script word of a sentence.]
+
+--- 3_FIRST_ENGLISH_WORD_IN_NATIVE_SENTENCE / UNCLEAR
+   GU-011 suggested gpt: તો મારું ⟦pelvic⟧ -> Pelvic   [SOP: capitalise the first Latin-script word of a sentence.]
+   GU-011 suggested gpt: તો મારું ⟦pelvic⟧ -> Pelvic   [SOP: capitalise the first Latin-script word of a sentence.]
+   GU-088 suggested gpt: થઈ ગઈ. અત્યારે લગભગ [ત્રણ]{3} ⟦[millimeter]{mm}⟧ -> [Millimeter]{mm}   [Capitalise the first Latin-script word of the sentence; preserve the written representatio]
+   GU-110 applied gemini+gpt: saving surgery થઈ જાય. એટલે ⟦surgery⟧ -> Surgery   [Capitalise medical procedures like Surgery as per SOP. | RT/SOP: capitalise medical proced]
+   GU-110 suggested gpt: saving surgery થઈ જાય. એટલે ⟦surgery⟧ -> Surgery   [SOP: capitalise the first Latin-script word of a sentence.]
+   GU-145 applied gemini+gpt: આવજો. હા. કે જેથી આપણે ⟦injection⟧ -> Injection   [Capitalise drug classes/therapies like Injection as per CASE rules. | SOP capitalises medi]
+
+--- 4_MID_SENTENCE / GT_AGREES
+   GU-017 applied gemini+gpt: તો clinically તો મને seasonal ⟦viral⟧ -> Viral   [Capitalise diagnoses and medical conditions like Seasonal Viral. | SOP: capitalise each ma]
+   GU-017 applied gemini+gpt: તો clinically તો મને ⟦seasonal⟧ -> Seasonal   [Capitalise diagnoses and medical conditions like Seasonal Viral. | SOP: capitalise each ma]
+   GU-024 applied gemini+gpt: શબ્દ વાપરે. Spine surgeon. Spine ⟦surgeon⟧ -> Surgeon   [Capitalize specialist titles like Spine Surgeon. | SOP: capitalise every main word of a sp]
+   GU-024 applied gemini+gpt: તો અલગ શબ્દ વાપરે. Spine ⟦surgeon.⟧ -> Surgeon.   [Capitalize specialist titles like Spine Surgeon. | SOP: capitalise every main word of a sp]
+   GU-024 applied gemini+gpt: છે. હા. Suppose તમે orthopedic ⟦surgeon⟧ -> Surgeon   [Capitalize specialist titles like Orthopedic Surgeon. | SOP: capitalise every main word of]
+   GU-024 applied gemini+gpt: અલગ છે. હા. Suppose તમે ⟦orthopedic⟧ -> Orthopedic   [Capitalize specialist titles like Orthopedic Surgeon. | SOP: capitalise every main word of]
+
+--- 4_MID_SENTENCE / GT_DISAGREES
+   GU-004 suggested gemini: પણ operation કરતા હોય, તો ⟦brain⟧ -> Brain   [Capitalise Brain when it is part of a medical context/diagnosis or referring to the organ ]
+   GU-017 suggested gpt: <is> તો ⟦clinically⟧ -> Clinically   [SOP: capitalise the first Latin-script word of a sentence.]
+   GU-024 applied gemini+gpt: છે, એ Anaesthetist છે એટલે ⟦anaesthesiaના⟧ -> Anaesthesiaના   [Capitalize medical therapies/specialties like Anaesthesia. | SOP: capitalise names of medi]
+   GU-024 applied gemini+gpt: surgeon. Spine surgeon એટલે Orthopedic ⟦surgeryમાં⟧ -> Surgeryમાં   [Capitalize medical specialties/procedures like Orthopedic Surgery. | SOP: capitalise every]
+   GU-024 applied gemini+gpt: છે, એ Anaesthetist છે એટલે ⟦anaesthesiaના⟧ -> Anaesthesiaના   [Capitalise medical specialties/drug classes/therapies like Anaesthesia. | RT/SOP: capitali]
+   GU-024 applied gemini+gpt: Surgeon. Spine Surgeon એટલે Orthopedic ⟦surgeryમાં⟧ -> Surgeryમાં   [Capitalise multi-word medical terms and procedures like Orthopedic Surgery as per CASE rul]
+
+--- 4_MID_SENTENCE / UNCLEAR
+   GU-110 applied gemini+gpt: એ શું થાય, life saving ⟦surgery⟧ -> Surgery   [Capitalise multi-word medical procedures/therapies as per SOP. | RT/SOP: capitalise every ]
+   TE-056 suggested gemini: Sure, I will speak uh, ⟦doctor⟧ -> Doctor   [Capitalise specialist titles and forms of address like Doctor.]
+   TE-190 applied gemini+gpt: use చేశారు. ఈ Guar gum ⟦fiber,⟧ -> Fiber,   [Capitalize every main word of multi-word medical terms, supplements, or therapies like Gua]
+   TE-190 applied gemini+gpt: hmm. Guar gum ⟦fiber⟧ -> Fiber   [Capitalize every main word of multi-word medical terms, supplements, or therapies like Gua]
+   TE-202 suggested gpt: మనకి తెలవవు. hmm. Microscopically, అంటే ⟦sperm⟧ -> Sperm   [Capitalise the first Latin-script word of a sentence.]
+
+
+RAW MODEL ANSWERS
+GU-026/original gemini: 'englishમાં' -> 'Englishમાં'  WHY: Capitalise English as it is a language name and the first Latin-script word of a sentence/clause.
+GU-026/original gpt: 'englishમાં' -> 'Englishમાં'  WHY: SOP: capitalise the first Latin-script word of a sentence.
+GU-026/ground_truth gpt: 'englishમાં' -> 'Englishમાં'  WHY: SOP: capitalise the first Latin-script word of a sentence.
+GU-031/ground_truth gemini: 'એ timeમાં' -> 'એ Timeમાં'  WHY: Capitalise the first Latin-script word of a sentence as per SOP.
+GU-031/ground_truth gpt: 'timeમાં' -> 'Timeમાં'  WHY: SOP: capitalise the first Latin-script word of a sentence.
+GU-150/original gemini: 'uh, advise' -> 'uh, Advise'  WHY: Capitalise the first Latin-script word of a sentence, ignoring preceding fillers.
+GU-150/original gpt: 'advise' -> 'Advise'  WHY: Capitalise the first Latin-script word of the sentence; leave the filler and its punctuation unchanged.

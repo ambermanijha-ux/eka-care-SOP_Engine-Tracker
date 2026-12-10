@@ -74,3 +74,11 @@ Answered items are implemented (see `rules/rulebook.yaml`, sources "QC decision 
 - **Telugu Q4.5:** which honorifics stay separate (`గారు` provisional, kept separate).
 - **Telugu:** a mid-sentence `ah` before a noun can be the word ఆ ("that"); the QC rule turns it into `uh`.
 - **Mansi's spacing request:** only the safe parts are code (collapse double spaces, one space after `.`/`,`/`?` before a word).
+
+## 8. New questions from the per-rule review (30 Nov 2026)
+- **Medical adjectives on their own** ("cardiac", "neurological", "renal", ...): capitalise or not? Batch-1 reviewers capitalised 5 of 7. The SOP lists nouns only. The engine **suggests** them (dictionary category `medical_adjective`, all in `needs_qc`) and never applies them.
+- **Physiotherapy / Weight:** the SOP names both as capitalised, but reviewers are split (1 of 5, 1 of 4). Suggest-only until QC confirms.
+- **Gujarati joins outside the approved list:** reviewers glued `જ` (`પાણીજ`, `સામેજ`), `તુ` (`ગયુંતુ`) and `ન` (`ટીપાન`). Not on the QC list, so the engine does not join them. Should any of them be?
+- **Reviewer casing that contradicts the SOP examples:** "Dysuria" (SOP: symptoms lowercase, `dysuria` is its example), "sleep study" (SOP CAPS_MEDICAL example: `Sleep Study`), "Left Hip Replacement" (SOP: `left Hip Replacement`), "Antral and Body Biopsies" (SOP: `antral and body Biopsies`), "[three june twenty five]" (SOP: month capitalised), "Cerebrovascular disease" (SOP: each main word of a diagnosis). The engine follows the SOP. Please confirm.
+- **Telugu reply-position `ah`:** the engine changes it only when two judges (Gemini and GPT) agree on ఆ or uh. Otherwise it is kept and flagged for the reviewer to listen. This keeps an `ah` that QC said may not stay, so a decision is needed on whether that is acceptable.
+- **Telugu `huh`:** reviewers kept it 7 of 8 times; it is left alone.

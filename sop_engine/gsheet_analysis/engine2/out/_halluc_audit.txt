@@ -1,0 +1,86 @@
+record keys: id, lang, src, input, tierA, final, a_edits, a_blocked, b_edits, b_suggestions, b_rejected, flags, errors
+b_edits keys: ['tier', 'model', 'rule', 'before', 'after', 'why', 'token_index', 'start', 'context_before', 'context_after', 'text_before', 'text_after']
+b_suggestions keys: ['tier', 'model', 'rule', 'before', 'after', 'why', 'token_index']
+b_rejected keys: ['tier', 'model', 'rule', 'before', 'after', 'why', 'blocked_reason']
+
+Tier B: applied atoms 181, single-model suggestions 448, guard-rejected 73
+reject reasons: [["would lowercase a sentence start", 17], ["CASE edit touches <is> or the written side", 13], ["JOIN_SUFFIX: not an allowed suffix", 13], ["JOIN_SUFFIX must remove exactly one space", 8], ["spoken content would change", 7], ["", 6], ["CASE edit changes more than letter case", 4], ["written side would change", 2], ["QUESTION_MARK edit changes more than the end mark", 1], ["SENTENCE_BREAK adds no full stop", 1], ["edit touches a filler or its punctuation (audio decision)", 1]]
+applied by category: [["B_CASE", 157], ["B_QUESTION_MARK", 7], ["B_SENTENCE_BREAK", 6], ["B_BRACKET_FORMAT", 5], ["B_LIST_COMMA", 3], ["B_JOIN_SUFFIX", 3]]
+rows where Tier B changed spoken words: 0 []
+rows where Tier A changed spoken words: 0 []
+
+rows with B edits vs GT_fixed: better 40, worse 66, same 6
+GU-024/ground_truth +2: 'anaesthesiaના'->'Anaesthesiaના'; 'surgeryમાં'->'Surgeryમાં'
+GU-026/original +1: 'englishમાં'->'Englishમાં'
+GU-031/ground_truth +1: 'timeમાં'->'Timeમાં'
+GU-032/original +1: 'છે'->'છે.'
+GU-032/ground_truth +1: 'છે'->'છે.'
+GU-033/ground_truth +2: 'operation'->'Operation'; 'minor'->'Minor'
+GU-040/ground_truth +1: 'doctor'->'Doctor'
+GU-053/ground_truth +1: 'pressureની'->'Pressureની'
+GU-064/original +2: 'try'->'Try'; 'કર'->'કર.'
+GU-064/ground_truth +2: 'try'->'Try'; 'કર'->'કર.'
+GU-075/original +2: 'રીત ના'->'રીતના'
+GU-075/ground_truth +2: 'રીત ના'->'રીતના'
+GU-080/original +3: 'dilatation'->'Dilatation'; 'dilatation.'->'Dilatation.'; 'dilatation.'->'Dilatation.'
+GU-080/ground_truth +4: 'dilatation'->'Dilatation'; 'dilatation.'->'Dilatation.'; 'guided'->'Guided'; 'dilatation.'->'Dilatation.'
+GU-101/ground_truth +2: 'screening.'->'Screening.'; 'cervical'->'Cervical'
+GU-110/original +5: 'surgeryનું'->'Surgeryનું'; 'surgery'->'Surgery'; 'surgery'->'Surgery'; 'saving'->'Saving'; 'life'->'Life'
+GU-112/ground_truth +1: 'ray,'->'Ray,'
+GU-121/ground_truth +1: 'operation'->'Operation'
+GU-145/original +1: 'injection'->'Injection'
+GU-145/ground_truth +1: 'injection'->'Injection'
+GU-150/original +1: 'advise'->'Advise'
+GU-157/original +1: 'મને.'->'મને?'
+GU-157/ground_truth +1: 'મને.'->'મને?'
+GU-158/original +1: 'doctor'->'Doctor'
+GU-167/original +1: 'exercise'->'Exercise'
+GU-182/ground_truth +1: 'lotion'->'Lotion'
+GU-188/original +1: 'sacralization'->'Sacralization'
+GU-188/ground_truth +1: 'sacralization'->'Sacralization'
+GU-191/ground_truth +1: 'drops'->'Drops'
+TE-014/ground_truth +1: 'proteinuria'->'Proteinuria'
+TE-018/original +1: 'adrenal'->'Adrenal'; 'lesions'->'Lesions'; 'lytic'->'Lytic'; 'body'->'Body'
+TE-018/ground_truth +2: 'lesions'->'Lesions'; 'lytic'->'Lytic'
+TE-025/original +1: 'testని'->'Testని'
+TE-031/original +1: 'score'->'Score'
+TE-031/ground_truth +1: 'score'->'Score'
+TE-039/original +1: 'sir.'->'Sir.'
+TE-052/original +1: 'timeలో.'->'Timeలో.'
+TE-052/ground_truth +1: 'timeలో.'->'Timeలో.'
+TE-053/original +3: 'vaccine'->'Vaccine'; 'antibodies'->'Antibodies'; 'vaccine'->'Vaccine'
+TE-055/original +1: 'spacer'->'Spacer'
+TE-071/original +1: 'weight'->'Weight'
+TE-071/ground_truth +1: 'weight'->'Weight'
+TE-091/original +1: 'అని.'->'అని?'
+TE-092/original +1: 'surgery'->'Surgery'
+TE-092/ground_truth +1: 'surgery'->'Surgery'
+TE-093/ground_truth +1: 'surgery'->'Surgery'
+TE-095/ground_truth +1: 'just'->'Just'
+TE-107/original +2: 'dieticians'->'Dieticians'; 'dieticians'->'Dieticians'
+TE-107/ground_truth +2: 'dieticians'->'Dieticians'; 'dieticians'->'Dieticians'
+TE-114/original +2: 'doctor'->'Doctor'; 'anesthesia'->'Anesthesia'
+TE-114/ground_truth +2: 'doctor'->'Doctor'; 'anesthesia'->'Anesthesia'
+TE-128/original +2: 'test'->'Test'; 'blood'->'Blood'
+TE-128/ground_truth +2: 'test'->'Test'; 'blood'->'Blood'
+TE-138/ground_truth +1: 'test'->'Test'
+TE-143/ground_truth +1: 'emotional'->'Emotional'
+TE-148/original +2: 'physio'->'Physio'; 'physio'->'Physio'
+TE-148/ground_truth +2: 'physio'->'Physio'; 'physio'->'Physio'
+TE-149/ground_truth +2: 'physio'->'Physio'; 'physio'->'Physio'
+TE-150/original +1: 'first'->'First'
+TE-154/original +1: 'gall'->'Gall'
+TE-160/original +1: 'operationలు'->'Operationలు'
+TE-181/ground_truth +3: 'scan'->'Scan'; 'scan'->'Scan'; 'scan'->'Scan'
+TE-190/ground_truth +5: 'fiber,'->'Fiber,'; 'gum'->'Gum'; 'Fiber'->'fiber'; 'fiber'->'Fiber'; 'gum'->'Gum'
+TE-202/original +1: 'count'->'Count'
+TE-202/ground_truth +1: 'count'->'Count'
+TE-204/ground_truth +4: 'attacks'->'Attacks'; 'panic'->'Panic'; 'attacks'->'Attacks'; 'panic'->'Panic'
+
+per-atom effect vs GT_fixed:
+  B_BRACKET_FORMAT     good   5 bad   0 neutral   0
+  B_CASE               good  52 bad 101 neutral   2
+  B_JOIN_SUFFIX        good   1 bad   2 neutral   0
+  B_LIST_COMMA         good   3 bad   0 neutral   0
+  B_QUESTION_MARK      good   4 bad   3 neutral   0
+  B_SENTENCE_BREAK     good   0 bad   6 neutral   0

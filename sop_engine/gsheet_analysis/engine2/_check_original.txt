@@ -1,0 +1,29 @@
+original: WER vs GT_fixed 0.1118 -> 0.0858
+A01_WS_COLLAPSE              good   0 bad   0 neutral  30
+A02_SPACE_BEFORE_PUNCT       good   1 bad   1 neutral   0
+A03_SPACE_AFTER_PUNCT        good   5 bad   1 neutral   1
+A06_PAIR_SEPARATION          good   2 bad   0 neutral   0
+A07_BROKEN_BRACKET           good   1 bad   0 neutral   0
+A08_IDENTICAL_SIDES          good   1 bad   0 neutral   0
+A09_SEGMENT_WORDS            good   2 bad   0 neutral   0
+A10_NATIVE_LATIN_SPLIT       good   1 bad   1 neutral   0
+A12_FILLER_LOWER             good   8 bad   0 neutral   0
+A13_EH_TO_UH                 good   4 bad   0 neutral   0
+A14_GU_AH_MID                good   3 bad   0 neutral   0
+A15_JOIN_LATIN_SUFFIX        good  40 bad   0 neutral   0
+A16_JOIN_PAIR_SUFFIX         good  13 bad   0 neutral   0
+A17_JOIN_GU_NATIVE           good  19 bad   0 neutral   0
+A18_SENTENCE_CAP             good   6 bad   0 neutral   0
+A19_RT_CAPS                  good  17 bad   0 neutral   0
+A20_DATE_SPOKEN_CASE         good   4 bad   0 neutral   0
+A21_NOUGHT                   good   2 bad   0 neutral   0
+A22_SPELLING                 good   1 bad   0 neutral   0
+A23_SMALL_COUNT_WORDS        good   2 bad   0 neutral   0
+A26_DATE_WRITTEN             good   1 bad   0 neutral   0
+
+BAD:
+A03_SPACE_AFTER_PUNCT	GU-109	 ready થઈ ગયું તુ.⟦⟧umhm. પછી નથી થઈ?   →   ready થઈ ગયું તુ.⟦ ⟧umhm. પછી નથી થઈ? 
+A02_SPACE_BEFORE_PUNCT	GU-142	ય ને તયે કરાઈ દેજો⟦ ⟧.  →  ય ને તયે કરાઈ દેજો⟦⟧.
+A10_NATIVE_LATIN_SPLIT	TE-011	ట్లేదని చూస్తున్నా⟦⟧tch. umhm. అది చూస  →  ట్లేదని చూస్తున్నా⟦ ⟧tch. umhm. అది చూస
+
+BLOCKED:

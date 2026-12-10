@@ -1,6 +1,6 @@
 # Handoff manual: reproducing the whole pipeline
 
-This manual lets someone new rebuild, re-evaluate and extend the Pulse SOP compliance engine. Every step names its command, inputs, outputs, the settings it uses and the numbers you should see. Run all commands from `sop_engine/`. Install and `.env` setup are in `setup.md`.
+This manual lets someone new rebuild, re-evaluate and extend the Pulse SOP compliance engine. The second engine (engine2) is in §7e. The live tracker service and its default ruleset, the client's Pulse LLM Check document (8 Dec 2026), are in §7f. Every step names its command, inputs, outputs, the settings it uses and the numbers you should see. Run all commands from `sop_engine/`. Install and `.env` setup are in `setup.md`.
 
 There are two ways to reproduce:
 
@@ -18,7 +18,7 @@ There are two ways to reproduce:
 | rule | how it is enforced |
 |---|---|
 | Never print, log or commit secret values; print only variable names | `engine/llm.py` reads `.env` with `dotenv_values`; `scripts/check_secrets.py` (exit 1 on hit) |
-| The SOP goes only to the LiteLLM endpoint | Gemini and GPT prompts contain rulebook text; the Sarvam prompts never do (`prompts/sarvam_*`) |
+| The SOP goes only to the LiteLLM endpoint | Gemini and GPT prompts contain rulebook text; the Sarvam prompts never do (`prompts/sarvam_*`). Exception on record: the engine2 GT audit let chat sub-agents read SOP text (`history.md` R17) |
 | The test split is not read until the final run | `eval/run_engine.py` refuses `--split test` unless `--final` and `experiments/FROZEN` |
 | No dev or test strings in prompts, rules or code | `scripts/check_leakage.py` (6-gram check; exit 1 on hit) |
 | Few-shots only from train | `scripts/build_fewshots.py` reads only `split == "train"` |
@@ -36,7 +36,7 @@ There are two ways to reproduce:
 | `paths.dataset` | `../trial_data/Batch1_QC_reviews_GU_TE_clean.xlsx` | 413 rows; columns `2une_transcripts, ground_truth, reviewer_comment, verdict` |
 | `paths.sop_pdf` / `retraining_pdf` | `../SOP/Pulse SOP.pdf`, `../SOP/Pulse_Annotator_Retraining.pdf` | the authority; the Retraining doc overrides the SOP |
 | `paths.cache_db` | `cache/llm_cache.sqlite` | cache plus spend ledger |
-| `budget_usd` | `50.0` | hard cap, checked before every uncached call (raised from 20 at the Phase-2 checkpoint) |
+| (no `budget_usd`) | – | no budget cap: removed by the owner on 30 Nov 2026 (was 20, then 50). Spend is still tracked |
 | `seed` | `1729` | split shuffling |
 | `max_concurrency` | `8` | thread pool and semaphore (`.env MAX_CONCURRENCY` overrides) |
 | `request_timeout_s` | `180` | per call |
@@ -44,11 +44,12 @@ There are two ways to reproduce:
 | `models.gemini` | `id_env: IRON_GEMINI_MODEL` (= `vertex_ai/gemini-3.5-flash`), key `IRON_GEMINI_API_KEY`, `params: {temperature: 0, reasoning_effort: low}` | |
 | `models.sarvam` | `id: sarvam-105b`, `SARVAM_API_BASE` + `SARVAM_API_KEY`, `params: {temperature: 0}` | reasoning made the judge worse (5/8 vs 6/8 on a probe) |
 | `price_per_mtok` | gpt 2/10, gemini 1.5/9, sarvam 0.5/1.5 | fallback only; the proxy's `x-litellm-response-cost` header is used when present. Sarvam has no header, so its cost is an estimate |
-| `prompt_versions` | `gemini: v003, gpt: v004, judge: v001, labeler: v001` | v002/v003 are the frozen test versions (`experiments/FROZEN`); v003/v004 align the focus bullets with the QC sign-off (i10) |
+| `prompt_versions` | `gemini: v003, gpt: v004, judge: v001, ah_judge: v001, labeler: v001` | v002/v003 are the frozen test versions (`experiments/FROZEN`); v003/v004 align the focus bullets with the QC sign-off (i10). gpt v005 (clause-comma flags) was tried in i12 and reverted. `ah_judge` = the Telugu `ah` prompt (i11) |
 | `splits` | `train 0.6, dev 0.2, test 0.2` | |
 | `fillers.apply_sources` / `suggest_sources` | `[SOP, QC_SHEET]` / `[PROPOSED]` | which filler-lexicon mappings (`rules/filler_lexicon.json`) are applied vs only suggested |
 | `punctuation.filler_comma` | `suggest` | only used when opts `qc_rules` is off; with the QC rules on, punctuation around fillers is an audio flag |
 | `judge_model` | `gemini` | QC sign-off (i10): Gemini replaces Sarvam as the verification judge (train calibration 88/126 correct edits accepted vs Sarvam ~60/155) |
+| `ah_judge_vote` | `[gemini, gpt]` | Telugu reply-position `ah`: every listed model must give the same label (yes → ఆ, hesitation → uh), else the `ah` is kept and flagged. Train: Gemini alone 26 right / 14 wrong; agreement 16 / 5 (19 flagged). `[gemini]` = the i11 behaviour |
 | `judge_veto_rules` | `AFFIRMATION_NOT_FILLER, SUFFIX_JOIN_NATIVE, FILLER_AH_EH, LOWER_NON_MEDICAL, NUM_UNDER3_WORDS, SPOKEN_SIDE_VERBATIM, BRAND_FORMAT` | from judge calibration on train (step 3.3); SUFFIX_JOIN_NATIVE added at the QC sign-off (LLM ને/ના joins need a justification) |
 
 Constants in code:
@@ -63,7 +64,9 @@ Constants in code:
 | `engine/qc_rules.py` | `GU_JOIN_ALWAYS`, `GU_JOIN_AFTER_ENGLISH`, `TE_SUFFIXES` | થી માં નો ની નું નાં (always, also after a Gujarati word); ને ના (only after an English word / bracket, not before `?`/`,`, ના not before a verb); లో కి కు ని ను తో గా ఉ |
 | `engine/qc_rules.py` | `HONORIFICS`, `NUM_WORDS`, `GU_NEG_VERBS`, `LIST_CATS` | split exceptions, negation guard, list-comma dictionary categories (drug + drug pairs never split) |
 | `engine/linter.py` | number-word misspelling hint | `fuzz.ratio` ≥ 80 to an English number word (or `not`/`naught`) |
-| `engine/normalizer.py` | `ah_policy` | `none` since the QC sign-off: Gujarati `ah`/`eh` stay; Telugu `ah`/`eh` are resolved in `engine/qc_rules.py` (mid-sentence → uh in code, reply position → judge ఆ/uh) |
+| `engine/normalizer.py` | `ah_policy` | `none` since the QC sign-off: Gujarati `ah`/`eh` stay; Telugu `ah`/`eh` are resolved in `engine/qc_rules.py` (mid-sentence → uh in code, reply position → `ah` judge: ఆ / uh / kept + flagged) |
+| `engine/qc_rules.py` | `_DUR`, dose words | NUM_UNDER3_WORDS code case: duration/count nouns (years, months, weeks, days, hours, times) after a Latin word; never after tablet/tab/capsule/cap/mg/ml/dose/number/no/page/room/bed |
+| `rules/medical_terms.yaml` | `medical_adjective` | 15 standalone medical adjectives (Cardiac, Neurological, …), all in `needs_qc`: suggested, never applied (OPEN_QUESTIONS §8) |
 | `engine/normalizer.py` | `sent_start_cap` | on after `. ? !` |
 | `engine/normalizer.py` | `sent_start_cap_text_start` | off |
 | `eval/dataset.py` | misaligned ground truth | `fuzz.ratio(input, gt) < 40` |
@@ -85,7 +88,7 @@ Constants in code:
    - caches on sha256(model, prompt_version, params, messages), storing only parseable JSON;
    - retries 5 times with exponential backoff, except that a 400 that isn't a context error is not retried;
    - limits concurrency with a semaphore and protects sqlite with a lock;
-   - checks the budget before every uncached call;
+   - records the spend of every uncached call (no cap since 30 Nov 2026);
    - uses `max_completion_tokens` for GPT and `max_tokens` for the others.
 5. **Commit.**
 
@@ -163,7 +166,7 @@ Show: model IDs and cost per dev run (about $1.7–3.7 uncached), rulebook count
 
 - The identity floor applies to the **lenient** rate.
 - The primary target is `sop_target_clean`.
-- The budget is $50.
+- The budget was $50; the cap was removed on 30 Nov 2026 (spend is still tracked).
 - "Treat the SOP as the most important text; guardrail heavily."
 
 **Commit.**
@@ -197,8 +200,9 @@ Show: model IDs and cost per dev run (about $1.7–3.7 uncached), rulebook count
 |---|---|---|
 | `prompts/gemini_lang_script_v002.md` | Gemini | shared template with `{{STAGE_NAME}} {{LANG_NAME}} {{RULES}} {{OTHER_RULES}} {{FEWSHOTS}} {{NEGATIVES}} {{HINTS}} {{LANG}} {{TEXT}} {{EXTRA_SCHEMA}}` and a stage-specific "Your focus" section |
 | `prompts/gpt_format_heuristics_v003.md` | GPT | same template; also returns `flags` |
-| `prompts/sarvam_judge_v001.md` | Sarvam | one yes/no question; placeholders `{{LANG_NAME}} {{TEXT}} {{BEFORE}} {{AFTER}} {{QUESTION}}`; output `{"reason","answer"}`, with the reason first |
-| `prompts/sarvam_scan_v001.md` | Sarvam | lists English words still in Indic script |
+| `prompts/sarvam_judge_v001.md` | the judge (Sarvam until 29 Nov 2026, Gemini since) | one yes/no question; placeholders `{{LANG_NAME}} {{TEXT}} {{BEFORE}} {{AFTER}} {{QUESTION}}`; output `{"reason","answer"}`, with the reason first |
+| `prompts/sarvam_scan_v001.md` | the judge | lists English words still in Indic script |
+| `prompts/gemini_ah_judge_v001.md` | Gemini + GPT (i11/i13) | Telugu reply-position `ah`, the one occurrence marked ⟦ah⟧; output `{"reason","label": yes/hesitation/unsure}`. v002 (with a confidence field) was not better and is unused |
 
 - The template states 5 absolute rules (no audio, never change what was said, one owned rule id per edit, minimal exact `before`, when in doubt don't edit).
 - `{{RULES}}` is filled from the rulebook (statement + examples) for the stage's own rules. Telugu adds FILLER_AH_EH to Gemini's rules.
@@ -254,7 +258,7 @@ The loop, one change per iteration:
 4. Compare: `python -m eval.compare <base> iNN`, which prints KEEP or REVERT.
 5. Log it in `experiments/LOG.md`.
 6. Every 5 iterations, also run on train.
-7. Stop after 3 non-improvements in a row, after 20 iterations, or when the budget runs out.
+7. Stop after 3 non-improvements in a row, after 20 iterations, (the budget cap that also stopped it was removed on 30 Nov 2026).
 
 Our iterations (rerun them to verify):
 
@@ -353,6 +357,108 @@ The QC leads' answers (Gujarati and Telugu) are the source of truth over older S
 - **Reports**: `python scripts/qc_before_after.py dev:i09_punct_suggest:i10_qc train:final_train:i10_qc_train` → `experiments/qc_before_after.md`; `python scripts/relabel_report.py` → `experiments/relabel_report.md` + `outputs/relabel_report.xlsx` (conflicts + 25-row QC sample).
 - **Test split**: not re-run after the QC changes (it is locked); a fresh set of about 100 newly reviewed rows is needed as proof.
 
+## 7d. After the QC sign-off: i11–i13 (30 Nov 2026)
+- **Telugu `ah` judge** (`engine/stages.py::ask_ah`): the `ah` in question is marked ⟦ah⟧ (the old question never said which `ah` was meant). Three labels; `config.yaml: ah_judge_vote` models must agree; otherwise the `ah` is kept and returned as an audio flag ("write ఆ if it is a yes/okay reply, uh if it is a hesitation"). Gujarati reply-position `ah`/`huh` is marked the same way for the yes/no judge.
+- **More code rules** (`engine/qc_rules.py`, step 1c, each through the guards): DATE_SPOKEN_CASE (spoken side of a date pair: only the month capitalised), NUM_UNDER3_WORDS (`Almost 10 months` → `Almost ten months`, English context only, never after a dose word), BRACKET_PAIR_SPACING (Latin word glued before `[` → space; glued after `}` → suggestion). `BRACKET_PAIR_SPACING` joined the space-insertion shape family in `engine/shapes.py`.
+- **Audio flags added:** `, okay` → `. Okay` (SENTENCE_BOUNDARY) and undecided Telugu `ah`.
+- **Dictionary:** + General / Local / Spinal Anesthesia, + `antral` (keep lowercase), + 15 suggest-only medical adjectives.
+- **Scoring fixes** (`eval/metrics.py`): a suggestion/flag that proposes exactly the reviewer's change now counts as covering it (it used to be dropped); the reference verdict ignores QC "not an error" items.
+- **Safety check** compares numbers by value, so `10` → `ten` is not a spoken-word change.
+- **Tried and reverted:** gpt v005 clause-comma flags (i12: 93 flags for 2 hits, and 3 fixes lost to GPT variance).
+- **Per-rule table:** `python scripts/rule_table.py i13_fixes i13_fixes_train i13` → `experiments/i13_rule_table.md`.
+- **Results (i13, train + dev):** 244 SOP errors → 128 fixed, 72 suggested/flagged, 44 missed (82% coverage); 108 false positives, 66 of them required by a QC/SOP rule. The budget cap was removed (spend to date $43.45). Full story: `documents/history.md`.
+
+## 7e. Second engine: engine2 (`gsheet_analysis/`, clean copy in `/home/jovyan/aadi`)
+
+engine2 audits the ground truth (GT) of the 244-row QC sheet and measures how much WER is formatting. Diagrams: `architecture.md` §3. Scores, checks and open issues: `history.md` §8. Its own manual: `/home/jovyan/aadi/HANDOFF.md`. Install and first run: `setup.md` §9.
+
+It shares only `engine/llm.py` and `config.yaml` (models, concurrency) with the Pulse engine. **Run it in a copy**: most scripts overwrite their outputs in place.
+
+### Settings
+| where | setting | value |
+|---|---|---|
+| `engine2/tier_b.py` | `PROMPT_VERSION` | `engine2-tierB-v2` (part of the cache key) |
+| `engine2/tier_b.py` | categories | CASE, QUESTION_MARK, LIST_COMMA, BRACKET_FORMAT, JOIN_SUFFIX, SENTENCE_BREAK |
+| `engine2/tier_b.py` | apply rule | both models make the identical token-level change, and every guard passes |
+| `engine2/tier_b.py` | models | gemini and gpt, same settings as `config.yaml`; Sarvam is not used |
+| `engine2/tier_a.py` | rules | 26 (A01–A27, A19 removed) |
+| `spoken.py` | spoken projection | the guard for every edit |
+| `rule_harness.py`, `gtfix/review_overrides.py`, `gtfix/add_llm_results.py` | `EXCLUDE` | TE-009, TE-103, TE-136, GU-202 (corrupt GT) |
+
+### Rebuild steps (from `sop_engine/gsheet_analysis/`)
+| # | Command | Output | Expect |
+|---|---|---|---|
+| 1 | `python extract_pairs.py` | `pairs.jsonl` | 244 rows (GU 101, TE 143); also needs `trial_data/` |
+| 2 | `python diff_classify.py` | `hunks.jsonl`, `summary.json` | |
+| 3 | `python rule_harness.py` | `rule_results.json` | |
+| 4 | `python merge_reviews.py` | `hunks_labelled.jsonl`, `merged_report.json` | sheet WER 11.65% |
+| 5 | `python gtfix/build_inputs.py` | agent inputs | agent outputs are saved in `gtfix/prop_*`, `verdicts_*`; that step is manual |
+| 6 | `python gtfix/apply.py` | `candidates.jsonl` | 175 proposals |
+| 7 | `python gtfix/apply.py --final` | `gt_fixed.jsonl` | 167 changes, 107 rows |
+| 8 | `cp gtfix/gt_fixed.jsonl gtfix/gt_fixed_pre_policy.jsonl` | | only when rebuilding from scratch; **always run step 9 after step 7**, which overwrites the final GT |
+| 9 | `python gtfix/policy_30nov.py` | `gt_fixed.jsonl` | 3 reverted, 15 Doctor, 179 total |
+| 10 | `python gtfix/review_overrides.py gtfix/review_tab_download.xlsx` | `gt_reviewed.jsonl`, `_wer_review.txt` | 8.42 / 5.40 (240 rows, rules on both, review applied). The xlsx is only in `aadi` |
+| 11 | `python gtfix/export_gt_sheet.py` | `gt_sop_corrections.xlsx` | |
+| 12 | `python engine2/run.py --out <path>` | results | 488 runs; about $5 uncached |
+| 13 | `python engine2/evaluate.py` | WER files in `engine2/out/` | always reads `engine2/out/results.jsonl` |
+| 14 | `python engine2/build_excel.py`, `python gtfix/add_llm_results.py gt_sop_corrections_gsheet_download.xlsx` | workbooks | |
+
+### Reproduction check (3 Dec, scratch copy, dummy keys, $0)
+- Steps 1–5, 7, 9–11, 13–14 run. `pairs`, `hunks`, `hunks_labelled`, `merged_report`, the GT files and `_wer_review.txt` are byte-identical to the shipped ones.
+- Step 12 from cache: **460 of 488 runs complete** with the same final text and the same applied edits; **441 match the saved record in every field**. The other 19 differ in details only (edit explanations, rejected edits or flags). So "reproduced exactly" in `HANDOFF.md` holds for the text, not for every field.
+- The other 28 runs changed at Tier A (Doctor rule) and need API calls. With no API they are returned with `errors` filled in and are **not** complete: check `errors` before using the output.
+- Step 13 on the shipped files gives **9.01%** for "Engine A(original) vs GT_fixed" instead of 8.83%: old results, new GT. Run step 12 first.
+
+### Must hold for any change
+- No edit may change the spoken projection; word and filler identity never change without audio.
+- Report WER as raw + lenient, say which lenient definition, and say which sides were formatted.
+- 47 of the 244 rows are in the Pulse test split and 49 in dev: engine2 is in-sample on them. Never copy its strings into Pulse prompts or rules.
+- Any new prompt text gets a new `PROMPT_VERSION`.
+
+### To do next (in order)
+1. QC/owner answers on the engine conflicts (`history.md` §8.9, X1–X6).
+2. Add to `.gitignore` before any commit: `sop_engine/gsheet_analysis/docs/` (SOP text) and `sop_engine/data/gsheet/`. Decide on the transcript files in `gsheet_analysis/` too. None of them is ignored today.
+3. Owner decision: the report drops Tier B, the spec scales it to 54 h. If scaled, do T1 (Doctor in Tier B) and the acceptance test first; spec in `/home/jovyan/aadi/docs/NEXT_STEPS_packed_llm_spec.md`. **Nothing of it is built.**
+4. Spec item T4 edits the shared `engine/llm.py`: re-run `tests/test_qc_rules.py`, `check_spoken_safety.py` and a Pulse dev run afterwards.
+5. Keep the SOP PDFs in `aadi/SOP` and `outputs/tierB_packed_handoff.zip` private.
+
+Spend to date, both engines: **$55.54** (engine2: $4.50 prompt v1 + $5.01 prompt v2). With the Pulse LLM Check runs of 8 Dec (§7f) the total is **about $56.94**.
+
+## 7f. Live tracker: the Pulse LLM Check ruleset (`SOP_live_tracker/`, 8 Dec 2026)
+
+The live tracker (FastAPI, built 4 Dec) checks each submitted transcript. Since 8 Dec its default ruleset is the client document `SOP_live_tracker/example_shot_learning_examples/Pulse LLM Check.md`. The rules, the guards, the results and the conflicts with the 29 Nov QC answers are in `SOP_live_tracker/docs/PULSE_CHECK.md` and `history.md` §9. Run the commands below from `SOP_live_tracker/`.
+
+### Settings
+| setting | value | where |
+|---|---|---|
+| ruleset | `SOP_TRACKER_RULESET=pulse_check` (default); `engine` = this engine, unchanged | `.env` / environment |
+| LLM role | `SOP_TRACKER_CHECK_MODEL=gemini` (temperature 0, from `sop_engine/config.yaml`) | `.env` / environment |
+| prompt | the document + the JSON contract in `llm_check.py`; version `pulse_llm_check_v1_<doc sha256[:10]>` | `service/pulse_check/` |
+| `engine_version` | hash of the ruleset name + every `.py`/`.md` in `service/pulse_check/` | `service/runner.py` |
+| keys | `IRON_LLM_BASE_URL`, `OPENAI_API_KEY`, `IRON_GEMINI_API_KEY`, `IRON_GEMINI_MODEL`, read from the service env (`SOP_TRACKER_ENV_FILE`), not from `sop_engine/../.env` | `service/settings.py` |
+
+### Rebuild and check, with expected results
+1. `python -m pytest -q tests` → **107 passed, 1 skipped** (Example 35 needs the LLM). Free, no network.
+2. Code tier on the 39 worked examples → 38/39 exact. This is covered by step 1.
+3. Code tier on Batch-1 train+dev (321 rows), filtering rows by `data/splits/{train,dev}.txt` **before** reading any text (never test) → 0 crashes, 0 non-idempotent rows, about 0.5 ms per row.
+4. Live LLM, 39 examples, with `SOP_TRACKER_ENV_FILE=../.env` → 39/39 exact, about $0.70. Print variable names only, never values.
+5. Live LLM, 40 dev rows → about $0.017 per check. Read through what the LLM added and what the guards rejected.
+6. Service smoke test: start `python -m service` on a spare port with a scratch `SOP_TRACKER_DATA_DIR`, then call `POST /v1/check` with `wait_ms` → `status complete`, `tier full`, `llm.status ok`. Grep the log for key patterns.
+7. `bash scripts/package.sh` → `../SOP_live_tracker_YYYYMMDD.zip` (83 files on 8 Dec). The script fails if a key-like string is found.
+
+### Must hold for any change
+- The document is the authority. Every issue cites its rule id, severity and category, and the 39 worked examples stay green.
+- Keep the two copies identical: `example_shot_learning_examples/Pulse LLM Check.md` and `service/pulse_check/Pulse_LLM_Check.md`. A test checks this.
+- Check rules are never applied (they are confirm items). An LLM fix must pass every guard in `llm_check.py`: no spoken word changed, the rule's own shape of change, no overlap with a code-tier issue.
+- A new word in `lexicon.py` must not break an example. Ambiguous terms go to C7 (confirm), never to an automatic fix.
+- Live runs: train/dev rows only. `sop_engine/cache/llm_cache.sqlite` now holds dev transcripts: keep it private and out of zips (`package.sh` excludes it).
+- `SOP_live_tracker/docs/history.md` is a copy of this folder's `history.md`. Copy it again before packaging.
+
+### To do next
+1. QC confirmation that the document replaces the conflicting 29 Nov answers (`history.md` §9.6).
+2. A larger dev review, or a fresh batch, before quoting a precision figure for LLM-added fixes. Debatable calls still pass the guards, for example `irregular Period` and `{CT Scan}`.
+3. Not built yet: when the client updates the document, the new version has to be copied in by hand and tested.
+
 ## 8. Where everything is recorded
 - `experiments/LOG.md`: every decision, finding, iteration and cost, in order.
 - `experiments/runs/<run_id>/`:
@@ -361,3 +467,6 @@ The QC leads' answers (Gujarati and Telugu) are the source of truth over older S
   - `outputs.jsonl`: per-row text, edits, suggestions and logs;
   - `summary.json`.
 - `rules/CONFLICTS.md`, `rules/OPEN_QUESTIONS.md`: what QC needs to decide.
+- `documents/history.md`: the whole story; §8 is engine2, §9 the live tracker and the Pulse LLM Check ruleset.
+- Live tracker: `SOP_live_tracker/docs/PULSE_CHECK.md` (ruleset, guards, results), `docs/API.md`, `docs/INSTALL.md`, `service/pulse_check/PLAN.md`.
+- engine2: `gsheet_analysis/SOP_engine_report.md`, `gsheet_analysis/engine2/out/`, `gsheet_analysis/gtfix/`, and `/home/jovyan/aadi/HANDOFF.md`.

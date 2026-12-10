@@ -1,0 +1,23 @@
+539 ('pass1', ('auto_cls', 'decidable', 'gt_ok', 'h', 'note', 'pattern', 'row', 'sop_ref'))
+156 ('pass1', ('row', 'unfixed_in_gt'))
+486 ('pass2', ('agree', 'comment', 'h', 'p1_decidable', 'p1_gt_ok', 'p2_decidable', 'p2_gt_ok', 'row'))
+6 ('pass2', ('agree', 'comment', 'h', 'p1_decidable', 'p1_gt_ok', 'p1_pattern', 'p2_decidable', 'p2_gt_ok', 'row'))
+4 ('pass2', ('agree', 'comment', 'h', 'p1_decidable', 'p1_gt_ok', 'p1_pattern', 'p2_decidable', 'p2_gt_ok', 'row', 'rule_reliable'))
+43 ('pass2', ('agree', 'comment', 'h', 'p1_decidable', 'p1_gt_ok', 'p2_decidable', 'p2_gt_ok', 'row', 'rule_reliable'))
+156 ('pass2', ('row', 'unfixed_check'))
+25 ('pass2', ('comment', 'h', 'row'))
+## review/pass1_GU_A.jsonl {"row": "GU-002", "h": 0, "auto_cls": "LEX_SPELL", "pattern": "medicine-timing word misheard/misspelt (જયમાં→જઈમાં)", "sop_ref": "RT Incorrect words: 'દવસમાં બે વાર જયમાં પહેલા → દવસમાં બે વાર જમ્યા પહેલા'", "decidable": "audio", "gt_ok": "no", "note": "RT gives this exact phrase with Right=જમ્યા, GT wrote જઈમાં (reviewer comment even keeps જયમાં); hunk also merges a comma insert (see extra)."}
+
+## review/pass1_GU_A.jsonl {"row": "GU-004", "unfixed_in_gt": ["'hmm કે' standalone filler without full stop (reviewer comment itself says 'hmm. કે')", "'દર્દીઓ માં', 'ભાગ માં' Gujarati word + postposition not joined (RT)", "'blood vessel માંથી' English word + suffix not joined (RT)"]}
+
+## review/pass2_GU_A.jsonl {"row": "GU-002", "h": 0, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "no", "p2_gt_ok": "no", "agree": true, "comment": ""}
+
+## review/pass2_GU_A.jsonl {"row": "GU-002", "h": "extra", "p1_pattern": "missing pause comma before next clause (પહેલા → પહેલા,)", "p1_decidable": "text_lm", "p2_decidable": "text_lm", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+
+## review/pass2_GU_A.jsonl {"row": "GU-004", "h": "extra", "p1_pattern": "double space removed (',  hmm' and 'hmm.  અને')", "p1_decidable": "text_rule", "p2_decidable": "text_rule", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": "double-space collapse: fixed in GU-004/039/052/062 but GT keeps double spaces in GU-026 (x2) and GU-047 -> not reliable vs GT", "rule_reliable": false}
+
+## review/pass2_GU_A.jsonl {"row": "GU-004", "h": 1, "p1_decidable": "text_rule", "p2_decidable": "text_rule", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": "Latin+postposition join: GT joined 7 (part/english/Radiation/doctor/spicy/season x2) but left ~13 (vessel માંથી, surgery માં, spine ની, patients ને, exercise નો, time થી/વાળું, Anatomy વાળું, pressure ની, trigger ને, cough ને, calf માં x2, Thakkar ને)
+## review/pass2_GU_A.jsonl {"row": "GU-004", "unfixed_check": [{"claim": "'hmm કે' standalone filler without full stop (reviewer comment itself says 'hmm. કે')", "valid": true}, {"claim": "'દર્દીઓ માં', 'ભાગ માં' Gujarati word + postposition not joined (RT)", "valid": true}, {"claim": "'blood vessel માંથી' English word + suffix not joined (RT)", "valid": true}]}
+
+## review/pass2_GU_A.jsonl {"row": "GU-027", "h": "missed", "comment": "unfixed in GT: '[આઠ August]{8 August}' – SOP date examples use two-digit day ({07 November}) -> {08 August}"}
+

@@ -1,0 +1,305 @@
+### GU-002 k=0 [RT_DOCUMENTED_WORD] spoken_change=True
+REVIEWER_COMMENT: Comma missed - દિવસમાં બે વાર જયમાં પહેલા, પાંચ દિવસ માટે. - પાણીનો શેક. આ જમણા ગોઠણે કરવાનો.
+ORIGINAL: એક Pantoprazole લેવાની દિવસમાં બે વાર જયમાં પહેલા પાંચ દિવસ માટે. અને ખાસ ધ્યાન ઈ રાખવાનું કે તમારે સવારે નાહતા હો ને ત્યારે ગરમ પાણીનો શેક આ જમણા ગોઠણે કરવાનો.
+GT: એક Pantoprazole લેવાની દિવસમાં બે વાર જઈમાં પહેલા, પાંચ દિવસ માટે. અને ખાસ ધ્યાન ઈ રાખવાનું કે તમારે સવારે નાહતા હો ને ત્યારે ગરમ પાણીનો શેક. આ જમણા ગોઠણે કરવાનો.
+EDIT: «જઈમાં» → «જમ્યા»
+CONTEXT: એક Pantoprazole લેવાની દિવસમાં બે વાર ⟦જઈમાં⟧ પહેલા, પાંચ દિવસ માટે. અને ખાસ ધ્યાન ઈ 
+REF: RT p7 Incorrect words GU: 'દવસમાં બે વાર જયમાં પહેલા' -> what was said 'દવસમાં બે વાર જમ્યા પહેલા'
+WHY: this row has the same Pantoprazole timing phrase 'દિવસમાં બે વાર … પહેલા'; GT wrote જઈમાં, QC documents જમ્યા
+
+### GU-004 k=1 [COMMENT_FIX] spoken_change=False
+REVIEWER_COMMENT: Extra space between થાય and hmm and comma wont come - થાય. hmm. કે જ્યારે પણ Extra space - hmm. અને કોઈક combined word - partમાં Caps - Paralysis
+ORIGINAL: પણ કોઈક વાર અમુક દર્દીઓ માં એવું થાય,  hmm કે જ્યારે પણ operation કરતા હોય, તો brain hyper react કરે. hmm.  અને કોઈક ભાગ માં blood vessel માંથી લોહી પહોંચવાનું ઓછું થઈ જાય. એ part માં paralysis થવાનો risk રહેતું હોય છે.
+GT: પણ કોઈક વાર અમુક દર્દીઓ માં એવું થાય. hmm કે જ્યારે પણ operation કરતા હોય, તો brain hyper react કરે. hmm. અને કોઈક ભાગ માં blood vessel માંથી લોહી પહોંચવાનું ઓછું થઈ જાય. એ partમાં Paralysis થવાનો risk રહેતું હોય છે.
+EDIT: «hmm કે» → «hmm. કે»
+CONTEXT: પણ કોઈક વાર અમુક દર્દીઓ માં એવું થાય. ⟦hmm કે⟧ જ્યારે પણ operation કરતા હોય, તો brain 
+REF: REVIEWER_COMMENT 'થાય. hmm. કે જ્યારે પણ'; RT p1 stand-alone filler gets its own full stop
+WHY: reviewer explicitly wrote 'hmm.' but GT kept 'hmm કે' without the full stop
+
+### GU-007 k=0 [COMMENT_FIX] spoken_change=True
+REVIEWER_COMMENT: Incorrect word - થોડું હજુ મૂક્યું નથી ને. hmm wont come (hmm extra) - એ નથી, hmm, એટલે આપડે missed word હા - option નથી. હા. પહેલા
+ORIGINAL: જે જાડા પેશાબમાં, પણ આને તમે થોડું હજુ રોડું નથી તો. Control ના કરી <is>. પછી એ જ operationમાં એ, અત્યારે તો આપણા caseમાં operation એ નથી, hmm, એટલે આપડે હવે થોડું treatment કરી અને clear કરીશું તો ધીમે ધીમે progression થતું જશે. પણ આમાં તમારું mindset રાખવાનું કે થાકી જવું, નથી ફાવતું, નથી કરવું એ છોડી દેજો, કઈ કે હવે option નથી. પહેલા તો શું હોય કે આપણે.
+GT: જે જાડા પેશાબમાં, પણ આને તમે થોડું હજુ મુક્યું નથી ને. Control ના કરી <is>. પછી એ જ operationમાં એ, અત્યારે તો આપણા caseમાં operation એ નથી. એટલે આપડે હવે થોડું treatment કરી અને clear કરીશું તો ધીમે ધીમે progression થતું જશે. પણ આમાં તમારું mindset રાખવાનું કે થાકી જવું, નથી ફાવતું, નથી કરવું એ છોડી દેજો, કઈ કે હવે option નથી. હા. પહેલા તો શું હોય કે આપણે.
+EDIT: «મુક્યું» → «મૂક્યું»
+CONTEXT: જે જાડા પેશાબમાં, પણ આને તમે થોડું હજુ ⟦મુક્યું⟧ નથી ને. Control ના કરી <is>. પછી એ જ op
+REF: REVIEWER_COMMENT 'Incorrect word - થોડું હજુ મૂક્યું નથી ને.'
+WHY: reviewer explicitly wrote મૂક્યું (long ū); GT typed મુક્યું
+
+### GU-011 k=0 [COMMENT_FIX] spoken_change=False
+REVIEWER_COMMENT: missed word - થોડું. Posture. થોડું. incorrect word - લીધે એમ લાગે
+ORIGINAL: તો મારું pelvic turn થઈ ગયું છે ખરું? થોડું. થોડું. Weak છે. Pelvic તમારું એ છે, પણ because જે glutes muscles છે ને એ weak થઈ ગયા છે. એના લીધે એવી લાગે છે. Okay.
+GT: તો મારું pelvic turn થઈ ગયું છે ખરું? થોડું. Posture થોડું. Weak છે. Pelvic તમારું એ છે, પણ because જે glutes muscles છે ને એ weak થઈ ગયા છે. એના લીધે એમ લાગે છે. Okay.
+EDIT: «Posture થોડું» → «Posture. થોડું»
+CONTEXT: રું pelvic turn થઈ ગયું છે ખરું? થોડું. ⟦Posture થોડું⟧. Weak છે. Pelvic તમારું એ છે, પણ becaus
+REF: REVIEWER_COMMENT 'missed word - થોડું. Posture. થોડું.'; RT p9 Missed words GU 'થોડું. Posture. થોડું.'
+WHY: reviewer and RT both have a full stop after Posture; GT omitted it
+
+### GU-022 k=0 [RT_DOCUMENTED_WORD] spoken_change=True
+REVIEWER_COMMENT: Incorrect word હશે- Brilinta. હા sir. Brilinta. caps - Cardiologist
+ORIGINAL: Brilinta. હા. Brilinta હશે. એ ખાલી Brilinta એક જ ચાલુ છે કે બીજી કોઈ છે? એ લોહી પાતળું થવાની ગોળી. એ Aspirin. Brilinta બી લોહી પાતળું કરવાની છે, Aspirin બી લોહી પાતળું કરવાની છે. hmm. એટલે Aspirin લોહી પાતળું કરવાની conventional દવા છે. Brilinta powerful દવા છે. એટલે ઘણી વાર stent મૂક્યા હોય ને, hmm. તો છ મહિના માટે આપતા હોય. હવે તમારા અહીંયા regular cardiologist કોણ છે?
+GT: Brilinta. હા sir. Brilinta હશે. એ ખાલી Brilinta એક જ ચાલુ છે કે બીજી કોઈ છે? એ લોહી પાતળું થવાની ગોળી. એ Aspirin. Brilinta બી લોહી પાતળું કરવાની છે, Aspirin બી લોહી પાતળું કરવાની છે. hmm. એટલે Aspirin લોહી પાતળું કરવાની conventional દવા છે. Brilinta powerful દવા છે. એટલે ઘણી વાર stent મૂક્યા હોય ને, hmm. તો છ મહિના માટે આપતા હોય. હવે તમારા અહીંયા regular Cardiologist કોણ છે?
+EDIT: «Brilinta હશે.» → «Brilinta.»
+CONTEXT: Brilinta. હા sir. ⟦Brilinta હશે.⟧ એ ખાલી Brilinta એક જ ચાલુ છે કે બીજી કો
+REF: RT p8 Incorrect words GU: 'Brilinta. હા. Brilinta હશે.' -> what was said 'Brilinta. હા sir. Brilinta.'; REVIEWER_COMMENT 'Incorrect word હશે- Brilinta. હા sir. Brilinta.'
+WHY: GT added sir but kept the extra હશે that QC and the reviewer both say was not spoken
+
+### GU-027 k=0 [COMMENT_FIX] spoken_change=True
+REVIEWER_COMMENT: Incorrect sentence - બેહી જાવ કંઈ ઊભા રેવાની જરૂર નથી
+ORIGINAL: બેહીજા, બેહીજા. કેવું ખરાબ છે મને કે. હવે [આઠ August]{8 August} મળ્યા હતા, ત્યારે overall સારું હતું અને આપણે.
+GT: બેહી જાવ, કઈં ઊભા રેવાની જરૂર નથી. હવે [આઠ August]{8 August} મળ્યા હતા, ત્યારે overall સારું હતું અને આપણે.
+EDIT: «કઈં» → «કંઈ»
+CONTEXT: બેહી જાવ, ⟦કઈં⟧ ઊભા રેવાની જરૂર નથી. હવે [આઠ August]{8 
+REF: REVIEWER_COMMENT 'Incorrect sentence - બેહી જાવ કંઈ ઊભા રેવાની જરૂર નથી'
+WHY: reviewer wrote કંઈ; GT typed the misspelling કઈં
+
+### GU-064 k=0 [RT_DOCUMENTED_WORD] spoken_change=True
+REVIEWER_COMMENT: <is> - redness missed word - Stress, binge eating trigger her Acne
+ORIGINAL: Periods trigger <is>. Stress, binge eating trigger. એટલે એ trigger ને તું identify કર try to cut it short. Okay. જે food sure short કરાવે છે for example અથાણું.
+GT: Periods trigger your Acne. Stress, binge eating trigger your Acne. એટલે એ trigger ને તું identify કર try to cut it short. Okay. જે food sure short કરાવે છે for example અથાણું.
+EDIT: «your Acne» → «her Acne»
+CONTEXT: your Acne. Stress, binge eating trigger ⟦your Acne⟧. એટલે એ trigger ને તું identify કર try 
+REF: RT p9 Missed words GU: 'Stress, binge eating trigger.' -> 'Stress, binge eating trigger her Acne.'; REVIEWER_COMMENT '… trigger her Acne'
+WHY: GT added the missed words as 'your Acne'; QC and reviewer both have 'her Acne'
+
+### GU-123 k=0 [COMMENT_FIX] spoken_change=True
+REVIEWER_COMMENT: Incorrect word:- પાન સો -> પાંચસો Spacing error :- બે time
+ORIGINAL: ah, tablet છે ને Ceftum છે ને [પાન સો]{500} વાળી [B D]{BD} બે time જમ્યા પછી. tablet [Pantodac D S R]{Pantodac DSR} acidity ના થાય ને એટલે બેtime જમ્યા પહેલા. અને ખાંસી માટે Corex syrup છે ને બે બે ચમચી ત્રણ time લેજો અને [C T scan]{CT scan} કરાવીને પછી મને બતાવી જજો.
+GT: ah, tablet છે ને Ceftum છે ને [પાનસો]{500} વાળી [B D]{BD} બે time જમ્યા પછી. tablet [Pantodac D S R]{Pantodac DSR} acidity ના થાય ને એટલે બે time જમ્યા પહેલા. અને ખાંસી માટે Corex syrup છે ને બે બે ચમચી ત્રણ time લેજો અને [C T scan]{CT scan} કરાવીને પછી મને બતાવી જજો.
+EDIT: «[પાનસો]» → «[પાંચસો]»
+CONTEXT: ah, tablet છે ને Ceftum છે ને ⟦[પાનસો]⟧{500} વાળી [B D]{BD} બે time જમ્યા પછી. 
+REF: Comment 'Incorrect word - પાન સો -> પાંચસો'; RT p4/p7 GU [પાન સો]{500} -> [પાંચસો]{500}
+WHY: reviewer and RT both give પાંચસો; GT only removed the space
+
+### GU-163 k=0 [RT_DOCUMENTED_WORD] spoken_change=True
+REVIEWER_COMMENT: Incorrect word :- બીજું કંઈ તને થાય છે? -> બીજું કઈ તકલીફ થાય છે? , hmm -> હ, એમ
+ORIGINAL: બધી વાતોને કંપાય છે. બીજું કંઈ તને થાય છે? સારું, ખાલી તાવ એકલો જ આવ્યો. ગળામાં દુખે છે તને? બોલવાનું. અને અવાજ બેસી ગયો છે? હા કે ના બોલ? હા. hmm, એમ. ઠંડી લાગે છે?
+GT: બધી વાતોને કંપાય છે. બીજું કંઈ તકલીફ થાય છે? સારું, ખાલી તાવ એકલો જ આવ્યો. ગળામાં દુખે છે તને? બોલવાનું. અને અવાજ બેસી ગયો છે? હા કે ના બોલ? હા. hmm, એમ. ઠંડી લાગે છે?
+EDIT: «કંઈ તકલીફ» → «કઈ તકલીફ»
+CONTEXT: બધી વાતોને કંપાય છે. બીજું ⟦કંઈ તકલીફ⟧ થાય છે? સારું, ખાલી તાવ એકલો જ આવ્યો. ગ
+REF: RT p8 GU 'બીજંુ કંઈ તને થાય છે?' -> 'બીજંુ કઈ તકલીફ થાય છે?'; comment 'બીજું કંઈ તને થાય છે? -> બીજું કઈ તકલીફ થાય છે?'
+WHY: ORIGINAL has RT's exact typed context; GT applied તકલીફ but kept કંઈ instead of RT/comment કઈ
+
+### GU-163 k=1 [COMMENT_FIX] spoken_change=True
+REVIEWER_COMMENT: Incorrect word :- બીજું કંઈ તને થાય છે? -> બીજું કઈ તકલીફ થાય છે? , hmm -> હ, એમ
+ORIGINAL: બધી વાતોને કંપાય છે. બીજું કંઈ તને થાય છે? સારું, ખાલી તાવ એકલો જ આવ્યો. ગળામાં દુખે છે તને? બોલવાનું. અને અવાજ બેસી ગયો છે? હા કે ના બોલ? હા. hmm, એમ. ઠંડી લાગે છે?
+GT: બધી વાતોને કંપાય છે. બીજું કંઈ તકલીફ થાય છે? સારું, ખાલી તાવ એકલો જ આવ્યો. ગળામાં દુખે છે તને? બોલવાનું. અને અવાજ બેસી ગયો છે? હા કે ના બોલ? હા. hmm, એમ. ઠંડી લાગે છે?
+EDIT: «hmm, એમ» → «હ, એમ»
+CONTEXT: અને અવાજ બેસી ગયો છે? હા કે ના બોલ? હા. ⟦hmm, એમ⟧. ઠંડી લાગે છે?
+REF: Comment 'hmm -> હ, એમ'; RT p1 Gujarati 'yes' is a word, not a filler
+WHY: reviewer explicitly wrote the correction for 'hmm, એમ' in this clip; GT does not contain it
+
+### GU-169 k=0 [COMMENT_FIX] spoken_change=False
+REVIEWER_COMMENT: Missed word:- હા -> હા, બસ
+ORIGINAL: Posture માટે, <is>, posture correction exercise આવે, પણ અત્યારે તમે pain છે ને, તો I will not suggest exercise કરો. Right? કારણ કે અત્યારે એની exercise હોય, એ posture correction હોય, જે looks good લાગે કે હા, હા, મારું posture perfect રહે, એના માટે છે.
+GT: Posture માટે, <is>, posture correction exercise આવે, પણ અત્યારે તમે pain છે ને, તો I will not suggest exercise કરો. Right? કારણ કે અત્યારે એની exercise હોય, એ posture correction હોય, જે looks good લાગે કે હા, હા, મારું posture perfect રહે. હા બસ. એના માટે છે.
+EDIT: «હા બસ.» → «હા, બસ.»
+CONTEXT: ે કે હા, હા, મારું posture perfect રહે. ⟦હા બસ.⟧ એના માટે છે.
+REF: Comment 'Missed word:- હા -> હા, બસ'
+WHY: reviewer wrote 'હા, બસ' with a comma; GT typed the words but dropped the comma
+
+### GU-175 k=0 [REVERT_TO_RT] spoken_change=True
+REVIEWER_COMMENT: Incorrect word:- વરસથી -> વર્ષથી
+ORIGINAL: એ કહો કે Depression કેટલા timeથી દવા ચાલુ છે? Depressionની દવા દસ વરસથી. દસ વરસથી ચાલુ Depression ની દવા. હવે દાંત કાઢ્યો તો ક્યારે કાઢ્યોતો તમારો? [બે હજાર ઓગણીશ]{2019}માં. [બે હજાર ઓગણીસ]{2019}માં દાંત કાઢ્યા પછી તમને દુખાવો માથામાં થયો.
+GT: એ કહો કે Depression કેટલા timeથી દવા ચાલુ છે? Depressionની દવા દસ વર્ષથી. દસ વર્ષથી ચાલુ Depression ની દવા. હવે દાંત કાઢ્યો તો ક્યારે કાઢ્યોતો તમારો? [બે હજાર ઓગણીસ]{2019}માં. [બે હજાર ઓગણીસ]{2019}માં દાંત કાઢ્યા પછી તમને દુખાવો માથામાં થયો.
+EDIT: «વર્ષથી» → «વરસથી»
+CONTEXT: timeથી દવા ચાલુ છે? Depressionની દવા દસ ⟦વર્ષથી⟧. દસ વર્ષથી ચાલુ Depression ની દવા. હવે 
+REF: RT p10 Dialect - keep as spoken: વરસ -> વષ 'corrected' is wrong; right: વરસ
+WHY: reviewer normalised dialect વરસથી (ORIGINAL) to વર્ષથી
+
+### GU-175 k=1 [REVERT_TO_RT] spoken_change=True
+REVIEWER_COMMENT: Incorrect word:- વરસથી -> વર્ષથી
+ORIGINAL: એ કહો કે Depression કેટલા timeથી દવા ચાલુ છે? Depressionની દવા દસ વરસથી. દસ વરસથી ચાલુ Depression ની દવા. હવે દાંત કાઢ્યો તો ક્યારે કાઢ્યોતો તમારો? [બે હજાર ઓગણીશ]{2019}માં. [બે હજાર ઓગણીસ]{2019}માં દાંત કાઢ્યા પછી તમને દુખાવો માથામાં થયો.
+GT: એ કહો કે Depression કેટલા timeથી દવા ચાલુ છે? Depressionની દવા દસ વર્ષથી. દસ વર્ષથી ચાલુ Depression ની દવા. હવે દાંત કાઢ્યો તો ક્યારે કાઢ્યોતો તમારો? [બે હજાર ઓગણીસ]{2019}માં. [બે હજાર ઓગણીસ]{2019}માં દાંત કાઢ્યા પછી તમને દુખાવો માથામાં થયો.
+EDIT: «વર્ષથી» → «વરસથી»
+CONTEXT: ચાલુ છે? Depressionની દવા દસ વર્ષથી. દસ ⟦વર્ષથી⟧ ચાલુ Depression ની દવા. હવે દાંત કાઢ્યો
+REF: RT p10 Dialect - keep as spoken: વરસ
+WHY: second instance of the same dialect normalisation
+
+### GU-182 k=1 [COMMENT_FIX] spoken_change=True
+REVIEWER_COMMENT: Incorrect word :- એ તમ કીધું ચાર પાંચ -> તમે કીધું તરત પછી Missed word :- hmm (જેટલી વાર લાગે એટલી વાર. hmm), ખાલી face પર -> ખાલી face પર. hmm hmm.
+ORIGINAL: રોજ સવારે એક જ જમ્યા પછી રોજ, lotion તો આ જ લગાવો. આ ત્રીસ ગોળી રાખો. આ ચહેરા ઉપર ચાલુ રાખજો Aadiબા. જેટલી વાર લગાઈ શકો એટલી વાર. ચાર પાંચ વખત લગાવો. હોવ. કાલથી ચાલુ કર્યુ છે એ તમ કીધું ચાર પાંચ. જેટલી વાર લાગે એટલી વાર ખાલી face પર.
+GT: રોજ સવારે એક જ જમ્યા પછી રોજ, lotion તો આ જ લગાવો. આ ત્રીસ ગોળી રાખો. આ ચહેરા ઉપર ચાલુ રાખજો Aadiબા. જેટલી વાર લગાઈ શકો એટલી વાર. ચાર પાંચ વખત લગાવો. હોવ. કાલથી ચાલુ કર્યુ છે. તમે કીધું તરત પછી. hmm. જેટલી વાર લાગે એટલી વાર. hmm. ખાલી face પર.
+EDIT: «ખાલી face પર.» → «ખાલી face પર. hmm hmm.»
+CONTEXT: પછી. hmm. જેટલી વાર લાગે એટલી વાર. hmm. ⟦ખાલી face પર.⟧
+REF: Comment 'ખાલી face પર -> ખાલી face પર. hmm hmm.'; RT p9 filler at the clip end (size આવે છે. hmm)
+WHY: reviewer explicitly wrote the clip-end fillers for this clip; GT applied the other two comment fixes but not this one
+
+### GU-193 k=0 [RT_DOCUMENTED_WORD] spoken_change=True
+REVIEWER_COMMENT: Incorrect word:- sir તો સાહેબ પાસા આપશે તો -> જતો આવું સાહેબ પાસે એમ Capital Error:- Sensitive Pro Relief
+ORIGINAL: પછી મેં sensitive pro relief જે છે ને Colgate ખરીદી એટલે મને sensitivity જતી રહી. દુખાવાની દવા લેવી પડે છે? ના sir, મેં દવા નહોતી લીધી. મેં કીધું sir તો સાહેબ  પાસા આપશે તો. આપણે check up કરી લઈએ. જી sir.
+GT: પછી મેં Sensitive Pro Relief જે છે ને Colgate ખરીદી એટલે મને sensitivity જતી રહી. દુખાવાની દવા લેવી પડે છે? ના sir, મેં દવા નહોતી લીધી. મેં કીધું જતો આવું સાહેબ પાસે. આપણે check up કરી લઈએ. જી sir.
+EDIT: «સાહેબ પાસે.» → «સાહેબ પાસે એમ.»
+CONTEXT:  મેં દવા નહોતી લીધી. મેં કીધું જતો આવું ⟦સાહેબ પાસે.⟧ આપણે check up કરી લઈએ. જી sir.
+REF: RT p8 GU 'મે કીધું sir તો સાહેબ પાસા આપશે તો' -> 'મે કીધું જતો આવું સાહેબ પાસે એમ'; comment '-> જતો આવું સાહેબ પાસે એમ'
+WHY: ORIGINAL has RT's exact typed context; GT applied the phrase but dropped એમ
+
+### GU-200 k=0 [RT_DOCUMENTED_WORD] spoken_change=True
+REVIEWER_COMMENT: Incorrect word:- અત્યાંનો -> અતિયારના, bone-> બઉં Missed word:- અચ્છા
+ORIGINAL: અત્યાંનો તો શું, baby bone નાનું છે તો off balance chances ઓછા છે. But as pregnancy advances, off balance ના chances વધી જાય. તો you have to be careful about that. તો usually you have to keep a bed, bedding below, and then do the cat and cow poses. પણ you have to. hmm. તુ back ને exercise નહીં કરાવે, ઈ stiff થઈને pain થશે.
+GT: અત્યારનો તો શું, baby બઉ નાનું છે તો off balance chances ઓછા છે. But as pregnancy advances, off balance ના chances વધી જાય. તો you have to be careful about that. તો usually you have to keep a bed, bedding below, and then do the cat and cow poses. પણ you have to. hmm. તુ back ને exercise નહીં કરાવે, ઈ stiff થઈને pain થશે. અચ્છા.
+EDIT: «બઉ નાનું» → «બઉં નાનું»
+CONTEXT: અત્યારનો તો શું, baby ⟦બઉ નાનું⟧ છે તો off balance chances ઓછા છે. But a
+REF: RT p8 GU 'baby bone નાનું છે' -> 'baby બઉં નાનું છે'; comment 'bone-> બઉં'
+WHY: ORIGINAL has RT's exact typed context; GT typed બઉ without the anusvara RT/comment give
+
+### GU-214 k=2 [COMMENT_FIX] spoken_change=False
+REVIEWER_COMMENT: Extra word:- hmm incorrect word:- બરાબર, [E E G]{EEG} -> hmm, [E E G]{EEG}
+ORIGINAL: તો આપડે બધે બધા પ્રયત્નો કરવા જોઈએ કે, hmm, કેવી રીતે? તો એના માટે આપડે [video E E G]{video EEG} નામનો test કરીએ. બરાબર, [video E E G]{video EEG}. સામે કેમેરો હોય, બરાબર, hmm [E E G]{EEG} સતત ચાલુ હોય, hmm, અને એ વસ્તુ આવે, પકડાઈ જાય. hmm, hmm.
+GT: તો આપડે બધે બધા પ્રયત્નો કરવા જોઈએ કે, hmm, કેવી રીતે? તો એના માટે આપડે [video E E G]{video EEG} નામનો test કરીએ. બરાબર. [video E E G]{video EEG}. સામે કેમેરો હોય, hmm [E E G]{EEG} સતત ચાલુ હોય, hmm, અને એ વસ્તુ આવે, પકડાઈ જાય. hmm, hmm.
+EDIT: «hmm [E E G]» → «hmm, [E E G]»
+CONTEXT: deo E E G]{video EEG}. સામે કેમેરો હોય, ⟦hmm [E E G]⟧{EEG} સતત ચાલુ હોય, hmm, અને એ વસ્તુ આવે
+REF: Comment 'બરાબર, [E E G]{EEG} -> hmm, [E E G]{EEG}'
+WHY: reviewer wrote the comma after hmm; GT removed બરાબર but dropped the comma
+
+### TE-032 k=0 [COMMENT_FIX] spoken_change=False
+REVIEWER_COMMENT: Incorrect filler: ah ah నెలసరి రాలేదండి > ఆ, నెలసరి రాలేదండి Extra letter: పి. పిల్లలు > remove పి
+ORIGINAL: నెలసరిలు బాగా అవుతున్నాయా? అదే <is>. నెలసరి అవుతుందా లేదా ఎ బాగా? నెలసరిలు. ఎంతమంది పిల్లలు నీ. ah ah నెలసరి రాలేదండి. రాలేదు. పి. పిల్లలు ఎంతమంది నీకు? ఇద్దరు బాబులు. umm, ఎనిమిది నెలలుగా రాలేదు. ఎళ్ళు పరీక్షలు రాసిస్తాను పరీక్షలు చేయించేయి ముందు. చేసి చూసిన తర్వాత జ tests చూసుకొని join చేస్తాను. Operation పడతాది.
+GT: నెలసరిలు బాగా అవుతున్నాయా? అదే <is>. నెలసరి అవుతుందా లేదా ఎ బాగా? నెలసరిలు. ఎంతమంది పిల్లలు నీ. ఆ నెలసరి రాలేదండి. రాలేదు. పిల్లలు ఎంతమంది నీకు? ఇద్దరు బాబులు. umm, ఎనిమిది నెలలుగా రాలేదు. ఎళ్ళు పరీక్షలు రాసిస్తాను పరీక్షలు చేయించేయి ముందు. చేసి చూసిన తర్వాత జ tests చూసుకొని join చేస్తాను. Operation పడతాది.
+EDIT: «ఆ నెలసరి» → «ఆ, నెలసరి»
+CONTEXT: ా ఎ బాగా? నెలసరిలు. ఎంతమంది పిల్లలు నీ. ⟦ఆ నెలసరి⟧ రాలేదండి. రాలేదు. పిల్లలు ఎంతమంది నీకు?
+REF: Comment: 'ah ah నెలసరి రాలేదండి > ఆ, నెలసరి రాలేదండి'; RT p1 Telugu 'yes': 'ఆ, నెలసరి రాలేదండి'
+WHY: reviewer's written correction includes the comma after ఆ; GT dropped it
+
+### TE-032 k=1 [REVERT_TO_RT] spoken_change=True
+REVIEWER_COMMENT: Incorrect filler: ah ah నెలసరి రాలేదండి > ఆ, నెలసరి రాలేదండి Extra letter: పి. పిల్లలు > remove పి
+ORIGINAL: నెలసరిలు బాగా అవుతున్నాయా? అదే <is>. నెలసరి అవుతుందా లేదా ఎ బాగా? నెలసరిలు. ఎంతమంది పిల్లలు నీ. ah ah నెలసరి రాలేదండి. రాలేదు. పి. పిల్లలు ఎంతమంది నీకు? ఇద్దరు బాబులు. umm, ఎనిమిది నెలలుగా రాలేదు. ఎళ్ళు పరీక్షలు రాసిస్తాను పరీక్షలు చేయించేయి ముందు. చేసి చూసిన తర్వాత జ tests చూసుకొని join చేస్తాను. Operation పడతాది.
+GT: నెలసరిలు బాగా అవుతున్నాయా? అదే <is>. నెలసరి అవుతుందా లేదా ఎ బాగా? నెలసరిలు. ఎంతమంది పిల్లలు నీ. ఆ నెలసరి రాలేదండి. రాలేదు. పిల్లలు ఎంతమంది నీకు? ఇద్దరు బాబులు. umm, ఎనిమిది నెలలుగా రాలేదు. ఎళ్ళు పరీక్షలు రాసిస్తాను పరీక్షలు చేయించేయి ముందు. చేసి చూసిన తర్వాత జ tests చూసుకొని join చేస్తాను. Operation పడతాది.
+EDIT: «రాలేదు. పిల్లలు» → «రాలేదు. పి. పిల్లలు»
+CONTEXT:  ఎంతమంది పిల్లలు నీ. ఆ నెలసరి రాలేదండి. ⟦రాలేదు. పిల్లలు⟧ ఎంతమంది నీకు? ఇద్దరు బాబులు. umm, ఎనిమి
+REF: RT p7 Half-pronounced repeat: 'పిలలు (repeat dropped)' -> 'పి. పిలలు (keep it)'
+WHY: reviewer deleted the half-word 'పి.' present in ORIGINAL; RT (this very case) says keep it - restored ORIGINAL
+
+### TE-032 k=2 [PUNCT_Q] spoken_change=False
+REVIEWER_COMMENT: Incorrect filler: ah ah నెలసరి రాలేదండి > ఆ, నెలసరి రాలేదండి Extra letter: పి. పిల్లలు > remove పి
+ORIGINAL: నెలసరిలు బాగా అవుతున్నాయా? అదే <is>. నెలసరి అవుతుందా లేదా ఎ బాగా? నెలసరిలు. ఎంతమంది పిల్లలు నీ. ah ah నెలసరి రాలేదండి. రాలేదు. పి. పిల్లలు ఎంతమంది నీకు? ఇద్దరు బాబులు. umm, ఎనిమిది నెలలుగా రాలేదు. ఎళ్ళు పరీక్షలు రాసిస్తాను పరీక్షలు చేయించేయి ముందు. చేసి చూసిన తర్వాత జ tests చూసుకొని join చేస్తాను. Operation పడతాది.
+GT: నెలసరిలు బాగా అవుతున్నాయా? అదే <is>. నెలసరి అవుతుందా లేదా ఎ బాగా? నెలసరిలు. ఎంతమంది పిల్లలు నీ. ఆ నెలసరి రాలేదండి. రాలేదు. పిల్లలు ఎంతమంది నీకు? ఇద్దరు బాబులు. umm, ఎనిమిది నెలలుగా రాలేదు. ఎళ్ళు పరీక్షలు రాసిస్తాను పరీక్షలు చేయించేయి ముందు. చేసి చూసిన తర్వాత జ tests చూసుకొని join చేస్తాను. Operation పడతాది.
+EDIT: «పిల్లలు నీ.» → «పిల్లలు నీ?»
+CONTEXT: అవుతుందా లేదా ఎ బాగా? నెలసరిలు. ఎంతమంది ⟦పిల్లలు నీ.⟧ ఆ నెలసరి రాలేదండి. రాలేదు. పిల్లలు ఎంతమ
+REF: RT p7 Question not marked: '…એવું થાય છે.' -> '…એવું થાય છે?'
+WHY: sentence 'ఎంతమంది పిల్లలు నీ' contains the question word ఎంతమంది (how many)
+
+### TE-036 k=0 [COMMENT_FIX] spoken_change=True
+REVIEWER_COMMENT: Punctuation errors: So, more than twelve monthsఉ, two years nunchi Tofacitinib తీస్కుంటున్నారు, not eight. Okay. Eight years నుంచి skin condition ఉంది? అవును. Two years నుంచి Tofacitinib తీస్కుంటున్నారా? Right.
+ORIGINAL: So, more than twelve months two years nunchi Tofacitinib తీస్కుంటున్నారు not eight, okay. Eight years నుంచి skin condition ఉంది two years, అవును, నుంచి Tofacitinib తీస్కుంటున్నారా? Right.
+GT: So, more than twelve monthsఉ, years nunchi Tofacitinib తీస్కుంటున్నారు, not eight. Okay. Eight years నుంచి skin condition ఉంది? అవును. Two years నుంచి Tofacitinib తీస్కుంటున్నారా? Right.
+EDIT: «monthsఉ, years» → «monthsఉ, two years»
+CONTEXT: So, more than twelve ⟦monthsఉ, years⟧ nunchi Tofacitinib తీస్కుంటున్నారు, not
+REF: Comment: 'So, more than twelve monthsఉ, two years nunchi Tofacitinib తీస్కుంటున్నారు, not eight.'
+WHY: reviewer's written correction contains 'two' (also in ORIGINAL); GT dropped it
+
+### TE-049 k=0 [COMMENT_FIX] spoken_change=False
+REVIEWER_COMMENT: comma missed after fillers: umm, incorrect word: పెట్టాను > పెట్టేస్తాను
+ORIGINAL: మందులు రాసేస్తాను పద. Okay sir, ఈరోజు <is> పనేఉంది. umm [N H S]{NHS} com పెట్టెయ్. umm పెట్టాను.
+GT: మందులు రాసేస్తాను పద. Okay sir, ఈరోజు <is> పనేఉంది. umm, [N H S]{NHS} com పెట్టెయ్. umm పెట్టేస్తాను.
+EDIT: «umm పెట్టేస్తాను» → «umm, పెట్టేస్తాను»
+CONTEXT: నేఉంది. umm, [N H S]{NHS} com పెట్టెయ్. ⟦umm పెట్టేస్తాను⟧.
+REF: Comment: 'comma missed after fillers: umm,'
+WHY: comment says fillers (plural) need 'umm,'; GT fixed only the first of the two umm
+
+### TE-114 k=0 [COMMENT_FIX] spoken_change=True
+REVIEWER_COMMENT: incorrect words: ah---> ఆ, umm--->hmm, surgery. Okay.--->surgery. hmm, తర్వాత uh---> తర్వాత
+ORIGINAL: ah, Monday admit చేస్తాను, Tuesday చేస్తాను surgery. Okay. Okay? So ఎందుకనంటే Monday వచ్చి admit అయిన తర్వాత [two D Echo]{2D Echo} అంటే anesthesia doctor గారు కూడా ఇవన్నీ చూస్తారు files. umm. So.
+GT: ఆ, Monday admit చేస్తాను, Tuesday చేస్తాను surgery. hmm. Okay? So ఎందుకనంటే Monday వచ్చి admit అయిన తర్వాత uh [two D Echo]{2D Echo} అంటే anesthesia doctor గారు కూడా ఇవన్నీ చూస్తారు files. hmm. So.
+EDIT: «తర్వాత uh» → «తర్వాత»
+CONTEXT: y? So ఎందుకనంటే Monday వచ్చి admit అయిన ⟦తర్వాత uh⟧ [two D Echo]{2D Echo} అంటే anesthesia d
+REF: REVIEWER_COMMENT: 'తర్వాత uh---> తర్వాత'
+WHY: reviewer heard no filler after తర్వాత and asked to drop it; GT still has 'తర్వాత uh [two D Echo]'
+
+### TE-119 k=1 [COMMENT_FIX] spoken_change=True
+REVIEWER_COMMENT: punctuation: చేసినామో hmm uh---> చేసినామో. hmm. ఆ, Okay అదైతే---> Okay. అదైతే, అనిపియట్లేదు. ah---->అనిపియట్లేదు. ఆ, remove extra spaces incorrect word: uh---> ఆ
+ORIGINAL: uh నాకైతే ఇప్పుడు దేనికోసం అయితే, surgery చేసినామో  hmm uh Mucus Retention Cyst అంటారు దాన్ని. Okay  అదైతే ఉన్నట్లు ఏమీ అనిపియట్లేదు.  ah అది ఏమీలేదు sir అలా. అది generalగా transparentగా,  translucentగా ఉంటది.
+GT: ఆ నాకైతే ఇప్పుడు దేనికోసం అయితే, surgery చేసినామో. hmm. ఆ, Mucus Retention Cyst అంటారు దాన్ని. Okay. అదైతే, అనిపియట్లేదు.  అనిపియట్లేదు. అది ఏమీలేదు sir అలా. అది generalగా transparentగా,  translucentగా ఉంటది.
+EDIT: «అనిపియట్లేదు. అది» → «అనిపియట్లేదు. ఆ, అది»
+CONTEXT: ారు దాన్ని. Okay. అదైతే, అనిపియట్లేదు.  ⟦అనిపియట్లేదు. అది⟧ ఏమీలేదు sir అలా. అది generalగా transpar
+REF: REVIEWER_COMMENT: 'అనిపియట్లేదు. ah---->అనిపియట్లేదు. ఆ,'
+WHY: ORIGINAL 'అనిపియట్లేదు.  ah అది'; reviewer asked ah->ఆ, but GT dropped the token entirely
+
+### TE-168 k=1 [COMMENT_FIX] spoken_change=False
+REVIEWER_COMMENT: incorrect word: ah--->ఆ, extra word: tiffinఉ, ah మధ్యాహ్నం--->tiffinఉ మధ్యాహ్నం punctuation: dinnerఉ, hmm five--->dinnerఉ. hmm. Five, రావాలి reverseఉ reverseఉ. తిరగకుండ reverse. తిరగకుండా ఎలా --->రావాలి. Reverseఉ reverseఉ. తిరగకుండా ఎలా"
+ORIGINAL: After tiffinఉ, ah మధ్యాహ్నం after lunchఉ, night after dinnerఉ, hmm five minutes walking చేయాలి రాత్రి. చేస్తున్నా అదీ ఎలా చేయాలంటే.  ah. ముందుకెళ్ళాలి, మళ్ళా reverse రావాలి reverseఉ reverseఉ. తిరగకుండ reverse. తిరగకుండా ఎలా ఎళ్ళామో అలాగే reverse రావాలి.
+GT: After tiffinఉ,  మధ్యాహ్నం after lunchఉ, night after dinnerఉ, hmm five minutes walking చేయాలి రాత్రి. చేస్తున్నా అదీ ఎలా చేయాలంటే.  ah. ముందుకెళ్ళాలి, మళ్ళా reverse రావాలి reverseఉ reverseఉ. తిరగకుండ reverse. తిరగకుండా ఎలా ఎళ్ళామో అలాగే reverse రావాలి.
+EDIT: «dinnerఉ, hmm five» → «dinnerఉ. hmm. Five»
+CONTEXT: ఉ,  మధ్యాహ్నం after lunchఉ, night after ⟦dinnerఉ, hmm five⟧ minutes walking చేయాలి రాత్రి. చేస్తున్
+REF: REVIEWER_COMMENT: 'dinnerఉ, hmm five--->dinnerఉ. hmm. Five'; consistent with RT p1 'ఉంటుంది. hmm. ఇలా'
+WHY: reviewer wrote this punctuation correction but GT still has 'dinnerఉ, hmm five'
+
+### TE-168 k=3 [COMMENT_FIX] spoken_change=True
+REVIEWER_COMMENT: incorrect word: ah--->ఆ, extra word: tiffinఉ, ah మధ్యాహ్నం--->tiffinఉ మధ్యాహ్నం punctuation: dinnerఉ, hmm five--->dinnerఉ. hmm. Five, రావాలి reverseఉ reverseఉ. తిరగకుండ reverse. తిరగకుండా ఎలా --->రావాలి. Reverseఉ reverseఉ. తిరగకుండా ఎలా"
+ORIGINAL: After tiffinఉ, ah మధ్యాహ్నం after lunchఉ, night after dinnerఉ, hmm five minutes walking చేయాలి రాత్రి. చేస్తున్నా అదీ ఎలా చేయాలంటే.  ah. ముందుకెళ్ళాలి, మళ్ళా reverse రావాలి reverseఉ reverseఉ. తిరగకుండ reverse. తిరగకుండా ఎలా ఎళ్ళామో అలాగే reverse రావాలి.
+GT: After tiffinఉ,  మధ్యాహ్నం after lunchఉ, night after dinnerఉ, hmm five minutes walking చేయాలి రాత్రి. చేస్తున్నా అదీ ఎలా చేయాలంటే.  ah. ముందుకెళ్ళాలి, మళ్ళా reverse రావాలి reverseఉ reverseఉ. తిరగకుండ reverse. తిరగకుండా ఎలా ఎళ్ళామో అలాగే reverse రావాలి.
+EDIT: «ah.» → «ఆ.»
+CONTEXT: ి రాత్రి. చేస్తున్నా అదీ ఎలా చేయాలంటే.  ⟦ah.⟧ ముందుకెళ్ళాలి, మళ్ళా reverse రావాలి rev
+REF: REVIEWER_COMMENT: 'incorrect word: ah--->ఆ'; RT p1 Telugu 'yes': ah -> ఆ
+WHY: ORIGINAL had two 'ah'; the comment removes one as extra word and changes the other to ఆ; GT still has 'ah.'
+
+### TE-168 k=4 [COMMENT_FIX] spoken_change=False
+REVIEWER_COMMENT: incorrect word: ah--->ఆ, extra word: tiffinఉ, ah మధ్యాహ్నం--->tiffinఉ మధ్యాహ్నం punctuation: dinnerఉ, hmm five--->dinnerఉ. hmm. Five, రావాలి reverseఉ reverseఉ. తిరగకుండ reverse. తిరగకుండా ఎలా --->రావాలి. Reverseఉ reverseఉ. తిరగకుండా ఎలా"
+ORIGINAL: After tiffinఉ, ah మధ్యాహ్నం after lunchఉ, night after dinnerఉ, hmm five minutes walking చేయాలి రాత్రి. చేస్తున్నా అదీ ఎలా చేయాలంటే.  ah. ముందుకెళ్ళాలి, మళ్ళా reverse రావాలి reverseఉ reverseఉ. తిరగకుండ reverse. తిరగకుండా ఎలా ఎళ్ళామో అలాగే reverse రావాలి.
+GT: After tiffinఉ,  మధ్యాహ్నం after lunchఉ, night after dinnerఉ, hmm five minutes walking చేయాలి రాత్రి. చేస్తున్నా అదీ ఎలా చేయాలంటే.  ah. ముందుకెళ్ళాలి, మళ్ళా reverse రావాలి reverseఉ reverseఉ. తిరగకుండ reverse. తిరగకుండా ఎలా ఎళ్ళామో అలాగే reverse రావాలి.
+EDIT: «రావాలి reverseఉ» → «రావాలి. Reverseఉ»
+CONTEXT: లంటే.  ah. ముందుకెళ్ళాలి, మళ్ళా reverse ⟦రావాలి reverseఉ⟧ reverseఉ. తిరగకుండ reverse. తిరగకుండా ఎ
+REF: REVIEWER_COMMENT: 'రావాలి reverseఉ reverseఉ. … --->రావాలి. Reverseఉ reverseఉ. …'
+WHY: reviewer wrote the sentence break + capital, GT does not contain it
+
+### TE-174 k=0 [COMMENT_FIX] spoken_change=True
+REVIEWER_COMMENT: incorrect word: umm--->hmm, న్యూమర్ ---> numerఊ punctuation: చెప్పటం umm తనకి respond అవుతున్నాడు umm ఒక one year నుండి umm----> చెప్పటం. hmm. తనకి respond అవుతున్నాడు. hmm. ఒక one year నుండి. hmm.
+ORIGINAL: Basic like న్యూమర్ uh డి one, two, three numbers [A B C]{ABC} తను A రాసినాక next next అని అడుగుతా ఉంటది తిను చెప్పటం umm తనకి respond అవుతున్నాడు umm ఒక one year నుండి umm.
+GT: Basic like numerఉ uh డి one, two, three numbers [A B C]{ABC} తను A రాసినాక next next అని అడుగుతా ఉంటది తిను చెప్పటం umm తనకి respond అవుతున్నాడు umm ఒక one year నుండి hmm.
+EDIT: «చెప్పటం umm» → «చెప్పటం. hmm.»
+CONTEXT: ాసినాక next next అని అడుగుతా ఉంటది తిను ⟦చెప్పటం umm⟧ తనకి respond అవుతున్నాడు umm ఒక one yea
+REF: REVIEWER_COMMENT: 'umm--->hmm' and 'చెప్పటం umm తనకి … ----> చెప్పటం. hmm. తనకి …'
+WHY: reviewer wrote this correction; GT still has 'చెప్పటం umm తనకి'
+
+### TE-174 k=1 [COMMENT_FIX] spoken_change=True
+REVIEWER_COMMENT: incorrect word: umm--->hmm, న్యూమర్ ---> numerఊ punctuation: చెప్పటం umm తనకి respond అవుతున్నాడు umm ఒక one year నుండి umm----> చెప్పటం. hmm. తనకి respond అవుతున్నాడు. hmm. ఒక one year నుండి. hmm.
+ORIGINAL: Basic like న్యూమర్ uh డి one, two, three numbers [A B C]{ABC} తను A రాసినాక next next అని అడుగుతా ఉంటది తిను చెప్పటం umm తనకి respond అవుతున్నాడు umm ఒక one year నుండి umm.
+GT: Basic like numerఉ uh డి one, two, three numbers [A B C]{ABC} తను A రాసినాక next next అని అడుగుతా ఉంటది తిను చెప్పటం umm తనకి respond అవుతున్నాడు umm ఒక one year నుండి hmm.
+EDIT: «అవుతున్నాడు umm» → «అవుతున్నాడు. hmm.»
+CONTEXT: ుతా ఉంటది తిను చెప్పటం umm తనకి respond ⟦అవుతున్నాడు umm⟧ ఒక one year నుండి hmm.
+REF: REVIEWER_COMMENT: '… respond అవుతున్నాడు umm ఒక … ----> … respond అవుతున్నాడు. hmm. ఒక …'
+WHY: reviewer wrote this correction; GT still has 'అవుతున్నాడు umm ఒక'
+
+### TE-174 k=2 [COMMENT_FIX] spoken_change=False
+REVIEWER_COMMENT: incorrect word: umm--->hmm, న్యూమర్ ---> numerఊ punctuation: చెప్పటం umm తనకి respond అవుతున్నాడు umm ఒక one year నుండి umm----> చెప్పటం. hmm. తనకి respond అవుతున్నాడు. hmm. ఒక one year నుండి. hmm.
+ORIGINAL: Basic like న్యూమర్ uh డి one, two, three numbers [A B C]{ABC} తను A రాసినాక next next అని అడుగుతా ఉంటది తిను చెప్పటం umm తనకి respond అవుతున్నాడు umm ఒక one year నుండి umm.
+GT: Basic like numerఉ uh డి one, two, three numbers [A B C]{ABC} తను A రాసినాక next next అని అడుగుతా ఉంటది తిను చెప్పటం umm తనకి respond అవుతున్నాడు umm ఒక one year నుండి hmm.
+EDIT: «నుండి hmm» → «నుండి. hmm»
+CONTEXT: నకి respond అవుతున్నాడు umm ఒక one year ⟦నుండి hmm⟧.
+REF: REVIEWER_COMMENT: '… ఒక one year నుండి umm----> … ఒక one year నుండి. hmm.'
+WHY: reviewer wrote the full stop before the clip-final filler; GT lacks it
+
+### TE-181 k=0 [RT_DOCUMENTED_WORD] spoken_change=False
+REVIEWER_COMMENT: missed word: పట్టుకోలేదు. వేరే----> పట్టుకోలేదు. ఆ వేరే, incorrect word: uh--->ఏ, advise---> advised punctuation> amount amount--->amount. Amount
+ORIGINAL: [twenty three April]{23 April}లో చేసాము. Okay sir. ఒకసారి scan చేసేద్దాం అమ్మ. Sir ఇప్పుడు uh scan medicine కొంచెం రాసి scan రాస్తే మళ్ళా Vizianagaram చేయించి మళ్ళా వస్తారు, అలాగే. అంటే amount, <is> amount amount పట్టుకోలేదు. వేరే చోట ఏదైనా ఒత్తిడి ఉండొచ్చు. So [L V P]{LVP} three template we will put it. Sir. And then also advise.
+GT: [twenty three April]{23 April}లో చేసాము. Okay sir. ఒకసారి scan చేసేద్దాం అమ్మ. Sir ఇప్పుడు ఏ scan medicine కొంచెం రాసి scan రాస్తే మళ్ళా Vizianagaram చేయించి మళ్ళా వస్తారు, అలాగే. అంటే amount, <is> amount. Amount పట్టుకోలేదు. ఆ వేరే, చోట ఏదైనా ఒత్తిడి ఉండొచ్చు. So [L V P]{LVP} three template we will put it. Sir. And then also advised.
+EDIT: «ఆ వేరే, చోట» → «ఆ వేరే చోట»
+CONTEXT: mount, <is> amount. Amount పట్టుకోలేదు. ⟦ఆ వేరే, చోట⟧ ఏదైనా ఒత్తిడి ఉండొచ్చు. So [L V P]{LVP}
+REF: RT p10 Missed words TE: 'పటుకోలేదు. వేరే చోట' -> 'పటుకోలేదు. ఆ వేరే చోట' (Affirmation ఆ)
+WHY: same Batch-1 context; GT inserted a comma splitting the noun phrase 'వేరే చోట', RT's version has none
+
+### TE-185 k=0 [PUNCT_Q] spoken_change=False
+REVIEWER_COMMENT: incorrect word: umm--->hmm.
+ORIGINAL: Senocoba, Movamixఉ, lumbar beltఉ, umm, Gabacheckఉ, umm, అంతే కదా sir. అంతే.
+GT: Senocoba, Movamixఉ, lumbar beltఉ, hmm. Gabacheckఉ, hmm, అంతే కదా sir. అంతే
+EDIT: «కదా sir.» → «కదా sir?»
+CONTEXT: umbar beltఉ, hmm. Gabacheckఉ, hmm, అంతే ⟦కదా sir.⟧ అంతే
+REF: RT p7 Question not marked: '…એવું થાય છે.' -> '…એવું થાય છે?'
+WHY: 'అంతే కదా sir' ends in the question tag కదా ('that's all, right sir?') and is answered 'అంతే'
+
+### TE-189 k=0 [PUNCT_Q] spoken_change=False
+REVIEWER_COMMENT: incorrect word: చిల్లర ఉంది--->చిల్లర mam.
+ORIGINAL: [Six nine]{69} normal ఉన్నది. Calcium కూడా, Calcium ఎంత్ ఉన్నది. [Ten]{10} ఎంతో చిల్లర ఉంది. Calcium two times చేద్దాం ఇంకేంది?
+GT: [Six nine]{69} normal ఉన్నది. Calcium కూడా, Calcium ఎంత్ ఉన్నది. [Ten]{10} ఎంతో చిల్లర mam. Calcium two times చేద్దాం ఇంకేంది?
+EDIT: «ఎంత్ ఉన్నది.» → «ఎంత్ ఉన్నది?»
+CONTEXT: 9} normal ఉన్నది. Calcium కూడా, Calcium ⟦ఎంత్ ఉన్నది.⟧ [Ten]{10} ఎంతో చిల్లర mam. Calcium two 
+REF: RT p7 Question not marked: '…એવું થાય છે.' -> '…એવું થાય છે?'
+WHY: 'Calcium ఎంత్ ఉన్నది' contains the question word ఎంత (how much) and is answered '[Ten]{10}'
+
+### TE-191 k=0 [PUNCT_Q] spoken_change=False
+REVIEWER_COMMENT: fillers missed: చూస్తాను--->చూస్తాను. hmm. incorrect word: ah-->ఆ, umm--->hmm, huh ---> ఊ
+ORIGINAL: నూనెలో గోలిచ్చినవి కూడా ఏం ఇయ్యొద్దండి. umm. Time సరిగ్గా తింటారు కదా. huh <is>. ఇప్పుడు ah దగ్గు తప్ప వేరే సమస్య లేదు కదమ్మా? అదే sir ఇప్పుడు తేలలోడకు అంటే, హ అక్క ఒక రెండు నిమిషాలు అంతే sir. [B P]{BP} చూస్తాను.
+GT: నూనెలో గోలిచ్చినవి కూడా ఏం ఇయ్యొద్దండి. hmm. Time సరిగ్గా తింటారు కదా. ఊ  <is>. ఇప్పుడు ఆ దగ్గు తప్ప వేరే సమస్య లేదు కదమ్మా? అదే sir ఇప్పుడు తేలలోడకు అంటే, హ అక్క ఒక రెండు నిమిషాలు అంతే sir. [B P]{BP} చూస్తాను. hmm.
+EDIT: «తింటారు కదా.» → «తింటారు కదా?»
+CONTEXT:  కూడా ఏం ఇయ్యొద్దండి. hmm. Time సరిగ్గా ⟦తింటారు కదా.⟧ ఊ  <is>. ఇప్పుడు ఆ దగ్గు తప్ప వేరే సమస్
+REF: RT p7 Question not marked: '…એવું થાય છે.' -> '…એવું થાય છે?'
+WHY: sentence ends in the question tag కదా ('you eat on time, right?') and is answered 'ఊ'

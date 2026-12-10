@@ -1,0 +1,43 @@
+== all 244 chunks   (raw WER / lenient WER, %)
+reference                            | hyp          ref        |           ALL |            GU |            TE
+sheet GT (as delivered)              | 2une         as is      | 11.65 /  8.11 |  8.93 /  5.90 | 14.19 / 10.17
+sheet GT (as delivered)              | Rules(2une)  as is      | 12.08 /  8.41 |  9.41 /  6.25 | 14.58 / 10.42
+sheet GT (as delivered)              | 2une         Rules(GT)  | 12.77 /  9.00 | 10.97 /  7.35 | 14.43 / 10.54
+sheet GT (as delivered)              | Rules(2une)  Rules(GT)  | 10.36 /  7.39 |  7.03 /  4.59 | 13.44 /  9.99
+
+sheet GT (review applied)            | 2une         as is      | 11.63 /  8.07 |  8.90 /  5.88 | 14.19 / 10.10
+sheet GT (review applied)            | Rules(2une)  as is      | 12.07 /  8.36 |  9.38 /  6.22 | 14.58 / 10.35
+sheet GT (review applied)            | 2une         Rules(GT)  | 12.72 /  8.96 | 10.94 /  7.33 | 14.36 / 10.47
+sheet GT (review applied)            | Rules(2une)  Rules(GT)  | 10.31 /  7.34 |  7.01 /  4.56 | 13.37 /  9.92
+
+SOP-corrected GT                     | 2une         as is      | 13.13 /  9.17 | 11.33 /  7.62 | 14.80 / 10.62
+SOP-corrected GT                     | Rules(2une)  as is      | 10.73 /  7.56 |  7.40 /  4.86 | 13.81 / 10.07
+SOP-corrected GT                     | 2une         Rules(GT)  | 13.11 /  9.15 | 11.33 /  7.62 | 14.76 / 10.58
+SOP-corrected GT                     | Rules(2une)  Rules(GT)  | 10.71 /  7.54 |  7.40 /  4.86 | 13.77 / 10.03
+
+SOP-corrected GT (review applied)    | 2une         as is      | 13.08 /  9.13 | 11.31 /  7.59 | 14.73 / 10.55
+SOP-corrected GT (review applied)    | Rules(2une)  as is      | 10.68 /  7.52 |  7.38 /  4.83 | 13.74 / 10.00
+SOP-corrected GT (review applied)    | 2une         Rules(GT)  | 13.06 /  9.11 | 11.31 /  7.59 | 14.69 / 10.51
+SOP-corrected GT (review applied)    | Rules(2une)  Rules(GT)  | 10.66 /  7.49 |  7.38 /  4.83 | 13.70 /  9.96
+
+== 240 (corrupt GT rows excluded)   (raw WER / lenient WER, %)
+reference                            | hyp          ref        |           ALL |            GU |            TE
+sheet GT (as delivered)              | 2une         as is      |  9.80 /  6.17 |  8.48 /  5.39 | 11.08 /  6.93
+sheet GT (as delivered)              | Rules(2une)  as is      | 10.22 /  6.47 |  8.91 /  5.74 | 11.49 /  7.19
+sheet GT (as delivered)              | 2une         Rules(GT)  | 10.95 /  7.10 | 10.52 /  6.84 | 11.37 /  7.34
+sheet GT (as delivered)              | Rules(2une)  Rules(GT)  |  8.47 /  5.45 |  6.53 /  4.07 | 10.34 /  6.77
+
+sheet GT (review applied)            | 2une         as is      |  9.79 /  6.13 |  8.45 /  5.37 | 11.08 /  6.86
+sheet GT (review applied)            | Rules(2une)  as is      | 10.21 /  6.43 |  8.88 /  5.71 | 11.49 /  7.12
+sheet GT (review applied)            | 2une         Rules(GT)  | 10.90 /  7.05 | 10.49 /  6.81 | 11.30 /  7.27
+sheet GT (review applied)            | Rules(2une)  Rules(GT)  |  8.42 /  5.40 |  6.50 /  4.05 | 10.27 /  6.70
+
+SOP-corrected GT                     | 2une         as is      | 11.30 /  7.25 | 10.88 /  7.11 | 11.71 /  7.38
+SOP-corrected GT                     | Rules(2une)  as is      |  8.83 /  5.61 |  6.90 /  4.34 | 10.68 /  6.82
+SOP-corrected GT                     | 2une         Rules(GT)  | 11.30 /  7.25 | 10.88 /  7.11 | 11.71 /  7.38
+SOP-corrected GT                     | Rules(2une)  Rules(GT)  |  8.83 /  5.61 |  6.90 /  4.34 | 10.68 /  6.82
+
+SOP-corrected GT (review applied)    | 2une         as is      | 11.25 /  7.20 | 10.86 /  7.08 | 11.63 /  7.31
+SOP-corrected GT (review applied)    | Rules(2une)  as is      |  8.78 /  5.56 |  6.87 /  4.32 | 10.61 /  6.75
+SOP-corrected GT (review applied)    | 2une         Rules(GT)  | 11.25 /  7.20 | 10.86 /  7.08 | 11.63 /  7.31
+SOP-corrected GT (review applied)    | Rules(2une)  Rules(GT)  |  8.78 /  5.56 |  6.87 /  4.32 | 10.61 /  6.75

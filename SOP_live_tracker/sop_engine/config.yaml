@@ -1,0 +1,69 @@
+# Pulse SOP compliance engine — config
+# Paths are relative to sop_engine/
+paths:
+  env_file: ../.env
+  dataset: ../trial_data/Batch1_QC_reviews_GU_TE_clean.xlsx
+  sop_pdf: "../SOP/Pulse SOP.pdf"
+  retraining_pdf: ../SOP/Pulse_Annotator_Retraining.pdf
+  cache_db: cache/llm_cache.sqlite
+
+# no budget cap (removed by the owner on 30 Nov 2026); spend is still tracked in cache/llm_cache.sqlite
+seed: 1729
+max_concurrency: 8        # overridden by MAX_CONCURRENCY in .env if set
+request_timeout_s: 180
+
+# Model routing. Env-var NAMES only (values live in .env).
+models:
+  gpt:          # format + heuristics stage, diff labeling
+    id: gpt-6.1-sol-litellm
+    base_url_env: IRON_LLM_BASE_URL
+    api_key_env: OPENAI_API_KEY
+    # temperature=0 rejected while reasoning active; reasoning_effort none/minimal unsupported.
+    # Lowest allowed setting: reasoning_effort=low at default temperature (1).
+    params: {reasoning_effort: low}
+    response_format: json_object
+    price_per_mtok: {in: 2.0, out: 10.0}    # fallback; proxy cost header preferred
+  gemini:       # language / script stage
+    id_env: IRON_GEMINI_MODEL               # alias defined in .env (resolves to vertex_ai/gemini-3.5-flash)
+    base_url_env: IRON_LLM_BASE_URL
+    api_key_env: IRON_GEMINI_API_KEY
+    params: {temperature: 0, reasoning_effort: low}
+    response_format: json_object
+    price_per_mtok: {in: 1.5, out: 9.0}
+  sarvam:       # judge
+    id: sarvam-105b
+    base_url_env: SARVAM_API_BASE
+    api_key_env: SARVAM_API_KEY
+    params: {temperature: 0}
+    response_format: json_object
+    price_per_mtok: {in: 0.5, out: 1.5}     # no cost header from Sarvam; ESTIMATE
+
+prompt_versions:
+  gemini: v003
+  gpt: v004          # v005 (clause-comma flags) tried in i12: +2 covered for +93 flags, reverted
+  judge: v001
+  ah_judge: v001     # Telugu reply-position ah: three-way judge that sees the one marked ah
+  labeler: v001
+
+splits: {train: 0.6, dev: 0.2, test: 0.2}
+
+# Sarvam verification judge: rules whose edits must pass a yes/no check (fail closed).
+# Chosen from train calibration (scripts/calibrate_judge.py, see LOG): the judge is only given a
+# veto where its acceptance of correct train edits was reasonable or the call is semantic/risky.
+judge_model: gemini   # QC sign-off 29 Nov 2026: Gemini replaces Sarvam as the verification judge (via the LiteLLM endpoint)
+# Telugu reply-position ah: all listed models must agree on yes/hesitation, else the ah is kept and flagged
+ah_judge_vote: [gemini, gpt]
+judge_veto_rules: [AFFIRMATION_NOT_FILLER, SUFFIX_JOIN_NATIVE, FILLER_AH_EH, LOWER_NON_MEDICAL, NUM_UNDER3_WORDS,
+                   SPOKEN_SIDE_VERBATIM, BRAND_FORMAT]
+
+# Filler lexicon (rules/filler_lexicon.json): which sources are applied automatically vs only suggested.
+# QC_SHEET mappings are pending QC sign-off; move PROPOSED to apply_sources once QC approves them.
+fillers:
+  apply_sources: [SOP, QC_SHEET]
+  suggest_sources: [PROPOSED]
+
+# QC decision sheet (29 Nov 2026): punctuation around fillers is an AUDIO FLAG (engine/qc_rules.py), so with the
+# default opts {"qc_rules": true} this block is unused. It only applies when qc_rules is switched off
+# (engine/punctuation.py: apply | suggest | off).
+punctuation:
+  filler_comma: suggest

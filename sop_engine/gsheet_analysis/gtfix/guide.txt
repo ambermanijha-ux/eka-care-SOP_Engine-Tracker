@@ -1,0 +1,127 @@
+GROUND-TRUTH FIX GUIDE (Pulse Batch 1, Gujarati + Telugu)
+=========================================================
+
+Goal: make each ground truth (GT) follow the SOP and the Annotator Retraining doc (RT) wherever this can be
+decided from TEXT alone, without ever guessing what was said in the audio. Authorities, in order:
+  1. RT  = docs/Pulse_Annotator_Retraining.txt  (QC's Batch-1 learnings, Nov 27 2026; wins over the SOP)
+  2. QC decision sheet (29 Nov 2026), summarised below
+  3. SOP = docs/Pulse_SOP.txt
+Both docs are in /home/jovyan/ambermani-datavol/eka-care_SOP_Tracker/sop_engine/gsheet_analysis/docs/ - read
+them fully before you start.
+
+You edit the GT only. The ORIGINAL (2une transcript) and REVIEWER_COMMENT are context: the reviewer listened
+to the audio, so a fix the reviewer explicitly wrote in the comment but forgot to put in the GT is audio-backed.
+
+-------------------------------------------------------------------------------------------------------------
+ALLOWED EDIT CATEGORIES  (anything not listed here is NOT allowed - put it in "flags" instead)
+-------------------------------------------------------------------------------------------------------------
+SPACING     double spaces; space before . , ? (RT "કરાઈ દેજાે ." -> "કરાઈ દેજાે."); missing space after . , ?
+            (RT "તુ.umhm." -> "તુ. umhm.", "<is>.Tablet" -> "<is>. Tablet"); never inside numbers/braces
+            (1.2, {120/80}); line breaks; space inside braces "{ Ultralign G2}" -> "{Ultralign G2}";
+            space between bracket pairs "{32 X 12}[m m]{mm}" -> "{32 X 12} [m m]{mm}"; "]  {" -> "]{".
+JOIN        suffix/postposition glued to the word before it (no space):
+            Gujarati after a GUJARATI word: થી માં માંથી નો ની નું નાં   (RT "દવસ થી"->"દવસથી", "નસ ને"->"નસને")
+               - do NOT join ને / ના after a Gujarati word unless it is clearly the postposition (RT "નસ ને",
+                 "ગયું ને"); ને as the tag "right?/and" and ના as "no/not" stay separate.
+               - do NOT join number ranges: "ચાર થી છ" (= four to six), "બે થી ત્રણ" stay.
+            Gujarati after an ENGLISH word or a [..]{..} pair: થી માં માંથી ને નો ની નું ના નાં વાળો વાળી વાળું વાળા
+               (RT "part માં"->"partમાં", "doctor ને"->"doctorને", "[T B]{TB} ના"->"[T B]{TB}ના",
+               "Macular Hole ની"->"Macular Holeની", "[L five]{L5} વાળો"->"[L five]{L5}વાળો")
+               - except ના = negation ("Stamina ના રહે"), ને/ના as a question tag before ? or , ("BP ના?"),
+                 and after fillers / discourse words (okay, so, sir, yes, no, like, actually).
+            Telugu after an ENGLISH word or a [..]{..} pair: లో కి కు ని ను తో గా ఉ   (only join an ఉ that is
+               already typed; never insert one). Never join Telugu word + Telugu word.
+            Never join across punctuation.
+SPLIT       name + honorific: "Sufiyanભાઈ" -> "Sufiyan ભાઈ" (also સાહેબ બેન ભાભી గారు ...); number word glued to an
+            English word: "બેtime" -> "બે time"; a filler glued to a word: "చూస్తున్నాtch" -> "చూస్తున్నా tch".
+CASE        Latin-script words only (never inside {} unless RT shows it):
+            - Fillers always lowercase: uh umm hmm umhm uhuh huh tch.
+            - Sentence position never decides case (QC policy 30 Nov): do not capitalise a word because it
+              starts a sentence; leave sentence-initial case as typed.
+            - doctor / doctors lowercase, unless a name follows (Doctor Bhavesh, Dr. Aadi).
+            - Initial capital on every main word of: diagnoses, examination findings, drug names, drug classes
+              and therapies (Antibiotic, Steroid, Physiotherapy, Homeopathy), tests, procedures, specialist
+              titles (Cardiologist, Neurologist, Orthopedic Surgeon…), vitals (Heart Rate, Pulse Rate, Weight,
+              Saturation), brands. Multi-word terms: every main word (Sleep Study, Pure Tone Audiometry).
+            - Lowercase: body parts, laterality (left, right), symptoms (pain, headache, vertigo, swelling,
+              dysuria, fever, cough), exam methods (auscultation), everyday words (machine, recovery), anatomy
+              describing a procedure ("antral and body Biopsies"). Exception: anatomy that is part of a test
+              name ("Ultrasound Abdomen").
+            - Month names: capital (also inside [ ]), "[twentieth may]" -> "[twentieth May]"; spoken side of a
+              date: only the month is capital.
+            Only change case where the term group is clear. If unsure whether a word is a diagnosis or a
+            symptom, leave it and flag it (type CASE_UNSURE).
+PUNCT_END   transcript does not end in . ? or ! -> add "." (RT: "keep the full stop" at the clip end). If the
+            last token is a filler: Gujarati -> add "."; Telugu -> flag (FILLER_PUNCT) instead.
+PUNCT_Q     a sentence that is unambiguously a question FROM ITS WORDS (question word / question tag) but ends
+            in "." -> "?" (RT "…એવું થાય છે." -> "…એવું થાય છે?"). If it is a question only by intonation, flag.
+PUNCT_LIST  comma between items of a list of medical terms (RT "ઊંઘ depression, anxiety" -> "ઊંઘ, Depression,
+            Anxiety"). Never add clause commas.
+NOTATION    RT/SOP bracket and number formats, keeping the spoken side exactly as said:
+            broken bracket "{Zofer M D]{Zofer MD}" -> "[Zofer M D]{Zofer MD}"; drug/test + code inside one pair
+            "Calvoli [X T]{XT}" -> "[Calvoli X T]{Calvoli XT}"; "[M R]{MR}angio" -> "[M R Angio]{MR Angio}";
+            identical sides "[Vitamin D]{Vitamin D}" -> "Vitamin D"; "[Lasik]{LASIK}" -> "LASIK";
+            spelling on the spoken side "[one not six]" -> "[one nought six]", "nineth" -> "ninth",
+            "ninty" -> "ninety"; units "{23mm X 20mm}" -> "{23 mm X 20 mm}"; dates {DD/MM/YYYY};
+            Grade/Stage numerals "[Grade one]{Grade 1}"; non-clinical number under 3 digits written as words
+            ("Almost 10 months" -> "Almost ten months"); anatomical segment "segment [three]{3}" -> "segment
+            three"; clinical value under 3 digits -> "Atodin [twenty]{20}"; 3+ digits always "[six fifty]{650}".
+            The {} side must have exactly the value of the [ ] side.
+FILLER_FORM "eh" -> "uh" (RT: eh is not an SOP sound). Gujarati "ah" that is clearly a hesitation INSIDE a
+            sentence ("So, ah, અારે હું" -> "So, uh, અારે હું") -> "uh". Every other "ah" (Telugu, or a reply /
+            clip start / after ? or .) may be the word ఆ / હા ("yes") -> DO NOT edit, flag AH_AMBIGUOUS.
+            Never insert or delete a filler.
+COMMENT_FIX the REVIEWER_COMMENT of THIS row explicitly writes a correction (e.g. "ah > uh", "થાય. hmm. કે",
+            "missed word - હા") that the GT does not contain, the comment clearly belongs to this clip (its
+            words are in this transcript), and the correction does not contradict RT/SOP -> apply exactly
+            that correction. The reviewer heard the audio, so this may change spoken words. Quote the comment.
+            Comments copied from another row (words not in this transcript) are ignored (flag them).
+REVERT_TO_RT the reviewer's GT edit contradicts an explicit RT/SOP rule -> put back the SOP form. Examples:
+            name + honorific joined ("Anshuભાઈ"), "Left Hip Replacement", "Antral and Body", "Sleep study",
+            body part / symptom capitalised, a final full stop removed, a dialect word "corrected" to the
+            standard form (RT p10: વરસ, હાંભળો, బేహీ stay as said - restore the ORIGINAL's word exactly).
+RT_DOCUMENTED_WORD  RT's "Incorrect words" / "Missed words" tables list Batch-1 cases with what was really said
+            (QC listened). If this row contains that exact context and the GT differs from RT's "what was
+            said" for that phrase, change only that phrase to RT's version. Quote the RT line.
+DUP_HARMONISE  rows with the same dup_group are the same clip. Their text-decidable differences (case, spacing,
+            joins, notation) must end up identical and SOP-correct. Spoken-word differences -> flag both rows.
+
+-------------------------------------------------------------------------------------------------------------
+NEVER EDIT (flag instead)
+-------------------------------------------------------------------------------------------------------------
+- what was said: misheard / misspelt words, missing or extra words, fillers or affirmations, <is> placement,
+  Telugu -ఉ endings, English words typed in native script, drug spelling - unless COMMENT_FIX or
+  RT_DOCUMENTED_WORD applies.
+- punctuation around fillers (comma after a mid-sentence filler, standalone filler full stop, ", okay" ->
+  ". Okay"): QC decision 29 Nov = depends on the audio -> flag FILLER_PUNCT (unless COMMENT_FIX).
+- clause commas and run-on sentence breaks -> flag SENTENCE_BREAK (unless COMMENT_FIX).
+- do not undo the reviewer's audio-based word changes; only REVERT_TO_RT cases.
+- do not remove commas / full stops the reviewer added, unless an RT rule says they are wrong.
+
+-------------------------------------------------------------------------------------------------------------
+EXCLUDE
+-------------------------------------------------------------------------------------------------------------
+If the GT is not a transcript of this clip (text belongs to another row, truncated, empty) set "exclude": true
+with the reason and make no edits.
+
+-------------------------------------------------------------------------------------------------------------
+OUTPUT  (one JSON object per row, one line each, for EVERY row in your input, UTF-8, ensure_ascii false)
+-------------------------------------------------------------------------------------------------------------
+{"id": "GU-004",
+ "edits": [{"before": "દર્દીઓ માં", "after": "દર્દીઓમાં", "occ": 1, "cat": "JOIN",
+            "ref": "RT p6 Gujarati word + postposition: દવસ થી -> દવસથી",
+            "why": "postposition માં after a Gujarati noun"}],
+ "flags": [{"text": "hmm કે", "type": "FILLER_PUNCT",
+            "why": "standalone filler may need its own full stop (RT p1); depends on audio"}],
+ "exclude": false, "exclude_why": ""}
+
+Rules for edits:
+- "before" is an exact substring of the GT as given (not of the original), as short as possible but long
+  enough to identify the spot; "occ" = which occurrence of "before" in the GT (1 = first).
+- Edits in one row must not overlap. Each edit is ONE fix (one rule) - split multi-fix spans.
+- "ref" cites the RT/SOP rule (page or section and the example); "why" says why it applies HERE.
+- Flag types: AH_AMBIGUOUS, FILLER_PUNCT, SENTENCE_BREAK, POSSIBLE_MISHEARD, MISSING_WORD, EXTRA_WORD,
+  IS_TAG, TELUGU_U, NATIVE_SCRIPT_ENGLISH, DRUG_SPELLING, CASE_UNSURE, QUESTION_INTONATION, DIALECT,
+  COMMENT_MISMATCH, DUP_DIFF, OTHER.
+- Read every row completely, check EVERY rule above against the whole GT (not only the earlier notes), then
+  re-read your output once more against the GT before writing it.

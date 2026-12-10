@@ -1,0 +1,432 @@
+# Pulse SOP rulebook. Sources: "SOP" = Pulse_SOP.pdf (page n), "RT" = Pulse_Annotator_Retraining.pdf (page n, Nov 27 2026).
+# Precedence: RT overrides SOP on conflict (see CONFLICTS.md).
+# owner: code (normalizer, deterministic) | gemini (language/script) | gpt (format+heuristics) | audio (needs audio — never auto-fixed)
+# severity_hint is filled from train data into severity.yaml (learned), left blank here.
+
+# ───────────────────────────── CODE (normalizer.py) ─────────────────────────────
+- id: WS_DOUBLE_SPACE
+  source: RT p6 "Double space"
+  owner: code
+  statement: "Collapse runs of spaces to a single space."
+  examples: [{wrong: "Twin?  <is>.", right: "Twin? <is>."}]
+- id: WS_SPACE_BEFORE_PUNCT
+  source: RT p6 "Space before punctuation"
+  owner: code
+  statement: "No space before . , ? ! (punctuation attaches to the previous token)."
+  examples: [{wrong: "કરાઈ દેજાે .", right: "કરાઈ દેજાે."}]
+- id: WS_SPACE_AFTER_PUNCT
+  source: RT p6 "No space after punctuation"
+  owner: code
+  statement: "Exactly one space after . , ? ! when a word follows (not inside numbers like 5.6 or 10:30)."
+  examples: [{wrong: "તુ.umhm.", right: "તુ. umhm."}, {wrong: ",Diabetes", right: ", Diabetes"}]
+- id: WS_LINEBREAK
+  source: RT p6 "Line break inside transcript"
+  owner: code
+  statement: "The transcript is one single line; replace line breaks with a single space."
+  examples: [{wrong: "text on\ntwo lines", right: "text on two lines"}]
+- id: WS_TRIM
+  source: RT p6 (spacing)
+  owner: code
+  statement: "No leading or trailing whitespace."
+  examples: []
+- id: BRACE_INNER_SPACE
+  source: RT p2 "Space inside braces"; SOP p1 "bracket-brace notation with NO SPACES"
+  owner: code
+  statement: "No leading/trailing spaces just inside [ ] or { }."
+  examples: [{wrong: "[Ultralign G two]{ Ultralign G2}", right: "[Ultralign G two]{Ultralign G2}"}]
+- id: BRACKET_BROKEN
+  source: RT p2 "Broken bracket"
+  owner: code
+  statement: "A [spoken] side closes with ] and a {desired} side closes with }; repair mismatched closers."
+  examples: [{wrong: "[Zofer M D]{Zofer MD]", right: "[Zofer M D]{Zofer MD}"}]
+- id: BRACKET_PAIR_SPACING
+  source: RT p2 "Broken bracket" ([four]{4}[m g]{mg}); RT p3 "Next pair", "Vitals"
+  owner: code
+  statement: "Adjacent bracket pairs are separated by one space. A Latin word glued to the opening [ of a pair is separated by one space (code). A Latin word glued after } is a suggestion only (space, or the word belongs inside the pair: DOUBLE_REP_TEST_FULL). An Indic suffix after } stays joined (SUFFIX_JOIN_BRACKET)."
+  examples: [{wrong: "{32 X 12}[m m]{mm}", right: "{32 X 12} [m m]{mm}"}, {wrong: "[ninety four]{94}[per minute]{/min}", right: "[ninety four]{94} [per minute]{/min}"}]
+- id: BRACKET_JUNCTION
+  source: SOP p1 "[spoken format]{desired format}" no spaces
+  owner: code
+  statement: "No space between ] and { of the same pair."
+  examples: [{wrong: "[C T scan] {CT scan}", right: "[C T scan]{CT scan}"}]
+- id: DECIMAL_LEADING_ZERO
+  source: SOP p5 "Decimal Number Format"
+  owner: code
+  statement: "Decimals in braces use leading zero: {.25} -> {0.25}."
+  examples: [{wrong: "{.25}", right: "{0.25}"}]
+- id: DIM_X_FORMAT
+  source: SOP p13 "Always use capital 'X' with spaces (not 'x' or '*')"
+  owner: code
+  statement: "In braces, dimension separators x / * / × become ' X ' (capital, spaced)."
+  examples: [{wrong: "{6x5}", right: "{6 X 5}"}]
+- id: BRACE_NUM_UNIT_SPACE
+  source: RT p3 "Several dimensions"
+  owner: code
+  statement: "In multi-dimension braces, space between number and unit: {23mm X 20mm} -> {23 mm X 20 mm}."
+  examples: [{wrong: "{23mm X 20mm X 20mm}", right: "{23 mm X 20 mm X 20 mm}"}]
+- id: FILLER_AH_EH
+  source: RT p1 "Hesitation"; QC decision sheet 29 Nov 2026 (Gujarati and Telugu QC leads) Q1.1/Q1.2
+  owner: code
+  statement: "Telugu: ah/eh may never stay as written; hesitation ah/eh -> uh (code), ah that clearly means 'yes'/'okay' -> ఆ (judge with justification). Gujarati: ah/eh may stay as written (QC 'yes, sometimes', no condition given) -> never changed, never counted as an error."
+  examples: [{wrong: "నడుము ah నొప్పి", right: "నడుము uh నొప్పి"}]
+- id: FILLER_LOWERCASE
+  source: RT p1 "Case"; RT p6 "Keep lowercase – Fillers"
+  owner: code
+  statement: "Fillers are always lowercase, even at sentence start."
+  examples: [{wrong: "Umm. / Uh, / Hmm.", right: "umm. / uh, / hmm."}]
+- id: SENT_START_CAP
+  source: RT p5 "Sentence start Okay. / Oh. / Over the last… (after a full stop)"
+  owner: code
+  statement: "A Latin-script word starting a sentence (after . ? !) is capitalised — except fillers, <is>, and bracket spoken sides."
+  examples: [{wrong: "okay. / oh.", right: "Okay. / Oh."}]
+- id: DANDA_TO_STOP
+  source: SOP p8 "Full stops ... in Latin, irrespective of spoken language"
+  owner: code
+  statement: "Use Latin full stop '.', never the danda '।' or double danda '॥' (QC A3: whenever Devanagari appears)."
+  examples: [{wrong: "હા।", right: "હા."}]
+- id: DATE_BRACE_FORMAT
+  source: SOP p5 "Date Format"; RT p4 "Full date"
+  owner: code
+  statement: "A full date in braces is DD/MM/YYYY with zero padding and slashes."
+  examples: [{wrong: "{11-6-2026}", right: "{11/06/2026}"}]
+- id: TIME_BRACE_FORMAT
+  source: SOP p5 "Time Format"
+  owner: code
+  statement: "Times in braces are HH:MM, zero padded ({4:00} -> {04:00})."
+  examples: [{wrong: "[two fifteen]{2:15}", right: "[two fifteen]{02:15}"}]
+- id: IS_TAG_FORMAT
+  source: SOP p6 "<is> Tag"
+  owner: code
+  statement: "The incomprehensible tag is written exactly <is> (lowercase, angle brackets). Placement is audio-owned."
+  examples: [{wrong: "<IS>", right: "<is>"}]
+
+# ───────────────────────────── GEMINI (language & script) ─────────────────────────────
+- id: VERBATIM_NO_TRANSLATE
+  source: SOP p1 "Verbatim Transcription in Original Language"
+  owner: gemini
+  statement: "Transcripts are verbatim in the language spoken. Never translate or paraphrase."
+  examples: [{wrong: "(translating Gujarati to English)", right: "keep Gujarati words as written"}]
+- id: ENGLISH_WORD_LATIN_SCRIPT
+  source: SOP p8 "an English word will be written only in English"; RT p6 "English word typed in native script"
+  owner: gemini
+  statement: "An English word spoken in a mixed utterance is written in Latin script, even when typed in Indic script; Indic suffixes stay glued."
+  examples: [{wrong: "નંબરની", right: "numberની"}, {wrong: "వి (we)", right: "we"}, {wrong: "શુગરચી", right: "Sugarચી"}, {wrong: "ડૉક્ટર સાહેબ", right: "Doctor સાહેબ"}]
+- id: ENGLISH_MEDICAL_TERMS
+  source: SOP p1 "Mixed Language Handling"
+  owner: gemini
+  statement: "Symptoms and diagnoses spoken in English are written in English (Latin script)."
+  examples: [{wrong: "", right: "આપકા Blood Sugar level બહુ high છે"}]
+- id: PROPER_NOUN_ENGLISH
+  source: SOP p4 "Proper Noun Handling"
+  owner: gemini
+  statement: "Proper nouns (cities, people, hospitals, places) are written in English script; Indic suffixes stay glued."
+  examples: [{wrong: "પુણ્યાલા", right: "Puneલા"}, {wrong: "મુંબઈ થી", right: "Mumbaiથી"}]
+- id: DR_TO_DOCTOR
+  source: SOP p4 "Dr. Sharma -> Doctor Sharma"
+  owner: gemini
+  statement: "Write 'Doctor', not 'Dr.'."
+  examples: [{wrong: "Dr. Sharma", right: "Doctor Sharma"}]
+- id: FILLER_ALLOWED_SET
+  source: SOP p6/p9 "Sound Representations"; RT p1-2 "Allowed sound (only these 7)"
+  owner: gemini
+  statement: "Only these 7 sounds are fillers: uh, umm, hmm, umhm, uhuh, huh, tch — spelled in English even in Indic speech. Map other spellings (um, uhm, hm, mm, mhm, ahh, હમ્મ, ఉమ్) to the nearest allowed sound; do not change one allowed sound into another (needs audio)."
+  examples: [{wrong: "um,", right: "umm,"}, {wrong: "હમ્મ.", right: "hmm."}]
+- id: AFFIRMATION_NOT_FILLER
+  source: RT p1 "Telugu yes / Gujarati yes"; RT p10; QC decision sheet 29 Nov 2026 (Gujarati and Telugu QC leads) Q1.3
+  owner: gemini
+  statement: "A 'yes' is a word, not a filler: Gujarati 'yes' is always હા (never huh/ah), Telugu 'yes'/'okay' is ఆ. Change only when the meaning is clearly 'yes', with a justification; ఆ is also a valid exam sound ('aa') and is never a misspelled filler."
+  examples: [{wrong: "huh, વાત કરીશ", right: "હા, વાત કરીશ"}]
+- id: EXAM_SOUNDS
+  source: SOP p7 "Medical Examination Sounds"
+  owner: gemini
+  statement: "Examination sounds are written in the primary language (Gujarati આ ઈ, Telugu ఆ ఈ, English aa ee); collapse elongations (aaaa -> aa, ohhhh -> oh)."
+  examples: [{wrong: "say aaaa", right: "say aa"}, {wrong: "ohhhh", right: "oh"}]
+- id: TINNITUS_QUI
+  source: SOP p7
+  owner: gemini
+  statement: "Tinnitus/ringing sound is 'qui' in English, गुईं in Hindi."
+  examples: []
+- id: HALF_WORD_REPEAT_KEEP
+  source: SOP p7 "Repetition Handling"; RT p7 "Half-pronounced repeat"
+  owner: gemini
+  statement: "Keep repetitions and half-pronounced repeats verbatim (doc Doctor; పి. పిల్లలు). Do not delete them."
+  examples: [{wrong: "పిల్లలు (repeat dropped)", right: "పి. పిల్లలు"}]
+- id: DIALECT_KEEP
+  source: SOP p8 "Retain dialect"; RT p10 "Dialect – keep as spoken"
+  owner: gemini
+  statement: "Never 'correct' dialect or regional forms (વરસ, હાંભળો, બેહી, అయిపోద్ది, Doctor સાબ)."
+  examples: [{wrong: "વરસ -> વર્ષ", right: "વરસ"}]
+- id: SEMANTIC_FILLERS_KEEP
+  source: SOP p7 "Semantic vs non-semantic fillers"
+  owner: gemini
+  statement: "Words like 'like', 'you know', 'I mean', 'basically', 'actually' and semantic hmm/umhm are kept as-is."
+  examples: [{wrong: "", right: "So, uh, your blood pressure is, umm, like really high, you know."}]
+- id: SUFFIX_JOIN_ENGLISH
+  source: RT p6 "English + Gujarati suffix", "Medical term + suffix"; SOP p8; QC decision sheet 29 Nov 2026 (Gujarati and Telugu QC leads) Q4.1 (always)
+  owner: code
+  statement: "An approved suffix after an English word is always glued (no space). Gujarati: થી માં ને નો ની નું ના નાં (ના not when it means 'not' before a verb). Telugu: లో కి కు ని ను తో గా."
+  examples: [{wrong: "medical માં", right: "medicalમાં"}, {wrong: "Ultrasound లో", right: "Ultrasoundలో"}]
+- id: SUFFIX_JOIN_BRACKET
+  source: RT p6 "Bracket pair + suffix"; QC decision sheet 29 Nov 2026 (Gujarati and Telugu QC leads) Q4.2 (always)
+  owner: code
+  statement: "An approved suffix after a bracket pair is always glued to the closing brace."
+  examples: [{wrong: "[B P]{BP} ના", right: "[B P]{BP}ના"}, {wrong: "[C T scan]{CT scan} માં", right: "[C T scan]{CT scan}માં"}]
+- id: SUFFIX_JOIN_NATIVE
+  source: RT p6 "Gujarati word + postposition"; QC decision sheet 29 Nov 2026 (Gujarati and Telugu QC leads) Q4.3 (always, 8 postpositions)
+  owner: gemini
+  statement: "A Gujarati postposition after a Gujarati noun is glued: થી માં નો ની નું નાં (code, always); ને / ના only when they are the postposition (not the tag 'right?'/'and' ને, not the negation 'no/not' ના) - judged with a justification. એ જ, X માટે are NOT on the approved list: suggestion only."
+  examples: [{wrong: "દિવસ થી", right: "દિવસથી"}, {wrong: "વર્ષ થી", right: "વર્ષથી"}]
+- id: SPLIT_EXCEPTIONS
+  source: RT p6 "Two separate words", "Name + honorific"; QC decision sheet 29 Nov 2026 (Gujarati and Telugu QC leads) Q4.4/Q4.5
+  owner: code
+  statement: "Always separate: name + honorific (Sufiyan ભાઈ, Joshna બેન, Doctor સાહેબ / Doctor साहब; Telugu name + గారు provisional), number word + English noun (બે time). Dialect forms are kept (Doctor સાબ is not changed to Doctor સાહેબ)."
+  examples: [{wrong: "Dineshભાઈ", right: "Dinesh ભાઈ"}]
+- id: TELUGU_U_SUFFIX
+  source: RT p6 "Telugu -ఉ on English words (if heard)"; QC decision sheet 29 Nov 2026 (Gujarati and Telugu QC leads) Q4 (te)
+  owner: code
+  statement: "A Telugu -ఉ already typed after an English word is glued to it (food ఉ -> foodఉ). A missing ఉ is never inserted (needs audio)."
+  examples: [{wrong: "Profile ఉ", right: "Profileఉ"}]
+
+# ───────────────────────────── GPT (format rules + heuristics) ─────────────────────────────
+- id: BRACKET_NOTATION
+  source: SOP p1 "Medical Value Annotation System"
+  owner: gpt
+  statement: "Values that need a standardised display use [spoken format]{desired format}: spoken side is exactly what was said; desired side is the standard form."
+  examples: [{wrong: "one twenty by eighty", right: "[one twenty by eighty]{120/80}"}]
+- id: SPOKEN_SIDE_VERBATIM
+  source: RT p3 "Unit said in full ... [ ] = exactly what was said"
+  owner: gpt
+  statement: "Never change what the [spoken] side says; only fix its spelling or casing (e.g. [nineth]->[ninth], [ninty]->[ninety], [one not six]->[one nought six])."
+  examples: [{wrong: "[nineth July…]", right: "[ninth July…]"}, {wrong: "[one not six]{106}", right: "[one nought six]{106}"}]
+- id: NUM_3PLUS_ANNOTATE
+  source: SOP p4 "Numbers with 3 or More Than 3 Digits"; RT p3
+  owner: gpt
+  statement: "Any number with 3+ digits is always double-represented [spoken]{digits}, regardless of context."
+  examples: [{wrong: "Dolo six fifty", right: "Dolo [six fifty]{650}"}, {wrong: "bill પાંચ હજાર", right: "bill [પાંચ હજાર]{5000}"}]
+- id: NUM_UNDER3_CLINICAL
+  source: SOP p5 "Exception"; RT p3 "Dose under 3 digits"
+  owner: gpt
+  statement: "Under-3-digit numbers that are clinical readings (vital, dose, lab value, reading) are double-represented."
+  examples: [{wrong: "Atodin twenty", right: "Atodin [twenty]{20}"}, {wrong: "Pulse is eighty two", right: "Pulse is [eighty two]{82}"}]
+- id: NUM_UNDER3_WORDS
+  source: SOP p5 "Numbers Less Than 3 Digits"; RT p3 "Ordinary small number", "Anatomical segment"
+  owner: gpt
+  statement: "Under-3-digit non-clinical numbers (age, durations, counts, segments) are written as words verbatim, no brackets and no digits. Code applies the certain case (a 1-2 digit duration/count between English words, not after a dose word); GPT owns the rest."
+  examples: [{wrong: "Almost 10 months", right: "Almost ten months"}, {wrong: "segment [three]{3} and [four]{4} of liver", right: "segment three and four of liver"}]
+- id: ACRONYM_SPACED
+  source: SOP p3-4 "Acronym Handling"
+  owner: gpt
+  statement: "Spoken acronyms (medical and non-medical) are [spaced letters]{ACRONYM}."
+  examples: [{wrong: "ECG", right: "[E C G]{ECG}"}, {wrong: "O P D", right: "[O P D]{OPD}"}]
+- id: UNITS
+  source: SOP p2-3 "Units and Measurements"; RT p3 "Percent"
+  owner: gpt
+  statement: "Spoken units are double-represented with standard symbols ([m g]{mg}, [kilogram]{kg}, [percent]{%}, [per minute]{/min}); units are not expanded."
+  examples: [{wrong: "five m g", right: "[five]{5} [m g]{mg}"}, {wrong: "", right: "[thirty]{30} [percent]{%}"}]
+- id: HEIGHT_TEMP_RANGES
+  source: SOP p3
+  owner: gpt
+  statement: "Height '5 4' -> {5 feet 4 inches}; temperature ranges '102-3 Fahrenheit' -> {102-103 Fahrenheit}."
+  examples: [{wrong: "", right: "[5 4]{5 feet 4 inches}"}]
+- id: TEMPERATURE_FORMAT
+  source: SOP p1
+  owner: gpt
+  statement: "Temperature value format: [એક સો દો degree point two]{102°.2}."
+  examples: []
+- id: DATE_FORMAT
+  source: SOP p5 "Date Format"; RT p4
+  owner: gpt
+  statement: "Full spoken dates -> {DD/MM/YYYY}; partial dates -> {DD Month} / {Month YYYY} without inferring missing parts; a day alone stays verbatim."
+  examples: [{wrong: "", right: "[March tenth twenty twenty four]{10/03/2024}"}, {wrong: "", right: "[seventh of November]{07 November}"}]
+- id: DATE_SPOKEN_CASE
+  source: RT p4 "Date – spoken part", "Date – month"; RT p6
+  owner: gpt
+  statement: "Inside the [spoken] side of a date only the month name is capitalised; everything else lowercase. Code applies it to every pair whose {value} is a date (dd/mm[/yy] or a month name); Indic words untouched."
+  examples: [{wrong: "[Three June Twenty Five]{03/06/2025}", right: "[three June twenty five]{03/06/2025}"}, {wrong: "[twentieth may]{20 May}", right: "[twentieth May]{20 May}"}]
+- id: TIME_FORMAT
+  source: SOP p5-6 "Time Format"
+  owner: gpt
+  statement: "Spoken times -> {HH:MM}; AM/PM only if spoken; ranges {03:00-04:00}."
+  examples: [{wrong: "", right: "[eight A M]{08:00 AM}"}, {wrong: "", right: "[ten-ten thirty]{10:00-10:30}"}]
+- id: RANGE_NOTATION
+  source: SOP p10, p13
+  owner: gpt
+  statement: "Ranges use hyphens in braces: {120-130/75-80}, {22-26 weeks}."
+  examples: []
+- id: DIMENSIONS
+  source: SOP p9, p13
+  owner: gpt
+  statement: "Multi-dimension measurements: [spoken]{n X n X n} [unit]{unit}, capital X with spaces, order as spoken."
+  examples: [{wrong: "", right: "[six into five]{6 X 5} [centimeters]{cm}"}]
+- id: DOSAGE_SCHEDULE
+  source: SOP p9
+  owner: gpt
+  statement: "Dose schedules: [one zero zero]{1-0-0}, [one and half, one, one and half, one]{1.5-1-1.5-1}."
+  examples: []
+- id: SYMBOL_PLUS
+  source: SOP p2, p9 "Symbol Representations"
+  owner: gpt
+  statement: "Plus symbols: a space follows a WORD ({Rhonchi +}); no space after a DIGIT ({Urine Protein 3+}, {Ketones +++}, {4+/5}); plus-minus is ±."
+  examples: [{wrong: "", right: "[Rhonchi plus]{Rhonchi +}"}, {wrong: "", right: "[Upper G I Endoscopy plus minus Biopsy]{Upper GI Endoscopy ± Biopsy}"}]
+- id: MINUS_U2212
+  source: SOP p3, p11
+  owner: gpt
+  statement: "In ophthalmology (diopters), minus is U+2212 '−', not hyphen."
+  examples: [{wrong: "{-2.00 D}", right: "{−2.00 D}"}]
+- id: GRADE_STAGE_CLASS
+  source: SOP p9 "Medical Classifications"; RT p4
+  owner: gpt
+  statement: "Grade, Stage and Class always take numerals in braces: [Grade one]{Grade 1}, [stage three]{Stage 3}, [Class three]{Class 3}."
+  examples: [{wrong: "Grade one, stage three", right: "[Grade one]{Grade 1}, [stage three]{Stage 3}"}]
+- id: OBGY_FORMATS
+  source: SOP p9, p12-13
+  owner: gpt
+  statement: "OBGY: [Para one]{Para 1} [Living one]{Living 1} [Abortion one]{Abortion 1} (not P1L1A1); [G three P two L one A zero]{G3 P2 L1 A0}; gestation [thirty seven plus six weeks]{37+6 weeks}; [U S G]{USG} by [E D D]{EDD} {DD/MM/YYYY}; menstrual cycle length stays verbatim."
+  examples: []
+- id: ONCOLOGY_FORMATS
+  source: SOP p10
+  owner: gpt
+  statement: "Oncology: HER2/neu; [BRCA one]{BRCA 1}; [P D L one]{PDL1}; [Anti V E G F]{Anti VEGF}; TNM {cT3N2M0}/{pT2N1M0}/{pT1bNXMX} with no spaces."
+  examples: []
+- id: OPHTHAL_FORMATS
+  source: SOP p11-12
+  owner: gpt
+  statement: "Ophthalmology: Snellen {6/6}; sphere/cylinder {−2.00 D} {+1.50 D} with sign, two decimals and D; axis {160°}."
+  examples: []
+- id: SPINE_TOOTH_MISC
+  source: SOP p2-3
+  owner: gpt
+  statement: "Spine [L five S one Spine]{L5 S1 Spine}; tooth [two four]{24}; pronunciation [A B duction]{abduction}; platelets [four point five lakhs]{450000}; currency [hundred]{100} rupees."
+  examples: []
+- id: DICTATION_MODE
+  source: SOP p6, p9; RT p7 "Doctor dictates punctuation"
+  owner: gpt
+  statement: "When the doctor dictates punctuation ('full stop', 'comma', 'next line'), write the words verbatim, no symbol and no double representation."
+  examples: [{wrong: "… normal.", right: "… normal full stop"}]
+- id: QUERY_WORD
+  source: SOP p6
+  owner: gpt
+  statement: "The spoken word 'query' is written 'query', never '?'."
+  examples: []
+- id: SHORT_FORMS
+  source: SOP p6
+  owner: gpt
+  statement: "Short forms (Trop, Creat) are not expanded."
+  examples: []
+- id: DOUBLE_REP_DRUG_LETTERS
+  source: RT p2 "Drug with letters", "Drug with a number in the name"
+  owner: gpt
+  statement: "When letters/numbers are part of a drug name, the whole name is inside the pair: [Calvoli X T]{Calvoli XT}, [Omega three]{Omega 3}."
+  examples: [{wrong: "Calvoli [X T]{XT}", right: "[Calvoli X T]{Calvoli XT}"}, {wrong: "Omega [three]{3}", right: "[Omega three]{Omega 3}"}]
+- id: DOUBLE_REP_STRENGTH_SEPARATE
+  source: RT p2 "Drug + strength"
+  owner: gpt
+  statement: "Drug strength stays a separate pair from the drug name: Dolo [six fifty]{650} [m g]{mg}."
+  examples: [{wrong: "[Dolo six fifty m g]{Dolo 650mg}", right: "Dolo [six fifty]{650} [m g]{mg}"}]
+- id: DOUBLE_REP_SAME_CODE
+  source: RT p2 "Same code twice"
+  owner: gpt
+  statement: "In a drug-name pair, letter+number codes are compact on the desired side: [Amaryl M one]{Amaryl M1}."
+  examples: [{wrong: "[Amaryl M one]{Amaryl M 1}", right: "[Amaryl M one]{Amaryl M1}"}]
+- id: DOUBLE_REP_TEST_FULL
+  source: RT p2 "Test", "Procedure"; SOP p3 "[M R I Brain]{MRI Brain}"
+  owner: gpt
+  statement: "For tests/procedures containing an acronym, the whole test name goes inside the pair: [Urine R M]{Urine R/M}, [M R I Brain]{MRI Brain}, [Upper G I Endoscopy]{Upper GI Endoscopy}."
+  examples: [{wrong: "Urine [R M]{R/M}", right: "[Urine R M]{Urine R/M}"}, {wrong: "[M R I]{MRI} brain", right: "[M R I Brain]{MRI Brain}"}]
+- id: DOUBLE_REP_NO_GLUE
+  source: RT p2 "Test + word glued to brace"
+  owner: gpt
+  statement: "A word glued to a brace that is part of the test name goes inside the pair: [M R]{MR}angio -> [M R Angio]{MR Angio}."
+  examples: [{wrong: "[M R]{MR}angio", right: "[M R Angio]{MR Angio}"}]
+- id: DOUBLE_REP_SAID_AS_WORD
+  source: RT p3 "Said as a normal word"
+  owner: gpt
+  statement: "An acronym said as a normal word gets no pair: [Lasik]{LASIK} -> LASIK."
+  examples: [{wrong: "[Lasik]{LASIK}", right: "LASIK"}]
+- id: DOUBLE_REP_IDENTICAL_SIDES
+  source: RT p3 "Both sides identical"
+  owner: gpt
+  statement: "If both sides would be identical, drop the pair: [Vitamin D]{Vitamin D} -> Vitamin D."
+  examples: [{wrong: "[Vitamin D]{Vitamin D}", right: "Vitamin D"}]
+- id: BRAND_FORMAT
+  source: RT p10 "Brand spelling"
+  owner: gpt
+  statement: "Drug brand desired forms follow the brand's own spelling (check 1mg/Apollo/Netmeds): {Thioblis A 8} not {Thioblis A-8}."
+  examples: [{wrong: "{Thioblis A-8}", right: "{Thioblis A 8}"}]
+- id: DRUG_SPELLING
+  source: SOP p8-9 "Drug Name Verification"; RT p10
+  owner: gpt
+  statement: "Fix a drug spelling only when the brand is unambiguous and the typed form clearly maps to it; otherwise leave it and FLAG for QC (verify on 1mg/Apollo/Netmeds)."
+  examples: [{wrong: "Levipril XR", right: "Levipil XR"}, {wrong: "Gablion NT", right: "(flag: no such brand; Gabapin NT / Gabator NT exist)"}]
+- id: CAPS_MEDICAL
+  source: SOP p8 "Capitalization Standards"; RT p4-5
+  owner: gpt
+  statement: "Capitalise each main word of: diagnoses (Paralysis, Diabetes, Fatty Liver, Urine Infection, low-grade Glioma), findings (Deviated Septum, Corneal Opacity), drug names (Brilinta, Dolo), drug classes/therapies (Antibiotic, Steroid, Physiotherapy), tests (Potassium, Hemoglobin, Ultrasound Abdomen, Sleep Study), procedures (Hip Replacement, Biopsies, RF Ablation), specialist titles (Cardiologist, Psychiatrist), vitals (Heart Rate, Pulse Rate, Weight, Saturation), brands/products."
+  examples: [{wrong: "paralysis", right: "Paralysis"}, {wrong: "Sleep study", right: "Sleep Study"}, {wrong: "cardiologist", right: "Cardiologist"}]
+- id: CAPS_MONTH
+  source: RT p4-5
+  owner: gpt
+  statement: "Month names are capitalised (proper nouns)."
+  examples: [{wrong: "may", right: "May"}]
+- id: LOWER_NON_MEDICAL
+  source: SOP p8 "Non-medical concepts will not be capitalized too actively"; RT p5-6 "Keep lowercase"
+  owner: gpt
+  statement: "Keep lowercase: body parts (valve, abdomen, liver), laterality (left, right), symptoms (dysuria, headache, pain), exam methods (auscultation), everyday words (machine), anatomy describing a procedure (antral and body Biopsies). Exception: anatomy that is part of a test name (Ultrasound Abdomen)."
+  examples: [{wrong: "Valve", right: "valve"}, {wrong: "Left Hip Replacement", right: "left Hip Replacement"}, {wrong: "Auscultation", right: "auscultation"}]
+- id: QUESTION_MARK
+  source: SOP p8; RT p7 "Question not marked"
+  owner: gpt
+  statement: "Mark '?' when a question is being asked (clear question words / tag questions such as કે?, కదా?, right?)."
+  examples: [{wrong: "આ બે ત્રણ દિવસ થી એવું થાય છે.", right: "…એવું થાય છે?"}]
+- id: COMMA_LIST
+  source: SOP p8; RT p7 "List without commas"; QC decision sheet 29 Nov 2026 (Gujarati and Telugu QC leads) Q3.1 (always) / Q3.2
+  owner: gpt
+  statement: "Commas between list items, always. Code inserts them between 2+ adjacent medical terms; other noun lists are proposed with a justification. Gujarati lists include clauses, but a comma between clauses is an audio flag, never applied. Telugu: noun lists only."
+  examples: [{wrong: "injection steroid physiotherapy", right: "injection, steroid, physiotherapy"}]
+- id: FILLER_PUNCT
+  source: RT p1 "Filler on its own between sentences", "Filler inside a sentence"; QC decision sheet 29 Nov 2026 (Gujarati and Telugu QC leads) Q2.1-Q2.4
+  owner: audio
+  statement: "AUDIO FLAG (never applied): a comma after a mid-sentence filler only if a pause is heard (severity minor); a filler between two sentences is its own sentence only if heard as separate; filler at transcript start/end: comma depends on audio. CODE: a Gujarati transcript ending in a filler gets a full stop."
+  examples: [{wrong: "umm కానీ", right: "umm, కానీ (flag)"}, {wrong: "…ఉంటుంది, hmm ఇలా", right: "…ఉంటుంది. hmm. ఇలా (flag)"}]
+- id: SENTENCE_BOUNDARY
+  source: SOP p8; RT p7 "Run-on sentences", "Sentence cut off at the clip end"
+  owner: gpt
+  statement: "End sentences with a Latin full stop; split obvious run-on sentences; a sentence cut off at the clip end still gets a full stop. Boundary placement that depends on intonation is audio-owned."
+  examples: [{wrong: "Daily one after lunch no problem.", right: "Daily one after lunch. No problem."}]
+- id: CONTENT_SENSITIVITY
+  source: SOP p9 "Content Sensitivity Guidelines"
+  owner: gpt
+  statement: "Tag psychiatric-history / harassment content while keeping the full transcription (tag format unspecified — see OPEN_QUESTIONS)."
+  examples: []
+
+# ───────────────────────────── AUDIO (out of scope — never auto-fixed) ─────────────────────────────
+- id: AUDIO_IS_PLACEMENT
+  source: SOP p6; RT p7
+  owner: audio
+  statement: "Adding/removing <is> (guessed words, hidden speech, clipped starts, overlap >1-2 words)."
+  examples: [{wrong: "Tablet Calvoli… (start cut off)", right: "<is> Tablet Calvoli…"}]
+- id: AUDIO_MISHEARD
+  source: RT p7-9 "Incorrect words"
+  owner: audio
+  statement: "Substituted / misheard content words, numbers ([પાન સો]->[પાંચસો]), drug names, suffixes, tense."
+  examples: [{wrong: "Upper abdomen soft", right: "Per abdomen soft"}]
+- id: AUDIO_MISSED
+  source: RT p9-10 "Missed words"
+  owner: audio
+  statement: "Missed or extra words, affirmations (હા, ఆ, हां), short replies, question words, -ఉ endings not typed."
+  examples: [{wrong: "… દેખાય છે. Okay.", right: "… દેખાય છે. હા. Okay."}]
+- id: AUDIO_FILLER_PRESENCE
+  source: RT p1 "Clip starts with a filler", "Extra filler"; RT p10
+  owner: audio
+  statement: "Missed/extra fillers (esp. at clip edges) and which allowed filler was said (umm vs hmm)."
+  examples: [{wrong: "Respiration, …", right: "umhm. Respiration, …"}]
+- id: AUDIO_PROSODY
+  source: RT p7 "Break in the wrong place"
+  owner: audio
+  statement: "Sentence-boundary and question placement that relies on intonation."
+  examples: []
+- id: FILE_REJECT_DEFERRED
+  source: SOP p1 "Reject Audio", "Deferred Audio"
+  owner: audio
+  statement: "File-level Reject/Deferred marking (text box must be empty). Out of scope for text engine."
+  examples: []

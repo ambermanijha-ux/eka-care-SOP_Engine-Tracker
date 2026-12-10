@@ -5,6 +5,7 @@ The engine checks annotator transcripts after annotation. It is text only: it ne
 - a **corrected transcript** with only SOP-certain fixes applied,
 - **reviewer-style comments** (`Caps - Paralysis`, `combined word - દિવસથી`, `flag - X (verify on 1mg/Apollo/Netmeds)`),
 - **advisory suggestions**: SOP violations it detected but did not apply,
+- **audio flags**: places where the fix depends on the audio ("listen here"), never applied,
 - a **verdict** (correct / minor / major).
 
 The SOP and the Annotator Retraining doc are the authority; where they disagree the Retraining doc wins (`rules/CONFLICTS.md`).
@@ -16,9 +17,10 @@ The SOP and the Annotator Retraining doc are the authority; where they disagree 
 | file | what it is |
 |---|---|
 | `README.md` | this overview: what it does, results, limits |
-| `architecture.md` | diagrams of the whole workflow: the build pipeline (phases 1–5), the runtime engine, guards, judge, data flow |
+| `architecture.md` | diagrams of the whole workflow: the build pipeline (phases 1–5 and post-freeze), the runtime engine, guards, judge, data flow, and the second engine (engine2) |
 | `setup.md` | install, `.env`, and how to run it on a new batch |
 | `handoff.md` | step-by-step manual to reproduce everything from scratch, with every configuration value |
+| `history.md` | the whole story: every stage, the scores at each stage (re-scored with today's scorer), the challenges and how they were handled |
 
 All paths below are relative to `sop_engine/`.
 
@@ -27,12 +29,12 @@ All paths below are relative to `sop_engine/`.
 ```bash
 cd sop_engine
 python -m engine.pipeline --in X.xlsx --lang auto          # reads column 2une_transcripts
-# -> outputs/X_engine.xlsx with engine_corrected, engine_review, engine_suggestions, engine_verdict, engine_edits
+# -> outputs/X_engine.xlsx with engine_corrected, engine_review, engine_suggestions, engine_audio_flags, engine_verdict, engine_edits
 ```
 
 - `--lang auto` takes the language from the script of each row. Rows written only in English inherit the previous row's language.
 - Secrets are read from `../.env`, and only variable names are ever printed.
-- LLM calls are cached in `cache/llm_cache.sqlite` and stop at `budget_usd` in `config.yaml`.
+- LLM calls are cached in `cache/llm_cache.sqlite` and their spend is tracked there (no budget cap since 30 Nov 2026).
 
 Evaluation commands:
 
@@ -40,28 +42,39 @@ Evaluation commands:
 - `python -m eval.compare A B` (applies the keep rule)
 - `python scripts/check_leakage.py`
 - `python scripts/check_secrets.py`
+- `python tests/test_qc_rules.py` (unit tests for every QC code rule)
+- `python scripts/check_spoken_safety.py` (code rules change 0 spoken words on all 413 rows)
+- `python scripts/rule_table.py <dev_run> <train_run> <name>` (per-rule fixed / flagged / missed / FP)
 
 ## Architecture
 
+Full diagrams: `architecture.md`. In short:
+
 ```mermaid
 flowchart TD
-    IN[annotator transcript + lang] --> N1[code normalizer<br/>whitespace, brackets, decimals, X, units in braces,<br/>ah/eh→uh gu, filler case, sentence caps, । → ., date/time braces]
-    N1 --> G[Gemini · language & script<br/>proposes edits for gemini-owned rules]
+    IN[annotator transcript + lang] --> N1[① code normalizer<br/>whitespace, brackets, decimals, X, units in braces,<br/>filler case, sentence caps, । → ., date/time braces]
+    N1 --> L[①a filler lexicon · ①b medical dictionary]
+    L --> QC[①c QC code rules · engine/qc_rules.py<br/>approved joins, honorific/number splits, list commas,<br/>Telugu ah/eh, date spoken case, small numbers, bracket glue]
+    QC -- Telugu reply-position ah --> AJ[ah judge: Gemini + GPT must agree<br/>else ah kept + audio flag]
+    AJ --> QC
+    QC --> G[② Gemini · language & script]
     G --> GG{guards}
-    GG --> P[GPT · formats & heuristics<br/>proposes edits for gpt-owned rules + drug flags]
+    GG --> P[③ GPT · formats & heuristics + drug flags]
     P --> PG{guards}
     PG --> POL{apply policy<br/>learned on train}
-    POL -- apply --> J[Sarvam verification judge<br/>one yes/no check per risky edit · fails closed<br/>never sees SOP text]
+    POL -- apply --> J[④ Gemini judge<br/>one yes/no check per risky edit · fails closed]
     POL -- advisory --> SUG[suggestions<br/>not applied]
-    J -- English words still in Indic script --> R[≤1 retry of owning stage<br/>→ guards → policy → judge]
+    J -- English words still in Indic script --> R[≤1 retry → guards → policy → judge]
     J --> W[whole-text content check]
     R --> W
     W --> N2[code normalizer again]
+    N2 --> AF[audio flags<br/>filler punctuation, clause commas, okay boundary, undecided ah]
     N2 --> RW[review_writer · code]
     N2 --> V[verdict · code + rules/severity.yaml]
-    RW --> OUT[corrected transcript · comments · suggestions · verdict]
+    RW --> OUT[corrected transcript · comments · suggestions · audio flags · verdict]
     V --> OUT
     SUG --> OUT
+    AF --> OUT
 ```
 
 **Guards** (`engine/guards.py`, `engine/shapes.py`). Every LLM edit must pass all of these, or it is dropped and logged:
@@ -83,7 +96,9 @@ flowchart TD
 
 On dev, **0 of 21 guard rejections were correct edits**, and the final dev and test outputs contain **0 content changes**.
 
-**Judge.** The Sarvam endpoint is not the LiteLLM proxy, and the SOP may only be sent to LiteLLM. So the judge never receives SOP or rulebook text: it answers one factual yes/no question per edit, written by code, such as "is this `ah` a hesitation rather than a 'yes' reply?". A missing answer counts as a rejection. Train calibration showed it is too noisy to veto everything (it accepted 59 of 155 correct train edits), so it may veto only the families listed in `config.yaml: judge_veto_rules`.
+**Judge.** Since the QC sign-off (29 Nov 2026) the judge is **Gemini** through the LiteLLM proxy (`config.yaml: judge_model`); before that it was Sarvam, whose endpoint is not the proxy, so the judge prompt never contains SOP or rulebook text. It answers one factual yes/no question per edit, written by code. A missing answer counts as a rejection. It may veto only the families in `config.yaml: judge_veto_rules`. On train it accepted 88 of 126 correct edits (Sarvam: about 60 of 155).
+
+**Telugu `ah` judge.** The one `ah` being asked about is marked ⟦ah⟧. Gemini and GPT (`config.yaml: ah_judge_vote`) must both answer "yes" (→ ఆ) or both "hesitation" (→ uh); otherwise the `ah` is kept and flagged for the reviewer to listen. The other reading is always added as a suggestion.
 
 **Apply policy** (`rules/apply_policy.yaml`, learned on train only). On train, reviewers enforced several Retraining rules only rarely: commas after mid-sentence fillers were added in 32% of cases, and English word + Gujarati suffix joins in 29%. "Correct" rows still contain such violations.
 
@@ -91,35 +106,46 @@ An LLM rule may therefore change the text only if its train precision is at leas
 
 ## Rule ownership (`rules/rulebook.yaml`, 84 rules)
 
+Since the QC sign-off, the joins, Telugu `ah`/`eh` and the dictionary terms are decided by the QC code rules first (code row). The Gemini/GPT rows show what the LLM stages may still propose for the cases code does not cover.
+
 | owner | # | rules | behaviour |
 |---|---|---|---|
-| **code** (`engine/normalizer.py`) | 19 | WS_* (5), BRACE_INNER_SPACE, BRACKET_BROKEN / PAIR_SPACING / JUNCTION, DECIMAL_LEADING_ZERO, DIM_X_FORMAT, BRACE_NUM_UNIT_SPACE, FILLER_AH_EH (gu; eh everywhere), FILLER_LOWERCASE, SENT_START_CAP, DANDA_TO_STOP, DATE_BRACE_FORMAT, TIME_BRACE_FORMAT, IS_TAG_FORMAT | always applied |
-| **gemini** (language/script) | 17 (+ Telugu `ah`) | **applied:** SUFFIX_JOIN_NATIVE (gu), SUFFIX_JOIN_BRACKET, SPLIT_EXCEPTIONS, FILLER_ALLOWED_SET, DR_TO_DOCTOR · **advisory:** ENGLISH_WORD_LATIN_SCRIPT, ENGLISH_MEDICAL_TERMS, PROPER_NOUN_ENGLISH, SUFFIX_JOIN_ENGLISH, TELUGU_U_SUFFIX, AFFIRMATION_NOT_FILLER, Telugu FILLER_AH_EH, SUFFIX_JOIN_NATIVE (te) · **constraints only:** VERBATIM_NO_TRANSLATE, HALF_WORD_REPEAT_KEEP, DIALECT_KEEP, SEMANTIC_FILLERS_KEEP, EXAM_SOUNDS, TINNITUS_QUI | guarded |
+| **code** (`engine/normalizer.py`, `engine/fillers.py`, `engine/medterms.py`, `engine/qc_rules.py`) | 19 + QC | WS_* (5), BRACE_INNER_SPACE, BRACKET_BROKEN / PAIR_SPACING / JUNCTION, DECIMAL_LEADING_ZERO, DIM_X_FORMAT, BRACE_NUM_UNIT_SPACE, FILLER_LOWERCASE, SENT_START_CAP, DANDA_TO_STOP, DATE_BRACE_FORMAT, TIME_BRACE_FORMAT, IS_TAG_FORMAT. **QC code rules:** SUFFIX_JOIN_ENGLISH / BRACKET / NATIVE (approved list), TELUGU_U_SUFFIX, SPLIT_EXCEPTIONS, COMMA_LIST (dictionary terms), Telugu FILLER_AH_EH / AFFIRMATION_NOT_FILLER (with the `ah` judge), CAPS_MEDICAL (dictionary), and the certain cases of DATE_SPOKEN_CASE, NUM_UNDER3_WORDS, BRACKET_PAIR_SPACING. Gujarati `ah`/`eh`: never touched | always, through the guards |
+| **gemini** (language/script) | 17 | **applied:** SUFFIX_JOIN_NATIVE (gu), SUFFIX_JOIN_BRACKET, SPLIT_EXCEPTIONS, FILLER_ALLOWED_SET, DR_TO_DOCTOR · **advisory:** ENGLISH_WORD_LATIN_SCRIPT, ENGLISH_MEDICAL_TERMS, PROPER_NOUN_ENGLISH, SUFFIX_JOIN_ENGLISH, TELUGU_U_SUFFIX, AFFIRMATION_NOT_FILLER, Telugu FILLER_AH_EH, SUFFIX_JOIN_NATIVE (te) · **constraints only:** VERBATIM_NO_TRANSLATE, HALF_WORD_REPEAT_KEEP, DIALECT_KEEP, SEMANTIC_FILLERS_KEEP, EXAM_SOUNDS, TINNITUS_QUI | guarded |
 | **gpt** (formats/heuristics) | 42 | **applied:** BRACKET_NOTATION, NUM_3PLUS / NUM_UNDER3_*, ACRONYM_SPACED, UNITS, DATE/TIME/RANGE/DIMENSIONS/DOSAGE/GRADE/OBGY/ONCOLOGY/OPHTHAL/SPINE formats, SYMBOL_PLUS, MINUS_U2212, DOUBLE_REP_* (7), SPOKEN_SIDE_VERBATIM, BRAND_FORMAT, CAPS_MONTH, DATE_SPOKEN_CASE, LOWER_NON_MEDICAL (gu) · **advisory:** CAPS_MEDICAL, FILLER_PUNCT, QUESTION_MARK, COMMA_LIST, SENTENCE_BOUNDARY, LOWER_NON_MEDICAL (te) · **flag only:** DRUG_SPELLING · **constraints only:** QUERY_WORD, DICTATION_MODE, SHORT_FORMS, CONTENT_SENSITIVITY | guarded |
-| **sarvam** (judge) | – | yes/no verification of AFFIRMATION, Telugu FILLER_AH_EH, LOWER_NON_MEDICAL, NUM_UNDER3_WORDS, SPOKEN_SIDE_VERBATIM, BRAND_FORMAT edits. It also scans for English words still in Indic script, which feeds the retry. It cannot add edits. | veto only |
+| **judge** (Gemini; Sarvam before 29 Nov 2026) | – | yes/no verification of the `judge_veto_rules` edits (AFFIRMATION, SUFFIX_JOIN_NATIVE, FILLER_AH_EH, LOWER_NON_MEDICAL, NUM_UNDER3_WORDS, SPOKEN_SIDE_VERBATIM, BRAND_FORMAT). Also scans for English words still in Indic script (feeds the retry) and, with GPT, decides Telugu reply-position `ah`. It cannot add edits. | veto only |
+| **audio flags** | – | FILLER_PUNCT and clause commas (QC D), `, okay` sentence boundary, undecided Telugu `ah`: shown to the reviewer, never applied, severity minor | flag only |
 | **audio** (out of scope) | 6 | AUDIO_IS_PLACEMENT, AUDIO_MISHEARD, AUDIO_MISSED, AUDIO_FILLER_PRESENCE, AUDIO_PROSODY, FILE_REJECT_DEFERRED | never touched |
 
 Models:
 
 - `gpt-6.1-sol-litellm`, with `reasoning_effort=low`. That's the lowest setting the proxy allows; it rejects temperature 0 while reasoning is on.
 - `vertex_ai/gemini-3.5-flash`, via `IRON_GEMINI_MODEL`, at temperature 0.
-- `sarvam-105b`, at temperature 0.
+- `sarvam-105b`, at temperature 0 (the judge until 29 Nov 2026; now unused).
 
-Prompts: `prompts/gemini_lang_script_v002.md`, `prompts/gpt_format_heuristics_v003.md`, `prompts/sarvam_judge_v001.md` and `prompts/sarvam_scan_v001.md`. Few-shots are train only (`rules/fewshot/`). The configuration frozen for the test run is recorded in `experiments/FROZEN`.
+Current prompts: `prompts/gemini_lang_script_v003.md`, `prompts/gpt_format_heuristics_v004.md`, `prompts/sarvam_judge_v001.md` (the judge question template, now sent to Gemini), `prompts/sarvam_scan_v001.md` and `prompts/gemini_ah_judge_v001.md`. `gpt_format_heuristics_v005.md` (clause-comma flags) was tried in i12 and reverted. Few-shots are train only (`rules/fewshot/`). The configuration frozen for the Phase-5 test run (gemini v002, gpt v003) is recorded in `experiments/FROZEN`; the engine has changed since.
 
 ## Results
 
-### After the QC sign-off (29 Nov 2026): fixed-or-flagged coverage
-Headline metric: **coverage** = the share of SOP errors the engine fixes, or suggests / flags at the right place. Audio-flag items and QC "not an error" items are scored separately. Train + dev only (the test split stays locked; a fresh ~100-row reviewed batch is needed as proof). Full tables: `experiments/qc_before_after.md`.
+### Current engine (i13, 30 Nov 2026): fixed-or-flagged coverage
+Headline metric: **coverage** = the share of SOP errors the engine fixes, or suggests / flags at the right place. Audio-flag items and QC "not an error" items are scored separately. Train + dev only: the test split stays locked, and a fresh ~100-row batch reviewed under the QC rules is needed as proof. Scores at every stage: `history.md`. Per-rule table: `experiments/i13_rule_table.md`.
 
-| split | target | fix rate before → after | coverage before → after | precision before → after |
-|---|---|---|---|---|
-| dev | reviewer | 43.1% → **58.6%** | 77.6% → **81.0%** | 0.641 → 0.531 |
-| dev | QC-updated | 41.9% → **68.9%** | 82.4% → **86.5%** | 0.795 → 0.797 |
-| train | reviewer | 33.9% → **55.9%** | 78.5% → **78.0%** | 0.741 → 0.520 |
-| train | QC-updated | 29.6% → **65.0%** | 80.8% → **83.8%** | 0.835 → 0.780 |
+| split | fix rate (= R) | coverage | precision | audio flags covered | identity (lenient) | content changes |
+|---|---|---|---|---|---|---|
+| dev (79) | 50.0% | **81.0%** | 0.527 | 7/7 | 0.750 | 0 |
+| train (242) | 53.2% | **82.3%** | 0.547 | 26/28 | 0.894 | 0 |
 
-"Reviewer" = Batch-1 reviewer corrections. "QC-updated" = the same plus the QC code rules the reviewers skipped; it is circular for code rules, so QC must confirm it with `experiments/relabel_report.md` / `outputs/relabel_report.xlsx` (64 conflicting rows + a 25-row spot-check sample).
+**Test split, post-freeze run (owner request; not clean proof):** fix rate 57.7%, coverage **88.5%**, P 0.484, verdict macro-F1 0.792, 0 content changes (frozen engine on the same split, today's scorer: 34.6% / 80.8% / 0.545 / 0.664). See `experiments/test_postfreeze_report.md`.
+
+By language on test: Gujarati 20/20 errors fixed. Telugu 10 fixed, 16 flagged, 6 missed (81% coverage):
+- the misses are 3 clause commas (audio) and 3 reviewer changes against the SOP's own examples (`dysuria`, `Sleep Study`);
+- the flagged ones are mostly Telugu `ah` and intonation-dependent sentence boundaries.
+
+Train + dev together: 244 SOP errors → **128 fixed, 72 suggested/flagged, 44 missed**; 108 false positives, of which 66 are changes a QC or SOP rule requires that the Batch-1 reviewers skipped.
+
+Precision against these reviewers is low mainly for that reason. Against the **QC-updated** target (the reviewer target plus the QC code rules the reviewers skipped), precision is about 0.79 and the fix rate 65–69% (`experiments/qc_before_after.md`, i10). That target is circular for code rules, so QC must confirm it with `experiments/relabel_report.md` / `outputs/relabel_report.xlsx` (64 conflicting rows + a 25-row spot-check sample).
+
+### Phase-5 frozen engine (historical; numbers as reported at the freeze, before the QC buckets)
 
 ### How to read the results
 
@@ -195,32 +221,49 @@ Notes:
 - **Pre-split exposure:** 10 test rows were looked at during data validation before the split (see LOG). The "never seen" row of the table excludes them.
 - **Latency:** about 10 s of LLM time per row. Rows run 8 at a time.
 
-**Total LLM spend: $23.66.** GPT $16.26, Gemini $7.21, Sarvam about $0.19 (estimated; Sarvam returns no cost header). That covers labelling, calibration, 2 train runs plus a policy run, 8 dev runs, 1 test run and the full 413-row export (`outputs/batch1_engine_output.xlsx`, which is not committed).
+**LLM spend at the freeze: $23.66** (GPT $16.26, Gemini $7.21, Sarvam about $0.19 estimated): labelling, calibration, 2 train runs plus a policy run, 8 dev runs, 1 test run and the full 413-row export (`outputs/batch1_engine_output.xlsx`, not committed; it still holds the frozen engine's output). **Total spend to date: $43.45.** The budget cap was removed on 30 Nov 2026; spend is still tracked.
 
-## Top remaining failure categories (dev + test, final)
+## Where the remaining errors are (engine i13, train + dev)
 
-1. **Ground truth vs Retraining conflicts (most FPs).** Bracket-suffix and native-postposition joins, `[ninty]` → `[ninety]`, drug letters inside the pair (Disperzyme CD). The engine follows the Retraining doc; reviewers applied it inconsistently. The two dev identity-row "failures" are of this kind.
-2. **Telugu `ah` (largest FN bucket, filler error).** Reviewers wrote `uh` 21 times, `ఆ` 13 times and kept `ah` 5 times on train. The choice needs audio, so it is advisory.
-3. **Capitalisation of medical terms (Caps FN).** Reviewers are inconsistent: Physiotherapy, Surgery and Heart Rate are capitalised in some rows and not others. Train precision was 0.45 for gu and 0.25 for te, so it is advisory. A stricter prompt (i02) raised recall but cost 9 points of precision.
-4. **Punctuation (Punctuation / Comma FN).** Most reviewer punctuation changes depend on intonation (full stops after fillers, clause commas) and are audio-owned.
-5. **Emphatic જ joins (`એ જ` → `એજ`).** Reviewers do this, but it is not in the rulebook's postposition list, so the engine does not.
+All 44 missed errors were checked one by one:
+
+1. **They depend on the audio (17):** commas between clauses (12; flagging them gave 93 false alarms for 2 hits, so this was reverted), question marks from intonation (3), an acronym said as a word, a sentence boundary.
+2. **The reviewer goes against the SOP's own examples, or a reviewer choice the SOP doesn't cover (about 19):** caps such as "Left Hip Replacement" (SOP: `left Hip Replacement`), standalone medical adjectives (now suggested), lowercase words inside a named diagnosis, Gujarati joins not on the QC list (`જ`, `તુ`, `ન`).
+3. **They need a drug or brand lookup, or got scored as a miss although the engine made the reviewer's change (about 8).**
+
+**False positives (108):** 66 are changes a QC or SOP rule requires that the reviewers skipped (Gujarati English joins 30, native joins 10, capitalisation 10, …). Telugu `ah` accounts for 23; the text alone cannot settle ఆ vs uh, and every one carries the other reading as a suggestion.
 
 ## What still needs audio or human judgment
 
 - **Audio** (never touched): `<is>` placement, misheard or missed words, numbers and drug names, which filler was said, intonation-based sentence boundaries and question marks, Reject/Deferred.
-- **Advisory** (the engine detects them, a human decides; see `engine_suggestions`):
-  - Telugu `ah` → `uh` vs ఆ, and `ah`/`huh` → ఆ/હા.
-  - CAPS_MEDICAL, plus FILLER_PUNCT, QUESTION_MARK, COMMA_LIST and SENTENCE_BOUNDARY.
-  - Joining an English word to an Indic suffix, and English words typed in Indic script.
+- **Audio flags** (shown to the reviewer as "listen here", severity minor): punctuation around fillers, judge-rejected list commas, `, okay` → `. Okay`, Telugu `ah` the two judges disagree on.
+- **Suggestions** (the engine detects them, a human decides; see `engine_suggestions`): the other reading of every changed Telugu `ah`, Gujarati "yes" (`હા`), QC-flagged dictionary terms and medical adjectives, undecided Gujarati joins and `વાળો`-type suffixes, a word glued after a bracket pair, advisory LLM rules (QUESTION_MARK, ENGLISH_WORD_LATIN_SCRIPT, …).
 - **Flag only:** drug-name spelling (verify on 1mg/Apollo/Netmeds).
-- **Open:** see `rules/OPEN_QUESTIONS.md`.
+- **Open questions for QC:** `rules/OPEN_QUESTIONS.md` §7–8.
+
+## Remaining challenges (summary)
+
+Full list with sizes and next steps: `history.md` §7.
+
+- **Need audio:** Telugu `ah` (ఆ vs uh), clause commas, intonation-based sentence boundaries and question marks, which filler was said.
+- **Noisy yardstick:** about 60% of false positives are QC-required changes the Batch-1 reviewers skipped. About 10 misses are reviewer changes against the SOP's own examples. Reviewers also disagree with each other.
+- **Waiting on QC:** the re-labelling sign-off and the questions in `rules/OPEN_QUESTIONS.md` §7–8.
+- **Proof:** no clean held-out set for the current engine. A fresh batch of about 100 reviewed rows is needed.
+- **Process:** GPT is not deterministic, drug/brand formats need a reference list, review-comment wording is untuned, the dictionary build script would drop hand-added terms, and nothing since dc741d4 is committed.
+
+## Second engine: ground-truth audit and formatting tiers (`gsheet_analysis/`)
+
+A separate workstream (30 Nov – 1 Dec; clean copy and handoff in `/home/jovyan/aadi`) audited the 244-row QC sheet and built a three-tier formatting engine (26 rules / two-model agreement / audio flags). Findings: 112 of 240 usable ground-truth cells break the SOP. WER with the tiers on both sides: 9.80 → 8.47 (rules) → 7.74 (rules + LLM). It does not change the Pulse engine, and its scores are not comparable with the ones above. 47 of its rows are in our test split. The two engines disagree on sentence-start capitals, `Doctor`, and `ah`/`eh`: see `history.md` §8.
 
 ## Repository map
 
 | Area | Files |
 |---|---|
-| Engine | `engine/` (normalizer, stages, guards, shapes, pipeline, review_writer, verdict, linter, tokens, llm) |
-| Rules | `rules/` (rulebook, CONFLICTS, OPEN_QUESTIONS, severity, apply_policy, few-shots) |
+| Engine | `engine/` (normalizer, fillers, medterms, qc_rules, punctuation, stages, guards, shapes, pipeline, review_writer, verdict, linter, tokens, llm) |
+| Rules | `rules/` (rulebook, CONFLICTS, OPEN_QUESTIONS, severity, apply_policy, medical_terms, filler_lexicon, few-shots) |
 | Evaluation | `eval/` (dataset, align, label_diffs, metrics, report, run_engine, compare, diag, rule_precision, baseline) |
+| Tests and checks | `tests/test_qc_rules.py`, `scripts/check_spoken_safety.py`, `scripts/check_leakage.py`, `scripts/check_secrets.py` |
+| Reports | `scripts/rule_table.py`, `scripts/qc_before_after.py`, `scripts/relabel_report.py`, `documents/history.md` |
+| GT audit / engine2 | `gsheet_analysis/` (`gtfix/`, `engine2/`, `SOP_engine_report.md`), `data/gsheet/`; story in `documents/history.md` §8 |
 | Experiments | `experiments/LOG.md` (every decision and iteration), `experiments/runs/<id>/report.md` |
 | Data | `data/` (rows, labeled hunks, frozen splits; test is locked) |

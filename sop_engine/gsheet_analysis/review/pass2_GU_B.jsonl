@@ -1,0 +1,114 @@
+{"row": "GU-101", "h": 0, "p1_decidable": "text_rule", "p2_decidable": "text_rule", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": "Rule ]{MRI|CT|USG}+anatomy merge fires 1x in 51 rows, GT 1/1."}
+{"row": "GU-103", "h": 0, "p1_decidable": "text_lm", "p2_decidable": "text_lm", "p1_gt_ok": "debatable", "p2_gt_ok": "no", "agree": false, "comment": "Standard Gujarati writes particle જ separately; GT keeps ' જ' in 13 other rows; not requested by reviewer, not in SOP/RT -> GT introduced an inconsistency."}
+{"row": "GU-103", "h": 1, "p1_decidable": "text_lm", "p2_decidable": "text_lm", "p1_gt_ok": "debatable", "p2_gt_ok": "no", "agree": false, "comment": "Same as h0: unrequested, non-standard join of જ, contradicts GT convention elsewhere."}
+{"row": "GU-103", "h": 2, "p1_decidable": "text_rule", "p2_decidable": "text_rule", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": "Hunk itself is text-decidable, but trigger 'Latin/} + space + postposition' fires 18x in ORIGINAL and GT joined only 2 (Hole ની, PCOD} ના); 16 left unjoined -> REJECT as safe rule."}
+{"row": "GU-104", "h": 0, "p1_decidable": "text_rule", "p2_decidable": "text_rule", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": "ah->uh fires 6x, GT changed 5 (GU-123 'ah, tablet' left) -> 5/6."}
+{"row": "GU-105", "h": 0, "p1_decidable": "text_rule", "p2_decidable": "text_rule", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": "Duplicate of GU-104; ah->uh 5/6."}
+{"row": "GU-109", "h": 0, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "debatable", "p2_gt_ok": "debatable", "agree": true, "comment": "umhm->hmm changes which filler (audio); RT's own example from this row keeps 'umhm', so debatable."}
+{"row": "GU-109", "h": 1, "p1_decidable": "text_rule", "p2_decidable": "text_rule", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": "No-space-after-punct trigger: all live instances fixed (GU-109 x4, GU-178); GU-202 instances deleted by truncation."}
+{"row": "GU-109", "h": 2, "p1_decidable": "text_rule", "p2_decidable": "text_rule", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": "Same reliable trigger as h1."}
+{"row": "GU-110", "h": 0, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "GU-112", "h": 0, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "GU-112", "h": 1, "p1_decidable": "text_lm", "p2_decidable": "text_rule", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": false, "comment": "Closed test-name lexicon (sonography->Sonography) is as mechanical as the antibiotic lexicon pass 1 calls text_rule; GU-142 already 'Sonography', no counter-example."}
+{"row": "GU-115", "h": 0, "p1_decidable": "text_rule", "p2_decidable": "text_lm", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": false, "comment": "Sentence-final ' ના.' after a bracket is ambiguous (genitive vs 'no'; cf. GU-123 'acidity ના થાય'); bracket+postposition trigger also fires 6x with GT joining only this one (GU-188 x2, GU-206 x2, GU-123 '} વાળી' left)."}
+{"row": "GU-119", "h": 0, "p1_decidable": "text_rule", "p2_decidable": "text_rule", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": "Sentence-start okay/oh: 2/2, no lowercase okay/oh left in GT."}
+{"row": "GU-121", "h": 0, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "GU-123", "h": 0, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "no", "p2_gt_ok": "no", "agree": true, "comment": ""}
+{"row": "GU-123", "h": 1, "p1_decidable": "text_rule", "p2_decidable": "text_rule", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": "Gujarati char glued to Latin: 1 instance, fixed."}
+{"row": "GU-125", "h": 0, "p1_decidable": "text_lm", "p2_decidable": "text_lm", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "GU-132", "h": 0, "p1_decidable": "text_rule", "p2_decidable": "text_rule", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": "Body-part lexicon: 2/2."}
+{"row": "GU-132", "h": 1, "p1_decidable": "text_rule", "p2_decidable": "text_rule", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": "Body-part lexicon: 2/2."}
+{"row": "GU-135", "h": 0, "p1_decidable": "text_rule", "p2_decidable": "text_rule", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": "Sentence-start okay/oh: 2/2."}
+{"row": "GU-141", "h": 0, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "GU-141", "h": 1, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "GU-142", "h": 0, "p1_decidable": "text_rule", "p2_decidable": "text_rule", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": "ah->uh 5/6; note this ah follows a yes/no question ('પેશાબમાં બળતરા? ah,') so it could be an affirmation – lowest-confidence instance."}
+{"row": "GU-142", "h": 1, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "GU-144", "h": 0, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "GU-144", "h": 1, "p1_decidable": "text_lm", "p2_decidable": "text_lm", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "GU-144", "h": 2, "p1_decidable": "text_lm", "p2_decidable": "text_lm", "p1_gt_ok": "debatable", "p2_gt_ok": "debatable", "agree": true, "comment": ""}
+{"row": "GU-145", "h": 0, "p1_decidable": "text_rule", "p2_decidable": "text_rule", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": "Gujarati word + space + માં/થી/ની/નો/નું: GT joined 4 (GU-145, GU-167 x3), left 'દિવસ થી' (GU-144); FP 'બે થી ત્રણ' (range) needs numeral exclusion -> 4/5, not fully reliable."}
+{"row": "GU-145", "h": 1, "p1_decidable": "text_lm", "p2_decidable": "text_lm", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "GU-150", "h": 0, "p1_decidable": "text_lm", "p2_decidable": "text_lm", "p1_gt_ok": "debatable", "p2_gt_ok": "yes", "agree": false, "comment": "RT literally lists 'ગયું ને -> ગયુંને' as Wrong->Right; GT follows RT. Not a rule (ને tag/conjunction ambiguity, 'જશે ને' kept) so text_lm stands."}
+{"row": "GU-150", "h": 1, "p1_decidable": "text_rule", "p2_decidable": "text_rule", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": "Capitalised-filler trigger fires 3x (Umhm, Uh in GU-150; Uh in GU-210); GT fixed 2 ('Uh, advise' left) -> 2/3."}
+{"row": "GU-150", "h": 2, "p1_decidable": "text_lm", "p2_decidable": "text_lm", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "GU-153", "h": 0, "p1_decidable": "text_lm", "p2_decidable": "text_lm", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "GU-155", "h": 0, "p1_decidable": "text_rule", "p2_decidable": "text_rule", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": "Drug-class lexicon 4/4 (antibiotic, steroid, physiotherapy, homeopathy)."}
+{"row": "GU-157", "h": 0, "p1_decidable": "text_rule", "p2_decidable": "text_rule", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": "ah->uh 5/6."}
+{"row": "GU-158", "h": 0, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "GU-163", "h": 0, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "GU-167", "h": 0, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "GU-167", "h": 1, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "no", "p2_gt_ok": "no", "agree": true, "comment": ""}
+{"row": "GU-167", "h": 2, "p1_decidable": "text_rule", "p2_decidable": "text_rule", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": "Guj+postposition 4/5 (see GU-145)."}
+{"row": "GU-167", "h": 3, "p1_decidable": "text_rule", "p2_decidable": "text_rule", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": "Guj+postposition 4/5."}
+{"row": "GU-167", "h": 4, "p1_decidable": "text_rule", "p2_decidable": "text_rule", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": "Guj+postposition 4/5."}
+{"row": "GU-169", "h": 0, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "GU-170", "h": 0, "p1_decidable": "text_rule", "p2_decidable": "text_rule", "p1_gt_ok": "no", "p2_gt_ok": "no", "agree": true, "comment": "SOP-correct target (Steroid, Physiotherapy only) is lexicon-decidable; GT's Machine contradicts RT, Injection unsupported."}
+{"row": "GU-175", "h": 0, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "no", "p2_gt_ok": "no", "agree": true, "comment": ""}
+{"row": "GU-175", "h": 1, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "no", "p2_gt_ok": "no", "agree": true, "comment": ""}
+{"row": "GU-175", "h": 2, "p1_decidable": "text_lm", "p2_decidable": "text_lm", "p1_gt_ok": "debatable", "p2_gt_ok": "yes", "agree": false, "comment": "Same year typed ઓગણીશ then ઓગણીસ in consecutive sentences -> typo, not dialect; GT normalises to standard spelling consistently."}
+{"row": "GU-177", "h": 0, "p1_decidable": "text_rule", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": false, "comment": "Task definition: which affirmation/filler was said = audio. Rule 'huh (no ?) -> હા' would also misfire on GU-167, where GT deleted huh instead of making it હા."}
+{"row": "GU-177", "h": 1, "p1_decidable": "text_rule", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": false, "comment": "Same as h0."}
+{"row": "GU-178", "h": 0, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "debatable", "p2_gt_ok": "debatable", "agree": true, "comment": ""}
+{"row": "GU-178", "h": 1, "p1_decidable": "text_rule", "p2_decidable": "audio", "p1_gt_ok": "debatable", "p2_gt_ok": "yes", "agree": false, "comment": "Colloquial spelling change (નય->નઈ) alters the written spoken form -> not a safe text rule per definition; but both are the same colloquial word and GT uses નઈ everywhere else, reviewer requested it -> GT fine."}
+{"row": "GU-178", "h": 2, "p1_decidable": "text_rule", "p2_decidable": "text_rule", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": "Reliable no-space-after-punct trigger."}
+{"row": "GU-178", "h": "extra", "p1_decidable": "text_rule", "p2_decidable": "text_rule", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": "Double-space trigger fires 3x, GT fixed 2 (GU-158 left) -> 2/3."}
+{"row": "GU-182", "h": 0, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "GU-182", "h": 1, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "debatable", "p2_gt_ok": "yes", "agree": false, "comment": "This hunk exactly matches the reviewer's first request; the unapplied clip-end 'hmm hmm' is a separate omission (logged as missed), not a defect of this hunk."}
+{"row": "GU-187", "h": 0, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "GU-190", "h": 0, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "debatable", "agree": false, "comment": "GT 'આંખ જે,' contradicts reviewer's own comment 'આંખ એ' (different word) – one of them is wrong; cannot confirm without audio."}
+{"row": "GU-191", "h": 0, "p1_decidable": "text_lm", "p2_decidable": "text_lm", "p1_gt_ok": "debatable", "p2_gt_ok": "debatable", "agree": true, "comment": ""}
+{"row": "GU-193", "h": 0, "p1_decidable": "text_lm", "p2_decidable": "text_lm", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "GU-193", "h": 1, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "GU-193", "h": 2, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "debatable", "p2_gt_ok": "no", "agree": false, "comment": "Both RT (built from this clip) and the reviewer comment give 'સાહેબ પાસે એમ'; GT drops 'એમ' -> GT incomplete."}
+{"row": "GU-196", "h": 0, "p1_decidable": "text_rule", "p2_decidable": "text_rule", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": "ah->uh 5/6."}
+{"row": "GU-197", "h": 0, "p1_decidable": "text_rule", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": false, "comment": "Colloquial spelling change (કય->કઈ) – per definition dialect/colloquial respelling is not a safe text rule, even though trigger is 2/2 here."}
+{"row": "GU-198", "h": 0, "p1_decidable": "text_rule", "p2_decidable": "text_rule", "p1_gt_ok": "no", "p2_gt_ok": "no", "agree": true, "comment": "RT name+honorific rule would keep 'Anshu ભાઈ' and split 'Aadiબા' (GU-182) – both disagree with GT, so rule is SOP-correct but GT-unreliable (0/2)."}
+{"row": "GU-199", "h": 0, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "GU-200", "h": 0, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "GU-200", "h": 1, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "GU-200", "h": 2, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "GU-202", "h": 0, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "no", "p2_gt_ok": "no", "agree": true, "comment": ""}
+{"row": "GU-206", "h": 0, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "no", "p2_gt_ok": "no", "agree": true, "comment": ""}
+{"row": "GU-207", "h": 0, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "GU-207", "h": 1, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "GU-208", "h": 0, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "GU-210", "h": 0, "p1_decidable": "text_rule", "p2_decidable": "text_rule", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": "Capitalised filler 2/3."}
+{"row": "GU-210", "h": 1, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "GU-210", "h": 2, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "GU-212", "h": 0, "p1_decidable": "text_rule", "p2_decidable": "text_rule", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": "Drug-class lexicon 4/4."}
+{"row": "GU-214", "h": 0, "p1_decidable": "text_lm", "p2_decidable": "text_lm", "p1_gt_ok": "debatable", "p2_gt_ok": "debatable", "agree": true, "comment": ""}
+{"row": "GU-214", "h": 1, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "GU-217", "h": 0, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "GU-217", "h": 1, "p1_decidable": "text_lm", "p2_decidable": "audio", "p1_gt_ok": "debatable", "p2_gt_ok": "debatable", "agree": false, "comment": "જ->ઝ changes the consonant of a spoken word (could be pronunciation variant) -> needs audio, not text_lm."}
+{"row": "GU-218", "h": 0, "p1_decidable": "text_lm", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": false, "comment": "huh->હા = which affirmation was said (audio); comma insertion between repeats is extra."}
+{"row": "GU-218", "h": 1, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "GU-218", "h": 2, "p1_decidable": "audio", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": ""}
+{"row": "GU-219", "h": 0, "p1_decidable": "text_rule", "p2_decidable": "audio", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": false, "comment": "Hindi-style -યી respelling: generalised rule fails (GU-177 'આયી' kept in GT); token-only rule has n=1; spelling of spoken form -> audio."}
+{"row": "GU-193", "h": "extra", "p1_decidable": "text_rule", "p2_decidable": "text_rule", "p1_gt_ok": "yes", "p2_gt_ok": "yes", "agree": true, "comment": "Double space 2/3; here moot because the surrounding words were rewritten."}
+{"row": "GU-112", "unfixed_check": [{"claim": "'Blood ના report' – English word + genitive ના not joined (RT: English + Gujarati suffix)", "valid": true}]}
+{"row": "GU-123", "unfixed_check": [{"claim": "'ah, tablet' – ah not changed to uh (RT: ah is not an SOP sound)", "valid": true}, {"claim": "'[પાનસો]{500}' still wrong per RT ([પાંચસો]{500})", "valid": true}, {"claim": "'[પાનસો]{500} વાળી' – bracket + વાળી not joined (RT: [L five]{L5}વાળો)", "valid": true}]}
+{"row": "GU-141", "unfixed_check": [{"claim": "'uh એની tip' – in-sentence filler not followed by comma (RT: Filler inside a sentence → follow it with a comma)", "valid": true}]}
+{"row": "GU-142", "unfixed_check": [{"claim": "'Sonography નો report' – English word + postposition not joined", "valid": true}]}
+{"row": "GU-144", "unfixed_check": [{"claim": "'દિવસ થી' not joined (RT: દવસ થી → દવસથી – RT's own example sentence)", "valid": true}, {"claim": "'Cardiac ને' not joined (RT: doctor ને → doctorને)", "valid": true}]}
+{"row": "GU-150", "unfixed_check": [{"claim": "'Uh, advise' – capitalised filler (RT: fillers always lowercase; reviewer flagged it)", "valid": true}]}
+{"row": "GU-157", "unfixed_check": [{"claim": "'પેટ uh પેટ' – in-sentence filler without comma", "valid": true}]}
+{"row": "GU-158", "unfixed_check": [{"claim": "double space 'શોધતા  હોઈયે' (RT: Double space)", "valid": true}]}
+{"row": "GU-167", "unfixed_check": [{"claim": "'case માં' not joined", "valid": true}, {"claim": "'years થી' not joined", "valid": true}, {"claim": "'પડશે<is>' – missing space before <is>", "valid": true}]}
+{"row": "GU-170", "unfixed_check": [{"claim": "'Machine' capitalised by reviewer (RT: Keep lowercase – machine)", "valid": true}]}
+{"row": "GU-175", "unfixed_check": [{"claim": "'Depression ની દવા' not joined while 'Depressionની' is joined in the same row", "valid": true}, {"claim": "'વર્ષથી' introduced by reviewer (RT dialect: keep વરસ)", "valid": true}]}
+{"row": "GU-178", "unfixed_check": [{"claim": "'Atropine ના લીધે' and 'Atropine ના બદલે' – drug name + postposition not joined", "valid": true}]}
+{"row": "GU-182", "unfixed_check": [{"claim": "'Aadiબા' – name + honorific joined (RT: Sufiyanભાઈ → Sufiyan ભાઈ)", "valid": true}]}
+{"row": "GU-188", "unfixed_check": [{"claim": "'[L four L five]{L4 L5} માં' and '[S one]{S1} માં' – bracket pair + postposition not joined (RT)", "valid": true}, {"claim": "reviewer comment 'Missed word [L four]{L4}' not applied (GT identical to ORIGINAL)", "valid": true, "note": "RT 'Missed words' lists '(spine level not typed) [L four]{L4}' – supports claim; content itself needs audio."}]}
+{"row": "GU-190", "unfixed_check": [{"claim": "'એ uh bouncer' – in-sentence filler without comma", "valid": true}]}
+{"row": "GU-196", "unfixed_check": [{"claim": "'uh મોડી રાત્રે' – in-sentence filler without comma", "valid": true}]}
+{"row": "GU-198", "unfixed_check": [{"claim": "'Anshuભાઈ' – name + honorific joined by reviewer (RT: Sufiyan ભાઈ)", "valid": true}]}
+{"row": "GU-200", "unfixed_check": [{"claim": "'off balance ના chances' not joined", "valid": true}, {"claim": "'back ને exercise' not joined", "valid": true, "note": "Accusative reading ('exercise the back') -> backને; conjunction reading unlikely."}]}
+{"row": "GU-206", "unfixed_check": [{"claim": "'[C T scan]{CT scan} માં' x2 – bracket + postposition not joined", "valid": true}]}
+{"row": "GU-208", "unfixed_check": [{"claim": "'{23mm X 20mm X 20mm}' – no space between number and unit (RT literal: {23 mm X 20 mm X 20 mm})", "valid": true}]}
+{"row": "GU-210", "unfixed_check": [{"claim": "'uh second is' – in-sentence filler without comma", "valid": true}]}
+{"row": "GU-214", "unfixed_check": [{"claim": "'hmm [E E G]{EEG}' – in-sentence filler without comma", "valid": true}]}
+{"row": "GU-218", "unfixed_check": [{"claim": "'પૂછી ને' – conjunctive suffix ને not joined", "valid": true, "note": "Absolutive -ને is written joined in standard Gujarati (પૂછીને); minor."}]}
+{"row": "GU-182", "h": "missed", "comment": "Reviewer also asked for clip-end 'ખાલી face પર. hmm hmm.'; GT ends 'ખાલી face પર.' – not applied and not logged as unfixed by pass 1 (only in h1 note)."}
+{"row": "GU-188", "h": "missed", "comment": "'[પાંચ]{5}માં મણકામાં' (5th vertebra) is an anatomical level, not a reading -> RT 'segment [three]{3} -> segment three' says verbatim words; unfixed in GT, not flagged by pass 1."}
+{"row": "GU-214", "h": "missed", "comment": "'કેમેરો' = English 'camera' in Gujarati script (RT: English word typed in native script -> Latin); possibly nativised, low confidence; unfixed in GT."}
+{"row": "GU-123", "h": "missed", "comment": "'tablet' lowercase x2 left in GT while GU-150 GT capitalised 'Tablet' (SOP 'Tab Montair LC') – inconsistent dosage-form capitalisation; not listed as unfixed."}

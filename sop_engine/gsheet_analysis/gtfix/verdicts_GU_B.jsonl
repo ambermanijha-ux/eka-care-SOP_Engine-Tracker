@@ -1,0 +1,39 @@
+{"id": "GU-101", "k": 0, "verdict": "accept", "comment": "RT p2 gives [M R I Brain]{MRI Brain} exactly; Brain is part of the test name and the {} side already has it."}
+{"id": "GU-112", "k": 0, "verdict": "accept", "comment": "Genitive ના after the English word Blood ('Bloodના report'), not negation; RT p6 English + suffix join."}
+{"id": "GU-123", "k": 0, "verdict": "accept", "comment": "Reviewer comment and RT p4/p7 both give [પાંચસો]{500} for this exact Batch-1 case."}
+{"id": "GU-123", "k": 1, "verdict": "accept", "comment": "વાળી after a [..]{..} pair joins per RT p6 ([L five]{L5}વાળો) and RT p9 ({650}વાળી)."}
+{"id": "GU-123", "k": 2, "verdict": "accept", "comment": "'tablet' is the first Latin word of the sentence after 'જમ્યા પછી.' so it takes a capital (RT p5 sentence start)."}
+{"id": "GU-142", "k": 0, "verdict": "accept", "comment": "Genitive નો after the English test name Sonography; RT p6 English + Gujarati suffix."}
+{"id": "GU-144", "k": 0, "verdict": "accept", "comment": "RT p6/p7 use this exact sentence: દવસ થી -> દવસથી; 'બે ત્રણ દિવસ થી' is 'since two-three days', not a number range."}
+{"id": "GU-144", "k": 1, "verdict": "accept", "comment": "Object marker ને after an English word ('Cardiacને બતાઈ દયો'), RT p6 doctor ને -> doctorને."}
+{"id": "GU-150", "k": 0, "verdict": "accept", "comment": "Fillers are always lowercase (RT p1 Uh, -> uh,) and the comment asks for it."}
+{"id": "GU-158", "k": 0, "verdict": "accept", "comment": "Plain double space between words; RT p6 double-space rule."}
+{"id": "GU-163", "k": 0, "verdict": "accept", "comment": "RT p8 'what was said' for this exact context and the reviewer comment both write 'બીજંુ કઈ તકલીફ થાય છે?' with કઈ."}
+{"id": "GU-163", "k": 1, "verdict": "accept", "comment": "Reviewer comment of this clip explicitly writes 'hmm -> હ, એમ' and 'hmm, એમ' occurs only here; no RT conflict."}
+{"id": "GU-167", "k": 0, "verdict": "accept", "comment": "<is> is a separate token and the comment itself writes 'પડશે <is>'."}
+{"id": "GU-167", "k": 1, "verdict": "accept", "comment": "Postposition માં after English word case; RT p6 part માં -> partમાં."}
+{"id": "GU-167", "k": 2, "verdict": "accept", "comment": "Postposition થી after English word years ('since thirty years'); RT p6 Radiation થી -> Radiationથી."}
+{"id": "GU-169", "k": 0, "verdict": "accept", "comment": "Reviewer comment writes 'હા, બસ' with the comma for this clip; GT typed the word but dropped the comma."}
+{"id": "GU-170", "k": 0, "verdict": "accept", "comment": "RT p5 explicitly lists 'machine' as an everyday word with 'Machine' as the common mistake; RT overrides the comment."}
+{"id": "GU-175", "k": 0, "verdict": "accept", "comment": "RT p10 dialect rule: વરસ 'corrected' to the standard form is wrong; restore ORIGINAL વરસથી."}
+{"id": "GU-175", "k": 1, "verdict": "accept", "comment": "Second instance of the same dialect normalisation; restore ORIGINAL વરસથી per RT p10."}
+{"id": "GU-175", "k": 2, "verdict": "accept", "comment": "Genitive ની after the diagnosis Depression; same row already has Depressionની (RT p6 Macular Holeની)."}
+{"id": "GU-178", "k": 0, "verdict": "accept", "comment": "'Atropine ના લીધે' = because of Atropine, genitive ના after a drug name, not negation."}
+{"id": "GU-178", "k": 1, "verdict": "accept", "comment": "'Atropine ના બદલે' = instead of Atropine, genitive ના after a drug name, not negation."}
+{"id": "GU-182", "k": 0, "verdict": "accept", "comment": "Name Aadi glued to honorific બા; RT p6 Sufiyanભાઈ -> Sufiyan ભાઈ."}
+{"id": "GU-182", "k": 1, "verdict": "accept", "comment": "Reviewer comment of this clip explicitly writes 'ખાલી face પર. hmm hmm.' and the GT applied the other two comment fixes but not this one."}
+{"id": "GU-188", "k": 0, "verdict": "accept", "comment": "Postposition માં after a [..]{..} pair; RT p6 bracket pair + suffix."}
+{"id": "GU-188", "k": 1, "verdict": "accept", "comment": "'પાંચમાં મણકામાં' (in the fifth vertebra) is an anatomical level, not a reading; RT p3 segment [three]{3} -> segment three."}
+{"id": "GU-188", "k": 2, "verdict": "accept", "comment": "Postposition માં after a [..]{..} pair; RT p6 bracket pair + suffix."}
+{"id": "GU-193", "k": 0, "verdict": "accept", "comment": "RT p8 'what was said' for this exact case and the comment both end with 'સાહેબ પાસે એમ'; GT dropped એમ."}
+{"id": "GU-198", "k": 0, "verdict": "accept", "comment": "Reviewer joined name + honorific against RT p6 (Sufiyan ભાઈ); ORIGINAL had the RT form."}
+{"id": "GU-200", "k": 0, "verdict": "accept", "comment": "RT p8 'what was said' for this exact case and the comment both give બઉં with anusvara."}
+{"id": "GU-200", "k": 1, "verdict": "accept", "comment": "Genitive ના after English 'off balance' ('chances of off balance'), not negation; RT p6 join."}
+{"id": "GU-200", "k": 2, "verdict": "accept", "comment": "Object marker ને after English word back ('backને exercise નહીં કરાવે'); RT p6 doctor ને -> doctorને."}
+{"id": "GU-202", "k": "exclude", "verdict": "accept", "comment": "GT keeps only the clip's last words '[thirty]{30} [percent]{%}.' while the comment refers to earlier words (નઈ), so the GT is truncated and unusable."}
+{"id": "GU-206", "k": 0, "verdict": "accept", "comment": "Postposition માં after a [..]{..} pair; RT p6 bracket pair + suffix."}
+{"id": "GU-206", "k": 1, "verdict": "accept", "comment": "Postposition માં after a [..]{..} pair; RT p6 bracket pair + suffix."}
+{"id": "GU-208", "k": 0, "verdict": "accept", "comment": "Exact RT p3 example: {23mm X 20mm X 20mm} -> {23 mm X 20 mm X 20 mm}."}
+{"id": "GU-214", "k": 0, "verdict": "accept", "comment": "The text names it a test ('નામનો test'); test names take capitals on every main word on both sides as in RT p2 [M R I Brain]{MRI Brain}."}
+{"id": "GU-214", "k": 1, "verdict": "accept", "comment": "Same test name repeated; capitalise consistently with E0."}
+{"id": "GU-214", "k": 2, "verdict": "accept", "comment": "Reviewer comment writes 'hmm, [E E G]{EEG}' with the comma for this clip; GT applied the word change but dropped the comma."}

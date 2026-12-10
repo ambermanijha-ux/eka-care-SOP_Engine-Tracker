@@ -1,0 +1,676 @@
+===== PAGE 1 =====
+Project Pulse – Annotator Retraining (Batch 1 QC learnings)
+Project Pulse – Annotator Retraining (Batch 1
+QC learnings)
+Nov 27, 2026 · @Prashanth
+Fillers and affirmations
+Situation Wrong Right Why
+Hesitation So, ah, અારે હું So, uh, અારે હું ah is not an SOP
+sound
+Hesitation But eh, eh, if the But uh, uh, if the eh is not an SOP
+sound
+Telugu "yes" ah, నెలసరి రాలేదండి ఆ, నెలసరి రాలేదండి ఆ is a Telugu word,
+not a filler
+Gujarati "yes" huh, વાત કરીશ હા, વાત કરીશ હા is a Gujarati word
+Case Umm. / Uh, / Hmm. umm. / uh, / hmm. Fillers are always
+lowercase
+Filler on its own …ఉంటుంది, hmm ఇలా …ఉంటుంది. hmm. ఇలా A stand-alone
+between reaction gets its own
+sentences full stop
+Filler inside a umm కానీ అడు umm, కానీ అడు Follow it with a
+sentence comma
+Clip starts with a Respiration, umhm. Respiration, Fillers at clip edges
+filler Auscultationમાં… auscultationમાં… were often dropped
+Extra filler hmm hmm (heard hmm Type only what you
+once) hear
+Allowed sound (only When to use it Example
+these 7)
+uh Default hesitation – use instead of ah / eh So, uh, અારે હું
+umm Open-mouth "uhm" while thinking umm, కానీ అడు
+hmm Closed-lip hum (listening, thinking) …ఉంటుంది. hmm.
+ఇలా
+Page 1 of 10
+Project Pulse – Annotator Retraining (Batch 1
+QC learnings)
+Nov 27, 2026 · @Prashanth
+Fillers and affirmations |  |  |  |  | 
+Situation | Wrong |  | Right | Why | 
+Hesitation | So, ah, અારે હું |  | So, uh, અારે હું | ah is not an SOP
+sound | 
+Hesitation | But eh, eh, if the |  | But uh, uh, if the | eh is not an SOP
+sound | 
+Telugu "yes" | ah, నెలసరి రాలేదండి |  | ఆ, నెలసరి రాలేదండి | ఆ is a Telugu word,
+not a filler | 
+Gujarati "yes" | huh, વાત કરીશ |  | હા, વાત કરીશ | હા is a Gujarati word | 
+Case | Umm. / Uh, / Hmm. |  | umm. / uh, / hmm. | Fillers are always
+lowercase | 
+Filler on its own
+between
+sentences | …ఉంటుంది, hmm ఇలా |  | …ఉంటుంది. hmm. ఇలా | A stand-alone
+reaction gets its own
+full stop | 
+Filler inside a
+sentence | umm కానీ అడు |  | umm, కానీ అడు | Follow it with a
+comma | 
+Clip starts with a
+filler | Respiration,
+Auscultationમાં… |  | umhm. Respiration,
+auscultationમાં… | Fillers at clip edges
+were often dropped | 
+Extra filler | hmm hmm (heard
+once) |  | hmm | Type only what you
+hear | 
+ |  |  |  |  | 
+Allowed sound (only
+these 7) |  | When to use it |  |  | Example
+uh |  | Default hesitation – use instead of ah / eh |  |  | So, uh, અારે હું
+umm |  | Open-mouth "uhm" while thinking |  |  | umm, కానీ అడు
+hmm |  | Closed-lip hum (listening, thinking) |  |  | …ఉంటుంది. hmm.
+ఇలా
+ |  |  |  |  | 
+===== PAGE 2 =====
+Project Pulse – Annotator Retraining (Batch 1 QC learnings)
+Allowed sound (only When to use it Example
+these 7)
+umhm Closed-lip agreement, two beats umhm.
+Respiration…
+uhuh "uh-huh" agreement uhuh. Okay.
+huh Short questioning / surprised sound (not huh?
+a yes)
+tch Tongue click, only if clearly audible …చూసునా tch.
+Double representation: drug, test and procedure names
+Type Wrong Right
+Drug with letters Calvoli [X T]{XT} [Calvoli X T]{Calvoli XT}
+Drug with letters Metosartan [L N]{LN} [Metosartan L N]{Metosartan
+LN}
+Drug with letters Gablion [N T]{NT} [Gablion N T]{Gablion NT}
+Drug with a number in the Omega [three]{3} [Omega three]{Omega 3}
+name
+Same code twice [M one]{M1} [Amaryl M [M one]{M1} [Amaryl M one]
+one]{Amaryl M 1} {Amaryl M1}
+Drug + strength (strength [Dolo six fifty m g]{Dolo Dolo [six fifty]{650} [m g]{mg}
+stays separate) 650mg}
+Test Urine [R M]{R/M} [Urine R M]{Urine R/M}
+Test [M R I]{MRI} brain [M R I Brain]{MRI Brain}
+Procedure Upper [G I]{GI} Endoscopy [Upper G I Endoscopy]{Upper
+GI Endoscopy}
+Test + word glued to brace [M R]{MR}angio [M R Angio]{MR Angio} (or MRI,
+as spoken)
+Broken bracket [Zofer M D]{Zofer MD], [Zofer M D]{Zofer MD}, [four]
+[four]{4}[m g]{mg} {4} [m g]{mg}
+Space inside braces [Ultralign G two]{ Ultralign [Ultralign G two]{Ultralign G2}
+G2}
+Page 2 of 10
+Allowed sound (only
+these 7) | When to use it |  |  | Example
+umhm | Closed-lip agreement, two beats |  |  | umhm.
+Respiration…
+uhuh | "uh-huh" agreement |  |  | uhuh. Okay.
+huh | Short questioning / surprised sound (not
+a yes) |  |  | huh?
+tch | Tongue click, only if clearly audible |  |  | …చూసునా tch.
+Double representation: drug, test and procedure names |  |  |  | 
+Type |  | Wrong | Right | 
+Drug with letters |  | Calvoli [X T]{XT} | [Calvoli X T]{Calvoli XT} | 
+Drug with letters |  | Metosartan [L N]{LN} | [Metosartan L N]{Metosartan
+LN} | 
+Drug with letters |  | Gablion [N T]{NT} | [Gablion N T]{Gablion NT} | 
+Drug with a number in the
+name |  | Omega [three]{3} | [Omega three]{Omega 3} | 
+Same code twice |  | [M one]{M1} [Amaryl M
+one]{Amaryl M 1} | [M one]{M1} [Amaryl M one]
+{Amaryl M1} | 
+Drug + strength (strength
+stays separate) |  | [Dolo six fifty m g]{Dolo
+650mg} | Dolo [six fifty]{650} [m g]{mg} | 
+Test |  | Urine [R M]{R/M} | [Urine R M]{Urine R/M} | 
+Test |  | [M R I]{MRI} brain | [M R I Brain]{MRI Brain} | 
+Procedure |  | Upper [G I]{GI} Endoscopy | [Upper G I Endoscopy]{Upper
+GI Endoscopy} | 
+Test + word glued to brace |  | [M R]{MR}angio | [M R Angio]{MR Angio} (or MRI,
+as spoken) | 
+Broken bracket |  | [Zofer M D]{Zofer MD],
+[four]{4}[m g]{mg} | [Zofer M D]{Zofer MD}, [four]
+{4} [m g]{mg} | 
+Space inside braces |  | [Ultralign G two]{ Ultralign
+G2} | [Ultralign G two]{Ultralign G2} | 
+ |  |  |  | 
+===== PAGE 3 =====
+Project Pulse – Annotator Retraining (Batch 1 QC learnings)
+Type Wrong Right
+Said as a normal word [Lasik]{LASIK} LASIK
+Both sides identical [Vitamin D]{Vitamin D} Vitamin D
+Already right – keep doing – [P E T C T]{PET CT}, [C T scan]
+{CT scan}, [two D Echo]{2D
+Echo}, [R F Ablation]{RF
+Ablation}, [L five S one]{L5 S1},
+[H B A one C]{HbA1c}
+Numbers, units and dates
+Case Wrong Right Rule
+Ordinary Almost 10 months Almost ten months Under 3 digits, not
+small number clinical → words
+Anatomical segment [three]{3} segment three and Not a reading → words
+segment and [four]{4} of liver four of liver
+Dose under 3 Atodin twenty Atodin [twenty]{20} Clinical → brackets
+digits
+3 or more Dolo six fifty Dolo [six fifty]{650} Always brackets
+digits
+Unit said in [one point two]{1.2} [c [one point two]{1.2} [ ] = exactly what was
+full m]{cm} (speaker said [centimetre]{cm} said
+"centimetre")
+Percent – [thirty]{30} [percent] SOP's own format –
+{%} keep it
+Several {23mm X 20mm X {23 mm X 20 mm X 20 Space between
+dimensions 20mm} mm} number and unit,
+capital X with spaces
+Next pair {32 X 12}[m m]{mm} {32 X 12} [m m]{mm} Space between
+bracket pairs
+Vitals [ninety four]{94}[per [ninety four]{94} [per Keep the unit pair
+minute]{/min} minute]{/min}, [one
+ten by sixty]{110/60}
+Page 3 of 10
+Type |  | Wrong |  | Right | 
+Said as a normal word |  | [Lasik]{LASIK} |  | LASIK | 
+Both sides identical |  | [Vitamin D]{Vitamin D} |  | Vitamin D | 
+Already right – keep doing |  | – |  | [P E T C T]{PET CT}, [C T scan]
+{CT scan}, [two D Echo]{2D
+Echo}, [R F Ablation]{RF
+Ablation}, [L five S one]{L5 S1},
+[H B A one C]{HbA1c} | 
+Numbers, units and dates |  |  |  |  | 
+Case | Wrong |  | Right |  | Rule
+Ordinary
+small number | Almost 10 months |  | Almost ten months |  | Under 3 digits, not
+clinical → words
+Anatomical
+segment | segment [three]{3}
+and [four]{4} of liver |  | segment three and
+four of liver |  | Not a reading → words
+Dose under 3
+digits | Atodin twenty |  | Atodin [twenty]{20} |  | Clinical → brackets
+3 or more
+digits | Dolo six fifty |  | Dolo [six fifty]{650} |  | Always brackets
+Unit said in
+full | [one point two]{1.2} [c
+m]{cm} (speaker said
+"centimetre") |  | [one point two]{1.2}
+[centimetre]{cm} |  | [ ] = exactly what was
+said
+Percent | – |  | [thirty]{30} [percent]
+{%} |  | SOP's own format –
+keep it
+Several
+dimensions | {23mm X 20mm X
+20mm} |  | {23 mm X 20 mm X 20
+mm} |  | Space between
+number and unit,
+capital X with spaces
+Next pair | {32 X 12}[m m]{mm} |  | {32 X 12} [m m]{mm} |  | Space between
+bracket pairs
+Vitals | [ninety four]{94}[per
+minute]{/min} |  | [ninety four]{94} [per
+minute]{/min}, [one
+ten by sixty]{110/60} |  | Keep the unit pair
+ |  |  |  |  | 
+===== PAGE 4 =====
+Project Pulse – Annotator Retraining (Batch 1 QC learnings)
+Case Wrong Right Rule
+Grade / Stage Grade one, stage three [Grade one]{Grade 1}, Always numerals
+[stage three]{Stage 3}
+Zero said as [one not six]{106} [one nought six]{106} Spelling
+"nought"
+Spelling [nineth July…], [ninty [ninth July…], [ninety Spelling
+six]{96} six]{96}
+Gujarati [પાન સો]{500} [પાંચસો]{500} Hear the full number
+number
+Full date [eleventh June two [eleventh June two DD/MM/YYYY
+thousand twenty six] thousand twenty six]
+{11-6-2026} {11/06/2026}
+Date – spoken [Three June Twenty [three June twenty Inside [ ] only the
+part Five]{03/06/2025} five]{03/06/2025} month is capital
+Date – month [twentieth may]{20 [twentieth May]{20 Month is a proper noun
+May} May}
+Capitalisation
+Group Capitalise – examples from Batch 1 Common mistake
+Diagnoses Tumor, Seasonal Viral, Depression, tumor, seasonal viral, Urine
+Anxiety, Paralysis, Diabetes, infection
+Corneal Opacity, Frozen Shoulder,
+Varicose Veins, Macular Hole,
+Cirrhosis, Disseminated
+Histoplasmosis, Fatty Liver, Urine
+Infection, low-grade Glioma,
+Generalized Epilepsy,
+Spondylolysis
+Multi-word terms – Chronic Ischemic Cerebrovascular Sleep study,
+every main word Disease, Pure Tone Audiometry, Cerebrovascular disease
+Sleep Study
+Findings Deviated Septum, Tree-in-bud deviated septum
+Appearance, Corneal Opacity
+Page 4 of 10
+Case | Wrong |  | Right |  | Rule
+Grade / Stage | Grade one, stage three |  | [Grade one]{Grade 1},
+[stage three]{Stage 3} |  | Always numerals
+Zero said as
+"nought" | [one not six]{106} |  | [one nought six]{106} |  | Spelling
+Spelling | [nineth July…], [ninty
+six]{96} |  | [ninth July…], [ninety
+six]{96} |  | Spelling
+Gujarati
+number | [પાન સો]{500} |  | [પાંચસો]{500} |  | Hear the full number
+Full date | [eleventh June two
+thousand twenty six]
+{11-6-2026} |  | [eleventh June two
+thousand twenty six]
+{11/06/2026} |  | DD/MM/YYYY
+Date – spoken
+part | [Three June Twenty
+Five]{03/06/2025} |  | [three June twenty
+five]{03/06/2025} |  | Inside [ ] only the
+month is capital
+Date – month | [twentieth may]{20
+May} |  | [twentieth May]{20
+May} |  | Month is a proper noun
+Capitalisation |  |  |  |  | 
+Group |  | Capitalise – examples from Batch 1 |  | Common mistake | 
+Diagnoses |  | Tumor, Seasonal Viral, Depression,
+Anxiety, Paralysis, Diabetes,
+Corneal Opacity, Frozen Shoulder,
+Varicose Veins, Macular Hole,
+Cirrhosis, Disseminated
+Histoplasmosis, Fatty Liver, Urine
+Infection, low-grade Glioma,
+Generalized Epilepsy,
+Spondylolysis |  | tumor, seasonal viral, Urine
+infection | 
+Multi-word terms –
+every main word |  | Chronic Ischemic Cerebrovascular
+Disease, Pure Tone Audiometry,
+Sleep Study |  | Sleep study,
+Cerebrovascular disease | 
+Findings |  | Deviated Septum, Tree-in-bud
+Appearance, Corneal Opacity |  | deviated septum | 
+ |  |  |  |  | 
+===== PAGE 5 =====
+Project Pulse – Annotator Retraining (Batch 1 QC learnings)
+Group Capitalise – examples from Batch 1 Common mistake
+Drug names Brilinta, Aspirin, Pantoprazole, brilinta
+Dolo, Montelukast, Tab Montair LC
+Drug classes and Antibiotic, Steroid, Physiotherapy, antibiotic
+therapies Homeopathy
+Tests Adrenal Biopsy, Ultrasound adrenal biopsy
+Abdomen, Colour Doppler,
+Endoscopy, Potassium,
+Hemoglobin, Fasting Blood Sugar
+Procedures Hip Replacement, Biopsies, hip replacement
+Percutaneous Cholecystostomy,
+RF Ablation
+Specialist titles Cardiologist, Orthopedic Surgeon, cardiologist
+Neurosurgeon, Anaesthetist,
+Psychiatrist
+Vitals Heart Rate, Pulse Rate, Weight, heart rate
+Saturation
+Brands / products Sensitive Pro Relief (Colgate) sensitive pro relief
+Sentence start Okay. / Oh. / Over the last… (after okay. / oh.
+a full stop)
+Month [twentieth May]{20 May} may
+Keep lowercase Examples Common mistake
+Body parts valve, abdomen, liver, kidney, cornea Valve
+Left / right left Hip Replacement, right eye Left Hip
+Replacement
+Symptoms dysuria, headache, vertigo, pain, Dysuria
+swelling
+Exam methods auscultation Auscultation
+Everyday words neurological recovery, hormonal Machine
+imbalance, machine
+Anatomy describing a antral and body Biopsies Antral and Body
+procedure Biopsies
+Page 5 of 10
+Group | Capitalise – examples from Batch 1 |  | Common mistake | 
+Drug names | Brilinta, Aspirin, Pantoprazole,
+Dolo, Montelukast, Tab Montair LC |  | brilinta | 
+Drug classes and
+therapies | Antibiotic, Steroid, Physiotherapy,
+Homeopathy |  | antibiotic | 
+Tests | Adrenal Biopsy, Ultrasound
+Abdomen, Colour Doppler,
+Endoscopy, Potassium,
+Hemoglobin, Fasting Blood Sugar |  | adrenal biopsy | 
+Procedures | Hip Replacement, Biopsies,
+Percutaneous Cholecystostomy,
+RF Ablation |  | hip replacement | 
+Specialist titles | Cardiologist, Orthopedic Surgeon,
+Neurosurgeon, Anaesthetist,
+Psychiatrist |  | cardiologist | 
+Vitals | Heart Rate, Pulse Rate, Weight,
+Saturation |  | heart rate | 
+Brands / products | Sensitive Pro Relief (Colgate) |  | sensitive pro relief | 
+Sentence start | Okay. / Oh. / Over the last… (after
+a full stop) |  | okay. / oh. | 
+Month | [twentieth May]{20 May} |  | may | 
+ |  |  |  | 
+Keep lowercase |  | Examples |  | Common mistake
+Body parts |  | valve, abdomen, liver, kidney, cornea |  | Valve
+Left / right |  | left Hip Replacement, right eye |  | Left Hip
+Replacement
+Symptoms |  | dysuria, headache, vertigo, pain,
+swelling |  | Dysuria
+Exam methods |  | auscultation |  | Auscultation
+Everyday words |  | neurological recovery, hormonal
+imbalance, machine |  | Machine
+Anatomy describing a
+procedure |  | antral and body Biopsies |  | Antral and Body
+Biopsies
+ |  |  |  | 
+===== PAGE 6 =====
+Project Pulse – Annotator Retraining (Batch 1 QC learnings)
+Keep lowercase Examples Common mistake
+Fillers uh, umm, hmm Uh, Umm
+Spoken part of a date [three June twenty five] [Three June Twenty
+Five]
+Exception – anatomy inside Ultrasound Abdomen (capital, part Ultrasound
+a test name of the name) abdomen
+Combined words and spacing
+Pattern Wrong Right
+English + Gujarati suffix part માં, Radiation થી, doctor ને, partમાં, Radiationથી, doctorને,
+spicy માં, season માં spicyમાં, seasonમાં
+Medical term + suffix Macular Hole ની Macular Holeની
+Bracket pair + suffix [T B]{TB} ના, [P C O D]{PCOD} [T B]{TB}ના, [P C O D]{PCOD}
+ના, [L five]{L5} વાળો ના, [L five]{L5}વાળો
+Gujarati word + દવસ થી, દવસ માં, નસ ને, ગયું ને દવસથી, દવસમાં, નસને, ગયુંને
+postposition
+English word typed in નંબરની, వి (we), నూమర్ numberની, we, numberఉ
+native script
+Telugu -ఉ on English Profile, Kidney size, Other Profileఉ, Kidney sizeఉ, Other
+words (if heard) things thingsఉ
+Two separate words બેtime બે time
+Name + honorific Sufiyanભાઈ Sufiyan ભાઈ
+Double space Twin? <is>. Twin? <is>.
+Space before કરાઈ દેજાે . કરાઈ દેજાે.
+punctuation
+No space after તુ.umhm. / ,Diabetes તુ. umhm. / , Diabetes
+punctuation
+Line break inside text on two lines one single line
+transcript
+Page 6 of 10
+Keep lowercase |  | Examples |  | Common mistake
+Fillers |  | uh, umm, hmm |  | Uh, Umm
+Spoken part of a date |  | [three June twenty five] |  | [Three June Twenty
+Five]
+Exception – anatomy inside
+a test name |  | Ultrasound Abdomen (capital, part
+of the name) |  | Ultrasound
+abdomen
+Combined words and spacing |  |  |  | 
+Pattern | Wrong |  | Right | 
+English + Gujarati suffix | part માં, Radiation થી, doctor ને,
+spicy માં, season માં |  | partમાં, Radiationથી, doctorને,
+spicyમાં, seasonમાં | 
+Medical term + suffix | Macular Hole ની |  | Macular Holeની | 
+Bracket pair + suffix | [T B]{TB} ના, [P C O D]{PCOD}
+ના, [L five]{L5} વાળો |  | [T B]{TB}ના, [P C O D]{PCOD}
+ના, [L five]{L5}વાળો | 
+Gujarati word +
+postposition | દવસ થી, દવસ માં, નસ ને, ગયું ને |  | દવસથી, દવસમાં, નસને, ગયુંને | 
+English word typed in
+native script | નંબરની, వి (we), నూమర్ |  | numberની, we, numberఉ | 
+Telugu -ఉ on English
+words (if heard) | Profile, Kidney size, Other
+things |  | Profileఉ, Kidney sizeఉ, Other
+thingsఉ | 
+Two separate words | બેtime |  | બે time | 
+Name + honorific | Sufiyanભાઈ |  | Sufiyan ભાઈ | 
+Double space | Twin? <is>. |  | Twin? <is>. | 
+Space before
+punctuation | કરાઈ દેજાે . |  | કરાઈ દેજાે. | 
+No space after
+punctuation | તુ.umhm. / ,Diabetes |  | તુ. umhm. / , Diabetes | 
+Line break inside
+transcript | text on two lines |  | one single line | 
+ |  |  |  | 
+===== PAGE 7 =====
+Project Pulse – Annotator Retraining (Batch 1 QC learnings)
+Punctuation, sentence breaks and <is> tags
+Situation Wrong Right
+Question not marked આ બે ત્રણ દવસ થી એવું થાય છે. …એવું થાય છે?
+Run-on sentences Daily one after lunch no Daily one after lunch. No
+problem. problem.
+Break in the wrong place కొ, ఎలా అండి మరీ? ఎలా అండి మరీ? కొ structure
+Structure
+List without commas ઊંઘ depression, anxiety ઊંઘ, Depression, Anxiety
+Sentence cut off at the …సూర కిరణాలు మనా …సూర కిరణాలు మనా. (keep the
+clip end full stop)
+Unclear words guessed a guessed word <is>
+Audible speech hidden <is> over words you can type the words
+hear
+First words clipped Tablet Calvoli… (start cut <is> Tablet Calvoli…
+off)
+Overlap of more than 1–2 both speakers typed <is>
+words
+Half-pronounced repeat పిలలు (repeat dropped) పి. పిలలు (keep it)
+Doctor dictates … normal. … normal full stop
+punctuation
+Incorrect words – cases from Batch 1
+Lang What we typed What was said What went wrong
+GU Upper abdomen soft Per abdomen soft Medical exam phrase
+misheard
+GU since fifteen date since fifteen days Similar-sounding English
+word
+GU [પાન સો]{500} [પાંચસો]{500} Dose number misheard
+GU દવસમાં બે વાર જયમાં પહેલા દવસમાં બે વાર જમ્યા પહેલા Medicine timing word
+wrong
+Page 7 of 10
+Punctuation, sentence breaks and <is> tags |  |  |  |  | 
+Situation |  | Wrong |  | Right | 
+Question not marked |  | આ બે ત્રણ દવસ થી એવું થાય છે. |  | …એવું થાય છે? | 
+Run-on sentences |  | Daily one after lunch no
+problem. |  | Daily one after lunch. No
+problem. | 
+Break in the wrong place |  | కొ, ఎలా అండి మరీ?
+Structure |  | ఎలా అండి మరీ? కొ structure | 
+List without commas |  | ઊંઘ depression, anxiety |  | ઊંઘ, Depression, Anxiety | 
+Sentence cut off at the
+clip end |  | …సూర కిరణాలు మనా |  | …సూర కిరణాలు మనా. (keep the
+full stop) | 
+Unclear words guessed |  | a guessed word |  | <is> | 
+Audible speech hidden |  | <is> over words you can
+hear |  | type the words | 
+First words clipped |  | Tablet Calvoli… (start cut
+off) |  | <is> Tablet Calvoli… | 
+Overlap of more than 1–2
+words |  | both speakers typed |  | <is> | 
+Half-pronounced repeat |  | పిలలు (repeat dropped) |  | పి. పిలలు (keep it) | 
+Doctor dictates
+punctuation |  | … normal. |  | … normal full stop | 
+Incorrect words – cases from Batch 1 |  |  |  |  | 
+Lang | What we typed |  | What was said |  | What went wrong
+GU | Upper abdomen soft |  | Per abdomen soft |  | Medical exam phrase
+misheard
+GU | since fifteen date |  | since fifteen days |  | Similar-sounding English
+word
+GU | [પાન સો]{500} |  | [પાંચસો]{500} |  | Dose number misheard
+GU | દવસમાં બે વાર જયમાં પહેલા |  | દવસમાં બે વાર જમ્યા પહેલા |  | Medicine timing word
+wrong
+ |  |  |  |  | 
+===== PAGE 8 =====
+Project Pulse – Annotator Retraining (Batch 1 QC learnings)
+Lang What we typed What was said What went wrong
+GU જરૂરત પડી શકે (may need) જરૂરત પડશે (will need) Meaning of advice
+changed
+GU heavyને heaviness English word misheard
+GU baby bone નાનું છે baby બઉં નાનું છે Gujarati word typed as
+English
+GU Radiationના કારણે ાં બધું …બધું જામી જાય Similar consonant (ચ / જ)
+ચામી જાય
+GU Blood pressure ની દેવા તારે Blood pressure ની દવા તારે Vowel wrong – word
+changes
+GU Diabetes એવું કઈ છે? Diabetes જેવું કઈ છે? Similar word
+GU એના લીધે એવી લાગે છે એના લીધે એમ લાગે છે Similar word
+GU તમને યાદ દલાવું તમને યાદ દેવડાવું Hindi-style word instead of
+the Gujarati one said
+GU પેશાપમાં પેશાબમાં Spelling
+GU Brilinta. હા. Brilinta હશે. Brilinta. હા sir. Brilinta. Words changed around a
+drug name
+GU બીજંુ કંઈ તને થાય છે? બીજંુ કઈ તકલીફ થાય છે? Key word (તકલીફ) lost
+GU મે કીધું sir તો સાહેબ પાસા આપશે મે કીધું જતો આવું સાહેબ પાસે એમ Whole phrase guessed –
+તો use <is> if unsure
+TE Glycemic[two fifty] Glycomet [two fifty]{250} Drug name and unit wrong
+{250}unit tablet [m g]{mg} Tablet
+TE I mean the the ఇంబాలన్ I mean the they involved English phrase heard as
+pattern pattern Telugu
+TE [first fourth]{01 April} పొదుపోదు Telugu word typed as a
+date
+TE మా డుతునాడు … లేడు మా డునాను … లేదు "he" vs "I", "he isn't" vs
+"not" – meaning changed
+TE ఇకడికొండు ఇకడికొండు Plural vs singular
+TE పె ను / వంది పెటే ను / వంది Verb form shortened
+TE Vitamin Dకి Vitamin Dతో Wrong suffix
+TE బాగే వుంది బానే వుంది Similar consonant
+Page 8 of 10
+Lang | What we typed | What was said | What went wrong
+GU | જરૂરત પડી શકે (may need) | જરૂરત પડશે (will need) | Meaning of advice
+changed
+GU | heavyને | heaviness | English word misheard
+GU | baby bone નાનું છે | baby બઉં નાનું છે | Gujarati word typed as
+English
+GU | Radiationના કારણે ાં બધું
+ચામી જાય | …બધું જામી જાય | Similar consonant (ચ / જ)
+GU | Blood pressure ની દેવા તારે | Blood pressure ની દવા તારે | Vowel wrong – word
+changes
+GU | Diabetes એવું કઈ છે? | Diabetes જેવું કઈ છે? | Similar word
+GU | એના લીધે એવી લાગે છે | એના લીધે એમ લાગે છે | Similar word
+GU | તમને યાદ દલાવું | તમને યાદ દેવડાવું | Hindi-style word instead of
+the Gujarati one said
+GU | પેશાપમાં | પેશાબમાં | Spelling
+GU | Brilinta. હા. Brilinta હશે. | Brilinta. હા sir. Brilinta. | Words changed around a
+drug name
+GU | બીજંુ કંઈ તને થાય છે? | બીજંુ કઈ તકલીફ થાય છે? | Key word (તકલીફ) lost
+GU | મે કીધું sir તો સાહેબ પાસા આપશે
+તો | મે કીધું જતો આવું સાહેબ પાસે એમ | Whole phrase guessed –
+use <is> if unsure
+TE | Glycemic[two fifty]
+{250}unit tablet | Glycomet [two fifty]{250}
+[m g]{mg} Tablet | Drug name and unit wrong
+TE | I mean the the ఇంబాలన్
+pattern | I mean the they involved
+pattern | English phrase heard as
+Telugu
+TE | [first fourth]{01 April} | పొదుపోదు | Telugu word typed as a
+date
+TE | మా డుతునాడు … లేడు | మా డునాను … లేదు | "he" vs "I", "he isn't" vs
+"not" – meaning changed
+TE | ఇకడికొండు | ఇకడికొండు | Plural vs singular
+TE | పె ను / వంది | పెటే ను / వంది | Verb form shortened
+TE | Vitamin Dకి | Vitamin Dతో | Wrong suffix
+TE | బాగే వుంది | బానే వుంది | Similar consonant
+ |  |  | 
+===== PAGE 9 =====
+Project Pulse – Annotator Retraining (Batch 1 QC learnings)
+Lang What we typed What was said What went wrong
+TE అమైతుందంటే ఎమైతుందంటే Vowel wrong
+TE ఇంద్ ందీ Word cut short
+TE ఆరో బరువు Different word
+TE advise advised English tense – type
+exactly what is said
+Missed words – cases from Batch 1
+Lang What we typed What was said (missed part What was missed
+in the middle)
+GU [છસો પચાસ]{650}વાળી [છસો]{600} [છસો પચાસ]{650} A dose number
+વાળી
+GU (spine level not typed) [L four]{L4} A spine level
+GU Stress, binge eating Stress, binge eating trigger Diagnosis at the end of
+trigger. her Acne. a sentence
+GU <is> normal check. normal check up. End of a phrase
+GU તાવ આઈ જાય છે. … ના, તાવની ના, … હૈ? ના, તાવની ના, Short question word
+GU ના, ના sir એમ તો દેખાય છે. … દેખાય છે. હા. Okay. Affirmation હા
+Okay.
+GU કઈ કે હવે option નથી. પહેલા … … option નથી. હા. પહેલા … Affirmation હા
+GU થોડું. થોડું. Weak છે. થોડું. Posture. થોડું. Word between repeats
+GU … તયે કરાઈ દેજાે. … તયે કરાઈ દેજાે સાહેબે. Last word of the clip
+GU તો હવે કઈ દવા લઉં? બરાબરને … તો હવે કઈ દવા લઉં તમને પૂછો કેવુ છે? Words in the same
+sentence
+GU patient. Same patient. hmm. Same Filler
+GU size આવે છે size આવે છે. hmm Filler at the clip end
+HI stress ज्यादा होत ेहो, तुम्हारे stress ज्यादा होत ेहो. हां. तुम्हार ेसोने Listener's हां (3 places)
+सोने का … का …
+TE one month back ప ను sir … ప ను sir అట, ప ను. మీకు Repeated word
+అట. మీకు … …
+Page 9 of 10
+Lang | What we typed | What was said |  | What went wrong | 
+TE | అమైతుందంటే | ఎమైతుందంటే |  | Vowel wrong | 
+TE | ఇంద్ | ందీ |  | Word cut short | 
+TE | ఆరో | బరువు |  | Different word | 
+TE | advise | advised |  | English tense – type
+exactly what is said | 
+Missed words – cases from Batch 1 |  |  |  |  | 
+Lang | What we typed |  | What was said (missed part
+in the middle) |  | What was missed
+GU | [છસો પચાસ]{650}વાળી |  | [છસો]{600} [છસો પચાસ]{650}
+વાળી |  | A dose number
+GU | (spine level not typed) |  | [L four]{L4} |  | A spine level
+GU | Stress, binge eating
+trigger. |  | Stress, binge eating trigger
+her Acne. |  | Diagnosis at the end of
+a sentence
+GU | <is> normal check. |  | normal check up. |  | End of a phrase
+GU | તાવ આઈ જાય છે. … ના, તાવની ના, |  | … હૈ? ના, તાવની ના, |  | Short question word
+GU | ના, ના sir એમ તો દેખાય છે.
+Okay. |  | … દેખાય છે. હા. Okay. |  | Affirmation હા
+GU | કઈ કે હવે option નથી. પહેલા … |  | … option નથી. હા. પહેલા … |  | Affirmation હા
+GU | થોડું. થોડું. Weak છે. |  | થોડું. Posture. થોડું. |  | Word between repeats
+GU | … તયે કરાઈ દેજાે. |  | … તયે કરાઈ દેજાે સાહેબે. |  | Last word of the clip
+GU | તો હવે કઈ દવા લઉં? બરાબરને … |  | તો હવે કઈ દવા લઉં તમને પૂછો કેવુ છે? |  | Words in the same
+sentence
+GU | patient. Same |  | patient. hmm. Same |  | Filler
+GU | size આવે છે |  | size આવે છે. hmm |  | Filler at the clip end
+HI | stress ज्यादा होत ेहो, तुम्हारे
+सोने का … |  | stress ज्यादा होत ेहो. हां. तुम्हार ेसोने
+का … |  | Listener's हां (3 places)
+TE | one month back ప ను sir
+అట. మీకు … |  | … ప ను sir అట, ప ను. మీకు
+… |  | Repeated word
+ |  |  |  |  | 
+===== PAGE 10 =====
+Project Pulse – Annotator Retraining (Batch 1 QC learnings)
+Lang What we typed What was said (missed part What was missed
+in the middle)
+TE insuranceఉ ఎంత insuranceఉ అది ఎంత Small word
+TE పటుకోలేదు. వేరే చోట పటుకోలేదు. ఆ వేరే చోట Affirmation ఆ
+TE Yogurtతో తిను. ఉండండి Yogurtతో తిను. Yeah. ఉండండి Short English reply
+TE Kidney size Kidney sizeఉ -ఉ ending
+Drug names, dialect and clip edges
+Check Wrong Right
+Brand spelling (check 1mg / {Thioblis A-8} {Thioblis A 8}
+Apollo / Netmeds)
+Brand spelling Levipril XR Levipil XR
+Brand not found Gablion NT (no such Re-listen – Gabapin NT /
+brand found) Gabator NT exist; if still unsure,
+type what you hear and flag for
+QC
+Dialect – keep as spoken વરસ → વષ, હાંભળો → સાંભળો વરસ, હાંભળો, બેહી, అయిపోది (if that
+("corrected") is what was said)
+Clip edges – affirmation (missed) હા, / ఆ, / हां, at the start or end
+Clip edges – filler Respiration, … umhm. Respiration, …
+Page 10 of 10
+Lang | What we typed |  | What was said (missed part
+in the middle) |  | What was missed
+TE | insuranceఉ ఎంత |  | insuranceఉ అది ఎంత |  | Small word
+TE | పటుకోలేదు. వేరే చోట |  | పటుకోలేదు. ఆ వేరే చోట |  | Affirmation ఆ
+TE | Yogurtతో తిను. ఉండండి |  | Yogurtతో తిను. Yeah. ఉండండి |  | Short English reply
+TE | Kidney size |  | Kidney sizeఉ |  | -ఉ ending
+Drug names, dialect and clip edges |  |  |  |  | 
+Check |  | Wrong |  | Right | 
+Brand spelling (check 1mg /
+Apollo / Netmeds) |  | {Thioblis A-8} |  | {Thioblis A 8} | 
+Brand spelling |  | Levipril XR |  | Levipil XR | 
+Brand not found |  | Gablion NT (no such
+brand found) |  | Re-listen – Gabapin NT /
+Gabator NT exist; if still unsure,
+type what you hear and flag for
+QC | 
+Dialect – keep as spoken |  | વરસ → વષ, હાંભળો → સાંભળો
+("corrected") |  | વરસ, હાંભળો, બેહી, అయిపోది (if that
+is what was said) | 
+Clip edges – affirmation |  | (missed) |  | હા, / ఆ, / हां, at the start or end | 
+Clip edges – filler |  | Respiration, … |  | umhm. Respiration, … | 
+ |  |  |  |  | 
+ |  |  |  |  | 

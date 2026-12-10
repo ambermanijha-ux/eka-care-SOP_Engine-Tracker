@@ -1,4 +1,5 @@
-"""Run the frozen engine on all 413 Batch-1 rows -> outputs/batch1_engine_output.xlsx"""
+"""Run the current engine on all 413 Batch-1 rows -> outputs/batch1_engine_output.xlsx
+(the Phase-5 frozen engine's export, if present, is kept as outputs/batch1_engine_output_frozen_phase5.xlsx)"""
 import json, sys
 from pathlib import Path
 import pandas as pd
@@ -21,6 +22,7 @@ for r, o in zip(rows, outs):
         "row": r["row"], "language": r["lang"], "split": r["split"], "excluded": r["excluded"],
         "2une_transcripts": r["input"], "engine_transcript": o["text"],
         "engine_review": "\n".join(o["review"]), "engine_suggestions": "\n".join(o.get("suggestions", [])),
+        "engine_audio_flags": "\n".join(o.get("audio_flag_lines", [])),
         "engine_verdict": o["verdict"], "ground_truth": r["ground_truth"],
         "sop_target": L.get("sop_target", ""), "reviewer_comment": r["reviewer_comment"], "verdict": r["verdict"],
         "edits_json": json.dumps([{k: e.get(k) for k in ("rule_id", "stage", "before", "after")} for e in o["edits"]], ensure_ascii=False),
@@ -30,9 +32,12 @@ for r, o in zip(rows, outs):
     })
 df = pd.DataFrame(recs)
 cols = ["language", "2une_transcripts", "engine_transcript", "engine_review", "engine_verdict", "ground_truth", "sop_target",
-        "reviewer_comment", "verdict", "edits_json", "judge_notes", "engine_suggestions", "row", "split", "excluded"]
+        "reviewer_comment", "verdict", "edits_json", "judge_notes", "engine_suggestions", "engine_audio_flags", "row", "split", "excluded"]
 (ROOT / "outputs").mkdir(exist_ok=True)
 out = ROOT / "outputs/batch1_engine_output.xlsx"
+old = ROOT / "outputs/batch1_engine_output_frozen_phase5.xlsx"
+if out.exists() and not old.exists():
+    out.rename(old)
 df[cols].to_excel(out, index=False)
 print("wrote", out, len(df), "rows | run spend $%.3f" % llm.run_stats["cost_usd"], "| total $%.2f" % llm.total_spend())
 print(df["engine_verdict"].value_counts().to_dict())

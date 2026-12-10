@@ -1,0 +1,211 @@
+### TE-071  reviewer=R3 verdict=minor dup_group=None
+REVIEWER_COMMENT: incorrect filler: ah > uh
+ORIGINAL: Ah అట్లా ఉంది. So weight side అసలు ఆయె ఇంకా పెరుగుతుందనే కానీ తగ్గట్లేదు. I am currently [seventy three]{73}.
+GT      : uh అట్లా ఉంది. So weight side అసలు ఆయె ఇంకా పెరుగుతుందనే కానీ తగ్గట్లేదు. I am currently [seventy three]{73}.
+word_errors=1 ref_words=17
+  h0 [FILLER/filler variant/count changed] «Ah» -> «uh»   ctx: ^ … అట్లా
+
+### TE-073  reviewer=R3 verdict=minor dup_group=None
+REVIEWER_COMMENT: Capitalisation: Left Hip Replacement
+ORIGINAL: వాళ్లొక tablet ఇచ్చిండు sir. ఏత్తె కొంచెం అప్పుడు కొంచెం relief అనిపించింది sir. Part past history of left hip replacement three years back. Sir. Complaining of reflex symptoms.
+GT      : వాళ్లొక tablet ఇచ్చిండు sir. ఏత్తె కొంచెం అప్పుడు కొంచెం relief అనిపించింది sir. Part past history of Left Hip Replacement three years back. Sir. Complaining of reflex symptoms.
+word_errors=3 ref_words=26
+  h0 [CASE/case (+punct/spacing)] «left hip replacement» -> «Left Hip Replacement»   ctx: of … three
+
+### TE-074  reviewer=R3 verdict=minor dup_group=None
+REVIEWER_COMMENT: Incorrect filler: ah? > uh?
+Missed letter: Kidney size > Kidney sizeఉ
+ORIGINAL: Recentగానే చేశాం Ultrasound. ఈ year ah?  I'll show you so you can see. Ultrasoundలో kidney size, liver చూసుకోవాలే.
+GT      : Recentగానే చేశాం Ultrasound. ఈ year uh?  I'll show you so you can see. Ultrasoundలో kidney sizeఉ, liver చూసుకోవాలే.
+word_errors=2 ref_words=18
+  h0 [FILLER/filler variant/count changed] «ah?» -> «uh?»   ctx: year … I'll
+  h1 [SCRIPT/Latin vs native script] «size,» -> «sizeఉ,»   ctx: kidney … liver
+
+### TE-075  reviewer=R3 verdict=minor dup_group=None
+REVIEWER_COMMENT: Comma missed: after అర్థమవుతుంది,
+ORIGINAL: So, ఆ ఆ ఆ micro nutrients అనేది మనం fix చేసుకుంటే, ఏదో అమ్మానాన్న నీకు చెప్పి నాకు చెప్పిస్తున్నారు కాదు, నాకు చూస్తేనే అర్థమవుతుంది I looked at the.
+GT      : So, ఆ ఆ ఆ micro nutrients అనేది మనం fix చేసుకుంటే, ఏదో అమ్మానాన్న నీకు చెప్పి నాకు చెప్పిస్తున్నారు కాదు, నాకు చూస్తేనే అర్థమవుతుంది, I looked at the.
+word_errors=1 ref_words=24
+  h0 [PUNCT/punctuation only] «అర్థమవుతుంది» -> «అర్థమవుతుంది,»   ctx: చూస్తేనే … I
+
+### TE-076  reviewer=R3 verdict=minor dup_group=None
+REVIEWER_COMMENT: incorrect filler: ah > uh
+ORIGINAL: Hello, I am with patients anything urgent? ah, ఇయ్యలేదు మర్చిపోయిన. Okay madam, <is> okay, bye.
+GT      : Hello, I am with patients anything urgent? uh, ఇయ్యలేదు మర్చిపోయిన. Okay madam, <is> okay, bye.
+word_errors=1 ref_words=15
+  h0 [FILLER/filler variant/count changed] «ah,» -> «uh,»   ctx: urgent? … ఇయ్యలేదు
+
+### TE-077  reviewer=R3 verdict=minor dup_group=None
+REVIEWER_COMMENT: Punctuation: కొన్ని, ఎలా అండి మరీ? Structure > Okay. So ఈ weekకి ఇది discuss చేయాలి, ఆ weekకి అంటే, therapist పరంగా.Okay. So ఈ weekకి ఇది discuss చేయాలి, ఆ weekకి అంటే, therapist పరంగా. కొన్ని, ఎలా అండి మరీ? Structure ఉంటుంది ఆ structure పరంగా కొన్ని విషయాలు, అన్నీ ఒకేసారి discuss చేయకుండా, session threeకి ఇది, session fourకి అది అట్లా ఉంటది. కొన్ని, ఎలా అండి మరీ? Structure ఉంటుంది ఆ structure పరంగా కొన్ని విషయాలు, అన్నీ ఒకేసారి discuss చేయకుండా, session threeకి ఇది, session fourకి అది అట్లా ఉంటది.
+ORIGINAL: Okay. So ఈ weekకి ఇది discuss చేయాలి, ఆ weekకి అంటే, therapist పరంగా. కొన్ని, ఎలా అండి మరీ? Structure ఉంటుంది ఆ structure పరంగా కొన్ని విషయాలు, అన్నీ ఒకేసారి discuss చేయకుండా, session threeకి ఇది, session fourకి అది అట్లా ఉంటది.
+GT      : Okay. So ఈ weekకి ఇది discuss చేయాలి, ఆ weekకి అంటే, therapist పరంగా. కొన్ని, ఎలా అండి మరీ? Structure ఉంటుంది ఆ structure పరంగా కొన్ని విషయాలు, అన్నీ ఒకేసారి discuss చేయకుండా, session threeకి ఇది, session fourకి అది అట్లా ఉంటది.
+word_errors=0 ref_words=35
+
+### TE-078  reviewer=R3 verdict=minor dup_group=None
+REVIEWER_COMMENT: incorrect filler: ah > uh
+comma missed after filler: umm,
+ORIGINAL: umm బయటి foodఉ. So that's showing up in the Cholesterol, because we are not giving you any medication for Cholesterol కదా? ah అవును. hmm, tch so the diet and no exercise part of it is a reflection of that.
+GT      : umm, బయటి foodఉ. So that's showing up in the Cholesterol, because we are not giving you any medication for Cholesterol కదా? uh అవును. hmm, tch so the diet and no exercise part of it is a reflection of that.
+word_errors=2 ref_words=39
+  h0 [PUNCT/punctuation only] «umm» -> «umm,»   ctx: ^ … బయటి
+  h1 [FILLER/filler variant/count changed] «ah» -> «uh»   ctx: కదా? … అవును.
+
+### TE-079  reviewer=R3 verdict=minor dup_group=None
+REVIEWER_COMMENT: missed word: పడ్డాను sir అట్ల, పడ్డాను. మీకు ఏమి కాదండీ.
+ORIGINAL: మొదలైంది ఎంత కాలం అయ్యి? మొదలైంది ఈ మధ్యలో ఒక one month back పడ్డాను sir అట్ల. మీకు ఎమ్మి కాదండీ. Sir sir.
+GT      : మొదలైంది ఎంత కాలం అయ్యి? మొదలైంది ఈ మధ్యలో ఒక one month back పడ్డాను sir అట్ల, పడ్డాను. మీకు ఏమి కాదండీ. Sir sir.
+word_errors=3 ref_words=20
+  h0 [LEX_SUB/different words (sim 0.36)] «అట్ల.» -> «అట్ల, పడ్డాను.»   ctx: sir … మీకు
+  h1 [LEX_SUB/different words (sim 0.40)] «ఎమ్మి» -> «ఏమి»   ctx: మీకు … కాదండీ.
+
+### TE-085  reviewer=R3 verdict=major dup_group=None
+REVIEWER_COMMENT: Incorrect tablet name: Glycomet [two fifty]{250} [m g]{mg} Tablet
+ORIGINAL: Glycemic[two fifty]{250}unit tablet ఉంటది అదిమాత్రం. Left tumor.
+GT      : Glycomet [two fifty]{250} [m g]{mg} Tablet ఉంటది అదిమాత్రం. Left tumor.
+word_errors=6 ref_words=10
+  h0 [NOTATION_CONTENT/bracket pair with spoken+written change] «Glycemic[two fifty]{250}unit tablet» -> «Glycomet [two fifty]{250} [m g]{mg} Tablet»   ctx: ^ … ఉంటది
+
+### TE-088  reviewer=R5 verdict=major dup_group=None
+REVIEWER_COMMENT: Spell error : ninth -> not nineth
+SOP not followed -> CAP is verbatim here  , Weight -> capital (vital)
+Spell error : [one nought six]-> not [one not six]
+ORIGINAL: [nineth July two thousand twenty five]{09/07/2025} showed [L S M]{LSM} [five point two]{5.2}, [C A P]{CAP} nine, [two ninety six]{296}. He has increased weight from [one not six]{106}.
+GT      : [ninth July two thousand twenty five]{09/07/2025} showed [L S M]{LSM} [five point two]{5.2}, CAP nine, [two ninety six]{296}. He has increased Weight from [one nought six]{106}.
+word_errors=6 ref_words=26
+  h0 [NOTATION_CONTENT/bracket pair with spoken+written change] «[nineth» -> «[ninth»   ctx: ^ … July
+  h1 [NOTATION/bracket format only, spoken side same] «[C A P]{CAP}» -> «CAP»   ctx: two]{5.2}, … nine,
+  h2 [CASE/case (+punct/spacing)] «weight» -> «Weight»   ctx: increased … from
+  h3 [LEX_SUB/different words (sim 0.50)] «not» -> «nought»   ctx: [one … six]{106}.
+
+### TE-089  reviewer=R3 verdict=minor dup_group=None
+REVIEWER_COMMENT: Place <is> in place of అలాగజెప్
+ORIGINAL: Okay, అలాగజెప్.
+GT      : Okay, <is>
+word_errors=1 ref_words=2
+  h0 [IS_TAG/<is> added/removed] «అలాగజెప్.» -> «<is>»   ctx: Okay, … $
+
+### TE-091  reviewer=R3 verdict=minor dup_group=None
+REVIEWER_COMMENT: incorrect filler: ah > uh
+filler in small letters: Umm > umm
+ORIGINAL: Okay, okay, ah. Online చూసుకొని. What weight, umm, is enough for you అని. Umm, initial, oh. First body movement body's, తోటి కూడా, hmm, strength training చేసుకోవచ్చు body weight.
+GT      : Okay, okay, uh. Online చూసుకొని. What weight, umm, is enough for you అని. umm, initial, oh. First body movement body's, తోటి కూడా, hmm, strength training చేసుకోవచ్చు body weight.
+word_errors=2 ref_words=28
+  h0 [FILLER/filler variant/count changed] «ah.» -> «uh.»   ctx: okay, … Online
+  h1 [CASE/case (+punct/spacing)] «Umm,» -> «umm,»   ctx: అని. … initial,
+
+### TE-092  reviewer=R4 verdict=minor dup_group=CH-0AD359620C791535BBCF4C4B9D935CAA
+REVIEWER_COMMENT: ah--->ఆ, umm---> hmm, 
+punctuation: Okay, general---> Okay. General, చేస్తాము, okay.--->చేస్తాము. Okay.
+ORIGINAL: ah రేపు చేసేస్తా. umm, రేపు surgery morningఉ చేస్తాము, okay. ఒక గంటలో అయిపోతది. umm, full Anesthesia ఇచ్చి చేస్తాం. Okay, general anesthesia, hmm.
+GT      : ఆ రేపు చేసేస్తా. hmm, రేపు surgery morningఉ చేస్తాము. Okay. ఒక గంటలో అయిపోతది. umm, full Anesthesia ఇచ్చి చేస్తాం. Okay. General Anesthesia. hmm.
+word_errors=7 ref_words=21
+  h0 [AFFIRM/affirmation/filler swap or insert] «ah» -> «ఆ»   ctx: ^ … రేపు
+  h1 [FILLER/filler variant/count changed] «umm,» -> «hmm,»   ctx: చేసేస్తా. … రేపు
+  h2 [CASE/case (+punct/spacing)] «చేస్తాము, okay.» -> «చేస్తాము. Okay.»   ctx: morningఉ … ఒక
+  h3 [CASE/case (+punct/spacing)] «Okay, general anesthesia,» -> «Okay. General Anesthesia.»   ctx: చేస్తాం. … hmm.
+
+### TE-093  reviewer=R3 verdict=minor dup_group=CH-0AD359620C791535BBCF4C4B9D935CAA
+REVIEWER_COMMENT: incorrect filler: ah > uh
+punctuation errors: 
+umm, రేపు > umm. రేపు
+చేస్తాము, okay. ఒక > చేస్తాము. Okay. ఒక
+చేస్తాం. Okay, general anesthesia > చేస్తాం. Okay. General Anesthesia. hmm
+ORIGINAL: ah రేపు చేసేస్తా. umm, రేపు surgery morningఉ చేస్తాము, okay. ఒక గంటలో అయిపోతది. umm, full Anesthesia ఇచ్చి చేస్తాం. Okay, general anesthesia, hmm.
+GT      : uh రేపు చేసేస్తా. umm. రేపు surgery morningఉ చేస్తాము. Okay. ఒక గంటలో అయిపోతది. umm, full Anesthesia ఇచ్చి చేస్తాం. Okay. General Anesthesia. hmm.
+word_errors=7 ref_words=21
+  h0 [FILLER/filler variant/count changed] «ah» -> «uh»   ctx: ^ … రేపు
+  h1 [PUNCT/punctuation only] «umm,» -> «umm.»   ctx: చేసేస్తా. … రేపు
+  h2 [CASE/case (+punct/spacing)] «చేస్తాము, okay.» -> «చేస్తాము. Okay.»   ctx: morningఉ … ఒక
+  h3 [CASE/case (+punct/spacing)] «Okay, general anesthesia,» -> «Okay. General Anesthesia.»   ctx: చేస్తాం. … hmm.
+
+### TE-095  reviewer=R4 verdict=minor dup_group=None
+REVIEWER_COMMENT: incorrect words: ah--->ఆ. uh--->ఆ. 
+punctuation> okay.
+ORIGINAL: Okay, గోలీలు రాసెయి sir మొత్తమైతే గోలీలు రాసేటిను. Okay sir, నేను medication మొత్తం మీకు రాసిచ్చేస్తా, okay. ah, just a minute sir. మళ్ళీ ఎప్పుడు రావాల sir మళ్ళీ? మళ్ళీ మీరూ, uh, ఒక రెండ్రోజుల తర్వాత రండి uh. ah. ఒక test కూడా రాసిస్తున్న, ఇలాగే గాని ఇలాగే గనక ఉంటే ఆ test చేపించుకొని ఆ report తీసుకొని రావాలి, okay?
+GT      : Okay, గోలీలు రాసెయి sir మొత్తమైతే గోలీలు రాసేటిను. Okay sir, నేను medication మొత్తం మీకు రాసిచ్చేస్తా, okay. ఆ, just a minute sir. మళ్ళీ ఎప్పుడు రావాల sir మళ్ళీ? మళ్ళీ మీరూ, ఆ, ఒక రెండ్రోజుల తర్వాత రండి uh. ah. ఒక test కూడా రాసిస్తున్న, ఇలాగే గాని ఇలాగే గనక ఉంటే ఆ test చేపించుకొని ఆ report తీసుకొని రావాలి, okay.
+word_errors=3 ref_words=51
+  h0 [AFFIRM/affirmation/filler swap or insert] «ah,» -> «ఆ,»   ctx: okay. … just
+  h1 [AFFIRM/affirmation/filler swap or insert] «uh,» -> «ఆ,»   ctx: మీరూ, … ఒక
+  h2 [PUNCT/punctuation only] «okay?» -> «okay.»   ctx: రావాలి, … $
+
+### TE-096  reviewer=R4 verdict=minor dup_group=None
+REVIEWER_COMMENT: ah ah--->ఆ ఆ,
+ORIGINAL: Hello Usha, ah ah లేదు, ఎంత డో?  లేదు madam. ah అదే వాడుతున్నాను madam dose ఎం తగ్గించలేదు. ఈసారీ Triglycerides కొంచం పెరిగాయి మీకు last time [ninety]{90} ఉండే అనుకుంటాను, ఇపుడు [one sixty nine]{169} ఉంది, ఏమన్నా fried foodఉ  అవేమన్నా తీస్కుంటున్నారా?
+GT      : Hello Usha, ఆ ఆ లేదు, ఎంత డో?  లేదు madam. ah అదే వాడుతున్నాను madam dose ఎం తగ్గించలేదు. ఈసారీ Triglycerides కొంచం పెరిగాయి మీకు last time [ninety]{90} ఉండే అనుకుంటాను, ఇపుడు [one sixty nine]{169} ఉంది, ఏమన్నా fried foodఉ  అవేమన్నా తీస్కుంటున్నారా?
+word_errors=2 ref_words=36
+  h0 [AFFIRM/affirmation/filler swap or insert] «ah ah» -> «ఆ ఆ»   ctx: Usha, … లేదు,
+
+### TE-097  reviewer=R4 verdict=minor dup_group=None
+REVIEWER_COMMENT: punctuation: రక్తంలో, Vitamin D----> రక్తంలో. Vitamin
+ORIGINAL: <is> తక్కువుంది కదా నీకు? ఇది రక్తంలో, Vitamin గురించి ఏదో tablet ఇచ్చారు sir. రక్తంలో, Vitamin D తక్కువ ఉందని ఏదో tablet ఇచ్చారు. అది ఇలా ఇయ్.
+GT      : <is> తక్కువుంది కదా నీకు? ఇది రక్తంలో. Vitamin గురించి ఏదో tablet ఇచ్చారు sir. రక్తంలో, Vitamin D తక్కువ ఉందని ఏదో tablet ఇచ్చారు. అది ఇలా ఇయ్.
+word_errors=1 ref_words=23
+  h0 [PUNCT/punctuation only] «రక్తంలో,» -> «రక్తంలో.»   ctx: ఇది … Vitamin
+
+### TE-099  reviewer=R4 verdict=minor dup_group=None
+REVIEWER_COMMENT: Incorrect word: అన్ని ఎక్కువ-> అదే ఎక్కువ, ఆరో---> బరువు,  ఏంది బరువు---> బింది బరువు
+<is> missed: లేద్ sir only ఇంట్లో పనోకటి చేస్తా వెనక్కి తిరుగు---> లేద్ sir <is> వెనక్కి తిరుగు.
+ORIGINAL: బాగా ఎక్కువ ఇబ్బంది పెట్టేంతదేటి? చాలా ఇబ్బంది పడేతనానండి, అస్సలు బరించలేపోతున్నను. hmm. అన్ని ఎక్కువ నొప్పోచేతంది sirఊ. <is> పడుకోలేపోతున్నాను, కూచోలేపోతున్నాను. బరువు గట్ట ఎత్తేసావేటో ఏవో నువ్వ ఆరో. బరువు ఏం ఎత్తలేదు నేను. ఏంది బరువు గట్ట ఎత్తేశావు ఇలా నువ్ నిలబడు ఒకసారి. hmm. ఇంట్లో పనేనా ఇంకేం జేస్తావ్? ఇంట్లోపలే లేద్ sir only ఇంట్లో పనోకటి చేస్తా వెనక్కి తిరుగు.
+GT      : బాగా ఎక్కువ ఇబ్బంది పెట్టేంతదేటి? చాలా ఇబ్బంది పడేతనానండి, అస్సలు బరించలేపోతున్నను. hmm.  అదే ఎక్కువ నొప్పోచేతంది sirఊ. <is> పడుకోలేపోతున్నాను, కూచోలేపోతున్నాను. బరువు గట్ట ఎత్తేసావేటో ఏవో నువ్వ బరువు, బరువు ఏం ఎత్తలేదు నేను. బింది బరువు గట్ట ఎత్తేశావు ఇలా నువ్ నిలబడు ఒకసారి. hmm. ఇంట్లో పనేనా ఇంకేం జేస్తావ్? ఇంట్లోపలే లేద్ sir <is> వెనక్కి తిరుగు.
+word_errors=7 ref_words=46
+  h0 [LEX_SUB/different words (sim 0.20)] «అన్ని» -> «అదే»   ctx: hmm. … ఎక్కువ
+  h1 [LEX_SUB/different words (sim 0.20)] «ఆరో.» -> «బరువు,»   ctx: నువ్వ … బరువు
+  h2 [LEX_SPELL/near spelling (sim 0.60)] «ఏంది» -> «బింది»   ctx: నేను. … బరువు
+  h3 [IS_TAG/<is> added/removed] «only ఇంట్లో పనోకటి చేస్తా» -> «<is>»   ctx: sir … వెనక్కి
+
+### TE-100  reviewer=R4 verdict=minor dup_group=None
+REVIEWER_COMMENT: ఏమన్నా అట్లాఏమీలేదు ఏంలేదు అవుతుందా?---> ఏమన్నా <is> అవుతుందా? <is>
+ORIGINAL: ఇప్పుడు కూడా ఇంకా BowelLoops కుడా ఉన్నాయి madamకి. మీకూ only Omentum ఉంది. మీకు ఎమన్నా నొప్పి రావడము, suddenగా అట్లా cough చేస్తు పెద్దగా అవ్వడము అట్లా ఏమన్నా అట్లాఏమీలేదు ఏంలేదు అవుతుందా?
+GT      : ఇప్పుడు కూడా ఇంకా BowelLoops కుడా ఉన్నాయి madamకి. మీకూ only Omentum ఉంది. మీకు ఎమన్నా నొప్పి రావడము, suddenగా అట్లా cough చేస్తు పెద్దగా అవ్వడము అట్లా ఏమన్నా <is> అవుతుందా? <is>
+word_errors=3 ref_words=26
+  h0 [IS_TAG/<is> added/removed] «అట్లాఏమీలేదు ఏంలేదు అవుతుందా?» -> «<is> అవుతుందా? <is>»   ctx: ఏమన్నా … $
+
+### TE-101  reviewer=R5 verdict=major dup_group=None
+REVIEWER_COMMENT: Spell error: [one nought two]-> not [one not two]
+ORIGINAL: Fasting Glucose [one not two]{102}, Postprandial [one fifty eight]{158}, కొంచుం, I mean you're maintaining it. hmm. As Diabetesఉ and you're, ఏం medication తీస్కుంటున్నారు మీరు?
+GT      : Fasting Glucose [one nought two]{102}, Postprandial [one fifty eight]{158}, కొంచుం, I mean you're maintaining it. hmm. As Diabetesఉ and you're, ఏం medication తీస్కుంటున్నారు మీరు?
+word_errors=1 ref_words=24
+  h0 [LEX_SUB/different words (sim 0.50)] «not» -> «nought»   ctx: [one … two]{102},
+
+### TE-103  reviewer=R4 verdict=correct dup_group=None
+REVIEWER_COMMENT: 
+ORIGINAL: Redotil వేసుకున్నాక్కూడా motionలు ఆగకపోతే. Okay. Pulse Rate అది బానే ఉంది [ninety four]{94} [per minute]{/min}ఉ, okay. Okay sir. Mainఉ Probiotic ఒకటి start చెయ్యండి.
+GT      : Fasting Glucose [one naught  two]{102}, Postprandial [one fifty eight]{158}, కొంచుం, I mean you're maintaining it. hmm. As Diabetesఉ and you're, ఏం medication తీస్కుంటున్నారు మీరు?
+word_errors=24 ref_words=24
+  h0 [NOTATION_CONTENT/bracket pair with spoken+written change] «Redotil వేసుకున్నాక్కూడా motionలు ఆగకపోతే. Okay. Pulse Rate అది బానే ఉంది [ninety four]{94} [per minute]{/min}ఉ, okay. Okay sir. Mainఉ Probiotic ఒకటి start చెయ్యండి.» -> «Fasting Glucose [one naught two]{102}, Postprandial [one fifty eight]{158}, కొంచుం, I mean you're maintaining it. hmm. As Diabetesఉ and you're, ఏం medication తీస్కుంటున్నారు మీరు?»   ctx: ^ … $
+
+### TE-106  reviewer=R4 verdict=minor dup_group=None
+REVIEWER_COMMENT: బాగే వుంది.---> బానే వుంది.
+పెద్దగా అంటే మా--->పెద్దగా <is>
+ORIGINAL: వినబడుతుందా? బాగే వుంది. ఇప్పుడు? No. ఏదీ పెద్దదిగా వుంది? ముందుదా? వెనకదా? ముందుది పెద్ద, పెద్దగా ఉంది. పెద్దగా అంటే మా.
+GT      : వినబడుతుందా? బానే వుంది. ఇప్పుడు? No. ఏదీ పెద్దదిగా వుంది? ముందుదా? వెనకదా? ముందుది పెద్ద, పెద్దగా ఉంది. పెద్దగా <is>
+word_errors=3 ref_words=16
+  h0 [LEX_SPELL/near spelling (sim 0.75)] «బాగే» -> «బానే»   ctx: వినబడుతుందా? … వుంది.
+  h1 [IS_TAG/<is> added/removed] «అంటే మా.» -> «<is>»   ctx: పెద్దగా … $
+
+### TE-107  reviewer=R4 verdict=minor dup_group=None
+REVIEWER_COMMENT: a, ah th---> uh uh uh, ah --->uh,
+ORIGINAL: hmm. Three months తర్వాత కలవొచ్చు. మీరు reintroduction మాత్రము, ఒక one month తర్వాత try చేయండి. But in a, ah th qualified, ah dieticians ah guidance. Under qualified dieticians guidance you can do it. Meghana. hmm. ఈ Curcumin, ఒక bottle ఉంది వాడేన అండి?
+GT      : hmm. Three months తర్వాత కలవొచ్చు. మీరు reintroduction మాత్రము, ఒక one month తర్వాత try చేయండి. But in uh uh uh, qualified, uh, dieticians ah guidance. Under qualified dieticians guidance you can do it. Meghana. hmm. ఈ Curcumin, ఒక bottle ఉంది వాడేన అండి?
+word_errors=4 ref_words=41
+  h0 [LEX_SUB/different words (sim 0.33)] «a, ah th» -> «uh uh uh,»   ctx: in … qualified,
+  h1 [FILLER/filler variant/count changed] «ah» -> «uh,»   ctx: qualified, … dieticians
+
+### TE-110  reviewer=R5 verdict=major dup_group=None
+REVIEWER_COMMENT: double representation error: [Upper G I Endoscopy]{Upper GI Endoscopy} ->Procedure name together
+Capitalisation error : Antral and Body Biopsies. -> Procedure name
+ORIGINAL: Complaining of odynophagia to food for last seven days, on Pan D for last three days with no improvement. Plan Upper [G I]{GI} Endoscopy with or without antral and body Biopsies.
+GT      : Complaining of odynophagia to food for last seven days, on Pan D for last three days with no improvement. Plan [Upper G I Endoscopy]{Upper GI Endoscopy} with or without Antral and Body Biopsies.
+word_errors=8 ref_words=33
+  h0 [NOTATION/bracket format only, spoken side same] «Upper [G I]{GI} Endoscopy» -> «[Upper G I Endoscopy]{Upper GI Endoscopy}»   ctx: Plan … with
+  h1 [CASE/case (+punct/spacing)] «antral» -> «Antral»   ctx: without … and
+  h2 [CASE/case (+punct/spacing)] «body» -> «Body»   ctx: and … Biopsies.
+
+### TE-112  reviewer=R4 verdict=minor dup_group=None
+REVIEWER_COMMENT: ah--->uh, umhm--->hmm
+ORIGINAL: But ah nothing to worry about and Ultrasound చేశారు అన్నీ normal ఉంది అన్నారు liverఉ, liverలో Fatty Liver ఉంది అనని చెప్పారు. Post Void Cannula Iron Mandrin కూడా [thirty]{30} [percent]{%} అన్నారు. [Grade one]{Grade 1} రాశారు. ah, Post Void. Post Voidఉ [thirty]{30} [c c]{cc}. umhm, ah, Post Void Residue చ్.
+GT      : But uh nothing to worry about and Ultrasound చేశారు అన్నీ normal ఉంది అన్నారు liverఉ, liverలో Fatty Liver ఉంది అనని చెప్పారు. Post Void Cannula Iron Mandrin కూడా [thirty]{30} [percent]{%} అన్నారు. [Grade one]{Grade 1} రాశారు. uh, Post Void. Post Voidఉ [thirty]{30} [c c]{cc}. hmm, uh, Post Void Residue చ్.
+word_errors=4 ref_words=47
+  h0 [FILLER/filler variant/count changed] «ah» -> «uh»   ctx: But … nothing
+  h1 [FILLER/filler variant/count changed] «ah,» -> «uh,»   ctx: రాశారు. … Post
+  h2 [FILLER/filler variant/count changed] «umhm, ah,» -> «hmm, uh,»   ctx: c]{cc}. … Post

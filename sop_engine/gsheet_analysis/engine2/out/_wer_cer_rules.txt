@@ -1,0 +1,19 @@
+n=240 rows
+    | comparison                           | rawWER | rawCER | lenWER | lenCER
+ALL | Original vs sheet GT (baseline)      |   9.80 |   3.53 |   6.17 |   2.89
+ALL | Rules(Original) vs sheet GT          |  10.06 |   3.48 |   6.47 |   2.87
+ALL | Rules(Original) vs Rules(sheet GT)   |   8.47 |   3.30 |   5.45 |   2.77
+ALL | Original vs GT_fixed (baseline)      |  11.15 |   3.68 |   7.25 |   3.02
+ALL | Rules(Original) vs GT_fixed          |   8.83 |   3.39 |   5.61 |   2.81
+
+GU  | Original vs sheet GT (baseline)      |   8.48 |   3.01 |   5.39 |   2.49
+GU  | Rules(Original) vs sheet GT          |   8.73 |   2.92 |   5.74 |   2.46
+GU  | Rules(Original) vs Rules(sheet GT)   |   6.53 |   2.69 |   4.07 |   2.29
+GU  | Original vs GT_fixed (baseline)      |  10.73 |   3.28 |   7.11 |   2.70
+GU  | Rules(Original) vs GT_fixed          |   6.90 |   2.79 |   4.34 |   2.34
+
+TE  | Original vs sheet GT (baseline)      |  11.08 |   3.93 |   6.93 |   3.19
+TE  | Rules(Original) vs sheet GT          |  11.34 |   3.90 |   7.19 |   3.18
+TE  | Rules(Original) vs Rules(sheet GT)   |  10.34 |   3.78 |   6.77 |   3.14
+TE  | Original vs GT_fixed (baseline)      |  11.56 |   3.98 |   7.38 |   3.27
+TE  | Rules(Original) vs GT_fixed          |  10.68 |   3.85 |   6.82 |   3.17
